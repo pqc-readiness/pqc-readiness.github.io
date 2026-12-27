@@ -1,0 +1,3010 @@
+{
+ "blocks": [
+  {
+   "hash": "df092c3d3dbaa0b04dd17eb97ca93015",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "44b6a5c35c96dc2f1d91dad14a638dac",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "3a43eb6a880da21b5298253e87097437",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "7666315ce3b2d6e266a09fad29c9ec4d",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "a42e11c1b0df86b412ed24a5c30051f2",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "a2a29d6be9b92b110508c7352842aab0",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "23d797056098243e2d19782367240c77",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "3611eec36654fa5c9b29ec6dc1f316cf",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "97380187a878903ffe722b7bfd8d8ba9",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b4b85a7e07f618305e749a1c67f3f42b",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "f7d4e96b91eb829a5835d7398712653d",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "3c09eb04c2c9b652c8ea356f46a1847a",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "ebb984ec814cbc3858ce0890e141f762",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "2cc290488997913d583cf4b34e4f5403",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "0355df57d7c6a772a2e41e90f1d7173c",
+   "heading": "Networking configuration",
+   "relevant": false
+  },
+  {
+   "hash": "d461f470393e750a957857346c03a37c",
+   "heading": "Networking configuration",
+   "relevant": false
+  },
+  {
+   "hash": "1f674305aae51d738657ee64fead2e70",
+   "heading": "Cluster compute",
+   "relevant": false
+  },
+  {
+   "hash": "7ee8e8a8875aa9c2eee97834db7c4b4a",
+   "heading": "Cluster compute",
+   "relevant": false
+  },
+  {
+   "hash": "f1b594bd692363ce8d33a21ab366e832",
+   "heading": "Identity management",
+   "relevant": false
+  },
+  {
+   "hash": "07e193300c3577482d42e479cb2c2169",
+   "heading": "Identity management",
+   "relevant": false
+  },
+  {
+   "hash": "bf3aed4a1856893f63382ace51c45685",
+   "heading": "Secure data flow",
+   "relevant": false
+  },
+  {
+   "hash": "202655a9d3b387cca515d8f69cb2f7db",
+   "heading": "Secure data flow",
+   "relevant": false
+  },
+  {
+   "hash": "2d2aa8f22b89e40ccfe9466e3e2e8fa4",
+   "heading": "Business continuity",
+   "relevant": false
+  },
+  {
+   "hash": "5de0cd23e7dfed4794f3e50be5f2d446",
+   "heading": "Business continuity",
+   "relevant": false
+  },
+  {
+   "hash": "74de07c4e919534b1b460e3465bb216c",
+   "heading": "Operations",
+   "relevant": false
+  },
+  {
+   "hash": "76b66a6376a770528ae1a6150a2175ca",
+   "heading": "Operations",
+   "relevant": false
+  },
+  {
+   "hash": "4ca303a3bf7ddf7be8652031ff027f35",
+   "heading": "Architecture",
+   "relevant": false
+  },
+  {
+   "hash": "6f8399d569ffd369dfe975b43a7d2494",
+   "heading": "Architecture",
+   "relevant": false
+  },
+  {
+   "hash": "d8210789d864dbcdb4b6461630f22947",
+   "heading": "Architecture",
+   "relevant": false
+  },
+  {
+   "hash": "39d65e33b12e85f21a46b5f8f66bee27",
+   "heading": "Architecture",
+   "relevant": false
+  },
+  {
+   "hash": "575f3d5421b8a388e63195e4a0a6b752",
+   "heading": "Network topology",
+   "relevant": false
+  },
+  {
+   "hash": "af8af40040edc920882c813c28bdf901",
+   "heading": "Network topology",
+   "relevant": false
+  },
+  {
+   "hash": "6e80a532a538a088aada5fea5e30f3c8",
+   "heading": "Network topology",
+   "relevant": false
+  },
+  {
+   "hash": "182dbc8f7ab04173b4c7ee408c25ad5d",
+   "heading": "Network topology",
+   "relevant": false
+  },
+  {
+   "hash": "064ab5d422931cd32be55d3206c595f7",
+   "heading": "Network topology",
+   "relevant": false
+  },
+  {
+   "hash": "03b629d78f6ca8e1dafbdf7fe0ba9d3d",
+   "heading": "Network topology",
+   "relevant": false
+  },
+  {
+   "hash": "e2a8bd41c65d7c546ea273da5cf60614",
+   "heading": "Network topology",
+   "relevant": false
+  },
+  {
+   "hash": "5f372dfa0aa6c47a176f974d8e2a37aa",
+   "heading": "Network topology",
+   "relevant": false
+  },
+  {
+   "hash": "0c546e8025e72f0482a3975c9cffc5a2",
+   "heading": "Network topology",
+   "relevant": false
+  },
+  {
+   "hash": "1f3f5ec48e48d7e570879b5375faff0e",
+   "heading": "Network topology",
+   "relevant": false
+  },
+  {
+   "hash": "225fa36b5db1c3659bcad098928e0ac7",
+   "heading": "Hub virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "43eddd005112a85851750b2cf15e3d91",
+   "heading": "Hub virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "b575f51a19a8c6262a662af222dab990",
+   "heading": "Hub virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "5d1b43252d3336a436366172ab033429",
+   "heading": "Hub virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "63aad344b86b40abcb55d1e9df367271",
+   "heading": "Hub virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "66b8c8de139373b7a33daa071541ae1d",
+   "heading": "Hub virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "bf626241f3f55f6f53c2b35adc2fe625",
+   "heading": "Hub virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "c8a79bae513dbe563730287e32239eea",
+   "heading": "Subnet to host Azure Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "f93635c10c969c1bd121843305cb70d0",
+   "heading": "Subnet to host Azure Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "6d962aa5aa9d4fd4daefb433964ebf83",
+   "heading": "Subnet to host a gateway",
+   "relevant": false
+  },
+  {
+   "hash": "84a9cd1a9e7f5bd189961962528b5573",
+   "heading": "Subnet to host a gateway",
+   "relevant": false
+  },
+  {
+   "hash": "71fb06ffdb4416db2caf9e9f66b56cf7",
+   "heading": "Subnet to host Azure Bastion",
+   "relevant": false
+  },
+  {
+   "hash": "1501817302974426595c88c0a27bf593",
+   "heading": "Subnet to host Azure Bastion",
+   "relevant": false
+  },
+  {
+   "hash": "b1c2a3315e360bd6e1c30a9d02095c88",
+   "heading": "Spoke virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "b2f42dd49700b69116ac3c5c052a645f",
+   "heading": "Spoke virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "3316bb32f51210f26921b129bd8eb423",
+   "heading": "Subnet to host Azure Application Gateway",
+   "relevant": false
+  },
+  {
+   "hash": "283026943e20673b98e55b3fa55ce8c4",
+   "heading": "Subnet to host Azure Application Gateway",
+   "relevant": false
+  },
+  {
+   "hash": "7dd8532fb91f6022c6fa2e9f4c292a6e",
+   "heading": "Subnet for internal load balancer IPs",
+   "relevant": false
+  },
+  {
+   "hash": "a89174967a8490952a47aeff002410e9",
+   "heading": "Subnet for internal load balancer IPs",
+   "relevant": false
+  },
+  {
+   "hash": "0a4f37999713544274fca4ccb05d1066",
+   "heading": "Subnet for internal load balancer IPs",
+   "relevant": false
+  },
+  {
+   "hash": "3fd1722a479998c0bb52f6e8e7e5af2a",
+   "heading": "Subnet for internal load balancer IPs",
+   "relevant": false
+  },
+  {
+   "hash": "ed4df09da816e4369b9bed9bfb08f012",
+   "heading": "Subnet to host the cluster nodes",
+   "relevant": false
+  },
+  {
+   "hash": "134af775cd6ad9169fdc8c18d3a2cfa8",
+   "heading": "Subnet to host the cluster nodes",
+   "relevant": false
+  },
+  {
+   "hash": "8fb96c76ad1b5612a9c561b188be0bb7",
+   "heading": "Subnet to host the cluster nodes",
+   "relevant": false
+  },
+  {
+   "hash": "649c0dd396f184aabbcf31a3e0eba474",
+   "heading": "Subnet to host Azure Private Link endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "ba1fbb4eb3c6a38e488308c4bc488b51",
+   "heading": "Subnet to host Azure Private Link endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "8df5b6b994d469d0cc5c5815aec08db0",
+   "heading": "Subnet to host Azure Private Link endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "3295c27f34c884b49a10732fb34a35c1",
+   "heading": "Subnet for the AKS API server",
+   "relevant": false
+  },
+  {
+   "hash": "8c2675dfafb5e1f94a361fd4b1806651",
+   "heading": "Subnet for the AKS API server",
+   "relevant": false
+  },
+  {
+   "hash": "9c2f2a26a769079b53ad6d96ee9330f0",
+   "heading": "Subnet for the AKS API server",
+   "relevant": false
+  },
+  {
+   "hash": "fcc85cf37708f96edea93d8bf40a3abf",
+   "heading": "Subnet for the AKS API server",
+   "relevant": false
+  },
+  {
+   "hash": "2b5400eb0ee590c79b81bb86b1e22364",
+   "heading": "Plan the IP addresses",
+   "relevant": false
+  },
+  {
+   "hash": "57599c6157fb24582f7c2ead74b6c6ea",
+   "heading": "Plan the IP addresses",
+   "relevant": false
+  },
+  {
+   "hash": "d8210789d864dbcdb4b6461630f22947",
+   "heading": "Plan the IP addresses",
+   "relevant": false
+  },
+  {
+   "hash": "e0ed359060f4b9e1067aa1da5787ee1f",
+   "heading": "Plan the IP addresses",
+   "relevant": false
+  },
+  {
+   "hash": "5c4dc14ed88d8a5a5767405cc2e1afe3",
+   "heading": "Plan the IP addresses",
+   "relevant": false
+  },
+  {
+   "hash": "8e0f2b52fc674a35fa5b1526b941ea29",
+   "heading": "Plan the IP addresses",
+   "relevant": false
+  },
+  {
+   "hash": "48dad70ee8c7be67c83f71f50957bc42",
+   "heading": "Virtual network IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "549d838c216430c027befde3be635619",
+   "heading": "Virtual network IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "18e9d6074d7187393a0ba06a03604a0d",
+   "heading": "Virtual network IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "71e84a8aea58e67a66c96f0bf413b9f5",
+   "heading": "Virtual network IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "1dbff0366206bac71ac69e2643ee00a9",
+   "heading": "Virtual network IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "49927d4958188f4626e951035169610c",
+   "heading": "Virtual network IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "778be2d2ab3387b03e1da747fa0c9fe7",
+   "heading": "Virtual network IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "6d6cffe83469d616082f37963e8187be",
+   "heading": "Virtual network IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "b1acb6e31f5750ad43fcf5261e928464",
+   "heading": "Virtual network IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "117679b12e0bd909be5ddbb5f3747cf4",
+   "heading": "Virtual network IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "c8f06da5dfd57c7e886ed2bf6454fab2",
+   "heading": "Virtual network IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "7bec8f596255f48f0defbdbce2c3b61e",
+   "heading": "Virtual network IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "aaad18de456f6d4ec47d630612c80b62",
+   "heading": "Pod IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "02d0dd8aafcd139c4bd668f1f1721ee6",
+   "heading": "Pod IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "bd4fb5340111440a0ee46aa125122de3",
+   "heading": "Pod IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "b597b1e78b474644bc0545951f148d79",
+   "heading": "Pod IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "1b088f0f7205a5642c2a3af5cbe937fa",
+   "heading": "Pod IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "412a463e46044ef2aebe02b70af8b11b",
+   "heading": "Service IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "e4d73d853cf3ce886a3e4cc7a5e1fe4f",
+   "heading": "Service IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "780275e70116b0825ff13a11c182f554",
+   "heading": "Service IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "39914d2463d0828f1ca24d1dd2b9967c",
+   "heading": "Service IP address space",
+   "relevant": false
+  },
+  {
+   "hash": "163778f839cdf1ee59a520ef34d66154",
+   "heading": "Other IP address space considerations",
+   "relevant": false
+  },
+  {
+   "hash": "3748b87eb67444074e36402f63df5605",
+   "heading": "Other IP address space considerations",
+   "relevant": false
+  },
+  {
+   "hash": "2dfaf71be4e825ce429b3e736fe46418",
+   "heading": "Add-ons and preview features",
+   "relevant": false
+  },
+  {
+   "hash": "6002f6b9e4d06115a973c69b0909eb73",
+   "heading": "Add-ons and preview features",
+   "relevant": false
+  },
+  {
+   "hash": "c36c394a3091a5707398c4bb5e97c98b",
+   "heading": "Add-ons and preview features",
+   "relevant": false
+  },
+  {
+   "hash": "a9509e88bfd1ea6f2a6cb0b0240f5a4e",
+   "heading": "Add-ons and preview features",
+   "relevant": false
+  },
+  {
+   "hash": "650163fdf16a422eaf68d6b3d8314168",
+   "heading": "Add-ons and preview features",
+   "relevant": false
+  },
+  {
+   "hash": "5d3d863cd2edf299f86df3a81aa425a4",
+   "heading": "Add-ons and preview features",
+   "relevant": false
+  },
+  {
+   "hash": "a9bfb0938225e442a7ecc0a91abd5a26",
+   "heading": "Container image management",
+   "relevant": false
+  },
+  {
+   "hash": "bc645d7c8fa58274781eb3ece9d63b71",
+   "heading": "Container image management",
+   "relevant": false
+  },
+  {
+   "hash": "b92d33c076a6c8d9a3d282d78b349bf7",
+   "heading": "Container image management",
+   "relevant": false
+  },
+  {
+   "hash": "242d37b9a16d4e8c5748411bf170d378",
+   "heading": "Container image management",
+   "relevant": false
+  },
+  {
+   "hash": "4339d1e53b651092687b0793e4310a3e",
+   "heading": "Container image management",
+   "relevant": false
+  },
+  {
+   "hash": "5b94bdbcbe36f0c2444060484905db05",
+   "heading": "Container image management",
+   "relevant": false
+  },
+  {
+   "hash": "91e5d45e37154551a8d942d8e7556f31",
+   "heading": "Container image management",
+   "relevant": false
+  },
+  {
+   "hash": "80a6ad3ab120b8b9672520b071c09b2d",
+   "heading": "Container image management",
+   "relevant": false
+  },
+  {
+   "hash": "63fd58c6ab7b1b792f040138d263b78b",
+   "heading": "Container image management",
+   "relevant": false
+  },
+  {
+   "hash": "78b5739d5484eac3611d859ee2f8d8a3",
+   "heading": "Dedicated data endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "9196827e1ad484084c4ebb76f6ebfa82",
+   "heading": "Dedicated data endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "a4cb7e513c11e44be5fe096d6a6615ff",
+   "heading": "Dedicated data endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "1e5cf59548741e0dadb954dcbf831e9d",
+   "heading": "Dedicated data endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "6f7b7e55ed6d746bd473d73a3f135d8a",
+   "heading": "Configure compute for the base cluster",
+   "relevant": false
+  },
+  {
+   "hash": "5d2caecbe68ec054e4491050606ff8e0",
+   "heading": "Configure compute for the base cluster",
+   "relevant": false
+  },
+  {
+   "hash": "6920fd6c4236ccd71a67a441dc5d60c0",
+   "heading": "Configure compute for the base cluster",
+   "relevant": false
+  },
+  {
+   "hash": "11d2ffeb5a4560405cf021e1e2b7433d",
+   "heading": "Configure compute for the base cluster",
+   "relevant": false
+  },
+  {
+   "hash": "6642dd9d069040d15c5d7753e4dc6c64",
+   "heading": "Configure compute for the base cluster",
+   "relevant": false
+  },
+  {
+   "hash": "d082dd472254fb5a4e4cf93873646177",
+   "heading": "Configure compute for the base cluster",
+   "relevant": false
+  },
+  {
+   "hash": "41c50fe6e693b1accb1e3b4d3ed582eb",
+   "heading": "Configure compute for the base cluster",
+   "relevant": false
+  },
+  {
+   "hash": "f63179224c87f846b45707cc64f4969e",
+   "heading": "Configure compute for the base cluster",
+   "relevant": false
+  },
+  {
+   "hash": "4765a7ba1d8b0385dec5a3be2ee5c0a1",
+   "heading": "Configure compute for the base cluster",
+   "relevant": false
+  },
+  {
+   "hash": "4b7e558e9c9018892e83465cce77bfc9",
+   "heading": "Configure compute for the base cluster",
+   "relevant": false
+  },
+  {
+   "hash": "dbb4c77b2e6d3a70663d17f0aaef77ff",
+   "heading": "Select an operating system",
+   "relevant": false
+  },
+  {
+   "hash": "d6baa720ad61a182d58f23846a96166d",
+   "heading": "Select an operating system",
+   "relevant": false
+  },
+  {
+   "hash": "68856de2534f4f3e93087b53e92d27ea",
+   "heading": "Select an operating system",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Select an operating system",
+   "relevant": false
+  },
+  {
+   "hash": "1179ecb2815ff0538cd8445f785980e2",
+   "heading": "Select an operating system",
+   "relevant": false
+  },
+  {
+   "hash": "a6e92fa1c65662fe2b676c230dd86f1a",
+   "heading": "Select an operating system",
+   "relevant": false
+  },
+  {
+   "hash": "31342daa193e38f394a920d98c6be3ac",
+   "heading": "Select an operating system",
+   "relevant": false
+  },
+  {
+   "hash": "57a0fc5c347695329477856dda2dc22d",
+   "heading": "Select an operating system",
+   "relevant": false
+  },
+  {
+   "hash": "02724fbb52e1dd4baf06ff12f06010eb",
+   "heading": "Select an operating system",
+   "relevant": false
+  },
+  {
+   "hash": "e1a724c898100e93d618783d5ed1c79d",
+   "heading": "Integrate Microsoft Entra ID for the cluster",
+   "relevant": false
+  },
+  {
+   "hash": "db092d58c0d99c54670e8bcf6ecd1d54",
+   "heading": "Integrate Microsoft Entra ID for the cluster",
+   "relevant": false
+  },
+  {
+   "hash": "3b5e6194bcac2253d38d8cd8f1838b1b",
+   "heading": "Integrate Microsoft Entra ID for the cluster",
+   "relevant": false
+  },
+  {
+   "hash": "db8a0a44ebeec06a55dcae9dd11305b8",
+   "heading": "Integrate Microsoft Entra ID for the cluster",
+   "relevant": false
+  },
+  {
+   "hash": "ac12b1d1f0fcece63a0fcd230e3512f8",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "6d5b552e5be4ef5270b6106f6dd532f2",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "adb20f47ea8bddef53d682cde4cab90c",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "235fa64a0d7f61edb63b62ea185ebe03",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "f1a85cbfd4a435fd61d5f425289efc53",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "740cfd83c5b421cfebbf0c0baae1f4e6",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "40ff990d60840a9b1d1fd11114e1d2d2",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "4ac9279081a67445045eb4e1698158c8",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "20d10548cd241acebf29204ee2ccebfe",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "cae26a01e3d8b0a2b8c7efa867d49042",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "a43d7abaa4f0436a101cea64d8748810",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "c68c52783b84cb91a01896483a80172c",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "d2c36b73022b9de28967738113b2ca4a",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "90d30e13fdae78b68b61f7a7b4c2c19e",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "48047a5552861be744439af1a4fdf3f7",
+   "heading": "AKS access to Azure components",
+   "relevant": false
+  },
+  {
+   "hash": "dfc4aa01e09b7b7cfed6f574bf3e1f34",
+   "heading": "Cluster access",
+   "relevant": false
+  },
+  {
+   "hash": "6965b2a9886fb887efb4b4c5ff42fca7",
+   "heading": "Cluster access",
+   "relevant": false
+  },
+  {
+   "hash": "d8838838de23702d80254b96e40dadbb",
+   "heading": "Cluster access",
+   "relevant": false
+  },
+  {
+   "hash": "376bdb8146a27905a313e42080a86ca0",
+   "heading": "Associate Kubernetes RBAC with Microsoft Entra ID",
+   "relevant": false
+  },
+  {
+   "hash": "a080553164330ba79710fc7b4930c1e6",
+   "heading": "Associate Kubernetes RBAC with Microsoft Entra ID",
+   "relevant": false
+  },
+  {
+   "hash": "25d3f8ac44ef3ac0a89b3bfefe624a06",
+   "heading": "Associate Kubernetes RBAC with Microsoft Entra ID",
+   "relevant": false
+  },
+  {
+   "hash": "d574e58d22eb4d95883bec53b4a81120",
+   "heading": "Associate Kubernetes RBAC with Microsoft Entra ID",
+   "relevant": false
+  },
+  {
+   "hash": "829a6bca1e85832d8a3c144be262f33f",
+   "heading": "Associate Kubernetes RBAC with Microsoft Entra ID",
+   "relevant": false
+  },
+  {
+   "hash": "63deeb12051827e93f054f8f692cfd89",
+   "heading": "Associate Kubernetes RBAC with Microsoft Entra ID",
+   "relevant": false
+  },
+  {
+   "hash": "36b978f87febd733be5e32a1dd627819",
+   "heading": "Use Azure RBAC for Kubernetes authorization",
+   "relevant": false
+  },
+  {
+   "hash": "65fe522b6341d3d3168327e65d77db39",
+   "heading": "Use Azure RBAC for Kubernetes authorization",
+   "relevant": false
+  },
+  {
+   "hash": "ae85a6f26d1ee6b0c4dbc00a94df52dd",
+   "heading": "Use Azure RBAC for Kubernetes authorization",
+   "relevant": false
+  },
+  {
+   "hash": "259519a09920b45604617c5674c715e0",
+   "heading": "Use Azure RBAC for Kubernetes authorization",
+   "relevant": false
+  },
+  {
+   "hash": "c5f61829766fd2db8f9bd0707b194d0b",
+   "heading": "Local accounts",
+   "relevant": false
+  },
+  {
+   "hash": "da32be85f85ce0a8863357de7a0c0ca8",
+   "heading": "Local accounts",
+   "relevant": false
+  },
+  {
+   "hash": "e81fc10956ccede0482078edf5b063aa",
+   "heading": "Local accounts",
+   "relevant": false
+  },
+  {
+   "hash": "921d996f6ed87c98eed5feefa069958e",
+   "heading": "Integrate Microsoft Entra ID for the workload",
+   "relevant": false
+  },
+  {
+   "hash": "0fd0c5f2a26013b3633485afba0c9d05",
+   "heading": "Integrate Microsoft Entra ID for the workload",
+   "relevant": false
+  },
+  {
+   "hash": "a9784d3e737eb7981ba407614b46bb42",
+   "heading": "Integrate Microsoft Entra ID for the workload",
+   "relevant": false
+  },
+  {
+   "hash": "46e721fa18d9e9aa6ae94b110c6d9742",
+   "heading": "Select a networking model",
+   "relevant": false
+  },
+  {
+   "hash": "0256f7d40a9d22b7ce56e32286c8ad9e",
+   "heading": "Select a networking model",
+   "relevant": false
+  },
+  {
+   "hash": "5ff282a21f30a69b324a3b1c9432c5c1",
+   "heading": "Select a networking model",
+   "relevant": false
+  },
+  {
+   "hash": "e2505c94eb47d022b2ca994f3d3a5d2c",
+   "heading": "Select a networking model",
+   "relevant": false
+  },
+  {
+   "hash": "069211000e055478da5eaa072919a8a2",
+   "heading": "Select a networking model",
+   "relevant": false
+  },
+  {
+   "hash": "f1c8dfc4b48afce3b129608d6288d31f",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "d98266e7b281c8e112f6992737b6272b",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "03bea845910249aa9134647045db81be",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "c6a3568c49ee441fbeb0602ac30c7326",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "9c3202c675ec8a980d00f7301e6a1381",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "ee2e911272ecb292f8e5116b18489561",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "2bd2441b471130366904e2071342e936",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "a22c4c9e324268ba4816d5661810efbb",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "ca45fd6fac165b41c4e7519c3e229638",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "9f0938a85855b44b77ff68974550c74a",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "7024a65cc886387cf03f64b4793d5235",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "e52ab8ebfedebfd3822e503a84416ad9",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "777969352f1a5ef4c0870132c6864e6b",
+   "heading": "Application routing",
+   "relevant": false
+  },
+  {
+   "hash": "6f058d44e3925e57b17e4cba300006df",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "2ba1b9c2a93a1c3bb34db15ed0b23618",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "33b68e9fac3d13e29cbd20adf26af394",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "67b3e818b9bf75c250c0bd4473866f7b",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "bc250a0c5d7b78324faff296c27b017a",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "232d8e658095114eafcc87eca558f69d",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "1fdc8f079bd37e010ef47f39eebe263e",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "c595eb93171a5edfc3c32dcc4eed9d27",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "95651609b68f5a40b5e486468db21ffb",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "c0bf6d3119aecaaddd77aa6abb2b1a81",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "b62709a19e4cd6944af0cc6d5c9b48a4",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "2ef3d3cad14b535a9c493967b5f06a38",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "0e972ab90e10f770ee7ed64f5c33ffc4",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "c2ff33e28091edb40230e2fbcb4d6b2a",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "4d59b32eebe7123b72abea59914850a5",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "dcd52177cd6ef3fa74632302970b8d76",
+   "heading": "Apply Gateway and HTTPRoute resources",
+   "relevant": false
+  },
+  {
+   "hash": "1bc52fdc10faf6a0c017f2e089f0fdc4",
+   "heading": "Add-on scheduling topology",
+   "relevant": false
+  },
+  {
+   "hash": "82171e0595e33b22acb8ac29c75c12ba",
+   "heading": "Add-on scheduling topology",
+   "relevant": false
+  },
+  {
+   "hash": "95338c70bae744343d42c15987fd290d",
+   "heading": "Add-on scheduling topology",
+   "relevant": false
+  },
+  {
+   "hash": "b3bb8747b28204f944048d973d33aed5",
+   "heading": "Add-on scheduling topology",
+   "relevant": false
+  },
+  {
+   "hash": "802f325df411a873387e0b805df27852",
+   "heading": "Add-on scheduling topology",
+   "relevant": false
+  },
+  {
+   "hash": "b4d8906e665f98200a2746f60bd11e08",
+   "heading": "Add-on scheduling topology",
+   "relevant": false
+  },
+  {
+   "hash": "978709c59382a9cd5a8afd94ad02b1d8",
+   "heading": "Add-on resource requirements in governance policies",
+   "relevant": false
+  },
+  {
+   "hash": "2ef026b92685228f9ddad448c090435c",
+   "heading": "Add-on resource requirements in governance policies",
+   "relevant": false
+  },
+  {
+   "hash": "57ffc8903b0d84bc5e39178f9d91dd54",
+   "heading": "Add-on resource requirements in governance policies",
+   "relevant": false
+  },
+  {
+   "hash": "76ef8742d07c7d132a9eff78c765643d",
+   "heading": "Add-on resource requirements in governance policies",
+   "relevant": false
+  },
+  {
+   "hash": "88a4102e02d87d2a3bd46025053f5f4a",
+   "heading": "In-cluster gateway TLS termination and HTTPS enforcement",
+   "relevant": false
+  },
+  {
+   "hash": "1df9d4f43c3b2df9468f53e94cbfa628",
+   "heading": "In-cluster gateway TLS termination and HTTPS enforcement",
+   "relevant": false
+  },
+  {
+   "hash": "bc9890be407e68059c47f77688a8069a",
+   "heading": "Secure the network flow",
+   "relevant": false
+  },
+  {
+   "hash": "fe2c09bdac703fd7a7821979edf00803",
+   "heading": "Secure the network flow",
+   "relevant": false
+  },
+  {
+   "hash": "e9bc27ce31f9fdce07bb26d417e5160a",
+   "heading": "Secure the network flow",
+   "relevant": false
+  },
+  {
+   "hash": "c106694aca2e942932b73a9dfc026bd1",
+   "heading": "Secure the network flow",
+   "relevant": false
+  },
+  {
+   "hash": "4103810ddcb4fdf22b315d5faacebf61",
+   "heading": "Secure the network flow",
+   "relevant": false
+  },
+  {
+   "hash": "1afd255b070acd2f2fe6e4d17b451fa9",
+   "heading": "Secure the network flow",
+   "relevant": false
+  },
+  {
+   "hash": "4eb659486fffbad802aa70d24bd31f2e",
+   "heading": "Secure the network flow",
+   "relevant": false
+  },
+  {
+   "hash": "d8210789d864dbcdb4b6461630f22947",
+   "heading": "Secure the network flow",
+   "relevant": false
+  },
+  {
+   "hash": "77fffba855dc802b1259c51f9169756e",
+   "heading": "Secure the network flow",
+   "relevant": false
+  },
+  {
+   "hash": "0db3652023c4573e0b22d65532aefdc3",
+   "heading": "Ingress traffic flow",
+   "relevant": false
+  },
+  {
+   "excerpt": "The architecture accepts only TLS-encrypted requests from the client. Prefer TLS 1.3, and require i…",
+   "hash": "4f2c143909c673dacf491d314024494a",
+   "heading": "Ingress traffic flow",
+   "relevant": true
+  },
+  {
+   "hash": "22cad6166ca7089f358c7deccf38392f",
+   "heading": "Ingress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "d8210789d864dbcdb4b6461630f22947",
+   "heading": "Ingress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "532468ced1c02616c3cfb4c91bc8d61f",
+   "heading": "Ingress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "eeb9e87c93fc50addb3c554d8a92e75e",
+   "heading": "Ingress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "d158f2555a6d1cd222222b31655f4ad0",
+   "heading": "Ingress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "2bd059093fc6a270f2f8a5dd2a8c489c",
+   "heading": "Ingress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "3b2d30378718e75ace0199db9aa6bb17",
+   "heading": "Ingress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "4eae69166cd6907b490275642f9ac38a",
+   "heading": "Ingress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "4abc92ef00f42bc70780745e73832481",
+   "heading": "Ingress traffic flow",
+   "relevant": false
+  },
+  {
+   "excerpt": "Assess protocol versions, cipher suites, key-exchange groups, and certificate algorithms separately…",
+   "hash": "f4898a9060634c675c2ec9d7f91b4a70",
+   "heading": "Ingress traffic flow",
+   "relevant": true
+  },
+  {
+   "hash": "441b4ce6945bec38a04471b9791114f4",
+   "heading": "Ingress traffic flow",
+   "relevant": false
+  },
+  {
+   "excerpt": "Client to Application Gateway The listener TLS policy governs this connection. Validate the negotia…",
+   "hash": "6d6795f078f6508aceaad8dfc0128f22",
+   "heading": "Ingress traffic flow",
+   "relevant": true
+  },
+  {
+   "excerpt": "Application Gateway to the gateway proxy Application Gateway v2 negotiates backend TLS independentl…",
+   "hash": "387130330d3b0ded9d1ce96990131810",
+   "heading": "Ingress traffic flow",
+   "relevant": true
+  },
+  {
+   "excerpt": "Gateway proxy to workload pods This baseline uses unencrypted HTTP, so this connection has no TLS k…",
+   "hash": "d12e5dcc601b04307d68ace5003dc34a",
+   "heading": "Ingress traffic flow",
+   "relevant": true
+  },
+  {
+   "excerpt": "For data that needs long-term confidentiality, record connections that use classical key exchange.…",
+   "hash": "b78f0ce86413d7ee806ea4b2a24c58de",
+   "heading": "Ingress traffic flow",
+   "relevant": true
+  },
+  {
+   "hash": "51cc1b0872b06916f2bdb3592dd245c8",
+   "heading": "Ingress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "9da84fa7d5fbfe280fda22057d61cbb2",
+   "heading": "Egress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "57b76b66a9aaac530eec5dd9e8593d70",
+   "heading": "Egress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "e7b60777fa69f4978341da74db72559a",
+   "heading": "Egress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "e1a44b4bf07507851da7e95841d7b22e",
+   "heading": "Egress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Egress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "5475930e0637ab78885991ecb1c0b4ae",
+   "heading": "Egress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "9c22dee52a1a44eb436d787fec5e201a",
+   "heading": "Egress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "5227f5cefe647250e6f3f45ffbef2f60",
+   "heading": "Egress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "c4ccbf4af74e25b6af369e07edc60e8e",
+   "heading": "Egress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "a2d31c68d69221f6ed2b4d6d4d625da1",
+   "heading": "Egress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "02c3e545c1a7933917d99e163de347d3",
+   "heading": "Egress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "bd58874af7e42805ceac8c20f778edf8",
+   "heading": "Egress traffic flow",
+   "relevant": false
+  },
+  {
+   "hash": "64f5ec3a62dc02c294ab7da87749b4c6",
+   "heading": "Firewalls",
+   "relevant": false
+  },
+  {
+   "hash": "4add992d67b83c2ea4c47866259e605c",
+   "heading": "Firewalls",
+   "relevant": false
+  },
+  {
+   "hash": "08213b57134aa95cb0a1b851986f56da",
+   "heading": "Firewalls",
+   "relevant": false
+  },
+  {
+   "hash": "beea81760c66b4386fb4fe5bff75450f",
+   "heading": "Firewalls",
+   "relevant": false
+  },
+  {
+   "hash": "487a0a9a39038de9767bdcbc6f81bf46",
+   "heading": "Ingress",
+   "relevant": false
+  },
+  {
+   "hash": "5350523457d6aaf919fe8aff08da8120",
+   "heading": "Ingress",
+   "relevant": false
+  },
+  {
+   "hash": "4a2a4e432fda3e60f9031cc14d87812e",
+   "heading": "Ingress",
+   "relevant": false
+  },
+  {
+   "hash": "899a141a0b8da3dbbe887f23feff047a",
+   "heading": "Ingress",
+   "relevant": false
+  },
+  {
+   "hash": "a5cec3e72c82eece16176e40fc082bc5",
+   "heading": "Ingress",
+   "relevant": false
+  },
+  {
+   "hash": "deb6aabe5e7fc29f10accaa73b939b58",
+   "heading": "Ingress",
+   "relevant": false
+  },
+  {
+   "hash": "a3083687ee111912f7daf2d0bfb3647c",
+   "heading": "Egress",
+   "relevant": false
+  },
+  {
+   "hash": "df7bebce338977769d4d61dcaab15a36",
+   "heading": "Egress",
+   "relevant": false
+  },
+  {
+   "hash": "1a6347119f6d3e0c4b45196c85246437",
+   "heading": "Egress",
+   "relevant": false
+  },
+  {
+   "hash": "bd9c6c18e073db4d4d41d0a53e93fd22",
+   "heading": "Pod-to-pod traffic",
+   "relevant": false
+  },
+  {
+   "hash": "8f1015692c773e989283ba8ca7fcde7c",
+   "heading": "Pod-to-pod traffic",
+   "relevant": false
+  },
+  {
+   "hash": "7106db7a3ef7237f7e9678bfef54f76f",
+   "heading": "Pod-to-pod traffic",
+   "relevant": false
+  },
+  {
+   "hash": "818d6e2c108298326b94fce0fa10071f",
+   "heading": "Pod-to-pod traffic",
+   "relevant": false
+  },
+  {
+   "hash": "e64887542f23860860a3485b9fea1b21",
+   "heading": "Management traffic",
+   "relevant": false
+  },
+  {
+   "hash": "8829ddf9622425db07a512a76fe051b0",
+   "heading": "Management traffic",
+   "relevant": false
+  },
+  {
+   "hash": "914484b6ab7e309b4f50d20333e08083",
+   "heading": "Management traffic",
+   "relevant": false
+  },
+  {
+   "hash": "f7a871a730b90af6e04f1e220add392c",
+   "heading": "Management traffic",
+   "relevant": false
+  },
+  {
+   "hash": "0c4a24c808cc685de87d0521aacb6389",
+   "heading": "Management traffic",
+   "relevant": false
+  },
+  {
+   "hash": "c3491e2b1b68a6c0719f2065245ebafa",
+   "heading": "Management traffic",
+   "relevant": false
+  },
+  {
+   "hash": "c9f7e97ac3c823b69649dde5334600f3",
+   "heading": "Management traffic",
+   "relevant": false
+  },
+  {
+   "hash": "1762cd501736e331855e1da034fa1c47",
+   "heading": "Management traffic",
+   "relevant": false
+  },
+  {
+   "hash": "1eed058dae1a492daa98a888ebde28c4",
+   "heading": "Management traffic",
+   "relevant": false
+  },
+  {
+   "hash": "19570e2c9cc0c1b9f40f32a08553ccd5",
+   "heading": "Management traffic",
+   "relevant": false
+  },
+  {
+   "hash": "dc1ff741d56f937fffdf256287e8bbf3",
+   "heading": "Management traffic",
+   "relevant": false
+  },
+  {
+   "hash": "dce0ea444ceff8bd727d82a9e1f0cc94",
+   "heading": "Management traffic",
+   "relevant": false
+  },
+  {
+   "hash": "6265091eeed70e75eddd0f8ea4d459d8",
+   "heading": "Add secret management",
+   "relevant": false
+  },
+  {
+   "hash": "687d2b38c2f42169c05ddfcd8860157d",
+   "heading": "Add secret management",
+   "relevant": false
+  },
+  {
+   "hash": "6cb4f42dbf5de05d7143c9155f79ddfe",
+   "heading": "Add secret management",
+   "relevant": false
+  },
+  {
+   "hash": "228ca78c6be7d89bc7d70a18239a3071",
+   "heading": "Add secret management",
+   "relevant": false
+  },
+  {
+   "hash": "23a49bf4b1fbf422488344ce3dbb6503",
+   "heading": "Access cluster secrets",
+   "relevant": false
+  },
+  {
+   "hash": "c39f1dcbc8ca822c33da75a4f63b556f",
+   "heading": "Access cluster secrets",
+   "relevant": false
+  },
+  {
+   "hash": "25730e776cc2774b4dc3b20a0883533c",
+   "heading": "Access cluster secrets",
+   "relevant": false
+  },
+  {
+   "hash": "729fd6a0bc63baeeb8ebd1a15845afca",
+   "heading": "Workload storage",
+   "relevant": false
+  },
+  {
+   "hash": "89db58daae8993d74530b67129c1737b",
+   "heading": "Workload storage",
+   "relevant": false
+  },
+  {
+   "hash": "e6d9a8086ef012ecead71a8d28f97cf3",
+   "heading": "Workload storage",
+   "relevant": false
+  },
+  {
+   "hash": "1d9a0043295221e142d690ef3b523cc0",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "bfea7d08a53a80e04f5e34461e14826a",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "ed214f4b07285efbe72722b04bd1086f",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "c1056639855ef1d8f0a711b1cdfecc9a",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "a6cd7cab5581bcf3961ffe650b098160",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "a27b8084c9b8fb2386a661bf5b46f2ff",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "70dd9eeb83818d20683410917c857518",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "520ae758ab3eb3b3e2e31e7b781e5a1e",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "7bc9d0a79a30d3bc2249725a818d3f7a",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "a7e7a3637de4daab0f1e71bff9ca5a5b",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "4195c435edc6cb41db7b0c66577683ac",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "7a51034b51d05d2a1f7bad0bbbe67978",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "fcccf67fa191e307fc52f305e3b292fc",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "ee1d025a8399ad5eceb4cbdc12460cd5",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "d5ba3f58f8e45fec79b6a75992a40c8e",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "14eb28468d0a2c51ec75a54f6d74225d",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "4f602035e931403edc5e3c3bcf9c399a",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "caf5feb3c0c4d37d60fadf77329ccb13",
+   "heading": "Policy management",
+   "relevant": false
+  },
+  {
+   "hash": "f66b5cbea43ed74065455a266ece3aa1",
+   "heading": "Node and pod scalability",
+   "relevant": false
+  },
+  {
+   "hash": "7931d5287b920c1d3c4e7752c0aec380",
+   "heading": "Node and pod scalability",
+   "relevant": false
+  },
+  {
+   "hash": "aa3fed1afc77c4dd93e835aef75c72e3",
+   "heading": "Node and pod scalability",
+   "relevant": false
+  },
+  {
+   "hash": "ca79457e0eae35ae5d472975b121032a",
+   "heading": "Node and pod scalability",
+   "relevant": false
+  },
+  {
+   "hash": "6fb901bf7c8eb0917085592bc43d0305",
+   "heading": "Node and pod scalability",
+   "relevant": false
+  },
+  {
+   "hash": "8234ae6bec0728355b8d68b85b25ccd6",
+   "heading": "Node and pod scalability",
+   "relevant": false
+  },
+  {
+   "hash": "2efd17170def7f87ac1ba1d19613d39b",
+   "heading": "Horizontal Pod Autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "102c7c17806311f020cf37290838ee7f",
+   "heading": "Horizontal Pod Autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "94abedbfe02a747a3f06cb67942b668a",
+   "heading": "Horizontal Pod Autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "35250e05e28628e77237afb7d7814407",
+   "heading": "Vertical Pod Autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "38cddbff12f76b7eb4eb0938866b8edf",
+   "heading": "Vertical Pod Autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "5272f528acc3a5653300bd807f9749bd",
+   "heading": "Vertical Pod Autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "ee4a78ee0b74a4460e9993b6b55f02be",
+   "heading": "Vertical Pod Autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "c0249c72ee5e6d5353c06116f37ba5b7",
+   "heading": "Cluster autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "bad8844d04d0637d482e7e7f7aba489a",
+   "heading": "Cluster autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "074d238c560340387073de0901fe18f8",
+   "heading": "Cluster autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "00f8ea4babd1d8adce20394ee3045abf",
+   "heading": "Cluster autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "d291897396c2114260576080b8713332",
+   "heading": "Cluster autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "5e80f7c1fecc7922eaedcc5aeade571c",
+   "heading": "Cluster autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Cluster autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "64fa0b8d3496e7b8254b85ae52c3ecb6",
+   "heading": "Cluster autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "f5df256725e2d86d243cee5e1fcc2658",
+   "heading": "Cluster autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "de65bbba5cd5cab61d426bbe5d7aaeb0",
+   "heading": "Cluster autoscaler",
+   "relevant": false
+  },
+  {
+   "hash": "46db01e5834f330f4c4f0aef5edf9326",
+   "heading": "Business continuity decisions",
+   "relevant": false
+  },
+  {
+   "hash": "fbb6f4537a6575910d26617893e73766",
+   "heading": "Business continuity decisions",
+   "relevant": false
+  },
+  {
+   "hash": "a2c61196904c3d219eaf17ec920232ee",
+   "heading": "Cluster nodes",
+   "relevant": false
+  },
+  {
+   "hash": "cf8560f00ee7ef6e70b59c871e865cdf",
+   "heading": "Cluster nodes",
+   "relevant": false
+  },
+  {
+   "hash": "1e6133adf5dcc855aac26ac19a0831a4",
+   "heading": "Cluster nodes",
+   "relevant": false
+  },
+  {
+   "hash": "19455247edaff937ad64c0d84407415e",
+   "heading": "Cluster nodes",
+   "relevant": false
+  },
+  {
+   "hash": "e874c684a1a0b1bc45b1b542538ca565",
+   "heading": "Pod availability",
+   "relevant": false
+  },
+  {
+   "hash": "de369aa556e7ac97347549ad84efaaca",
+   "heading": "Pod availability",
+   "relevant": false
+  },
+  {
+   "hash": "35f1fa5bc6ab4d5e480bcdbcdbdbb3a8",
+   "heading": "Pod availability",
+   "relevant": false
+  },
+  {
+   "hash": "1383bce217ba7c8c05734909d13a660a",
+   "heading": "Pod availability",
+   "relevant": false
+  },
+  {
+   "hash": "7e24a4654bd39864d9106b8cb775d056",
+   "heading": "Pod availability",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Pod availability",
+   "relevant": false
+  },
+  {
+   "hash": "745b5c94814591d9ff20fdfed2aa6782",
+   "heading": "Pod availability",
+   "relevant": false
+  },
+  {
+   "hash": "0b866dde9e2878c1dd52408e8b6de343",
+   "heading": "Pod availability",
+   "relevant": false
+  },
+  {
+   "hash": "0e811025d77387d5d6e12bc2c1e4eae9",
+   "heading": "Pod availability",
+   "relevant": false
+  },
+  {
+   "hash": "c4d1eb0ef412c03c6ddcc2cbb0b5a833",
+   "heading": "Pod availability",
+   "relevant": false
+  },
+  {
+   "hash": "6092472635524b4508ead37198689054",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "98eae8481ec609d7da849b95239d0045",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "b472bd0ec9dce827274f50470a98e98d",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "e94165bddc910faf0c3c79dfb7c053cc",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "d6db2a311a6b2389d021e88f74c8e7f6",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "9aa742894db9013abd5d9256b5964e37",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "8a90a00a9e62fe97f40e0d5bb86600c2",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "63bdc1fb70aa27e73c77c945312ed667",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "231974054e04edc19dfdaf12d2e65ba9",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "a9d4ba9220ff8f74e1f6eb187e01c5da",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "8a4549cf198eddb471bba684246ff26f",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "876c1042f2cfb39a568f9cb80c38205c",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "6c13cbec914a54bd4eccf0d110623d9a",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "07b0f7905bd1c7b166a5cfbb82341268",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "b8449eb4e62eaf5c2c93e73c3727a4cb",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "85f21918cf0ec9d4863e6cf41a35c0c3",
+   "heading": "Availability zones",
+   "relevant": false
+  },
+  {
+   "hash": "9fb53feee960fcd36854a66dfd18567a",
+   "heading": "Multiple regions",
+   "relevant": false
+  },
+  {
+   "hash": "9293e03d20acda103a6b4069cd8a46d3",
+   "heading": "Multiple regions",
+   "relevant": false
+  },
+  {
+   "hash": "d141c9d625a586bdc98e95cd2228cc68",
+   "heading": "Multiple regions",
+   "relevant": false
+  },
+  {
+   "hash": "94032e4389088618173ac8a096ef5c5e",
+   "heading": "Multiple regions",
+   "relevant": false
+  },
+  {
+   "hash": "72ef3d32176f951abbc6c46282364527",
+   "heading": "Multiple regions",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Multiple regions",
+   "relevant": false
+  },
+  {
+   "hash": "d8499b5f2fa4351bdf0a35bb30e6b37e",
+   "heading": "Multiple regions",
+   "relevant": false
+  },
+  {
+   "hash": "ef44b079cb7f9878555a18a7b92223bd",
+   "heading": "Disaster recovery",
+   "relevant": false
+  },
+  {
+   "hash": "f80b8f0bdc8e7038ce3b59bfb87a3861",
+   "heading": "Disaster recovery",
+   "relevant": false
+  },
+  {
+   "hash": "5cdf97d9744c32f1ee449640f7155c02",
+   "heading": "Disaster recovery",
+   "relevant": false
+  },
+  {
+   "hash": "11de1cf43f6a2cfb219b89521d5990cf",
+   "heading": "Disaster recovery",
+   "relevant": false
+  },
+  {
+   "hash": "47442f4bbbd2dbc01f1fe0f5d0c8558e",
+   "heading": "Disaster recovery",
+   "relevant": false
+  },
+  {
+   "hash": "50163ca649ce1a3c0f5ca4212ef3bab8",
+   "heading": "Disaster recovery",
+   "relevant": false
+  },
+  {
+   "hash": "3df9023d96cfa3b37cc92ea7c65f1749",
+   "heading": "Disaster recovery",
+   "relevant": false
+  },
+  {
+   "hash": "66251657afb8adf79acd313ae69d10e5",
+   "heading": "Cluster backup",
+   "relevant": false
+  },
+  {
+   "hash": "422a48f70d33f5c0584cfd8f07dba59e",
+   "heading": "Cluster backup",
+   "relevant": false
+  },
+  {
+   "hash": "b2b0df744ddc3a21e2c0eade91b360b6",
+   "heading": "Cluster backup",
+   "relevant": false
+  },
+  {
+   "hash": "dc6da94a31615deb3858b83a37aafb39",
+   "heading": "Cluster backup",
+   "relevant": false
+  },
+  {
+   "hash": "e5139b22a1feb16847fb97540d0e0adf",
+   "heading": "Cluster backup",
+   "relevant": false
+  },
+  {
+   "hash": "9cc2383f2dd04caa8d63c9a1b55b16d5",
+   "heading": "Cluster backup",
+   "relevant": false
+  },
+  {
+   "hash": "71f857f8b2a01619328df4da3312894c",
+   "heading": "Cluster backup",
+   "relevant": false
+  },
+  {
+   "hash": "71172329dc008feddba9af15cd8e6ccc",
+   "heading": "Cluster backup",
+   "relevant": false
+  },
+  {
+   "hash": "df77e07305deab44a6dc15e4d7e1f424",
+   "heading": "Cluster backup",
+   "relevant": false
+  },
+  {
+   "hash": "2ee90e1a389813dab20aa77fcf4b8f59",
+   "heading": "Cluster backup",
+   "relevant": false
+  },
+  {
+   "hash": "ce25aec7d6da3903def2c2db36c9c4c1",
+   "heading": "Cluster backup",
+   "relevant": false
+  },
+  {
+   "hash": "96b2d3ca444d95a6d22faec9209e9ab2",
+   "heading": "Cluster backup",
+   "relevant": false
+  },
+  {
+   "hash": "7fd343fdf6e74e0cb2e79d09250f3296",
+   "heading": "Kubernetes API server SLA",
+   "relevant": false
+  },
+  {
+   "hash": "e2f435d9279b8fd3cda49b694ba11d06",
+   "heading": "Kubernetes API server SLA",
+   "relevant": false
+  },
+  {
+   "hash": "e473e768daa4612384763dd2d38a69f3",
+   "heading": "Kubernetes API server SLA",
+   "relevant": false
+  },
+  {
+   "hash": "9d49564572189b186e655508ab787758",
+   "heading": "Trade-off",
+   "relevant": false
+  },
+  {
+   "hash": "722cd1eb196d4590ea4db0feef6097bf",
+   "heading": "Trade-off",
+   "relevant": false
+  },
+  {
+   "hash": "33301e8a94d9ce5923ef2dc58c90ebe5",
+   "heading": "Trade-off",
+   "relevant": false
+  },
+  {
+   "hash": "f13483260991f0b50c8803d3bbc4d935",
+   "heading": "Test with simulations and forced failovers",
+   "relevant": false
+  },
+  {
+   "hash": "a3c386e254b80ce4e74daa7f77c9e358",
+   "heading": "Test with simulations and forced failovers",
+   "relevant": false
+  },
+  {
+   "hash": "d8f5ad34f3a5525cf8c06303d150320b",
+   "heading": "Test with simulations and forced failovers",
+   "relevant": false
+  },
+  {
+   "hash": "68f6268756c62faf854d5e9386ee14c5",
+   "heading": "Monitor and collect logs and metrics",
+   "relevant": false
+  },
+  {
+   "hash": "ad4bd527bc0f5c7bc0532c0e9d894deb",
+   "heading": "Monitor and collect logs and metrics",
+   "relevant": false
+  },
+  {
+   "hash": "0141f1228159e943c0e95c80fae06d1d",
+   "heading": "Enable log collection from pods",
+   "relevant": false
+  },
+  {
+   "hash": "e56e16146ae93495e8fe438fd72a9ba1",
+   "heading": "Enable log collection from pods",
+   "relevant": false
+  },
+  {
+   "hash": "6a7775028d91e436bd9cb97d849af4c0",
+   "heading": "Enable log collection from pods",
+   "relevant": false
+  },
+  {
+   "hash": "7eb5daf1d05cddd8da71fafad3110c77",
+   "heading": "Enable log collection from pods",
+   "relevant": false
+  },
+  {
+   "hash": "23df5a6c50bf775b79ec2f6717ef9e71",
+   "heading": "Enable log collection from pods",
+   "relevant": false
+  },
+  {
+   "hash": "5eed99f1980202929836124369432e36",
+   "heading": "Enable log collection from pods",
+   "relevant": false
+  },
+  {
+   "hash": "49f0cfddb8cc49d057d5fb85fc1f1422",
+   "heading": "Alerts and Prometheus metrics",
+   "relevant": false
+  },
+  {
+   "hash": "44d5075d6fceb021f0c43042cfd470bf",
+   "heading": "Alerts and Prometheus metrics",
+   "relevant": false
+  },
+  {
+   "hash": "fce4d472854fb7186d918867fe799ee0",
+   "heading": "Alerts and Prometheus metrics",
+   "relevant": false
+  },
+  {
+   "hash": "c37e2e61feb2cdc1710248a53c7676e6",
+   "heading": "Alerts and Prometheus metrics",
+   "relevant": false
+  },
+  {
+   "hash": "2b3f1fcc255ab4ad5eb72022af71826b",
+   "heading": "Alerts and Prometheus metrics",
+   "relevant": false
+  },
+  {
+   "hash": "6bca7ad0ffed65e3cf6e97a3d42817d0",
+   "heading": "Azure infrastructure and Kubernetes control plane logs",
+   "relevant": false
+  },
+  {
+   "hash": "0af8989d921fa550df03f5d2a2ba91c6",
+   "heading": "Azure infrastructure and Kubernetes control plane logs",
+   "relevant": false
+  },
+  {
+   "hash": "3e6c5177e1e28726fedafcf1495f0298",
+   "heading": "Azure infrastructure and Kubernetes control plane logs",
+   "relevant": false
+  },
+  {
+   "hash": "4f265dfb3efac1e1fb74f65fe2879496",
+   "heading": "Azure infrastructure and Kubernetes control plane logs",
+   "relevant": false
+  },
+  {
+   "hash": "6f43e9933e5746f2c597595b1917d0f2",
+   "heading": "Azure infrastructure and Kubernetes control plane logs",
+   "relevant": false
+  },
+  {
+   "hash": "42439c452655880488092bc452d081e5",
+   "heading": "Azure infrastructure and Kubernetes control plane logs",
+   "relevant": false
+  },
+  {
+   "hash": "de3ec4bb240ed22dc3d2c1380f43b90a",
+   "heading": "Azure infrastructure and Kubernetes control plane logs",
+   "relevant": false
+  },
+  {
+   "hash": "a915bf4076556a9258857846b3c6f20e",
+   "heading": "Azure infrastructure and Kubernetes control plane logs",
+   "relevant": false
+  },
+  {
+   "hash": "6611f43fe05cdbfb15e748db6b3db635",
+   "heading": "Azure infrastructure and Kubernetes control plane logs",
+   "relevant": false
+  },
+  {
+   "hash": "b5cbfc8fa6d8b9241bf990e6bbd10f3f",
+   "heading": "Network metrics",
+   "relevant": false
+  },
+  {
+   "hash": "ae48ec40e771713b7cb19792303d67d1",
+   "heading": "Network metrics",
+   "relevant": false
+  },
+  {
+   "hash": "bacde10cc5e9e8d9d8059d70b7d1fe92",
+   "heading": "Network metrics",
+   "relevant": false
+  },
+  {
+   "hash": "7d14304ca9aac100eb0436437556240e",
+   "heading": "Network metrics",
+   "relevant": false
+  },
+  {
+   "hash": "6c5ed680dab81b104ad3dfacdc20243c",
+   "heading": "Cost optimization for logging",
+   "relevant": false
+  },
+  {
+   "hash": "df785e7de6e77cdc3230e5182648613b",
+   "heading": "Cost optimization for logging",
+   "relevant": false
+  },
+  {
+   "hash": "933476ab5da24e0d668cc08f25e89cf0",
+   "heading": "Cost optimization for logging",
+   "relevant": false
+  },
+  {
+   "hash": "8458e81e8ed3aa02b450d76fb131e6e4",
+   "heading": "Cost optimization for logging",
+   "relevant": false
+  },
+  {
+   "hash": "674bc77ba9216dd86c0c30eaf4830dce",
+   "heading": "Enable self-healing",
+   "relevant": false
+  },
+  {
+   "hash": "eb6c409f0909f3d89cbd35bc5f472fba",
+   "heading": "Enable self-healing",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Enable self-healing",
+   "relevant": false
+  },
+  {
+   "hash": "624784a729570229986488848ac8afdc",
+   "heading": "Enable self-healing",
+   "relevant": false
+  },
+  {
+   "hash": "a5e5893b8105865ba2e0a3f071071b7b",
+   "heading": "Routine updates for AKS clusters",
+   "relevant": false
+  },
+  {
+   "hash": "a4247e8273072f128abf76094056190f",
+   "heading": "Routine updates for AKS clusters",
+   "relevant": false
+  },
+  {
+   "hash": "eb2a66f528121573d82d2a03a0f3beeb",
+   "heading": "Routine updates for AKS clusters",
+   "relevant": false
+  },
+  {
+   "hash": "abac9ecb620f0cd7f3d6f3e21a446561",
+   "heading": "Routine updates for AKS clusters",
+   "relevant": false
+  },
+  {
+   "hash": "3cebf83066f9f06cd74a7fcde8bbe664",
+   "heading": "Routine updates for AKS clusters",
+   "relevant": false
+  },
+  {
+   "hash": "76db06b5f472207e7518cb27a29eef03",
+   "heading": "Routine updates for AKS clusters",
+   "relevant": false
+  },
+  {
+   "hash": "1b89f56add1824bac0cc5d30a1098528",
+   "heading": "Routine updates for AKS clusters",
+   "relevant": false
+  },
+  {
+   "hash": "454ed01669aae589b5e68ee15f156204",
+   "heading": "Immutable infrastructure",
+   "relevant": false
+  },
+  {
+   "hash": "c3884cfb4ce9f638e8a76dca9d7acd2f",
+   "heading": "Immutable infrastructure",
+   "relevant": false
+  },
+  {
+   "hash": "32e9604de3be4b1100959e5728fcf1ac",
+   "heading": "Immutable infrastructure",
+   "relevant": false
+  },
+  {
+   "hash": "b51575585e544bdaddbe2d0ae395e43a",
+   "heading": "Immutable infrastructure",
+   "relevant": false
+  },
+  {
+   "hash": "bbebc85de82f9b644782987e901c596d",
+   "heading": "Immutable infrastructure",
+   "relevant": false
+  },
+  {
+   "hash": "e0d260c6b5f4cd5eb9d4f1a852bb45ef",
+   "heading": "Immutable infrastructure",
+   "relevant": false
+  },
+  {
+   "hash": "97dc22e6f4361bae17e694176e483bf3",
+   "heading": "Immutable infrastructure",
+   "relevant": false
+  },
+  {
+   "hash": "ec74f7d15346b902a2893ee286535a3a",
+   "heading": "Upgrade existing clusters without replacement",
+   "relevant": false
+  },
+  {
+   "hash": "aa91926d9c43444a64bff3c9ea78825e",
+   "heading": "Upgrade existing clusters without replacement",
+   "relevant": false
+  },
+  {
+   "hash": "f6ff119ced02f44a172663719f24a134",
+   "heading": "Upgrade existing clusters without replacement",
+   "relevant": false
+  },
+  {
+   "hash": "9a824b85eb057649f098d5ee01999dc7",
+   "heading": "Upgrade existing clusters without replacement",
+   "relevant": false
+  },
+  {
+   "hash": "ed73ece66cbdf51e63e0116ffe054af5",
+   "heading": "Upgrade existing clusters without replacement",
+   "relevant": false
+  },
+  {
+   "hash": "e08198276c4d0e6ba2fbbec0fdf3c231",
+   "heading": "Upgrade existing clusters without replacement",
+   "relevant": false
+  },
+  {
+   "hash": "e8bd3975f3822aa2a48327e9c43d9740",
+   "heading": "In-place cluster node image upgrades (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "2440b50f415c3503e907555efe4f7038",
+   "heading": "In-place cluster node image upgrades (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "68319e813238a23fd5e15d82ea4f27e3",
+   "heading": "In-place cluster node image upgrades (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "0a7f75a641644de332953dd94f17e014",
+   "heading": "In-place cluster node image upgrades (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "c8e5e7e0dd37ecb8a2b22379f7de245e",
+   "heading": "In-place cluster node image upgrades (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "6f1432a3a0c548a1bbbda0186d0c755e",
+   "heading": "In-place cluster node image upgrades (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "2f58930452b8572a94adfb6c5eccfac4",
+   "heading": "In-place cluster node image upgrades (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "06f0ef569f2dd2bb4cce24af6e62caa6",
+   "heading": "In-place cluster node image upgrades (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "af977555b020f5b7c3a1259a959aaf7c",
+   "heading": "In-place AKS version updates (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "ae5515106749242d74a9c6d7a0848ead",
+   "heading": "In-place AKS version updates (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "677505da72e1b8feb21e345c58094c27",
+   "heading": "In-place AKS version updates (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "f65cfaf9c47551354608475e85557c99",
+   "heading": "In-place AKS version updates (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "4bd9354bb652233497a0f42647464b81",
+   "heading": "In-place AKS version updates (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "71b22396ba3af941034db7155fe3d531",
+   "heading": "In-place AKS version updates (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "fb59a9ee6f06505a2e1bc25971c3997c",
+   "heading": "In-place AKS version updates (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "1a65195c698c8c2e7e4b7f705daeda84",
+   "heading": "In-place AKS version updates (surge-based)",
+   "relevant": false
+  },
+  {
+   "hash": "502979950e36b15c458b4d1f967ad83c",
+   "heading": "Security monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "b5cedb722a47f491aa0bf4ce2c962c09",
+   "heading": "Security monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "374933e4c7f61e17e8b589196b9dc3bc",
+   "heading": "Security monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "0809dac08e8864086bce2fb041a5e571",
+   "heading": "Security monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "dc70cca6d06ef0961abe1b4f8c772574",
+   "heading": "Security monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "85aa616db86ecc01de79eff9e76ac98e",
+   "heading": "Security monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "4dc87b9f70b3decdd1e6f3d829c34f1a",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "8376aa43b539942dd4595597d5cc303e",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "abd88ab63c0154e86bf3eb6b0afad570",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "aa828f400ec4850050810c0c3d67615a",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "ca85f97b5ab531e41769018a88e83469",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "9c2b6c19219c61d58ff938c22daec445",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "d3ca1ae403a696fcd73d7529d1d6fa62",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "94addc8bccb84e5853df6eda0c63a196",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "b06c59cc24c2f8c1b3cbb82ece1aace6",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "6d474a34f4651c17c364a237d98dd0a1",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "3126d404c36100fd2aee9d7aabcf7303",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "da8bbffe908775347e6144c4006f0889",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "87e1c1d84286b8da26fec3d6c5a8f989",
+   "heading": "Health modeling",
+   "relevant": false
+  },
+  {
+   "hash": "397249d7a90a5a5b2c54e380f419e8af",
+   "heading": "Cluster and workload operations",
+   "relevant": false
+  },
+  {
+   "hash": "afa3aa677efa634e92420834539d01fd",
+   "heading": "Cluster and workload operations",
+   "relevant": false
+  },
+  {
+   "hash": "ff1c668804c24a3194bd9672f4282c7e",
+   "heading": "Cluster bootstrapping",
+   "relevant": false
+  },
+  {
+   "hash": "75ec16635a7ead75db1811212d00de69",
+   "heading": "Cluster bootstrapping",
+   "relevant": false
+  },
+  {
+   "hash": "c43f070352dcc5c83fe2e9933f968b70",
+   "heading": "Cluster bootstrapping",
+   "relevant": false
+  },
+  {
+   "hash": "c0c1231b9afe9edb0d114c599ebec89e",
+   "heading": "Cluster bootstrapping",
+   "relevant": false
+  },
+  {
+   "hash": "141a6416cee6bf4a60f00bf33cd7ea88",
+   "heading": "Cluster bootstrapping",
+   "relevant": false
+  },
+  {
+   "hash": "8719e4b9771d340ec0012186f24fca37",
+   "heading": "Cluster bootstrapping",
+   "relevant": false
+  },
+  {
+   "hash": "b86d6e6c1c9c2537739f44addec71299",
+   "heading": "Cluster bootstrapping",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Cluster bootstrapping",
+   "relevant": false
+  },
+  {
+   "hash": "e775cbfafe128e046b69f85509a34022",
+   "heading": "Cluster bootstrapping",
+   "relevant": false
+  },
+  {
+   "hash": "d9728d7003fa05fa983ddb22da1de8f3",
+   "heading": "Cluster bootstrapping",
+   "relevant": false
+  },
+  {
+   "hash": "d2f1cbe8d314cb3ddbbd97aec188f71a",
+   "heading": "Cluster bootstrapping",
+   "relevant": false
+  },
+  {
+   "hash": "4b5c7f05d677d3f0ec30e11022ee4b41",
+   "heading": "Cluster bootstrapping",
+   "relevant": false
+  },
+  {
+   "hash": "0b608d403fda436666c47e1db51ba505",
+   "heading": "Isolate workload responsibilities",
+   "relevant": false
+  },
+  {
+   "hash": "987274a4a9666b574cde9339965a611b",
+   "heading": "Isolate workload responsibilities",
+   "relevant": false
+  },
+  {
+   "hash": "d8a80c4ab75e7429c2c6adf6bf09e22b",
+   "heading": "Isolate workload responsibilities",
+   "relevant": false
+  },
+  {
+   "hash": "492dfa58177391329c053a82dc01c39e",
+   "heading": "Isolate workload responsibilities",
+   "relevant": false
+  },
+  {
+   "hash": "2e495dec80ec1edd1fb98df876ac95ed",
+   "heading": "Use IaC",
+   "relevant": false
+  },
+  {
+   "hash": "da1343ec716cb2f0eff1312807129a12",
+   "heading": "Use IaC",
+   "relevant": false
+  },
+  {
+   "hash": "66369eecb542ee23815b27e752fcd1db",
+   "heading": "Use IaC",
+   "relevant": false
+  },
+  {
+   "hash": "ac4620448130305a90d6a5a246d8262e",
+   "heading": "Use IaC",
+   "relevant": false
+  },
+  {
+   "hash": "3658e935afc57fecd5a426f0e8e5567b",
+   "heading": "Use IaC",
+   "relevant": false
+  },
+  {
+   "hash": "6712b94d5132c8cb2958d84590d0ebf5",
+   "heading": "Workload CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "80b7abb8028203779b9364104a18e5b8",
+   "heading": "Workload CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "6bcf5fc2a3533656db0d7a3eff0798c3",
+   "heading": "Workload CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "80244724b15af3680593668c9f9926b2",
+   "heading": "Workload CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "949c9cfda71e110fe67f329c10568d4d",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "008c4f2a8f44a53b15c6098a472c083f",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "d8210789d864dbcdb4b6461630f22947",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "5eefd219edb266b157cb6aecba0aa187",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "442abba7fb1a6d5a683fc24959e76a2f",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "2f3c62064461818d38eaa383f2426606",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "5908e7789f7930fce0c3e2f196d6075c",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "d424fdd04e3e20780bd8096c23f29f3d",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "3891ec961351e79f072069a3754afa8f",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "2c15073c09f773e3899a86b7db834e2f",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "3e0c8f6ff550d2166846b8e06edd86a4",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "85cc02b65b9899885078d042078d75d6",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "5b67dafb44b4d6661b65a286ac9b3c8b",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "d8210789d864dbcdb4b6461630f22947",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "588e01825b69920e1591e1f764bc2e54",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "4418f8d6d49bc43a1ae209c0f77045c4",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "8c44d5e53f2e730bc5ede88adb242b46",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "9b4bf3f7d62b12aaa67258a77f8f7c79",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "20c945da3fe637b0de4845afb24caef5",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "214be28de89cc1ddd265235871984fac",
+   "heading": "Cluster CI/CD",
+   "relevant": false
+  },
+  {
+   "hash": "2ba1d51962d37994240a966e077ef627",
+   "heading": "Workload and cluster deployment strategies",
+   "relevant": false
+  },
+  {
+   "hash": "3ebd520fceed81b4ec596aca1878a8b9",
+   "heading": "Workload and cluster deployment strategies",
+   "relevant": false
+  },
+  {
+   "hash": "7270dc74fcf180199d896d08ad9c5525",
+   "heading": "Workload and cluster deployment strategies",
+   "relevant": false
+  },
+  {
+   "hash": "df4ae2d7947f9eb3af32ac0897c7004c",
+   "heading": "Workload and cluster deployment strategies",
+   "relevant": false
+  },
+  {
+   "hash": "acb8be477da4224ad39507684e483eb8",
+   "heading": "Health-centric operations",
+   "relevant": false
+  },
+  {
+   "hash": "3928d15c0f510e3cfb760a04e8277e73",
+   "heading": "Health-centric operations",
+   "relevant": false
+  },
+  {
+   "hash": "c9d69d4aa27f8d7d6574f576577a0a91",
+   "heading": "Health-centric operations",
+   "relevant": false
+  },
+  {
+   "hash": "41cf58dc86bff0d9eadf17758653da6a",
+   "heading": "Health-centric operations",
+   "relevant": false
+  },
+  {
+   "hash": "bcb93ca512d87ac8f5f7e8130c5c8577",
+   "heading": "Health-centric operations",
+   "relevant": false
+  },
+  {
+   "hash": "d7792191266aaabb430684c8bc971476",
+   "heading": "Cost management",
+   "relevant": false
+  },
+  {
+   "hash": "72df501a32cbe0b4abba3e963426887b",
+   "heading": "Cost management",
+   "relevant": false
+  },
+  {
+   "hash": "99b0c66cddc58e738e93f315489d94f4",
+   "heading": "Cost management",
+   "relevant": false
+  },
+  {
+   "hash": "d554571eb5cb3701a1196871e5b2a783",
+   "heading": "Cost management",
+   "relevant": false
+  },
+  {
+   "hash": "267d294ad2fe2618846a5755ed3bb39d",
+   "heading": "Provision",
+   "relevant": false
+  },
+  {
+   "hash": "4734ceec7a0388c5ae5f0e4243e97220",
+   "heading": "Provision",
+   "relevant": false
+  },
+  {
+   "hash": "65ad824d163c84076ed15d4f9bf9aea0",
+   "heading": "Provision",
+   "relevant": false
+  },
+  {
+   "hash": "5200b0db1df2bcb4c0da80bdec51121c",
+   "heading": "Provision",
+   "relevant": false
+  },
+  {
+   "hash": "5e52f53439274f34f061b01ba0009c52",
+   "heading": "Provision",
+   "relevant": false
+  },
+  {
+   "hash": "c43b717e91d78477d1893f8484fdb1cd",
+   "heading": "Provision",
+   "relevant": false
+  },
+  {
+   "hash": "bbd038df03611e4c98d60791b67d0056",
+   "heading": "Provision",
+   "relevant": false
+  },
+  {
+   "hash": "275393266090eaafd4af6069981745ae",
+   "heading": "Provision",
+   "relevant": false
+  },
+  {
+   "hash": "e6669ec7f4c5baffca97e7f1654c673e",
+   "heading": "Provision",
+   "relevant": false
+  },
+  {
+   "hash": "4275a54c768ed65c2cea82776420bebf",
+   "heading": "Provision",
+   "relevant": false
+  },
+  {
+   "hash": "e9c7414bbf987c4b6379b90b24c220be",
+   "heading": "Provision",
+   "relevant": false
+  },
+  {
+   "hash": "9554eeb9bf8d8e501f80f3e4a4d6593a",
+   "heading": "Provision",
+   "relevant": false
+  },
+  {
+   "hash": "7de97367c9cdc3c6db31aa114057b65c",
+   "heading": "Monitor",
+   "relevant": false
+  },
+  {
+   "hash": "fe9d66569594f9b60a93712c95c82290",
+   "heading": "Monitor",
+   "relevant": false
+  },
+  {
+   "hash": "a744f5493c48df59b70eeb4d500b6749",
+   "heading": "Monitor",
+   "relevant": false
+  },
+  {
+   "hash": "d7792191266aaabb430684c8bc971476",
+   "heading": "Monitor",
+   "relevant": false
+  },
+  {
+   "hash": "e46441fa8d98b110b19b85b1fd4eb2f1",
+   "heading": "Monitor",
+   "relevant": false
+  },
+  {
+   "hash": "caf2a30421ec9153e3941b5197fe8981",
+   "heading": "Monitor",
+   "relevant": false
+  },
+  {
+   "hash": "e46f92236739147cf70e66ce916967fd",
+   "heading": "Optimize",
+   "relevant": false
+  },
+  {
+   "hash": "273a2db9d88e6a5ff6682c64e30b0a98",
+   "heading": "Optimize",
+   "relevant": false
+  },
+  {
+   "hash": "f010f3c3ba2bcf99a9f28a2f2032881b",
+   "heading": "Optimize",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Optimize",
+   "relevant": false
+  },
+  {
+   "hash": "068a7192c2f61b6e12fa997d035151f0",
+   "heading": "Optimize",
+   "relevant": false
+  },
+  {
+   "hash": "e1378f69df81e7af6a9c2cce22c2ad89",
+   "heading": "Optimize",
+   "relevant": false
+  },
+  {
+   "hash": "962d51764c8013a000db6aeaf0885eb6",
+   "heading": "Optimize",
+   "relevant": false
+  },
+  {
+   "hash": "a9793fdd66f95d11c42a9ff1b0bf07ac",
+   "heading": "Optimize",
+   "relevant": false
+  },
+  {
+   "hash": "ee67af2b4d1607413f41e6d9e4c017e2",
+   "heading": "Optimize",
+   "relevant": false
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "234389c4ccab18551673afd06d3bb8bb",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "f9133fd17cae3ec947110682fa463155",
+   "heading": "Related resources",
+   "relevant": false
+  },
+  {
+   "hash": "54ccf9832d3b3b72a7af854a964b219a",
+   "heading": "Related resources",
+   "relevant": false
+  },
+  {
+   "hash": "0d08462c72bc55c56e2180a4a2d3724e",
+   "heading": "Related resources",
+   "relevant": false
+  },
+  {
+   "hash": "d05deb6a650eaeb2f9f80897c61a7f21",
+   "heading": "Related resources",
+   "relevant": false
+  },
+  {
+   "hash": "d18fed04be65edf27dc669a27be48e6f",
+   "heading": "Related resources",
+   "relevant": false
+  },
+  {
+   "hash": "8df700c39e5005d6ba49453992c29a1b",
+   "heading": "Related resources",
+   "relevant": false
+  }
+ ],
+ "etag": "\"FKcx6YwNn8P2aKNQIaH3yUJoypg=\"",
+ "extractor_version": 1,
+ "last_modified": "Mon, 14 Dec 2026 18:31:48 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks/baseline-aks"
+}

@@ -1,0 +1,119 @@
+schema_version: "1.0"
+
+service:
+  id: azure-application-gateway
+  name: Azure Application Gateway
+  provider: Microsoft Azure
+  category: networking
+  resource_types:
+    - Microsoft.Network/applicationGateways
+  summary: >-
+    TLS 1.3 is documented for v2 gateways, but hybrid post-quantum key exchange is not publicly confirmed on either
+    the client or the backend connection.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: null
+    status: not_publicly_confirmed
+    status_basis: >-
+      The reviewed Microsoft pages do not state that this service negotiates hybrid post-quantum key exchange. This
+      is a gap in public documentation, not evidence that the service lacks support.
+    pqc_relevance: hybrid_pqc
+    evidence_status: insufficient_for_confirmation
+    evidence_refs:
+      - agw-tls-policy
+      - agw-end-to-end-tls
+      - saf-tls-1-3
+    algorithms: []
+    connection_scope:
+      supported: []
+      not_covered: []
+      not_verified:
+        - connection: client_to_gateway
+          detail: The listener TLS policy documents protocol versions and cipher suites, not key exchange groups.
+        - connection: gateway_to_backend
+          detail: Backend TLS is negotiated separately and cannot be customized. Its key exchange groups are not documented.
+    requirements: []
+    fallback:
+      behavior: not_documented
+      description: No hybrid post-quantum negotiation is publicly documented, so no fallback behavior is documented
+        either.
+    limitations:
+      - >-
+        TLS policy cipher suites do not show whether hybrid groups are supported. Groups and cipher suites are separate
+        settings.
+      - >-
+        Microsoft's list of products with documented hybrid TLS 1.3 support does not name this service. Microsoft
+        describes that list as growing.
+
+  - id: tls-1-3
+    name: TLS 1.3
+    type: transport_security
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: prerequisite
+    evidence_status: confirmed
+    evidence_refs:
+      - agw-tls-policy
+      - agw-end-to-end-tls
+    algorithms: []
+    connection_scope:
+      supported:
+        - connection: client_to_gateway
+          detail: Available with the 2022 predefined policies or a CustomV2 policy.
+        - connection: gateway_to_backend
+          detail: Backend connections prefer TLS 1.3 and fall back to TLS 1.2. Not customizable.
+      not_covered: []
+      not_verified: []
+    requirements:
+      - A v2 SKU (Standard_v2 or WAF_v2).
+      - A 2022 predefined policy or a CustomV2 policy for client connections.
+    fallback:
+      behavior: older_protocol
+      description: TLS 1.2 is negotiated when TLS 1.3 is unavailable, if the policy permits it.
+    limitations:
+      - The listener TLS policy does not control backend TLS on v2 gateways.
+      - TLS 1.3 is required for hybrid key exchange but does not provide it.
+
+configuration:
+  customer_action_required: null
+  configurable: null
+  summary: >-
+    No hybrid post-quantum setting is publicly documented for this service. TLS policies control protocol versions
+    and cipher suites only.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: agw-tls-policy
+    type: microsoft_learn
+    title: Application Gateway TLS policy overview
+    url: https://learn.microsoft.com/en-us/azure/application-gateway/application-gateway-ssl-policy-overview
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: agw-end-to-end-tls
+    type: microsoft_learn
+    title: Overview of TLS termination and end to end TLS with Application Gateway
+    url: https://learn.microsoft.com/en-us/azure/application-gateway/ssl-overview
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: saf-tls-1-3
+    type: microsoft_learn
+    title: Implement TLS 1.3 with hybrid post-quantum key exchange
+    url: https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: insufficient_for_confirmation
+  last_verified: "2026-12-26"
+  method: AI-assisted review of the cited public Microsoft documentation. Maintainer review pending.
+
+notes:
+  - Application Gateway for Containers is a separate product and is not assessed in this record.

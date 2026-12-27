@@ -1,0 +1,161 @@
+schema_version: "1.0"
+
+service:
+  id: azure-front-door
+  name: Azure Front Door
+  provider: Microsoft Azure
+  category: networking
+  resource_types:
+    - Microsoft.Cdn/profiles
+    - Microsoft.Cdn/profiles/customDomains
+  summary: >-
+    Hybrid post-quantum key exchange is documented as on by default for connections from clients to the
+    Front Door edge. The connection from Front Door to your origin is separate and is not covered.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      Microsoft states that hybrid key exchange is on by default for Front Door Standard and Premium, with no
+      action required and no preview label. Microsoft does not use the words "generally available"; that
+      classification is this project's.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs: [afd-key-exchange-policy, afd-pqc-announcement, afd-end-to-end-tls, saf-tls-1-3]
+    algorithms:
+      - { name: X25519MLKEM768, class: hybrid_pqc }
+      - { name: SecP256r1MLKEM768, class: hybrid_pqc }
+      - { name: SecP384r1MLKEM1024, class: hybrid_pqc }
+    connection_scope:
+      supported:
+        - connection: client_to_edge
+          detail: Client to Azure Front Door. Uses the domain's TLS key exchange policy.
+      not_covered:
+        - connection: edge_to_origin
+          detail: >-
+            Azure Front Door to origin is a separate TLS connection. The domain's key exchange policy does not
+            configure it.
+      not_verified: []
+    requirements:
+      - The connection must negotiate TLS 1.3.
+      - The client must support at least one hybrid group enabled in the domain's key exchange policy.
+      - The profile must be Azure Front Door Standard or Premium.
+    fallback:
+      behavior: classical
+      description: >-
+        Clients without hybrid support negotiate a classical group from the policy. A custom policy that
+        contains only hybrid groups removes this fallback, and unsupported clients cannot connect.
+    limitations:
+      - Not every group is enabled in every policy. SecP384r1MLKEM1024 is available only through a custom policy.
+      - Including hybrid groups does not guarantee that a given connection uses one.
+      - Default Front Door domains always use the Standard policy and cannot be customized.
+      - Key exchange is separate from authentication. Certificates and signatures are not made post-quantum.
+
+  - id: tls-1-3
+    name: TLS 1.3
+    type: transport_security
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation lists TLS 1.3 as supported without a preview label. "Generally available" is this
+      project's classification.
+    pqc_relevance: prerequisite
+    evidence_status: confirmed
+    evidence_refs: [afd-end-to-end-tls, afd-tls-policy]
+    algorithms: []
+    connection_scope:
+      supported:
+        - connection: client_to_edge
+          detail: TLS 1.2 and TLS 1.3 are supported between clients and Front Door.
+        - connection: edge_to_origin
+          detail: >-
+            TLS 1.2 and TLS 1.3 are supported for origin connections. This says nothing about post-quantum key
+            exchange on that connection.
+      not_covered: []
+      not_verified: []
+    requirements:
+      - The client or origin must support TLS 1.3.
+    fallback:
+      behavior: older_protocol
+      description: TLS 1.2 is negotiated when TLS 1.3 is not available, if the TLS policy permits it.
+    limitations:
+      - TLS 1.3 is required for hybrid key exchange but does not provide it.
+
+configuration:
+  customer_action_required: false
+  configurable: true
+  summary: >-
+    The Standard policy applies by default. On custom domains you can choose the Standard, Enhanced or Custom
+    TLS key exchange policy. This is separate from the TLS policy that sets protocol versions and cipher suites.
+  policies:
+    - id: standard
+      name: Standard
+      description: Default for new and existing profiles. The policy name does not refer to the pricing tier.
+      is_default: true
+      hybrid_groups: [SecP256r1MLKEM768, X25519MLKEM768]
+      classical_groups: [prime256v1, secp384r1, secp521r1]
+      group_selection: fixed
+    - id: enhanced
+      name: Enhanced
+      description: Predefined policy that excludes X25519-based key exchange, including X25519MLKEM768.
+      is_default: false
+      hybrid_groups: [SecP256r1MLKEM768]
+      classical_groups: [prime256v1, secp384r1, secp521r1]
+      group_selection: fixed
+    - id: custom
+      name: Custom
+      description: You choose which of the listed groups Front Door can negotiate.
+      is_default: false
+      hybrid_groups: [SecP256r1MLKEM768, SecP384r1MLKEM1024, X25519MLKEM768]
+      classical_groups: [prime256v1, secp384r1, secp521r1, X25519]
+      group_selection: customer_selected
+  prerequisites:
+    - A custom domain is needed to change the key exchange policy.
+    - If TLS 1.2 is permitted, a custom policy must include at least one classical group.
+    - Test representative clients and network devices, because hybrid handshakes are larger.
+
+evidence:
+  - id: afd-key-exchange-policy
+    type: microsoft_learn
+    title: TLS key exchange policy in Azure Front Door
+    url: https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: afd-pqc-announcement
+    type: microsoft_blog
+    title: Azure Front Door now Supports Post-Quantum Resilient Hybrid TLS 1.3
+    url: https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/azure-front-door-now-supports-post-quantum-resilient-hybrid-tls-1-3/4571081
+    published_date: "2026-11-06"
+    last_checked: "2026-12-23"
+  - id: afd-end-to-end-tls
+    type: microsoft_learn
+    title: TLS encryption with Azure Front Door
+    url: https://learn.microsoft.com/en-us/azure/frontdoor/end-to-end-tls
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: afd-tls-policy
+    type: microsoft_learn
+    title: Configure an Azure Front Door TLS policy
+    url: https://learn.microsoft.com/en-us/azure/frontdoor/tls-policy
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: saf-tls-1-3
+    type: microsoft_learn
+    title: Implement TLS 1.3 with hybrid post-quantum key exchange
+    url: https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-26"
+  method: AI-assisted review of the cited public Microsoft documentation. Maintainer review pending.
+
+notes:
+  - The announcement describes extending hybrid key exchange to Azure service connections as future work and gives no date. This record does not treat it as a capability.
+  - Azure Front Door (classic) is not listed as covered by the key exchange policy documentation.

@@ -1,0 +1,330 @@
+{
+ "blocks": [
+  {
+   "hash": "7ef519869718ec8b6303ea7a6582429f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "During a TLS handshake, the client and Azure Front Door negotiate a mutually supported key exchange…",
+   "hash": "550d876651dcd779244435ee5ee24998",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Front Door supports classical elliptic-curve key exchanges and hybrid post-quantum key exchanges. H…",
+   "hash": "e0c31e1d2a832c44a03243d8e73bfa35",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "The TLS key exchange policy is separate from the TLS policy , which controls protocol versions and…",
+   "hash": "cf6c85232794dd6286d1880308c22364",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "ad1632d34a90b4bc68b38bbd3b981efa",
+   "heading": "Connection scope",
+   "relevant": false
+  },
+  {
+   "hash": "54dfd676f2dba050d180fe94f6bfcaa2",
+   "heading": "Connection scope",
+   "relevant": false
+  },
+  {
+   "excerpt": "Connection Key exchange behavior",
+   "hash": "feeea2bdfd3af3ab1aa9fb605f151d09",
+   "heading": "Connection scope",
+   "relevant": true
+  },
+  {
+   "excerpt": "Client to Front Door Uses the domain's key exchange policy. Hybrid post-quantum methods require TLS…",
+   "hash": "0aab8d88f428de41cac2e37268f8e3e2",
+   "heading": "Connection scope",
+   "relevant": true
+  },
+  {
+   "excerpt": "Front Door to origin Uses a separate TLS connection. The domain's key exchange policy doesn't confi…",
+   "hash": "246f5d24f50ec26a14359caaaa1643d1",
+   "heading": "Connection scope",
+   "relevant": true
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Connection scope",
+   "relevant": false
+  },
+  {
+   "excerpt": "Selecting hybrid post-quantum groups in a domain's key exchange policy controls key establishment o…",
+   "hash": "f5527eb8f90fff42b47c7be96a323c80",
+   "heading": "Connection scope",
+   "relevant": true
+  },
+  {
+   "hash": "8efe1779880250d9c9639dab5afce04a",
+   "heading": "Connection scope",
+   "relevant": false
+  },
+  {
+   "hash": "989d752ff978b4643ca1a501d22877ec",
+   "heading": "Policy options",
+   "relevant": false
+  },
+  {
+   "excerpt": "For a custom domain, choose a predefined policy or select the supported groups explicitly with a cu…",
+   "hash": "f37460616635d2bed9a96220600d9e03",
+   "heading": "Policy options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Policy Supported groups When to use",
+   "hash": "8b435fbdfa564872ef3d059548b6ef35",
+   "heading": "Policy options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Standard SecP256r1MLKEM768 , X25519MLKEM768 , prime256v1 , secp384r1 , secp521r1 The default for ne…",
+   "hash": "81ca797e43d360698a3c042ac8634b42",
+   "heading": "Policy options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Enhanced SecP256r1MLKEM768 , prime256v1 , secp384r1 , secp521r1 A predefined policy that excludes X…",
+   "hash": "dcf592862d0170c673c11dd9772e51cf",
+   "heading": "Policy options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom Select from SecP256r1MLKEM768 , SecP384r1MLKEM1024 , X25519MLKEM768 , prime256v1 , secp384r1…",
+   "hash": "301361bc0287b15bc667fb9d92097879",
+   "heading": "Policy options",
+   "relevant": true
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Policy options",
+   "relevant": false
+  },
+  {
+   "excerpt": "The Standard policy name refers to the key exchange configuration, not the Front Door pricing tier.",
+   "hash": "635a773f4f45a1bb7460d026ea928fbe",
+   "heading": "Policy options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Standard is the default key exchange policy for new and existing profiles. Existing profiles defaul…",
+   "hash": "d68678fc095a7d42cc2f55b9e957bcb4",
+   "heading": "Policy options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Supported key exchange methods",
+   "hash": "06de81026926a9fac658869309ce8d5f",
+   "heading": "Supported key exchange methods",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table lists the supported groups and the TLS versions with which they can be used.",
+   "hash": "a2de444f6b96b2ca22af261cdbbb915d",
+   "heading": "Supported key exchange methods",
+   "relevant": true
+  },
+  {
+   "excerpt": "Key exchange TLS supported group TLS versions Category",
+   "hash": "7c20f21b784896d96ba166c7892b3eb2",
+   "heading": "Supported key exchange methods",
+   "relevant": true
+  },
+  {
+   "excerpt": "P-256 ( secp256r1 ) prime256v1 TLS 1.2, TLS 1.3 Classical",
+   "hash": "ce70c6a1e7042df383e2bbce5ced1e54",
+   "heading": "Supported key exchange methods",
+   "relevant": true
+  },
+  {
+   "excerpt": "P-384 ( secp384r1 ) secp384r1 TLS 1.2, TLS 1.3 Classical",
+   "hash": "214e78711df15df13dfc3fc33cb2462d",
+   "heading": "Supported key exchange methods",
+   "relevant": true
+  },
+  {
+   "excerpt": "P-521 ( secp521r1 ) secp521r1 TLS 1.2, TLS 1.3 Classical",
+   "hash": "4beee126b98f973519233e1860f79b14",
+   "heading": "Supported key exchange methods",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519 X25519 TLS 1.2, TLS 1.3 Classical",
+   "hash": "736e780ce630f27b559c3ab02787b2f6",
+   "heading": "Supported key exchange methods",
+   "relevant": true
+  },
+  {
+   "excerpt": "P-256 + ML-KEM-768 SecP256r1MLKEM768 TLS 1.3 only Hybrid post-quantum",
+   "hash": "89ddd50ea8b6ab1c20b9b612ad2ec9ff",
+   "heading": "Supported key exchange methods",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519 + ML-KEM-768 X25519MLKEM768 TLS 1.3 only Hybrid post-quantum",
+   "hash": "2a2964909c8da62f15adb6c5542156a9",
+   "heading": "Supported key exchange methods",
+   "relevant": true
+  },
+  {
+   "excerpt": "P-384 + ML-KEM-1024 SecP384r1MLKEM1024 TLS 1.3 only Hybrid post-quantum",
+   "hash": "4694cfa1bf87e093847d89c07f7cf3ad",
+   "heading": "Supported key exchange methods",
+   "relevant": true
+  },
+  {
+   "hash": "273c06330e54f58971fe9a8393ba359c",
+   "heading": "TLS version compatibility",
+   "relevant": false
+  },
+  {
+   "excerpt": "Hybrid methods require TLS 1.3. For a TLS 1.2 connection, Front Door negotiates a compatible classi…",
+   "hash": "cd7ebd48eadbd168ed558e05f73c76c4",
+   "heading": "TLS version compatibility",
+   "relevant": true
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "TLS version compatibility",
+   "relevant": false
+  },
+  {
+   "excerpt": "If your TLS configuration permits TLS 1.2, include at least one classical group in a custom key exc…",
+   "hash": "b7cea01f240a8cdf0e621a2d449b0739",
+   "heading": "TLS version compatibility",
+   "relevant": true
+  },
+  {
+   "hash": "2f6bf24c1256724912781e635d6a7a58",
+   "heading": "TLS version compatibility",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configure the key exchange policy",
+   "hash": "290ff3d158994a429f1a7f20ef0f94ae",
+   "heading": "Configure the key exchange policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure the policy at the custom-domain level:",
+   "hash": "f7ebb29d857bab2f5a125754aabd53aa",
+   "heading": "Configure the key exchange policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Choose Standard , Enhanced , or Custom for the domain's TLS key exchange policy.",
+   "hash": "3cfdd1eb62a0b3c95613db027d688cbf",
+   "heading": "Configure the key exchange policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "If you choose Custom , select the key exchange groups that Front Door can negotiate.",
+   "hash": "a306deca93d1885bc88358e21d5adbab",
+   "heading": "Configure the key exchange policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Check that the selected groups are compatible with the domain's TLS protocol configuration and your…",
+   "hash": "740e8297a7132b2aded9c6ea1318814c",
+   "heading": "Configure the key exchange policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Test the configuration with representative clients before you use it for production traffic.",
+   "hash": "ac7118f0a3a8ca170cc8f2c53f17c946",
+   "heading": "Configure the key exchange policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Use the TLS policy to configure the minimum TLS version and cipher suites separately. Continue to f…",
+   "hash": "a5b5857fe0a9a791b2beed0a2826a73c",
+   "heading": "Configure the key exchange policy",
+   "relevant": true
+  },
+  {
+   "hash": "e35b190d03242958c1085fc8c39e86dc",
+   "heading": "Compatibility and rollout considerations",
+   "relevant": false
+  },
+  {
+   "hash": "0c75ed6ddc872a8855ae0835cc297f7e",
+   "heading": "Compatibility and rollout considerations",
+   "relevant": false
+  },
+  {
+   "hash": "066fb48830d9acf511cc52a785d7053a",
+   "heading": "Compatibility and rollout considerations",
+   "relevant": false
+  },
+  {
+   "excerpt": "If you select Enhanced , verify that clients can negotiate a method other than an X25519-based exch…",
+   "hash": "ca0831b51bb8f79f295464da0f022fcb",
+   "heading": "Compatibility and rollout considerations",
+   "relevant": true
+  },
+  {
+   "hash": "722cda3bc00da672203342bd172adfdf",
+   "heading": "Compatibility and rollout considerations",
+   "relevant": false
+  },
+  {
+   "excerpt": "Test latency, network-device compatibility, and connection success rates. Post-quantum exchanges us…",
+   "hash": "b4c2f0a9ec70f44b22fe5d896ab7bef7",
+   "heading": "Compatibility and rollout considerations",
+   "relevant": true
+  },
+  {
+   "hash": "f56b717d9c8213830e067e20e407b319",
+   "heading": "Compatibility and rollout considerations",
+   "relevant": false
+  },
+  {
+   "hash": "4bd9354bb652233497a0f42647464b81",
+   "heading": "Compatibility and rollout considerations",
+   "relevant": false
+  },
+  {
+   "excerpt": "If the policy excludes every key exchange method supported by a client, that client can't complete…",
+   "hash": "c0121838ecf0da7b8fbc2bd4a95ef0c3",
+   "heading": "Compatibility and rollout considerations",
+   "relevant": true
+  },
+  {
+   "hash": "96aa985125d912e782fd198c3cf14e5e",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "629684c4357e089a273c9c2bb3ece2e2",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "e2b40c173da4041024ef58fa4e113588",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "7d15e2a3cd3d84ac49ab671392c53b89",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "93b70f62ef8773f93c8e3aa5afd774c9",
+   "heading": "Related content",
+   "relevant": false
+  }
+ ],
+ "etag": "\"ZAQ0zE9fgYprtL9Hhbb19wvCqq8=\"",
+ "extractor_version": 1,
+ "last_modified": "Tue, 15 Dec 2026 06:14:27 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy"
+}

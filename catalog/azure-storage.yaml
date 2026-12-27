@@ -1,0 +1,211 @@
+schema_version: "1.0"
+
+service:
+  id: azure-storage
+  name: Azure Storage
+  provider: Microsoft Azure
+  category: storage
+  resource_types:
+    - Microsoft.Storage/storageAccounts
+    - Microsoft.FileShares/fileShares
+  summary: >-
+    TLS 1.3 is documented, but hybrid post-quantum key exchange is not publicly confirmed. TLS 1.3 support must not
+    be read as post-quantum support.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: null
+    status: not_publicly_confirmed
+    status_basis: >-
+      The reviewed Microsoft pages do not state that this service negotiates hybrid post-quantum key exchange. This
+      is a gap in public documentation, not evidence that the service lacks support.
+    pqc_relevance: hybrid_pqc
+    evidence_status: insufficient_for_confirmation
+    evidence_refs:
+      - storage-minimum-tls
+      - storage-files-in-transit
+      - saf-tls-1-3
+    algorithms: []
+    connection_scope:
+      supported: []
+      not_covered: []
+      not_verified:
+        - connection: client_to_service
+          detail: Blob, Data Lake, Queue and Table endpoints. TLS 1.3 is documented, but the key exchange groups are
+            not.
+        - connection: client_to_file_share_rest
+          detail: FileREST uses HTTPS. Its key exchange groups are not documented.
+        - connection: client_to_file_share_nfs
+          detail: NFS over the AzNFS TLS tunnel. Its key exchange groups are not documented.
+        - connection: client_to_file_share_smb
+          detail: SMB uses its own channel encryption rather than TLS. No post-quantum statement was found.
+    requirements: []
+    fallback:
+      behavior: not_documented
+      description: No hybrid post-quantum negotiation is publicly documented, so no fallback behavior is documented
+        either.
+    limitations:
+      - Do not infer hybrid ML-KEM support from TLS 1.3 support.
+      - >-
+        Microsoft's list of products with documented hybrid TLS 1.3 support does not name this service. Microsoft
+        describes that list as growing.
+
+  - id: tls-1-3
+    name: TLS 1.3
+    type: transport_security
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: prerequisite
+    evidence_status: confirmed
+    evidence_refs:
+      - storage-minimum-tls
+      - storage-files-in-transit
+    algorithms: []
+    connection_scope:
+      supported:
+        - connection: client_to_service
+          detail: >-
+            Blob, Data Lake, Queue and Table endpoints support TLS 1.2 and 1.3. Clients using the latest versions
+            negotiate 1.3 automatically.
+        - connection: client_to_file_share_rest
+          detail: FileREST accepts TLS 1.2 and TLS 1.3 over HTTPS.
+        - connection: client_to_file_share_nfs
+          detail: The AzNFS mount helper carries NFS traffic through a TLS 1.2 or TLS 1.3 tunnel.
+      not_covered:
+        - connection: client_to_file_share_smb
+          detail: SMB does not use TLS. SMB 3.x has its own channel encryption.
+      not_verified: []
+    requirements:
+      - The client must support TLS 1.3.
+    fallback:
+      behavior: older_protocol
+      description: Clients that do not support TLS 1.3 negotiate TLS 1.2.
+    limitations:
+      - TLS 1.3 cannot be enforced as the minimum version. TLS 1.2 is the highest minimum you can set.
+      - The minimum version is enforced at the application layer, so protocol scanners can report other versions.
+      - You cannot block specific ciphers on a storage account.
+      - TLS 1.3 is required for hybrid key exchange but does not provide it.
+
+  - id: smb-channel-encryption
+    name: Azure Files SMB channel encryption
+    type: symmetric_encryption
+    protocol: SMB
+    protocol_version: 3.x
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: none
+    evidence_status: confirmed
+    evidence_refs:
+      - storage-files-smb
+      - storage-files-in-transit
+    algorithms:
+      - name: AES-256-GCM
+        class: symmetric
+      - name: AES-128-GCM
+        class: symmetric
+      - name: AES-128-CCM
+        class: symmetric
+    connection_scope:
+      supported:
+        - connection: client_to_file_share_smb
+          detail: SMB 3.x channel encryption between the client and the file share.
+      not_covered:
+        - connection: client_to_file_share_rest
+          detail: FileREST uses HTTPS instead.
+        - connection: client_to_file_share_nfs
+          detail: NFS uses a TLS tunnel instead.
+      not_verified: []
+    requirements:
+      - AES-256-GCM needs SMB 3.1.1 and a client such as Windows 11 or Windows Server 2022.
+    fallback:
+      behavior: older_protocol
+      description: Without a required-encryption setting, Azure Files can allow older SMB versions or unencrypted
+        SMB.
+    limitations:
+      - Channel encryption with AES-256 is not post-quantum key exchange.
+
+  - id: encryption-at-rest
+    name: Encryption at rest
+    type: symmetric_encryption
+    protocol: null
+    protocol_version: null
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: none
+    evidence_status: confirmed
+    evidence_refs:
+      - storage-encryption-at-rest
+    algorithms:
+      - name: AES-256-GCM
+        class: symmetric
+    connection_scope:
+      supported: []
+      not_covered:
+        - connection: client_to_service
+          detail: Encryption at rest protects stored data. It does not protect the network connection or its key exchange.
+      not_verified: []
+    requirements: []
+    fallback:
+      behavior: not_applicable
+      description: Service-side encryption is always enabled and is not negotiated with the client.
+    limitations:
+      - Encryption at rest and key exchange in transit are separate. One is not evidence for the other.
+
+configuration:
+  customer_action_required: null
+  configurable: null
+  summary: >-
+    No hybrid post-quantum setting is publicly documented for this service. You can set a minimum TLS version of 1.2,
+    which does not affect key exchange groups.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: storage-minimum-tls
+    type: microsoft_learn
+    title: Enforce a minimum required version of Transport Layer Security (TLS) for requests to a storage account
+    url: https://learn.microsoft.com/en-us/azure/storage/common/transport-layer-security-configure-minimum-version
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: storage-files-in-transit
+    type: microsoft_learn
+    title: Configure encryption in transit for Azure Files
+    url: https://learn.microsoft.com/en-us/azure/storage/files/files-encryption-in-transit
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: storage-files-smb
+    type: microsoft_learn
+    title: SMB Azure file shares
+    url: https://learn.microsoft.com/en-us/azure/storage/files/files-smb-protocol
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: storage-encryption-at-rest
+    type: microsoft_learn
+    title: Azure Storage encryption for data at rest
+    url: https://learn.microsoft.com/en-us/azure/storage/common/storage-service-encryption
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: saf-tls-1-3
+    type: microsoft_learn
+    title: Implement TLS 1.3 with hybrid post-quantum key exchange
+    url: https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: insufficient_for_confirmation
+  last_verified: "2026-12-26"
+  method: AI-assisted review of the cited public Microsoft documentation. Maintainer review pending.
+
+notes:
+  - >-
+    Protocols differ within Azure Files. SMB, NFS and FileREST each protect traffic in a different way and need separate
+    assessment.

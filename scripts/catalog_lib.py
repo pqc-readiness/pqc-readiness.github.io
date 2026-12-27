@@ -1,0 +1,352 @@
+"""Shared catalog logic: loading, validation and derived status.
+
+Used by validate_catalog.py, build_catalog.py and check_documentation.py. Rules that JSON
+Schema can express live in schema/service.schema.json; the rest live here.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from collections import Counter
+from collections.abc import Iterator
+from dataclasses import dataclass, field
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
+from urllib.parse import urlsplit
+
+import yaml
+from jsonschema import Draft202012Validator
+
+ROOT = Path(__file__).resolve().parent.parent
+CATALOG_DIR = ROOT / "catalog"
+SCHEMA_PATH = ROOT / "schema" / "service.schema.json"
+
+# Statuses that assert something about availability, so they need supporting evidence.
+CLAIMED_STATUSES = {"generally_available", "public_preview", "phased_rollout", "planned", "deprecated"}
+# Statuses under which customers can use the capability today, at least in part.
+AVAILABLE_STATUSES = {"generally_available", "public_preview", "phased_rollout"}
+
+# (host, path prefix) -> evidence types that may use it. Anything else is not official evidence.
+OFFICIAL_SOURCES: dict[tuple[str, str], set[str]] = {
+    ("learn.microsoft.com", "/"): {"microsoft_learn"},
+    ("azure.microsoft.com", "/"): {"azure_announcement", "microsoft_blog"},
+    ("techcommunity.microsoft.com", "/blog/"): {"microsoft_blog"},
+    ("devblogs.microsoft.com", "/"): {"microsoft_blog"},
+    ("www.microsoft.com", "/"): {"microsoft_blog", "azure_announcement"},
+    # The App Service product team's blog. Other azure.github.io sites are not assumed official.
+    ("azure.github.io", "/AppService/"): {"microsoft_blog"},
+}
+# Microsoft Q&A is community content even though it is hosted on Microsoft Learn.
+QA_PATH = re.compile(r"^/([a-z]{2}-[a-z]{2}/)?answers(/|$)", re.IGNORECASE)
+
+# A backstop for obvious mistakes. It does not replace human review.
+CONFIDENTIAL_MARKERS = re.compile(
+    r"microsoft\s+confidential|internal\s+(use\s+)?only|under\s+(an?\s+)?NDA\b|do\s+not\s+(share|distribute)"
+    r"|not\s+for\s+(public|external)\s+(release|distribution)|private[\s_]preview"
+    r"|\.corp\.microsoft\.com|microsoft\.sharepoint\.com|\bmsft\s*internal\b",
+    re.IGNORECASE,
+)
+PLACEHOLDERS = {"tbd", "todo", "tba", "unknown", "n/a", "na", "?", "xxx", "fixme"}
+
+
+class CatalogError(Exception):
+    """Raised when a file cannot be read as a catalog record."""
+
+
+@dataclass(frozen=True, order=True)
+class Issue:
+    file: str
+    field: str
+    message: str
+
+    def __str__(self) -> str:
+        return f"{self.file}: {self.field}: {self.message}"
+
+
+@dataclass
+class LoadedCatalog:
+    records: dict[str, dict[str, Any]] = field(default_factory=dict)
+    issues: list[Issue] = field(default_factory=list)
+
+
+class _Loader(yaml.SafeLoader):
+    """SafeLoader that keeps dates as text and rejects duplicate keys."""
+
+
+_Loader.yaml_implicit_resolvers = {
+    key: [(tag, regex) for tag, regex in resolvers if tag != "tag:yaml.org,2002:timestamp"]
+    for key, resolvers in yaml.SafeLoader.yaml_implicit_resolvers.items()
+}
+
+
+def _construct_mapping(loader: _Loader, node: yaml.MappingNode, deep: bool = False) -> dict[Any, Any]:
+    seen: set[Any] = set()
+    for key_node, _ in node.value:
+        key = loader.construct_object(key_node, deep=True)
+        if key in seen:
+            raise yaml.constructor.ConstructorError(None, None, f"duplicate key '{key}'", key_node.start_mark)
+        seen.add(key)
+    return yaml.SafeLoader.construct_mapping(loader, node, deep)
+
+
+_Loader.add_constructor(
+    yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG,
+    lambda loader, node: _construct_mapping(loader, node, deep=True),
+)
+
+
+def parse_record(text: str) -> dict[str, Any]:
+    try:
+        data = yaml.load(text, Loader=_Loader)  # noqa: S506 - _Loader derives from SafeLoader
+    except (yaml.YAMLError, TypeError, ValueError) as exc:
+        raise CatalogError(" ".join(str(exc).split())) from exc
+    if not isinstance(data, dict):
+        raise CatalogError("expected a mapping at the top level")
+    return data
+
+
+def load_schema(path: Path = SCHEMA_PATH) -> dict[str, Any]:
+    schema = json.loads(path.read_text(encoding="utf-8"))
+    Draft202012Validator.check_schema(schema)
+    return schema
+
+
+def latest_calendar_date() -> date:
+    """Today in the time zone furthest ahead, so contributors anywhere can use their local date."""
+    return (datetime.now(timezone.utc) + timedelta(hours=14)).date()
+
+
+def parse_iso_date(value: Any) -> date | None:
+    if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        return None
+    try:
+        return date.fromisoformat(value)
+    except ValueError:
+        return None
+
+
+def official_source_problem(url: str, evidence_type: str | None = None) -> str | None:
+    """Explain why a URL is not acceptable evidence, or return None if it is."""
+    try:
+        parts = urlsplit(url)
+        port = parts.port
+    except ValueError:
+        return "is not a valid URL"
+    if parts.scheme != "https":
+        return "must use HTTPS"
+    if not parts.hostname:
+        return "is not a valid URL"
+    if parts.username or parts.password or port not in (None, 443):
+        return "must not contain credentials or a custom port"
+    host = parts.hostname.lower()
+    if host == "learn.microsoft.com" and QA_PATH.match(parts.path):
+        return "is Microsoft Q&A community content, which cannot be used as evidence"
+    for (allowed_host, prefix), types in OFFICIAL_SOURCES.items():
+        if host == allowed_host and parts.path.startswith(prefix):
+            if evidence_type is not None and evidence_type not in types:
+                return f"does not match evidence type '{evidence_type}' (expected {' or '.join(sorted(types))})"
+            return None
+    return "is not an approved official Microsoft source"
+
+
+def _walk_text(value: Any, path: str = "") -> Iterator[tuple[str, str]]:
+    if isinstance(value, str):
+        yield path or "(root)", value
+    elif isinstance(value, dict):
+        for key, child in value.items():
+            yield from _walk_text(child, f"{path}.{key}" if path else str(key))
+    elif isinstance(value, list):
+        for index, child in enumerate(value):
+            yield from _walk_text(child, f"{path}[{index}]")
+
+
+def _schema_path(parts: Any) -> str:
+    path = ""
+    for part in parts:
+        path += f"[{part}]" if isinstance(part, int) else (f".{part}" if path else str(part))
+    return path or "(root)"
+
+
+def _duplicates(values: list[Any]) -> list[Any]:
+    return sorted(value for value, count in Counter(values).items() if count > 1)
+
+
+def schema_issues(name: str, record: dict[str, Any], schema: dict[str, Any]) -> list[Issue]:
+    validator = Draft202012Validator(schema, format_checker=Draft202012Validator.FORMAT_CHECKER)
+    return [Issue(name, _schema_path(e.absolute_path), e.message) for e in validator.iter_errors(record)]
+
+
+def rule_issues(name: str, record: dict[str, Any], today: date | None = None) -> list[Issue]:
+    """Check cross-field rules. The record must already satisfy the JSON Schema."""
+    today = today or latest_calendar_date()
+    issues: list[Issue] = []
+
+    def add(where: str, message: str) -> None:
+        issues.append(Issue(name, where, message))
+
+    for where, text in _walk_text(record):
+        if text.strip().lower() in PLACEHOLDERS:
+            add(where, f"'{text}' is a placeholder; use null or remove the entry when a value is not known")
+
+    evidence = {item["id"]: item for item in record["evidence"]}
+    for duplicate in _duplicates([item["id"] for item in record["evidence"]]):
+        add("evidence", f"duplicate evidence id '{duplicate}'")
+    for index, item in enumerate(record["evidence"]):
+        where = f"evidence[{index}]"
+        if problem := official_source_problem(item["url"], item["type"]):
+            add(f"{where}.url", f"{item['url']} {problem}")
+        published, checked = parse_iso_date(item["published_date"]), parse_iso_date(item["last_checked"])
+        for key, value in (("published_date", published), ("last_checked", checked)):
+            if value and value > today:
+                add(f"{where}.{key}", f"{value} is in the future")
+        if published and checked and checked < published:
+            add(f"{where}.last_checked", "is earlier than published_date")
+
+    capabilities = record["capabilities"]
+    for duplicate in _duplicates([cap["id"] for cap in capabilities]):
+        add("capabilities", f"duplicate capability id '{duplicate}'")
+
+    used_refs: set[str] = set()
+    for index, cap in enumerate(capabilities):
+        where = f"capabilities[{index}]({cap['id']})"
+        used_refs.update(cap["evidence_refs"])
+        for ref in cap["evidence_refs"]:
+            if ref not in evidence:
+                add(f"{where}.evidence_refs", f"'{ref}' does not match any evidence id")
+        if not cap["evidence_refs"]:
+            add(f"{where}.evidence_refs", "at least one official public reference is required")
+        if cap["evidence_status"] == "confirmed":
+            for ref in cap["evidence_refs"]:
+                if ref in evidence and evidence[ref]["last_checked"] is None:
+                    add(f"{where}.evidence_refs", f"'{ref}' has never been checked, so it cannot confirm a capability")
+
+        status = cap["status"]
+        scope = cap["connection_scope"]
+        if status == "private_preview":
+            add(f"{where}.status", "private-preview information must not be published in this catalog")
+        if status in CLAIMED_STATUSES and cap["evidence_status"] == "insufficient_for_confirmation":
+            add(f"{where}.status", f"'{status}' needs evidence; use not_publicly_confirmed")
+        if status == "not_publicly_confirmed":
+            if cap["evidence_status"] == "confirmed":
+                add(f"{where}.evidence_status", "cannot be 'confirmed' when status is not_publicly_confirmed")
+            if scope["supported"]:
+                add(f"{where}.connection_scope.supported", "must be empty when status is not_publicly_confirmed")
+            if cap["algorithms"]:
+                add(f"{where}.algorithms", "must be empty when status is not_publicly_confirmed")
+
+        listed = [entry["connection"] for group in scope.values() for entry in group]
+        if not listed:
+            add(f"{where}.connection_scope", "must name at least one connection")
+        for duplicate in _duplicates(listed):
+            add(f"{where}.connection_scope", f"'{duplicate}' is listed more than once")
+
+        classes = {algorithm["class"] for algorithm in cap["algorithms"]}
+        for algorithm in cap["algorithms"]:
+            is_hybrid_name = bool(re.search(r"\w+ML-?KEM", algorithm["name"], re.IGNORECASE))
+            if is_hybrid_name != (algorithm["class"] == "hybrid_pqc"):
+                add(f"{where}.algorithms", f"'{algorithm['name']}' does not fit class '{algorithm['class']}'")
+        if cap["pqc_relevance"] == "hybrid_pqc":
+            if cap["type"] != "key_exchange":
+                add(f"{where}.type", "must be key_exchange when pqc_relevance is hybrid_pqc")
+            if status in CLAIMED_STATUSES and "hybrid_pqc" not in classes:
+                add(f"{where}.algorithms", "a claimed hybrid PQC capability must name a hybrid algorithm")
+        elif "hybrid_pqc" in classes:
+            add(f"{where}.pqc_relevance", "must be hybrid_pqc when a hybrid algorithm is listed")
+
+    for unused in sorted(set(evidence) - used_refs):
+        add("evidence", f"'{unused}' is not referenced by any capability")
+
+    config, hybrid = record["configuration"], hybrid_capability(record)
+    if hybrid is None:
+        add("capabilities", "exactly one capability must have pqc_relevance hybrid_pqc, even if unconfirmed")
+    else:
+        verification = record["verification"]
+        if verification["evidence_status"] != hybrid["evidence_status"]:
+            add("verification.evidence_status", f"must match the '{hybrid['id']}' capability")
+        flags_known = config["customer_action_required"] is not None and config["configurable"] is not None
+        if (hybrid["status"] in CLAIMED_STATUSES) != flags_known:
+            add("configuration", "flags must be true/false for a claimed hybrid capability and null otherwise")
+        documented = {a["name"] for a in hybrid["algorithms"]}
+        for index, policy in enumerate(config["policies"]):
+            for group in policy["hybrid_groups"]:
+                if group not in documented:
+                    add(f"configuration.policies[{index}].hybrid_groups", f"'{group}' is not a documented algorithm")
+        if hybrid["evidence_status"] == "confirmed" and verification["last_verified"] is None:
+            add("verification.last_verified", "is required when evidence_status is confirmed")
+
+    verified = parse_iso_date(record["verification"]["last_verified"])
+    if verified:
+        if verified > today:
+            add("verification.last_verified", f"{verified} is in the future")
+        checks = [d for item in record["evidence"] if (d := parse_iso_date(item["last_checked"]))]
+        if not checks or verified > max(checks):
+            add("verification.last_verified", "is later than every evidence last_checked date")
+    return issues
+
+
+def load_and_validate(
+    catalog_dir: Path = CATALOG_DIR, schema: dict[str, Any] | None = None, today: date | None = None
+) -> LoadedCatalog:
+    """Load every record and collect all problems instead of stopping at the first one."""
+    schema = schema or load_schema()
+    result = LoadedCatalog()
+    paths = sorted(p for p in catalog_dir.glob("*") if p.suffix in {".yaml", ".yml"}) if catalog_dir.is_dir() else []
+    if not paths:
+        result.issues.append(Issue(str(catalog_dir), "(directory)", "no YAML records found"))
+
+    owners: dict[str, str] = {}
+    for path in paths:
+        try:
+            text = path.read_text(encoding="utf-8")
+            record = parse_record(text)
+        except (CatalogError, UnicodeDecodeError) as exc:
+            result.issues.append(Issue(path.name, "(file)", str(exc)))
+            continue
+        # The raw text is scanned so that YAML comments are covered too.
+        for number, line in enumerate(text.splitlines(), start=1):
+            if match := CONFIDENTIAL_MARKERS.search(line):
+                result.issues.append(
+                    Issue(path.name, f"line {number}", f"possible confidential or private-preview text: '{match.group(0)}'")
+                )
+        problems = schema_issues(path.name, record, schema)
+        if not problems:
+            problems = rule_issues(path.name, record, today)
+            service_id = record["service"]["id"]
+            if service_id in owners:
+                problems.append(Issue(path.name, "service.id", f"'{service_id}' is already used by {owners[service_id]}"))
+            owners.setdefault(service_id, path.name)
+            if service_id != path.stem:
+                problems.append(Issue(path.name, "service.id", f"'{service_id}' must match the file name"))
+        result.issues.extend(problems)
+        result.records[path.name] = record
+    result.issues.sort()
+    return result
+
+
+# --- Derived values. The dashboard displays these and never recomputes them. ---
+
+
+def hybrid_capability(record: dict[str, Any]) -> dict[str, Any] | None:
+    matches = [cap for cap in record["capabilities"] if cap["pqc_relevance"] == "hybrid_pqc"]
+    return matches[0] if len(matches) == 1 else None
+
+
+def requires_review(capability: dict[str, Any]) -> bool:
+    """True when the evidence does not settle the recorded status."""
+    if capability["status"] in CLAIMED_STATUSES:
+        return capability["evidence_status"] != "confirmed"
+    return capability["evidence_status"] in {"conflicting_evidence", "partially_confirmed"}
+
+
+def has_confirmed_hybrid_pqc(record: dict[str, Any]) -> bool:
+    """Documented, usable hybrid PQC key exchange. TLS 1.3 or AES-256 alone never qualifies."""
+    cap = hybrid_capability(record)
+    return (
+        cap is not None
+        and cap["type"] == "key_exchange"
+        and cap["status"] in AVAILABLE_STATUSES
+        and cap["evidence_status"] == "confirmed"
+        and any(algorithm["class"] == "hybrid_pqc" for algorithm in cap["algorithms"])
+    )

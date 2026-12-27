@@ -1,0 +1,205 @@
+"""Cross-field rules, the published records, and the validation command."""
+
+import copy
+
+import pytest
+
+import catalog_lib as lib
+import validate_catalog
+
+
+def has(errors, text):
+    assert any(text in e for e in errors), errors
+
+
+# --- Rules ---
+
+
+def test_duplicate_service_ids(record, check):
+    has(check(record, copy.deepcopy(record), names=["valid-service.yaml", "zz.yaml"]), "already used by valid-service.yaml")
+
+
+def test_duplicate_capability_ids(record, check):
+    record["capabilities"][1]["id"] = record["capabilities"][0]["id"]
+    has(check(record), "duplicate capability id")
+
+
+def test_missing_evidence_reference(record, check):
+    record["capabilities"][0]["evidence_refs"] = []
+    has(check(record), "at least one official public reference is required")
+
+
+def test_dangling_evidence_reference(record, check):
+    record["capabilities"][0]["evidence_refs"] = ["doc", "ghost"]
+    has(check(record), "'ghost' does not match any evidence id")
+
+
+def test_unchecked_page_cannot_confirm(record, check):
+    record["evidence"][0]["last_checked"] = None
+    has(check(record), "has never been checked")
+
+
+@pytest.mark.parametrize(
+    ("url", "message"),
+    [
+        ("https://example.com/azure", "not an approved official"),
+        ("https://learn.microsoft.com.evil.example/x", "not an approved official"),
+        ("https://user:pw@learn.microsoft.com/x", "credentials"),
+        ("https://learn.microsoft.com:8443/x", "custom port"),
+        ("https://learn.microsoft.com/en-us/answers/questions/1/x", "Q&A"),
+        ("https://learn.microsoft.com/answers/a/1", "Q&A"),
+        ("https://azure.github.io/SomeoneElse/x", "not an approved official"),
+        ("https://azure.github.io/AppService/x", "does not match evidence type"),
+        ("https://[bad", "not a valid URL"),
+    ],
+)
+def test_unofficial_or_unsafe_urls(record, check, url, message):
+    record["evidence"][0]["url"] = url
+    has(check(record), message)
+
+
+def test_scope_must_name_a_connection(record, check):
+    record["capabilities"][0]["connection_scope"] = {"supported": [], "not_covered": [], "not_verified": []}
+    has(check(record), "must name at least one connection")
+
+
+def test_connection_cannot_be_both_supported_and_not_covered(record, check):
+    scope = record["capabilities"][0]["connection_scope"]
+    scope["not_covered"] = copy.deepcopy(scope["supported"])
+    has(check(record), "'client_to_edge' is listed more than once")
+
+
+def test_private_preview_is_rejected(record, check):
+    record["capabilities"][0]["status"] = "private_preview"
+    has(check(record), "must not be published")
+
+
+@pytest.mark.parametrize("text", ["Microsoft Confidential", "internal only", "Shared under NDA", "in private preview"])
+def test_confidential_markers_are_found_even_in_comments(tmp_path, schema, record, check, text):
+    check(record)
+    path = tmp_path / "valid-service.yaml"
+    path.write_text(path.read_text(encoding="utf-8") + f"# {text}\n", encoding="utf-8")
+    has([str(i) for i in lib.load_and_validate(tmp_path, schema).issues], "possible confidential")
+
+
+@pytest.mark.parametrize("text", ["TBD", "unknown", "N/A", " todo "])
+def test_placeholders_are_rejected(record, check, text):
+    record["capabilities"][0]["protocol_version"] = text
+    has(check(record), "is a placeholder")
+
+
+def test_unconfirmed_capability_cannot_claim_support(record, check):
+    cap = record["capabilities"][0]
+    cap["status"], cap["evidence_status"] = "not_publicly_confirmed", "insufficient_for_confirmation"
+    errors = check(record)
+    has(errors, "connection_scope.supported: must be empty")
+    has(errors, "algorithms: must be empty")
+
+
+def test_claim_without_sufficient_evidence(record, check):
+    record["capabilities"][0]["evidence_status"] = "insufficient_for_confirmation"
+    has(check(record), "use not_publicly_confirmed")
+
+
+def test_tls_1_3_cannot_be_labelled_hybrid(record, check):
+    cap = record["capabilities"][1]
+    cap["algorithms"] = [{"name": "X25519MLKEM768", "class": "hybrid_pqc"}]
+    has(check(record), "must be hybrid_pqc when a hybrid algorithm is listed")
+
+
+@pytest.mark.parametrize(("name", "cls"), [("AES-256-GCM", "hybrid_pqc"), ("X25519MLKEM768", "classical"), ("ML-KEM-768", "hybrid_pqc")])
+def test_algorithm_class_must_fit_name(record, check, name, cls):
+    record["capabilities"][0]["algorithms"].append({"name": name, "class": cls})
+    has(check(record), "does not fit class")
+
+
+def test_every_service_must_classify_hybrid_pqc(record, check):
+    record["capabilities"].pop(0)
+    has(check(record), "exactly one capability must have pqc_relevance hybrid_pqc")
+
+
+@pytest.mark.parametrize("path", [("evidence", 0, "last_checked"), ("evidence", 0, "published_date")])
+def test_future_dates(record, check, path):
+    record[path[0]][path[1]][path[2]] = "2026-06-02"
+    has(check(record), "is in the future")
+
+
+def test_verification_cannot_postdate_the_evidence_check(record, check):
+    record["verification"]["last_verified"] = "2026-01-11"
+    has(check(record), "later than every evidence last_checked")
+
+
+def test_malformed_yaml_and_duplicate_keys(tmp_path, schema):
+    (tmp_path / "broken.yaml").write_text("service: [", encoding="utf-8")
+    (tmp_path / "twice.yaml").write_text("notes: []\nnotes: []\n", encoding="utf-8")
+    (tmp_path / "list.yaml").write_text("- 1\n", encoding="utf-8")
+    errors = [str(i) for i in lib.load_and_validate(tmp_path, schema).issues]
+    assert [e.split(":")[0] for e in errors] == ["broken.yaml", "list.yaml", "twice.yaml"]
+    has(errors, "duplicate key 'notes'")
+
+
+def test_empty_catalog_fails(tmp_path, schema):
+    has([str(i) for i in lib.load_and_validate(tmp_path, schema).issues], "no YAML records found")
+
+
+def test_review_flag(record):
+    cap = record["capabilities"][0]
+    assert not lib.requires_review(cap)
+    cap["evidence_status"] = "conflicting_evidence"
+    assert lib.requires_review(cap)
+    assert not lib.has_confirmed_hybrid_pqc(record)
+    cap.update(status="not_publicly_confirmed", evidence_status="insufficient_for_confirmation")
+    assert not lib.requires_review(cap)
+
+
+# --- Command ---
+
+
+def test_command_exit_codes(tmp_path, record, check, capsys):
+    assert validate_catalog.main([]) == 0
+    record["capabilities"][0]["status"] = "maybe"
+    check(record)
+    assert validate_catalog.main(["--catalog", str(tmp_path)]) == 1
+    assert "valid-service.yaml: capabilities[0].status" in capsys.readouterr().err
+
+
+# --- Published records ---
+
+
+@pytest.fixture(scope="module")
+def published():
+    loaded = lib.load_and_validate()
+    assert loaded.issues == []
+    return {r["service"]["id"]: r for r in loaded.records.values()}
+
+
+def test_required_services_are_present(published):
+    assert {
+        "azure-front-door", "azure-app-service", "azure-functions", "azure-storage", "azure-key-vault",
+        "azure-application-gateway", "azure-vpn-gateway", "azure-cosmos-db", "azure-sql", "azure-aks",
+    } <= set(published)  # fmt: skip
+
+
+def test_front_door_policies_differ_as_documented(published):
+    groups = {p["name"]: set(p["hybrid_groups"]) for p in published["azure-front-door"]["configuration"]["policies"]}
+    assert groups == {
+        "Standard": {"SecP256r1MLKEM768", "X25519MLKEM768"},
+        "Enhanced": {"SecP256r1MLKEM768"},
+        "Custom": {"SecP256r1MLKEM768", "SecP384r1MLKEM1024", "X25519MLKEM768"},
+    }
+    scope = lib.hybrid_capability(published["azure-front-door"])["connection_scope"]
+    assert [c["connection"] for c in scope["supported"]] == ["client_to_edge"]
+    assert [c["connection"] for c in scope["not_covered"]] == ["edge_to_origin"]
+
+
+def test_storage_tls_1_3_is_not_treated_as_pqc(published):
+    storage = published["azure-storage"]
+    tls = next(c for c in storage["capabilities"] if c["id"] == "tls-1-3")
+    assert (tls["status"], tls["evidence_status"]) == ("generally_available", "confirmed")
+    assert lib.hybrid_capability(storage)["status"] == "not_publicly_confirmed"
+    assert not lib.has_confirmed_hybrid_pqc(storage)
+
+
+def test_key_vault_aes_256_is_not_counted_as_hybrid(published):
+    assert any(c["pqc_relevance"] == "quantum_resistant" for c in published["azure-key-vault"]["capabilities"])
+    assert not lib.has_confirmed_hybrid_pqc(published["azure-key-vault"])

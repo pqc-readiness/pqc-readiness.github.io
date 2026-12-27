@@ -1,0 +1,319 @@
+{
+ "blocks": [
+  {
+   "hash": "7ef519869718ec8b6303ea7a6582429f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Azure Front Door supports end-to-end TLS encryption . When you add a custom domain to Azure Front D…",
+   "hash": "599a91503daf3a1f983c547f2af1f84f",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Azure Front Door Standard and Premium provide predefined and custom TLS policies. If you use Azure…",
+   "hash": "fa0e2aae0e7f6ad6a8cf0e732f75dd8d",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "To control classical and hybrid post-quantum key exchange methods for client connections, configure…",
+   "hash": "3e23f0e4f2456f773cc7b9afbc9af160",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "During the TLS handshake, Azure Front Door negotiates the protocol version and cipher suite with th…",
+   "hash": "19feb12aa834ff6826aa3a267e823a90",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "When Azure Front Door initiates TLS traffic to the origin, it attempts to negotiate the best TLS ve…",
+   "hash": "c3d70355f55d225ae97e3434360763b2",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Clients must support at least one group in the domain's TLS key exchange policy. Hybrid post-quantu…",
+   "hash": "25fd39a488715f29d23d8e0a1e40b055",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "8ab168fd07e623d389e6dd1e957fb4cd",
+   "heading": "Choose a TLS policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "Select a predefined policy for a Microsoft-managed security configuration, or select a custom polic…",
+   "hash": "5ebc8ec7e7cb9dca540e0e347b8ff2fa",
+   "heading": "Choose a TLS policy",
+   "relevant": true
+  },
+  {
+   "hash": "3ba89552081f4312cb458c21ebf3dfb9",
+   "heading": "Predefined TLS policies",
+   "relevant": false
+  },
+  {
+   "hash": "17b7e3267091fab746aeae653ec7a1d2",
+   "heading": "Predefined TLS policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "Policy names identify their minimum TLS version and the year in which they were configured. By defa…",
+   "hash": "97f503b5f0947a507dda3f019d7f7eee",
+   "heading": "Predefined TLS policies",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table lists the minimum protocol version and cipher suites for each predefined policy…",
+   "hash": "85e7d66e5b8412e96183134b350751c0",
+   "heading": "Predefined TLS policies",
+   "relevant": true
+  },
+  {
+   "excerpt": "OpenSSL Cipher suite TLSv1.2_2023 TLSv1.2_2022",
+   "hash": "e7ec6030ae09fabdfa460f33273b6a1b",
+   "heading": "Predefined TLS policies",
+   "relevant": true
+  },
+  {
+   "hash": "ed823c82671c2546ef9362cf3f59be22",
+   "heading": "Predefined TLS policies",
+   "relevant": false
+  },
+  {
+   "hash": "896eb3dab7bc480e4324fd9f7a9cb632",
+   "heading": "Predefined TLS policies",
+   "relevant": false
+  },
+  {
+   "hash": "1658e4b9a9a378c45c11429cb422f1fd",
+   "heading": "Predefined TLS policies",
+   "relevant": false
+  },
+  {
+   "hash": "34b842f2eb9e81b85018613bec2c9a5d",
+   "heading": "Predefined TLS policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384 TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 Yes Yes",
+   "hash": "35226ad99f5181f1989fc31dc42ef44e",
+   "heading": "Predefined TLS policies",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256 TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256 Yes Yes",
+   "hash": "c1e65bdfb8b926d969e7bdf85fa2cb40",
+   "heading": "Predefined TLS policies",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384 TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384 No Yes",
+   "hash": "77ef12c338811defb20c1778e64faecc",
+   "heading": "Predefined TLS policies",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256 TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256 No Yes",
+   "hash": "2cb976bb5d1119df69204040acce3c76",
+   "heading": "Predefined TLS policies",
+   "relevant": true
+  },
+  {
+   "hash": "2975c4ec5a9fff1fc22dcbef6bf44e1b",
+   "heading": "Custom TLS policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "A custom TLS policy gives you control over the minimum TLS protocol version, supported cipher suite…",
+   "hash": "febcca887f6893dd07a50ffdfc5e23f4",
+   "heading": "Custom TLS policies",
+   "relevant": true
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Custom TLS policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLS 1.3 is always enabled regardless of the minimum TLS version that you select.",
+   "hash": "1fb4e95b54d64c93cd76a352598499b4",
+   "heading": "Custom TLS policies",
+   "relevant": true
+  },
+  {
+   "excerpt": "Azure Front Door supports the following cipher suites for custom policies. The cipher-suite order d…",
+   "hash": "dfaac1ff1606694c15080a983365df05",
+   "heading": "Custom TLS policies",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384 (TLS 1.3 only)",
+   "hash": "47d38c7c6d6cbcb1827114b297090f0e",
+   "heading": "Custom TLS policies",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256 (TLS 1.3 only)",
+   "hash": "90a54e05dd688de8dbedeee5511fe450",
+   "heading": "Custom TLS policies",
+   "relevant": true
+  },
+  {
+   "hash": "4461ca27d3b957a7468b0e1683e59a4b",
+   "heading": "Custom TLS policies",
+   "relevant": false
+  },
+  {
+   "hash": "667e733bcbfe14133988672e2cbe43c5",
+   "heading": "Custom TLS policies",
+   "relevant": false
+  },
+  {
+   "hash": "ddfbfde26a218342c1a85423993d0199",
+   "heading": "Custom TLS policies",
+   "relevant": false
+  },
+  {
+   "hash": "88c822240735f8dfcf43c3dce9c4d363",
+   "heading": "Custom TLS policies",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Custom TLS policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "For Windows 10 and later versions, enable one or both of the ECDHE_GCM cipher suites for better sec…",
+   "hash": "0026870d430c17e46354d44e5f6e1a91",
+   "heading": "Custom TLS policies",
+   "relevant": true
+  },
+  {
+   "hash": "dabe88a1049e76873f9437ba4dc8ffd7",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "b80a5482e2112b79ef1d2f7fbf317265",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "220e189dd908ea659225a4c83c02abcf",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "30fc36b8ed641f0e041db95c07dc41dd",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "a78753eb0a5a02665b9bf011bfce42a9",
+   "heading": "Configure a TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "17544f76e1d8b84d68427ab573826247",
+   "heading": "Configure a TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "7dd2d7a7df45b00dcca661be62851495",
+   "heading": "Configure a TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "1f90bdfad0f03bd7ec6c206b53ab5af1",
+   "heading": "Configure a TLS policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "For TLS policy , select a predefined policy from the dropdown list, or select Custom to choose ciph…",
+   "hash": "d64e4c865ebe0c1855a4fe100561c60a",
+   "heading": "Configure a TLS policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Select View policy details to view the supported cipher suites.",
+   "hash": "9baa0cbe31407fc583e8edb02aae91aa",
+   "heading": "Configure a TLS policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "If you select Custom , you can choose the minimum TLS version and the corresponding cipher suites b…",
+   "hash": "bea407c4d886e86dd283a44f7db6fd37",
+   "heading": "Configure a TLS policy",
+   "relevant": true
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Configure a TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "2a10c613cc9b83b3add906094350a304",
+   "heading": "Configure a TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "b82d8ae31065c62c6ca474abf1f14610",
+   "heading": "Configure a TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "b9796b9098c5f4d6ae61b86d3389af06",
+   "heading": "Verify the TLS policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "Use the SSL Server Test or the sslscan tool to view the cipher suites that your domain supports.",
+   "hash": "f9636580e6e66c3407eabc47926004d0",
+   "heading": "Verify the TLS policy",
+   "relevant": true
+  },
+  {
+   "hash": "96aa985125d912e782fd198c3cf14e5e",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "4303c20d37fb11fda45d4931e8602e2e",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "excerpt": "Mutual TLS (mTLS) authentication in Azure Front Door",
+   "hash": "f71e798fad17219c47f6a75df52da16a",
+   "heading": "Related content",
+   "relevant": true
+  },
+  {
+   "hash": "beb97acc848599acb94b8eee8141dd9d",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "27c0d3b2ae2141b4655b25321ec741cd",
+   "heading": "Related content",
+   "relevant": false
+  }
+ ],
+ "etag": "\"dQKHJqb5ClmOm9gxA/gBNsKRqvo=\"",
+ "extractor_version": 1,
+ "last_modified": "Tue, 15 Dec 2026 06:14:27 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/frontdoor/tls-policy"
+}

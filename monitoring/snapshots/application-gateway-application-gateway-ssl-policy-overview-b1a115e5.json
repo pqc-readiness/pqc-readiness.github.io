@@ -1,0 +1,621 @@
+{
+ "blocks": [
+  {
+   "hash": "dbe755d1889ed3df7afa4f575b679fb5",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "The TLS policy includes control of the TLS protocol version as well as the cipher suites and the or…",
+   "hash": "f1241a960f16011b3b0128a23be151ec",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "bcd5c6ef4b977cd0a9060158fd3e7f24",
+   "heading": "Usage and version details",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Usage and version details",
+   "relevant": false
+  },
+  {
+   "excerpt": "Starting August 31, 2025 , all clients and backend servers interacting with Azure Application Gatew…",
+   "hash": "b13da7b74c67edefc9f06e515a90f281",
+   "heading": "Usage and version details",
+   "relevant": true
+  },
+  {
+   "excerpt": "Policy changes are non-disruptive if clients and backends use TLS 1.2 or higher. It is recommended…",
+   "hash": "5b652d6039cf69ab9f4c8c75ef1ed0be",
+   "heading": "Usage and version details",
+   "relevant": true
+  },
+  {
+   "hash": "04ea9552df408ffb50c918441b455221",
+   "heading": "Usage and version details",
+   "relevant": false
+  },
+  {
+   "hash": "403ff562dd2571e9bb238ee83afec096",
+   "heading": "Current client and backend behavior",
+   "relevant": false
+  },
+  {
+   "hash": "af6e1dc813a0aa6e4ea7eb8d1b950248",
+   "heading": "Current client and backend behavior",
+   "relevant": false
+  },
+  {
+   "excerpt": "A custom TLS policy allows you to select any TLS protocol as the minimum protocol version for your…",
+   "hash": "2d0dcf29822f9123ee72e13ab286cd19",
+   "heading": "Current client and backend behavior",
+   "relevant": true
+  },
+  {
+   "hash": "75960f7e0249a7ac0a9056f37a6617de",
+   "heading": "Current client and backend behavior",
+   "relevant": false
+  },
+  {
+   "excerpt": "The 2022 Predefined and CustomV2 policies that support TLS v1.3 are available only with Application…",
+   "hash": "27b79b501c5727c686913795b2af428a",
+   "heading": "Current client and backend behavior",
+   "relevant": true
+  },
+  {
+   "excerpt": "Using a 2022 Predefined or CustomV2 policy enhances TLS security and performance posture of the ent…",
+   "hash": "ee2942b11b1a5032de85a954a8f425c0",
+   "heading": "Current client and backend behavior",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS cipher suites used for the connection are also based on the type of the certificate being used.…",
+   "hash": "b4782adee265b3570306db6c07209919",
+   "heading": "Current client and backend behavior",
+   "relevant": true
+  },
+  {
+   "hash": "0e9cad5fc0ef20fb9e24946d1b059ec3",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "Application Gateway offers several predefined security policies. You can configure your gateway wit…",
+   "hash": "21ea4c9a4ab3d3669159ed4faba29823",
+   "heading": "Predefined TLS policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table shows the list of cipher suites and minimum protocol version support for each p…",
+   "hash": "2e55a4092322e504c422b25d153f2f2b",
+   "heading": "Predefined TLS policy",
+   "relevant": true
+  },
+  {
+   "hash": "9159a8cf251af5a0e4855987434a0dbe",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "ddd140545bac1018bdabbd3b66880047",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "9e2b802d16ed30fe05789ca804818f67",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "0d31c71e371aed9694a213bbc23f75ea",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "efe30930814eadd5aafd295cc056dbb8",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "bdae24178cf587eccf3a43aafd421816",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "2f7cdfcfe68d24b0d6923aa4e1f25bc8",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "efc46a9f1ddaf76cb0720ca0540c0c27",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "357fd8afdb18c212c664ae498395597b",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "3ecad28f2497b1fd207af36d20275fe9",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "50aac7eb6a5b01f916d35ab32d3985da",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "b20121c6caec19e818c5f270b7b39eb5",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "6bfb5faea2c2fef2909a92f32433782d",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "e82c05e77f342308ff554d2327c859d7",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "9b3a1f43c983fc5b0ba2432f6a2802bf",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "a972ad75c9dc67e502bfa2849bfbe138",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "8373ff164ed31d9a0a81f8f7539835d8",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "84bbfb616f147473723349fa2df18f22",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "4b48fb4d9c3a333fe7f35b3338f9b7f0",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "42e86545815bc1483c550527c238cb6f",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "c7e3d09c1b9eda58e4210367095edcdc",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "9df6f891168dfa4434b57208275cdbe7",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "f02023d3ed5a4593e2ed525e570240a6",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "648d39a8e3eb2933b8e9f1825141e4d0",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "e8f5ece94cf80f5f94817aea9e84f49e",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "b899ea26aaa454664d7501a69e249d7f",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "4ec22d36c6366b32232e6e2c4c506ec0",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "4f67f1695dd52a8429d14c2702bd1c60",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "6dd3a339ba91151afa86b361d828dccf",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "c88b1e534a9a3b9c8620f306a0c8ac8d",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "0261a60677767bbd64a4cafe1aef5a57",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "4b496fccabb8c613b31ca88c27a0b9c2",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "041a24e55c33a48285511721b127f93f",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "19b34f0ad077e0ecdd5e99e76a3d9bca",
+   "heading": "Predefined TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "5ae77eb807de98c3293a4ad14da878cb",
+   "heading": "Default TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "56d5764b659c0f6478298a54e2b64581",
+   "heading": "Default TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "4354821c434ac1966ea4c6d0c5ae1a2b",
+   "heading": "Default TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "b350629318ce31fe14fb86237d914b04",
+   "heading": "Default TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "96f95aa8c8100688f2d0a37e825b1937",
+   "heading": "Default TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Default TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "95a1f4960b780f86e20537dd87aea8d2",
+   "heading": "Default TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "c03b8f449dfa97caecafad81e66e56a2",
+   "heading": "Custom TLS policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "If a TLS policy needs to be configured for your requirements, you can use a Custom TLS policy. With…",
+   "hash": "27ccd42905943d258a37a1e67f08a032",
+   "heading": "Custom TLS policy",
+   "relevant": true
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Custom TLS policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "The newer, stronger ciphers and TLSv1.3 support are only available with the CustomV2 policy . It pr…",
+   "hash": "a010dffd2dcf82919942bcc21dd2b463",
+   "heading": "Custom TLS policy",
+   "relevant": true
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Custom TLS policy",
+   "relevant": false
+  },
+  {
+   "hash": "1537961544c55681d3de3eeb257408c1",
+   "heading": "Custom TLS policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "The cipher suites “TLS_AES_128_GCM_SHA256” and “TLS_AES_256_GCM_SHA384” are mandatory for TLSv1.3.…",
+   "hash": "f61f063aa2db7264662f78cca6eb85c7",
+   "heading": "Custom TLS policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Supported cipher suites",
+   "hash": "88e07e66fcc7ebf140b02356b250b13e",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Application Gateway supports the following cipher suites from which you can choose your custom poli…",
+   "hash": "d36b9303014ce44eec1ae09292fd3875",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256 (available only with CustomV2)",
+   "hash": "285938994cb2226c546ad2381da17baa",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384 (available only with CustomV2)",
+   "hash": "358dddb3deac851959f0ae957453a7c9",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+   "hash": "667e733bcbfe14133988672e2cbe43c5",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+   "hash": "4461ca27d3b957a7468b0e1683e59a4b",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384",
+   "hash": "88c822240735f8dfcf43c3dce9c4d363",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256",
+   "hash": "ddfbfde26a218342c1a85423993d0199",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+   "hash": "c8e66f9df48b595bb08f02922b2264b1",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+   "hash": "17b1217c26c5114ee89ad66308b06562",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_DHE_RSA_WITH_AES_256_GCM_SHA384",
+   "hash": "7446b3c9dc9c49a039bb7a9e47b3b9c7",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_DHE_RSA_WITH_AES_128_GCM_SHA256",
+   "hash": "7544dad2dd9d5171dd8c4ac1a757cd7d",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_DHE_RSA_WITH_AES_256_CBC_SHA",
+   "hash": "cf1e8f452029307fec3b9adada9b69cb",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_DHE_RSA_WITH_AES_128_CBC_SHA",
+   "hash": "ebb92b0e9510bf07534d2f5dc32fbb1a",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_AES_256_GCM_SHA384",
+   "hash": "214e0fe8c27cf0168e022fc92d096bd2",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_AES_128_GCM_SHA256",
+   "hash": "56da92db02f4f4a2fc4565cf1b8164cb",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_AES_256_CBC_SHA256",
+   "hash": "aeb1413e6b48c628a40bf1395c6425d0",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_AES_128_CBC_SHA256",
+   "hash": "3c0b37b2facdb9d6d173d66e9083ce39",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_AES_256_CBC_SHA",
+   "hash": "0bcedcc5c610c15edf8ddb56c389306e",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_AES_128_CBC_SHA",
+   "hash": "4575de852584377abe8b6b7ce9daeffa",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+   "hash": "9d1763ddbc03e0aee9bc09a1902c2312",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+   "hash": "8a4ea37c88748b5f37f6cea9a9ddef1f",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384",
+   "hash": "bf8589fc10e6ff01d8faa19af7f9d2ff",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256",
+   "hash": "a4c4d5438f87ab4056c8a088c62db416",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA",
+   "hash": "756db6cf38c43e1d8302de5f9fd6eb94",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA",
+   "hash": "e186d0484f75c0bdde02d4288d0573b0",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_DHE_DSS_WITH_AES_256_CBC_SHA256",
+   "hash": "5c0593ebad773e0010f08590b9ef0ae8",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_DHE_DSS_WITH_AES_128_CBC_SHA256",
+   "hash": "258eb217f701defe32ba31c38133798a",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_DHE_DSS_WITH_AES_256_CBC_SHA",
+   "hash": "8d787179a4141d9ceebb000e8fbd6ca2",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_DHE_DSS_WITH_AES_128_CBC_SHA",
+   "hash": "a0bd4b8c587efb9bc7b9e254e3d5de36",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_3DES_EDE_CBC_SHA",
+   "hash": "3411f03161a234e5df09db6c7dc310e7",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_DHE_DSS_WITH_3DES_EDE_CBC_SHA",
+   "hash": "dd61c71aea8f1977c9538d4b36104849",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "hash": "d457d71a9f4665d3398627751bdd9621",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "excerpt": "The connections to backend servers prefer TLS 1.3 when available, with fallback support for TLS 1.2…",
+   "hash": "7c2e7a9d87b354fb1ca2324307860246",
+   "heading": "Limitations",
+   "relevant": true
+  },
+  {
+   "excerpt": "As of now, the TLS 1.3 implementation is not enabled with \"Zero Round Trip Time (0-RTT)\" feature.",
+   "hash": "d888fed2a58a8a2035bbdb76969c837a",
+   "heading": "Limitations",
+   "relevant": true
+  },
+  {
+   "hash": "e9c05d45a207953b3909a7cf5668b50d",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "df5197923291b8ff419ca9fdd68c895f",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "7544dad2dd9d5171dd8c4ac1a757cd7d",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "ebb92b0e9510bf07534d2f5dc32fbb1a",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "7446b3c9dc9c49a039bb7a9e47b3b9c7",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "cf1e8f452029307fec3b9adada9b69cb",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "258eb217f701defe32ba31c38133798a",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "a0bd4b8c587efb9bc7b9e254e3d5de36",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "5c0593ebad773e0010f08590b9ef0ae8",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "8d787179a4141d9ceebb000e8fbd6ca2",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "16d7cca48d145aadfb0e86fb45254819",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "excerpt": "If you want to learn to configure a TLS policy, see Configure TLS policy versions and cipher suites…",
+   "hash": "ee165c3f0d107d22433a5ac91341fdf7",
+   "heading": "Next steps",
+   "relevant": true
+  }
+ ],
+ "etag": "\"mT98KR3fprb5IVnKm7vw4oqCnaw=\"",
+ "extractor_version": 1,
+ "last_modified": "Wed, 16 Dec 2026 23:21:59 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/application-gateway/application-gateway-ssl-policy-overview"
+}

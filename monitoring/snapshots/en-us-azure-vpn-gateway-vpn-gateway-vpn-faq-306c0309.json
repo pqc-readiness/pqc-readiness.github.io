@@ -1,0 +1,3152 @@
+{
+ "blocks": [
+  {
+   "excerpt": "This article answers frequently asked questions about Azure VPN Gateway cross-premises connections,…",
+   "hash": "b73487f12190bfed018cfe702941b5a1",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "98a7b9fc207f21fe00f7c989093d0976",
+   "heading": "Connecting to virtual networks",
+   "relevant": false
+  },
+  {
+   "hash": "a2322187ff8394ef1ab6d17a986aabb0",
+   "heading": "Can I connect virtual networks in different Azure regions?",
+   "relevant": false
+  },
+  {
+   "hash": "23577295dc3853c8e2b453abcc3c03af",
+   "heading": "Can I connect virtual networks in different Azure regions?",
+   "relevant": false
+  },
+  {
+   "hash": "72c6a141b7aa7aebd768d020c9241b1b",
+   "heading": "Can I connect virtual networks in different subscriptions?",
+   "relevant": false
+  },
+  {
+   "hash": "78cca5adebe0763f024235ef54e19f2e",
+   "heading": "Can I connect virtual networks in different subscriptions?",
+   "relevant": false
+  },
+  {
+   "hash": "7c6cbdab5d0930cedd1c24ec7fef5a22",
+   "heading": "Can I specify private DNS servers in my VNet when configuring a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "e03484518a9e09ba65b6d437a2fddd73",
+   "heading": "Can I specify private DNS servers in my VNet when configuring a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "4c9fedf771dea719be71d3dc8a3c6378",
+   "heading": "Can I connect to multiple sites from a single virtual network?",
+   "relevant": false
+  },
+  {
+   "hash": "58674934f4332246ba61f5716a0ff5e2",
+   "heading": "Can I connect to multiple sites from a single virtual network?",
+   "relevant": false
+  },
+  {
+   "hash": "4fce3175b191458ea1445aef863d05e8",
+   "heading": "Is there an additional cost for setting up a VPN gateway as active-active?",
+   "relevant": false
+  },
+  {
+   "hash": "f1138efb16063f1f3ca51b78c8d73943",
+   "heading": "Is there an additional cost for setting up a VPN gateway as active-active?",
+   "relevant": false
+  },
+  {
+   "hash": "39b92975d5f732a077331658fe353979",
+   "heading": "What are my cross-premises connection options?",
+   "relevant": false
+  },
+  {
+   "hash": "b0f0cbade5b5dd83a59e55d8c7c43684",
+   "heading": "What are my cross-premises connection options?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Site-to-site : VPN connection over IPsec (IKEv1 and IKEv2). This type of connection requires a VPN…",
+   "hash": "85c9f4d7cb34bc94e799ae824486f38e",
+   "heading": "What are my cross-premises connection options?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Point-to-site : VPN connection over Secure Socket Tunneling Protocol (SSTP) or IKEv2. This connecti…",
+   "hash": "5bcbb1aab92f02c99f82e8e20c24996f",
+   "heading": "What are my cross-premises connection options?",
+   "relevant": true
+  },
+  {
+   "excerpt": "VNet-to-VNet : This type of connection is the same as a site-to-site configuration. VNet-to-VNet is…",
+   "hash": "4d6bfa082097d7f67f56747b977310c1",
+   "heading": "What are my cross-premises connection options?",
+   "relevant": true
+  },
+  {
+   "hash": "219b90da427c42c6f7d5789c8aa53a6b",
+   "heading": "What are my cross-premises connection options?",
+   "relevant": false
+  },
+  {
+   "hash": "ff5c7611932ef5895ab40194585a9371",
+   "heading": "What are my cross-premises connection options?",
+   "relevant": false
+  },
+  {
+   "hash": "ea52addae043bc936ce954737bbeef92",
+   "heading": "What is the difference between site-to-site and point-to-site connections?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Site-to-site (IPsec/IKE VPN tunnel) configurations are between your on-premises location and Azure.…",
+   "hash": "eb8f8b8d9e437d41d798248b93021814",
+   "heading": "What is the difference between site-to-site and point-to-site connections?",
+   "relevant": true
+  },
+  {
+   "hash": "118b177d2c2c77e0d51f4e6f9939ad8f",
+   "heading": "What is the difference between site-to-site and point-to-site connections?",
+   "relevant": false
+  },
+  {
+   "hash": "fe869a79c21464c59a8f7b62899af077",
+   "heading": "What is the difference between site-to-site and point-to-site connections?",
+   "relevant": false
+  },
+  {
+   "hash": "68779610c493a3fa9b50bbdeaa3b825d",
+   "heading": "What is the difference between site-to-site and point-to-site connections?",
+   "relevant": false
+  },
+  {
+   "hash": "9b98b44fad17cc322b8b4498616f235d",
+   "heading": "What is the difference between site-to-site and point-to-site connections?",
+   "relevant": false
+  },
+  {
+   "hash": "2d9449cea9b7c3e42207497a34d7a6cf",
+   "heading": "What is the difference between site-to-site and point-to-site connections?",
+   "relevant": false
+  },
+  {
+   "hash": "48a86b874d9d955bf9e04c9c4462b5b5",
+   "heading": "Does a misconfiguration of custom DNS break the normal operation of a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "5a1e0e523fe4d634ec0a38804984202a",
+   "heading": "Does a misconfiguration of custom DNS break the normal operation of a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "80146a812401d342f3d707b0426835fd",
+   "heading": "Does a misconfiguration of custom DNS break the normal operation of a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "65f9a30ce64a8f377285ef8a0feb710f",
+   "heading": "Does a misconfiguration of custom DNS break the normal operation of a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "da80cc825fffc1d52ccd71d66facfbb0",
+   "heading": "Does a misconfiguration of custom DNS break the normal operation of a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "e207c8b9325955004911be4e74e07102",
+   "heading": "Does a misconfiguration of custom DNS break the normal operation of a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "c46846733d6af78fc386f0f5b09f17cf",
+   "heading": "Does a misconfiguration of custom DNS break the normal operation of a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "831253b66935cd10e8008a45bc827da5",
+   "heading": "Can a private DNS zone linked to a virtual network affect the operation of an Azure VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "ac114880565435be577c1504f1c1022c",
+   "heading": "Can a private DNS zone linked to a virtual network affect the operation of an Azure VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "fe97d5ea285a3e9454193fe6dbb032a1",
+   "heading": "Can two VPN clients connected in point-to-site to the same VPN gateway communicate?",
+   "relevant": false
+  },
+  {
+   "hash": "1927d634c9b049c5a7e4ccf311ae131c",
+   "heading": "Can two VPN clients connected in point-to-site to the same VPN gateway communicate?",
+   "relevant": false
+  },
+  {
+   "hash": "620059e024b6f5623de5136f71d6a0bf",
+   "heading": "Can two VPN clients connected in point-to-site to the same VPN gateway communicate?",
+   "relevant": false
+  },
+  {
+   "hash": "298174ad4216ef5e0d0475151d2b2bbc",
+   "heading": "Could a potential vulnerability known as \"tunnel vision\" affect point-to-site VPN connections?",
+   "relevant": false
+  },
+  {
+   "hash": "14fe80241f7d4d53a329d0c55d5975c6",
+   "heading": "Could a potential vulnerability known as \"tunnel vision\" affect point-to-site VPN connections?",
+   "relevant": false
+  },
+  {
+   "hash": "0fa00ba670cb4f15df545ee99a7f768b",
+   "heading": "Could a potential vulnerability known as \"tunnel vision\" affect point-to-site VPN connections?",
+   "relevant": false
+  },
+  {
+   "hash": "a4cc6bc01a927e2a78fd3bec51e865ac",
+   "heading": "Privacy",
+   "relevant": false
+  },
+  {
+   "hash": "453a5be07d600fda4de968ca219ecf24",
+   "heading": "Does the VPN service store or process customer data?",
+   "relevant": false
+  },
+  {
+   "hash": "3b20ece829b0bd68ea5ad35b61c6b4c2",
+   "heading": "Does the VPN service store or process customer data?",
+   "relevant": false
+  },
+  {
+   "hash": "12817354c98fc3f12e79c919f47b4400",
+   "heading": "Virtual network gateways",
+   "relevant": false
+  },
+  {
+   "hash": "61aa00852349c0e8d1a3a4e1bba82caf",
+   "heading": "Is a VPN gateway a virtual network gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "ee2b5d715ec0a99ddbed1004d38267db",
+   "heading": "Is a VPN gateway a virtual network gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "4af1e0424c1b1f9e9dc62d3589e8ab68",
+   "heading": "Why can't I specify policy-based and route-based VPN types?",
+   "relevant": false
+  },
+  {
+   "hash": "54ca6423f98aa89e08f6432a6e3136de",
+   "heading": "Why can't I specify policy-based and route-based VPN types?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Previously, the older gateway product tiers (SKUs) didn't support IKEv1 for route-based gateways. N…",
+   "hash": "346d80f29c74a89ba271dd136774e8ed",
+   "heading": "Why can't I specify policy-based and route-based VPN types?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Gateway VPN type Gateway SKU IKE versions supported",
+   "hash": "be4f2f88d244b8b522dcf0f25c1cf870",
+   "heading": "Why can't I specify policy-based and route-based VPN types?",
+   "relevant": true
+  },
+  {
+   "hash": "84b33b68e503ed7bc7ccb01a3a4b2138",
+   "heading": "Why can't I specify policy-based and route-based VPN types?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Route-based gateway Basic IKEv2",
+   "hash": "e394cdbd697a8d34eff082ab579e6eb9",
+   "heading": "Why can't I specify policy-based and route-based VPN types?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Route-based gateway VpnGw1AZ, VpnGw2AZ, VpnGw3AZ, VpnGw4AZ, VpnGw5AZ IKEv1 and IKEv2",
+   "hash": "5eb2383b39e43cfce1ee95d0e329582a",
+   "heading": "Why can't I specify policy-based and route-based VPN types?",
+   "relevant": true
+  },
+  {
+   "hash": "04c7dc20f60e3931be3d8b0b2ab5318b",
+   "heading": "Can I update my policy-based VPN gateway to route-based?",
+   "relevant": false
+  },
+  {
+   "hash": "8f0dc31b76f09d6daa6733e8edb7be18",
+   "heading": "Can I update my policy-based VPN gateway to route-based?",
+   "relevant": false
+  },
+  {
+   "hash": "12bfbbcf4f4fa886ed0dc941de13563b",
+   "heading": "Can I update my policy-based VPN gateway to route-based?",
+   "relevant": false
+  },
+  {
+   "hash": "a1827d2a22f80c98866b5b1083715e95",
+   "heading": "Can I update my policy-based VPN gateway to route-based?",
+   "relevant": false
+  },
+  {
+   "hash": "31e3d4e865e7bb6d3639648502b97d10",
+   "heading": "Can I update my policy-based VPN gateway to route-based?",
+   "relevant": false
+  },
+  {
+   "hash": "23417abd166d9254870efc00a8663015",
+   "heading": "Can I update my policy-based VPN gateway to route-based?",
+   "relevant": false
+  },
+  {
+   "hash": "9726d1a957577349530218b9e14b0e74",
+   "heading": "Can I update my policy-based VPN gateway to route-based?",
+   "relevant": false
+  },
+  {
+   "hash": "9dc6150fe23a2dccf3b2a9f8499b15eb",
+   "heading": "Can I update my policy-based VPN gateway to route-based?",
+   "relevant": false
+  },
+  {
+   "hash": "0de090099c4993a6aee9acf80679c88e",
+   "heading": "Can I specify my own policy-based traffic selectors?",
+   "relevant": false
+  },
+  {
+   "hash": "2411b36072be757230ad2f659f01be32",
+   "heading": "Can I specify my own policy-based traffic selectors?",
+   "relevant": false
+  },
+  {
+   "hash": "a767a779adda870b8074d908416befd3",
+   "heading": "Can I specify my own policy-based traffic selectors?",
+   "relevant": false
+  },
+  {
+   "hash": "7c18765b9552df43a9de7e9c977e9bf7",
+   "heading": "Do I need a gateway subnet?",
+   "relevant": false
+  },
+  {
+   "hash": "06a29bdc2842cbe48ea089f54eb02fc7",
+   "heading": "Do I need a gateway subnet?",
+   "relevant": false
+  },
+  {
+   "hash": "75a69c0bf48c2ad101ba01bf2f29008c",
+   "heading": "Do I need a gateway subnet?",
+   "relevant": false
+  },
+  {
+   "hash": "9a3216509abe78319b9acd8d45c7f114",
+   "heading": "Do I need a gateway subnet?",
+   "relevant": false
+  },
+  {
+   "hash": "bedb0fc115943ae9552be3b6d76055e3",
+   "heading": "Do I need a gateway subnet?",
+   "relevant": false
+  },
+  {
+   "hash": "a97f45ef357ebdb729242cb4e16b7a33",
+   "heading": "Do I need a gateway subnet?",
+   "relevant": false
+  },
+  {
+   "hash": "f77312f68e1d0b195871a2108091836e",
+   "heading": "Can I deploy virtual machines or role instances to my gateway subnet?",
+   "relevant": false
+  },
+  {
+   "hash": "3b20ece829b0bd68ea5ad35b61c6b4c2",
+   "heading": "Can I deploy virtual machines or role instances to my gateway subnet?",
+   "relevant": false
+  },
+  {
+   "hash": "33b2c07bb281f76128c537d6092b82b4",
+   "heading": "Can I get my VPN gateway IP address before I create it?",
+   "relevant": false
+  },
+  {
+   "hash": "4c1b14434cfd25f4465492f9c0143a2e",
+   "heading": "Can I get my VPN gateway IP address before I create it?",
+   "relevant": false
+  },
+  {
+   "hash": "b5d406a6fd4356afac0f77a78c2c3bab",
+   "heading": "Can I request a static public IP address for my VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "f6b39afdb23c5263671b608cab2c614a",
+   "heading": "Can I request a static public IP address for my VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "f5fe09d6e6e6a0ee92a1516e56b1a8c3",
+   "heading": "Can I request a static public IP address for my VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "28eff6ebedd7eae400591210516469fd",
+   "heading": "How does the retirement of Basic SKU public IP addresses affect my VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "09be06749c22a4f0f2bb391ad616e979",
+   "heading": "How does the retirement of Basic SKU public IP addresses affect my VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "7f7749c6884cc6f2cae04a73b5c736c9",
+   "heading": "How does the retirement of Basic SKU public IP addresses affect my VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "How does the retirement of Basic SKU public IP addresses affect my VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "dee1ddf281eee07373a84f28610bd728",
+   "heading": "How does the retirement of Basic SKU public IP addresses affect my VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "85d0993c2006864c48acf054ad6b12e2",
+   "heading": "How is my VPN tunnel authenticated?",
+   "relevant": false
+  },
+  {
+   "hash": "47f6007dadf40ad1711272ea14d5cda1",
+   "heading": "How is my VPN tunnel authenticated?",
+   "relevant": false
+  },
+  {
+   "hash": "aa53a0d3ef4a113b340710c3da2a76ef",
+   "heading": "Can I use the Set Pre-Shared Key REST API to configure my policy-based (static routing) gateway VPN?",
+   "relevant": false
+  },
+  {
+   "hash": "78b3f16f84fb0ac97bd695f4f75eacb9",
+   "heading": "Can I use the Set Pre-Shared Key REST API to configure my policy-based (static routing) gateway VPN?",
+   "relevant": false
+  },
+  {
+   "hash": "2446216f4c531f38a31976ef9cc3fb66",
+   "heading": "Can I use other authentication options?",
+   "relevant": false
+  },
+  {
+   "hash": "63017f00d51f305788127e1e121bd587",
+   "heading": "Can I use other authentication options?",
+   "relevant": false
+  },
+  {
+   "hash": "80ec08d48fedebd99798490bcbd989f2",
+   "heading": "Does Azure VPN Gateway support IPv6?",
+   "relevant": false
+  },
+  {
+   "hash": "3805f83938ec6d4d5f626a20bc14f7d5",
+   "heading": "Does Azure VPN Gateway support IPv6?",
+   "relevant": false
+  },
+  {
+   "hash": "21d6c249e1386ce202d1cfdc8b1d4385",
+   "heading": "How do I specify which traffic goes through the VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "35ae640d25275539f048dcee59ce8709",
+   "heading": "How do I specify which traffic goes through the VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "b95b00f7179043e66aa14e1167df1b2b",
+   "heading": "How do I specify which traffic goes through the VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "5607174fd8ecfd0de76c0c07460be4f2",
+   "heading": "How do I specify which traffic goes through the VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "77ed9a1a021bdaf088a41307366799ad",
+   "heading": "How do I specify which traffic goes through the VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "b8ef519609265b122a528082b1cb4f9f",
+   "heading": "How do I specify which traffic goes through the VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "67e1d8956e4bb165f26fd7819fe4f1be",
+   "heading": "Can I use NAT-T on my VPN connections?",
+   "relevant": false
+  },
+  {
+   "hash": "c8f1418c37c3c921534029b4ee48ae05",
+   "heading": "Can I use NAT-T on my VPN connections?",
+   "relevant": false
+  },
+  {
+   "hash": "458754b43def7ad570eadb5d19ac03ff",
+   "heading": "Can I set up my own VPN server in Azure and use it to connect to my on-premises network?",
+   "relevant": false
+  },
+  {
+   "hash": "9f279c92541d02079c70a62f1e3e98c1",
+   "heading": "Can I set up my own VPN server in Azure and use it to connect to my on-premises network?",
+   "relevant": false
+  },
+  {
+   "hash": "0533b9394949e0c905c581cebdce8bb9",
+   "heading": "Why are certain ports opened on my virtual network gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "1571aaeb1e7e8cd5055cef106b799fc9",
+   "heading": "Why are certain ports opened on my virtual network gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "290955760cc04552237b1fb5c5bc20bf",
+   "heading": "Why are certain ports opened on my virtual network gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "5ed3a6ba117cfc430a3633f2f6083158",
+   "heading": "Where can I find information about gateway types, requirements, and throughput?",
+   "relevant": false
+  },
+  {
+   "hash": "266ade2bded06698dd8dc875eb0f05bb",
+   "heading": "Where can I find information about gateway types, requirements, and throughput?",
+   "relevant": false
+  },
+  {
+   "hash": "26db1ff56dec344e1551d0fcfe1dd869",
+   "heading": "Where can I find information about gateway types, requirements, and throughput?",
+   "relevant": false
+  },
+  {
+   "hash": "224c9de93b9a50f3916d424ea195ac95",
+   "heading": "Where can I find information about gateway types, requirements, and throughput?",
+   "relevant": false
+  },
+  {
+   "hash": "071e20d4f96db0181f50ec0d408d3771",
+   "heading": "Is IP fragmentation in site-to-site VPN tunnels supported?",
+   "relevant": false
+  },
+  {
+   "hash": "15dfbfa4dd30a2d9973542db8bb272e2",
+   "heading": "Is IP fragmentation in site-to-site VPN tunnels supported?",
+   "relevant": false
+  },
+  {
+   "hash": "3b9be0e6186593cc9fdbe4ec214b2218",
+   "heading": "Root Certificate Migration for point-to-site VPN gateways",
+   "relevant": false
+  },
+  {
+   "hash": "c03114222ecf62fa06ee39d0f9022f22",
+   "heading": "Root Certificate Migration for point-to-site VPN gateways",
+   "relevant": false
+  },
+  {
+   "hash": "799486f2feab42d029c3b014a6f07661",
+   "heading": "Deprecation of older SKUs",
+   "relevant": false
+  },
+  {
+   "hash": "344a21250270d3a8aa1592eea3215b2b",
+   "heading": "Deprecation of older SKUs",
+   "relevant": false
+  },
+  {
+   "hash": "765d6633b9ed83b4c1bcf7bc3abbf178",
+   "heading": "Deprecation of older SKUs",
+   "relevant": false
+  },
+  {
+   "hash": "91430dd6457953f2c8295a4e703c2cff",
+   "heading": "Can I create a new gateway that uses a Standard or High Performance SKU after the deprecation?",
+   "relevant": false
+  },
+  {
+   "hash": "3b20ece829b0bd68ea5ad35b61c6b4c2",
+   "heading": "Can I create a new gateway that uses a Standard or High Performance SKU after the deprecation?",
+   "relevant": false
+  },
+  {
+   "hash": "8d3037d29e59c8b170375250d2994587",
+   "heading": "How long will my existing gateways be supported on the Standard and High Performance SKUs?",
+   "relevant": false
+  },
+  {
+   "hash": "e380bf908e4f914d80a30d3742aceaf2",
+   "heading": "How long will my existing gateways be supported on the Standard and High Performance SKUs?",
+   "relevant": false
+  },
+  {
+   "hash": "dd78ae63c2c26a76352b9e0f6a7044b0",
+   "heading": "Will my IP address change when my legacy VPN gateway SKU is migrated?",
+   "relevant": false
+  },
+  {
+   "hash": "7b64954f5ced39e64ddd6aca6b0e0cb9",
+   "heading": "Will my IP address change when my legacy VPN gateway SKU is migrated?",
+   "relevant": false
+  },
+  {
+   "hash": "29ce54fae973427f22f0983332a61326",
+   "heading": "Do I need to migrate my gateways from the Standard or High Performance SKU right now?",
+   "relevant": false
+  },
+  {
+   "hash": "461077894db7eaca26a8fc6e546fd142",
+   "heading": "Do I need to migrate my gateways from the Standard or High Performance SKU right now?",
+   "relevant": false
+  },
+  {
+   "hash": "1040641240d4624108cf7dcc394abe2a",
+   "heading": "Will there be any pricing difference for my gateways after migration?",
+   "relevant": false
+  },
+  {
+   "hash": "112fb83b0c558abd2def145ba2721405",
+   "heading": "Will there be any pricing difference for my gateways after migration?",
+   "relevant": false
+  },
+  {
+   "hash": "06065fd2887d4fb82e040b303ceed775",
+   "heading": "Will there be any performance impact on my gateways with this migration?",
+   "relevant": false
+  },
+  {
+   "hash": "448fd410eac0b1c14c1be07f2a3f78a2",
+   "heading": "Will there be any performance impact on my gateways with this migration?",
+   "relevant": false
+  },
+  {
+   "hash": "37f8d69d3ad01ac28a5f1c4ddcede0b9",
+   "heading": "What happens if I don't migrate by retirement date?",
+   "relevant": false
+  },
+  {
+   "hash": "eb508f8287ece2ddf9349373b05f7476",
+   "heading": "What happens if I don't migrate by retirement date?",
+   "relevant": false
+  },
+  {
+   "hash": "7c6f9513829754188f2e544e19d07b9c",
+   "heading": "What happens if I don't migrate by retirement date?",
+   "relevant": false
+  },
+  {
+   "hash": "531632dce7611bb20b5ce00e18223248",
+   "heading": "What happens if I don't migrate by retirement date?",
+   "relevant": false
+  },
+  {
+   "hash": "484339dbe6df3c7bd34fdcc05b620577",
+   "heading": "What happens if I don't migrate by retirement date?",
+   "relevant": false
+  },
+  {
+   "hash": "99f37b5f2b44cdc4325ed4f702b2bcda",
+   "heading": "Is the VPN Gateway Basic SKU also retiring?",
+   "relevant": false
+  },
+  {
+   "hash": "dc20065b814f4e2eaf24cfe015cf037c",
+   "heading": "Is the VPN Gateway Basic SKU also retiring?",
+   "relevant": false
+  },
+  {
+   "hash": "5c29056e7c191350d9d5b71a647503ef",
+   "heading": "Migrating a Basic SKU public IP address to Standard SKU",
+   "relevant": false
+  },
+  {
+   "hash": "7fc27037ca078ff3d709147a57518b12",
+   "heading": "Migrating a Basic SKU public IP address to Standard SKU",
+   "relevant": false
+  },
+  {
+   "hash": "4cba833827767395ed3c866b834e94dc",
+   "heading": "Site-to-site connections and VPN devices",
+   "relevant": false
+  },
+  {
+   "hash": "570023e0716e9b7db7431f7f8b7a69a1",
+   "heading": "What should I consider when selecting a VPN device?",
+   "relevant": false
+  },
+  {
+   "hash": "d50e8a7d3d746dd17a7c472d0968b925",
+   "heading": "What should I consider when selecting a VPN device?",
+   "relevant": false
+  },
+  {
+   "hash": "5226953bb745239dd2ac3602a460ce4b",
+   "heading": "What should I consider when selecting a VPN device?",
+   "relevant": false
+  },
+  {
+   "hash": "60a8132ba6a0c167c3550f864a6aea9d",
+   "heading": "Where can I find VPN device configuration settings?",
+   "relevant": false
+  },
+  {
+   "hash": "3030ac59ea012a403b4ca27afc05f0c6",
+   "heading": "Where can I find VPN device configuration settings?",
+   "relevant": false
+  },
+  {
+   "hash": "5a5061ae6c61b27613a9efa28b7c132c",
+   "heading": "Where can I find VPN device configuration settings?",
+   "relevant": false
+  },
+  {
+   "hash": "d4449326ff4aacd8b2c89b17324aff58",
+   "heading": "Where can I find VPN device configuration settings?",
+   "relevant": false
+  },
+  {
+   "hash": "105ac3f4e3df14aa7944a2593dc84de2",
+   "heading": "Where can I find VPN device configuration settings?",
+   "relevant": false
+  },
+  {
+   "hash": "65a93dea2989c6d5fcd080bca2559575",
+   "heading": "Where can I find VPN device configuration settings?",
+   "relevant": false
+  },
+  {
+   "hash": "8b0364ad3403a874efe1d55907e5e443",
+   "heading": "Where can I find VPN device configuration settings?",
+   "relevant": false
+  },
+  {
+   "hash": "32f9c0c38d8e42c5af841a0542ca5ed0",
+   "heading": "Where can I find VPN device configuration settings?",
+   "relevant": false
+  },
+  {
+   "hash": "5e95dd527aaad1fd65e4b8b07a8c17e6",
+   "heading": "Where can I find VPN device configuration settings?",
+   "relevant": false
+  },
+  {
+   "excerpt": "For information about parameters that you need to complete your configuration, see Default IPsec/IK…",
+   "hash": "da4215fca244409d0d11c37bc612d2b3",
+   "heading": "Where can I find VPN device configuration settings?",
+   "relevant": true
+  },
+  {
+   "excerpt": "For IPsec/IKE policy configuration steps, see Configure custom IPsec/IKE connection policies for S2…",
+   "hash": "8b0fd3b576443300ea2d6c27656b5cf0",
+   "heading": "Where can I find VPN device configuration settings?",
+   "relevant": true
+  },
+  {
+   "hash": "e53e2352f527c5ab4534ffb60c85777b",
+   "heading": "Where can I find VPN device configuration settings?",
+   "relevant": false
+  },
+  {
+   "hash": "658a8b5d7501ae8743ad98622ce6c1f1",
+   "heading": "How do I edit VPN device configuration samples?",
+   "relevant": false
+  },
+  {
+   "hash": "d12d12c81385e5b2562c847daa88be2a",
+   "heading": "How do I edit VPN device configuration samples?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Where do I find IPsec and IKE parameters?",
+   "hash": "cb8fcd3ff4f70a23dd0fb906d32099a8",
+   "heading": "Where do I find IPsec and IKE parameters?",
+   "relevant": true
+  },
+  {
+   "excerpt": "See Default IPsec/IKE parameters .",
+   "hash": "5b75cd229d237b5167fffd0a5a25b6d5",
+   "heading": "Where do I find IPsec and IKE parameters?",
+   "relevant": true
+  },
+  {
+   "hash": "998bdcbd1f25e4d71ca599cb873db15e",
+   "heading": "Why does my policy-based VPN tunnel go down when traffic is idle?",
+   "relevant": false
+  },
+  {
+   "hash": "2f007bca2da05f46a129c2fed4630d3d",
+   "heading": "Why does my policy-based VPN tunnel go down when traffic is idle?",
+   "relevant": false
+  },
+  {
+   "hash": "4365a580b45ad68b8a3db8d15bd846ed",
+   "heading": "Can I use software VPNs to connect to Azure?",
+   "relevant": false
+  },
+  {
+   "hash": "75df5e59711bda3125d8f8b522c72418",
+   "heading": "Can I use software VPNs to connect to Azure?",
+   "relevant": false
+  },
+  {
+   "hash": "aac07824c9c9b50ca8425a2f7e6aa3b4",
+   "heading": "Can I use software VPNs to connect to Azure?",
+   "relevant": false
+  },
+  {
+   "hash": "35a8a39ff2da144348fc5dbb4f02467f",
+   "heading": "Can I connect to a VPN gateway via point-to-site when located at a site that has an active site-to-…",
+   "relevant": false
+  },
+  {
+   "excerpt": "Yes, but the public IP addresses of the point-to-site client must be different from the public IP a…",
+   "hash": "c8b13fdd14f2c3082bb05711d71af49f",
+   "heading": "Can I connect to a VPN gateway via point-to-site when located at a site that has an active site-to-…",
+   "relevant": true
+  },
+  {
+   "hash": "f31c6baa7496ae76f102c421c3b25eb7",
+   "heading": "How does Azure VPN Gateway handle traffic flow in Active-Active mode, and what should I consider if…",
+   "relevant": false
+  },
+  {
+   "hash": "b19db302d34a733b3b1cb48d7d310c33",
+   "heading": "How does Azure VPN Gateway handle traffic flow in Active-Active mode, and what should I consider if…",
+   "relevant": false
+  },
+  {
+   "hash": "2d51f50a6000000e69d6e2d217aa4dd8",
+   "heading": "Does Azure guarantee symmetric routing for a given flow in Active-Active VPN mode?",
+   "relevant": false
+  },
+  {
+   "hash": "491784b6bd763e8592ef8a7998235e11",
+   "heading": "Does Azure guarantee symmetric routing for a given flow in Active-Active VPN mode?",
+   "relevant": false
+  },
+  {
+   "hash": "c9181ee440d316eca75363818f30e9fd",
+   "heading": "Does Azure guarantee symmetric routing for a given flow in Active-Active VPN mode?",
+   "relevant": false
+  },
+  {
+   "hash": "6db991ece4faee9ff3225699bd4b55b2",
+   "heading": "Does Azure guarantee symmetric routing for a given flow in Active-Active VPN mode?",
+   "relevant": false
+  },
+  {
+   "hash": "e9bebfdc0d64362c840453af0ef1a2fd",
+   "heading": "Does Azure guarantee symmetric routing for a given flow in Active-Active VPN mode?",
+   "relevant": false
+  },
+  {
+   "hash": "aa54397d8b43989f834d110063067256",
+   "heading": "Does Azure guarantee symmetric routing for a given flow in Active-Active VPN mode?",
+   "relevant": false
+  },
+  {
+   "hash": "82d2b09325f4829b617c8126d257d497",
+   "heading": "Point-to-site connections",
+   "relevant": false
+  },
+  {
+   "hash": "dbe68222b971e9bba84772e97a8a5fe7",
+   "heading": "How many VPN client endpoints can I have in my point-to-site configuration?",
+   "relevant": false
+  },
+  {
+   "hash": "7018d10e211fd88230e3db5286831703",
+   "heading": "How many VPN client endpoints can I have in my point-to-site configuration?",
+   "relevant": false
+  },
+  {
+   "hash": "7ea02bd22277ea20bcd3c4527ba349d9",
+   "heading": "What client operating systems can I use with point-to-site?",
+   "relevant": false
+  },
+  {
+   "hash": "c333b1b9d0ce9a52542c1be16c0d1a9a",
+   "heading": "What client operating systems can I use with point-to-site?",
+   "relevant": false
+  },
+  {
+   "hash": "00a94f0d08211de194eb4a48f8f9ca11",
+   "heading": "What client operating systems can I use with point-to-site?",
+   "relevant": false
+  },
+  {
+   "hash": "b1a0eabbab741b51ba1be14664be22e2",
+   "heading": "What client operating systems can I use with point-to-site?",
+   "relevant": false
+  },
+  {
+   "hash": "e4743a9cef9e6bf380de4524872dd66a",
+   "heading": "What client operating systems can I use with point-to-site?",
+   "relevant": false
+  },
+  {
+   "hash": "48ee046028069a9c6ded9844911eab90",
+   "heading": "What client operating systems can I use with point-to-site?",
+   "relevant": false
+  },
+  {
+   "hash": "1f70e1d2650f70d912cd3a9201c28b40",
+   "heading": "Can I traverse proxies and firewalls by using point-to-site capability?",
+   "relevant": false
+  },
+  {
+   "hash": "f98414dcc6fba96d5dad24e41a668ad4",
+   "heading": "Can I traverse proxies and firewalls by using point-to-site capability?",
+   "relevant": false
+  },
+  {
+   "hash": "86fc1a42b4796432dfcc7e12f4a87db3",
+   "heading": "Can I traverse proxies and firewalls by using point-to-site capability?",
+   "relevant": false
+  },
+  {
+   "hash": "27c53fe185a686538d7304e6412660fb",
+   "heading": "Can I traverse proxies and firewalls by using point-to-site capability?",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKEv2 VPN : A standards-based IPsec VPN solution that uses outbound UDP ports 500 and 4500, along w…",
+   "hash": "50f2dd9305331e0b46ed34040f6b9cd4",
+   "heading": "Can I traverse proxies and firewalls by using point-to-site capability?",
+   "relevant": true
+  },
+  {
+   "hash": "2cb97b7ccb4f70f2ac1bc5dad653669e",
+   "heading": "If I restart a client computer that I configured for point-to-site, will the VPN automatically reco…",
+   "relevant": false
+  },
+  {
+   "hash": "f6f84b3bb4752d2b14be4fde9b0f21cb",
+   "heading": "If I restart a client computer that I configured for point-to-site, will the VPN automatically reco…",
+   "relevant": false
+  },
+  {
+   "hash": "c35928f2fdbe5ed27c905076e6082869",
+   "heading": "Does point-to-site support DDNS on the VPN clients?",
+   "relevant": false
+  },
+  {
+   "hash": "182d32990afbffaaf097a7a94188373b",
+   "heading": "Does point-to-site support DDNS on the VPN clients?",
+   "relevant": false
+  },
+  {
+   "hash": "03c5ccd3c70239c0bd6fa8ea78ff3cc5",
+   "heading": "Can site-to-site and point-to-site configurations coexist for the same virtual network?",
+   "relevant": false
+  },
+  {
+   "hash": "3639a4436c5ac6c04669c2a4303a6ce7",
+   "heading": "Can site-to-site and point-to-site configurations coexist for the same virtual network?",
+   "relevant": false
+  },
+  {
+   "hash": "4a1432ddcb1abc300a311b917413e48b",
+   "heading": "Can I configure a point-to-site client to connect to multiple virtual network gateways at the same…",
+   "relevant": false
+  },
+  {
+   "hash": "9e43a3365c63388ece9152b3fc965aae",
+   "heading": "Can I configure a point-to-site client to connect to multiple virtual network gateways at the same…",
+   "relevant": false
+  },
+  {
+   "hash": "16147aef3af7922490c46a515f73fb72",
+   "heading": "Can I configure a point-to-site client to connect to multiple virtual networks at the same time?",
+   "relevant": false
+  },
+  {
+   "hash": "a2a6991e4438fc101554cc85e7fb06f1",
+   "heading": "Can I configure a point-to-site client to connect to multiple virtual networks at the same time?",
+   "relevant": false
+  },
+  {
+   "hash": "b18ebd72592c3b09f20c774db4c73fdc",
+   "heading": "How much throughput can I expect through site-to-site or point-to-site connections?",
+   "relevant": false
+  },
+  {
+   "hash": "f1a37eb8d91dcaaeea2617989e2e0525",
+   "heading": "How much throughput can I expect through site-to-site or point-to-site connections?",
+   "relevant": false
+  },
+  {
+   "excerpt": "For a VPN gateway with only IKEv2 point-to-site VPN connections, the total throughput that you can…",
+   "hash": "fce30b75ae54a78904bfd12ee8b0c89c",
+   "heading": "How much throughput can I expect through site-to-site or point-to-site connections?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Can I use any software VPN client for point-to-site that supports SSTP or IKEv2?",
+   "hash": "7d611bfb1e762996f2d12443a1cbefa5",
+   "heading": "Can I use any software VPN client for point-to-site that supports SSTP or IKEv2?",
+   "relevant": true
+  },
+  {
+   "excerpt": "No. You can use only the native VPN client on Windows for SSTP, and the native VPN client on Mac fo…",
+   "hash": "9f39d9a9e44ff602fcd61e6744a3fac8",
+   "heading": "Can I use any software VPN client for point-to-site that supports SSTP or IKEv2?",
+   "relevant": true
+  },
+  {
+   "hash": "ef7a472d1cb49d336aa93d0581a403c2",
+   "heading": "Can I change the authentication type for a point-to-site connection?",
+   "relevant": false
+  },
+  {
+   "hash": "fc3324bfbbb93c8bf9b44e1b00e844ab",
+   "heading": "Can I change the authentication type for a point-to-site connection?",
+   "relevant": false
+  },
+  {
+   "hash": "0f211e13d9346ec723ecbac558402ac3",
+   "heading": "Can I change the authentication type for a point-to-site connection?",
+   "relevant": false
+  },
+  {
+   "hash": "bbe8aed70f3b521a6196e34493d5020b",
+   "heading": "When do I need to generate a new configuration package for the VPN client profile?",
+   "relevant": false
+  },
+  {
+   "hash": "0c11ec8f3d0c7decd5c887b2419cc02c",
+   "heading": "When do I need to generate a new configuration package for the VPN client profile?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Does Azure support IKEv2 VPN with Windows?",
+   "hash": "027ba208962a5c91733cd02d7f633755",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKEv2 is supported on Windows 10 and Windows Server 2016. However, to use IKEv2 in certain OS versi…",
+   "hash": "9c7a8a8401eecb5ec24d56e815dfa469",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows OS builds newer than Windows 10 Version 1709 and Windows Server 2016 Version 1607 don't req…",
+   "hash": "fcb5712dd152855a3e09bbee0b91559d",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Microsoft recommends using Windows 11 with Point-to-Site VPN connections. Windows 10 reached end of…",
+   "hash": "8a62bbc4c19c74d60fcb24dbf5b7e505",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "To prepare Windows 10 or Windows Server 2016 for IKEv2:",
+   "hash": "79e0f86c1f9578800bec5da4c9ac5843",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Install the update based on your OS version:",
+   "hash": "218df2b5a0348d3f6c4bca57847629c0",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "OS version Date Number/Link",
+   "hash": "2211e7d6cac54b148dc6c3fcc1b18d7b",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows Server 2016 Windows 10 Version 1607 January 17, 2018 KB4057142",
+   "hash": "6ec995b8da6541fe0a1f26636aa7e62e",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 10 Version 1703 January 17, 2018 KB4057144",
+   "hash": "5670bc4ff7a3d4d8dcdbc8bea4326d9a",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 10 Version 1709 March 22, 2018 KB4089848",
+   "hash": "59d2d1d78d3d47f1f015b9b5b492e64e",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Set the registry key value. Create or set the HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\…",
+   "hash": "8b6ff7bb2ed5131bb59e15bc7e0ce600",
+   "heading": "Does Azure support IKEv2 VPN with Windows?",
+   "relevant": true
+  },
+  {
+   "excerpt": "What is the IKEv2 traffic selector limit for point-to-site connections?",
+   "hash": "a56afc735d39428e3b6e0e3139bce611",
+   "heading": "What is the IKEv2 traffic selector limit for point-to-site connections?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 10 version 2004 (released September 2021) increased the traffic selector limit to 255. Earl…",
+   "hash": "d48660e988662a293b15af9621a3c82f",
+   "heading": "What is the IKEv2 traffic selector limit for point-to-site connections?",
+   "relevant": true
+  },
+  {
+   "excerpt": "The traffic selector limit in Windows determines the maximum number of address spaces in your virtu…",
+   "hash": "0cabfdc6df55f2fcc59deaf34a1ad748",
+   "heading": "What is the IKEv2 traffic selector limit for point-to-site connections?",
+   "relevant": true
+  },
+  {
+   "hash": "db5ec650544f20a0c9387619e9cc855e",
+   "heading": "What is the OpenVPN traffic selector limit for point-to-site connections?",
+   "relevant": false
+  },
+  {
+   "hash": "b35777df6811516c75c861e0047ae5e6",
+   "heading": "What is the OpenVPN traffic selector limit for point-to-site connections?",
+   "relevant": false
+  },
+  {
+   "excerpt": "What happens when I configure both SSTP and IKEv2 for P2S VPN connections?",
+   "hash": "d5f613d32855cbc07008c540a1532e5b",
+   "heading": "What happens when I configure both SSTP and IKEv2 for P2S VPN connections?",
+   "relevant": true
+  },
+  {
+   "excerpt": "When you configure both SSTP and IKEv2 in a mixed environment that consists of Windows and Mac devi…",
+   "hash": "fe99841ca35bb41f287f771042356f00",
+   "heading": "What happens when I configure both SSTP and IKEv2 for P2S VPN connections?",
+   "relevant": true
+  },
+  {
+   "excerpt": "When you have both SSTP and IKEv2 enabled on the gateway, the point-to-site address pool is statica…",
+   "hash": "2b68b86ca347d0b230365ed26c9d7395",
+   "heading": "What happens when I configure both SSTP and IKEv2 for P2S VPN connections?",
+   "relevant": true
+  },
+  {
+   "hash": "c4e0a252a9c70ad6b1971ce59c3df1e2",
+   "heading": "Which platforms does Azure support for P2S VPN?",
+   "relevant": false
+  },
+  {
+   "hash": "272e251d4f93eee80ab95fdebb0af942",
+   "heading": "Which platforms does Azure support for P2S VPN?",
+   "relevant": false
+  },
+  {
+   "excerpt": "I already have a VPN gateway deployed. Can I enable RADIUS or IKEv2 VPN on it?",
+   "hash": "7ee92818facaa1ae75a9aa80b9951697",
+   "heading": "I already have a VPN gateway deployed. Can I enable RADIUS or IKEv2 VPN on it?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Yes. If the gateway SKU that you're using supports RADIUS or IKEv2, you can enable these features o…",
+   "hash": "8bba439c740de6b80200fa96be2bff0c",
+   "heading": "I already have a VPN gateway deployed. Can I enable RADIUS or IKEv2 VPN on it?",
+   "relevant": true
+  },
+  {
+   "hash": "c4a68c49244dda3130257c85be453b33",
+   "heading": "Why am I getting disconnected from my Azure VPN client? What can I do to reduce the frequency of di…",
+   "relevant": false
+  },
+  {
+   "hash": "4ff53c1836a297d8a4ba7b3efd2eb5e4",
+   "heading": "Why am I getting disconnected from my Azure VPN client? What can I do to reduce the frequency of di…",
+   "relevant": false
+  },
+  {
+   "hash": "f40c52d9e98796b99287dd842a4d7a5f",
+   "heading": "Why am I getting disconnected from my Azure VPN client? What can I do to reduce the frequency of di…",
+   "relevant": false
+  },
+  {
+   "hash": "8184f9c8498638cfe635dcf504e08f11",
+   "heading": "Why am I getting disconnected from my Azure VPN client? What can I do to reduce the frequency of di…",
+   "relevant": false
+  },
+  {
+   "hash": "af57e4aeb2884843cacc7f267724a180",
+   "heading": "Why am I getting disconnected from my Azure VPN client? What can I do to reduce the frequency of di…",
+   "relevant": false
+  },
+  {
+   "hash": "7704a3d13845ba3400379419b89cdf95",
+   "heading": "Why am I getting disconnected from my Azure VPN client? What can I do to reduce the frequency of di…",
+   "relevant": false
+  },
+  {
+   "hash": "7ef0d2956033175ebbfac23d2266c11c",
+   "heading": "How do I remove the configuration of a P2S connection?",
+   "relevant": false
+  },
+  {
+   "hash": "9c60f2fc68cc24b5777a18f95959998d",
+   "heading": "How do I remove the configuration of a P2S connection?",
+   "relevant": false
+  },
+  {
+   "hash": "abe61891b3ebea656acfc7597880eb9b",
+   "heading": "How do I remove the configuration of a P2S connection?",
+   "relevant": false
+  },
+  {
+   "hash": "5e7eaf731c6ceb47ba620c468d6e94ea",
+   "heading": "How do I remove the configuration of a P2S connection?",
+   "relevant": false
+  },
+  {
+   "hash": "30d52616c95f3c8720e4a64bafc8314f",
+   "heading": "Point-to-site connections with certificate authentication",
+   "relevant": false
+  },
+  {
+   "hash": "83bcf9cdf636b5f70ea1f3215c954eb6",
+   "heading": "What certificate types does Azure VPN Gateway support for Point-to-Site (P2S) certificate authentic…",
+   "relevant": false
+  },
+  {
+   "excerpt": "Azure VPN Gateway supports RSA-based X.509 certificates for Point-to-Site (P2S) certificate authent…",
+   "hash": "c45a703c0e452cf69118f60a83f712ba",
+   "heading": "What certificate types does Azure VPN Gateway support for Point-to-Site (P2S) certificate authentic…",
+   "relevant": true
+  },
+  {
+   "hash": "ab40d2bc1f2695fafb1c2bb87a4eccf2",
+   "heading": "What should I do if I get a certificate mismatch for a point-to-site certificate authentication con…",
+   "relevant": false
+  },
+  {
+   "hash": "bd138a10ca22b5970f09e5df8be93d6c",
+   "heading": "What should I do if I get a certificate mismatch for a point-to-site certificate authentication con…",
+   "relevant": false
+  },
+  {
+   "excerpt": "We don't recommend bypassing validation of server identity in general. But with Azure certificate a…",
+   "hash": "3c910cc57366914474e2ae0fa6a2566c",
+   "heading": "What should I do if I get a certificate mismatch for a point-to-site certificate authentication con…",
+   "relevant": true
+  },
+  {
+   "hash": "99c741152c8fa0c6001652b6cebde215",
+   "heading": "Can I use my own internal PKI root CA to generate certificates for point-to-site connectivity?",
+   "relevant": false
+  },
+  {
+   "hash": "92e07d70101611e4807c51234387abad",
+   "heading": "Can I use my own internal PKI root CA to generate certificates for point-to-site connectivity?",
+   "relevant": false
+  },
+  {
+   "hash": "037c9af0f331b867267f044a5885d2af",
+   "heading": "Can I use certificates from Azure Key Vault?",
+   "relevant": false
+  },
+  {
+   "hash": "3b20ece829b0bd68ea5ad35b61c6b4c2",
+   "heading": "Can I use certificates from Azure Key Vault?",
+   "relevant": false
+  },
+  {
+   "hash": "648ea756f84e31aa10c5c0b71277e641",
+   "heading": "What tools can I use to create certificates?",
+   "relevant": false
+  },
+  {
+   "hash": "2915cb97779173e75d98e36ba530cbbd",
+   "heading": "What tools can I use to create certificates?",
+   "relevant": false
+  },
+  {
+   "hash": "8b48df5a3f287faecdeb3f1968bfdcb1",
+   "heading": "Are there instructions for certificate settings and parameters?",
+   "relevant": false
+  },
+  {
+   "hash": "8586fec15a3b834f60f0ffecd1de77a6",
+   "heading": "Are there instructions for certificate settings and parameters?",
+   "relevant": false
+  },
+  {
+   "hash": "86f51b17077aee2d7885528286a00aa6",
+   "heading": "Are there instructions for certificate settings and parameters?",
+   "relevant": false
+  },
+  {
+   "hash": "fa136330d5f730c1bb10982bbaac10fb",
+   "heading": "Are there instructions for certificate settings and parameters?",
+   "relevant": false
+  },
+  {
+   "hash": "b72718ad84d57a5f3a53fc91d7f0f8ef",
+   "heading": "Are there instructions for certificate settings and parameters?",
+   "relevant": false
+  },
+  {
+   "hash": "cdf7392397ba49589a97593ad65600b2",
+   "heading": "Are there instructions for certificate settings and parameters?",
+   "relevant": false
+  },
+  {
+   "hash": "23dafc7af0cf334426ccb61b414c0173",
+   "heading": "Are there instructions for certificate settings and parameters?",
+   "relevant": false
+  },
+  {
+   "hash": "ddba2fedce26afd33670130782a0f7c5",
+   "heading": "Point-to-site connections with RADIUS authentication",
+   "relevant": false
+  },
+  {
+   "hash": "aa3fb0b858f869415d1801532e924f94",
+   "heading": "Is RADIUS authentication supported on all Azure VPN Gateway SKUs?",
+   "relevant": false
+  },
+  {
+   "hash": "c8e63d99235dda1f6446453a221f2b92",
+   "heading": "Is RADIUS authentication supported on all Azure VPN Gateway SKUs?",
+   "relevant": false
+  },
+  {
+   "hash": "3f0296e4e8e7d572f184499e795a8201",
+   "heading": "Is RADIUS authentication supported on all Azure VPN Gateway SKUs?",
+   "relevant": false
+  },
+  {
+   "hash": "549d5bf25f015d873a7ac121e3d92fc5",
+   "heading": "Is RADIUS authentication supported for the classic deployment model?",
+   "relevant": false
+  },
+  {
+   "hash": "3b20ece829b0bd68ea5ad35b61c6b4c2",
+   "heading": "Is RADIUS authentication supported for the classic deployment model?",
+   "relevant": false
+  },
+  {
+   "hash": "1b8e7cf63e6f6342de539eaa831e649a",
+   "heading": "What is the timeout period for RADIUS requests sent to the RADIUS server?",
+   "relevant": false
+  },
+  {
+   "hash": "0d7469504f6564423a47e7fd2911e863",
+   "heading": "What is the timeout period for RADIUS requests sent to the RADIUS server?",
+   "relevant": false
+  },
+  {
+   "hash": "c10fefcd2741dc14d8727973378ab10a",
+   "heading": "Are third-party RADIUS servers supported?",
+   "relevant": false
+  },
+  {
+   "hash": "78cca5adebe0763f024235ef54e19f2e",
+   "heading": "Are third-party RADIUS servers supported?",
+   "relevant": false
+  },
+  {
+   "hash": "ab045c596b8bc31a9e6dc80fee646d1f",
+   "heading": "What are the connectivity requirements to ensure that the Azure gateway can reach an on-premises RA…",
+   "relevant": false
+  },
+  {
+   "hash": "c874ccad55edb6d25e1912807b1c8a5e",
+   "heading": "What are the connectivity requirements to ensure that the Azure gateway can reach an on-premises RA…",
+   "relevant": false
+  },
+  {
+   "hash": "295e36a8ad61d11553438645132e30aa",
+   "heading": "Can traffic to an on-premises RADIUS server (from the VPN gateway) be routed over an ExpressRoute c…",
+   "relevant": false
+  },
+  {
+   "hash": "1b6706f4b7b443628ce5a03f06bb59fd",
+   "heading": "Can traffic to an on-premises RADIUS server (from the VPN gateway) be routed over an ExpressRoute c…",
+   "relevant": false
+  },
+  {
+   "excerpt": "Is there a change in the number of supported SSTP connections with RADIUS authentication? What is t…",
+   "hash": "ca7b4ed44a1da53f726c4c2de0663143",
+   "heading": "Is there a change in the number of supported SSTP connections with RADIUS authentication? What is t…",
+   "relevant": true
+  },
+  {
+   "excerpt": "There's no change in the maximum number of supported SSTP connections on a gateway with RADIUS auth…",
+   "hash": "54087bc4dffb046bdda34cf6807e50c4",
+   "heading": "Is there a change in the number of supported SSTP connections with RADIUS authentication? What is t…",
+   "relevant": true
+  },
+  {
+   "hash": "38568edf3f48cbbd9803370c2d702b96",
+   "heading": "What is the difference between certificate authentication through a RADIUS server and Azure native…",
+   "relevant": false
+  },
+  {
+   "hash": "9a5585d6df08f1152228928624128311",
+   "heading": "What is the difference between certificate authentication through a RADIUS server and Azure native…",
+   "relevant": false
+  },
+  {
+   "hash": "f8e963ce3ccebc1f25096d9b8278af9c",
+   "heading": "What is the difference between certificate authentication through a RADIUS server and Azure native…",
+   "relevant": false
+  },
+  {
+   "hash": "6620785370e491c1de868cb65ffda4f2",
+   "heading": "Does RADIUS authentication support Network Policy Server integration for multifactor authentication?",
+   "relevant": false
+  },
+  {
+   "hash": "1896a986ff14826c2b031b1b63457397",
+   "heading": "Does RADIUS authentication support Network Policy Server integration for multifactor authentication?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Does RADIUS authentication work with both IKEv2 and SSTP VPN?",
+   "hash": "8d83c41d1f541b075b00b2306b9afaa5",
+   "heading": "Does RADIUS authentication work with both IKEv2 and SSTP VPN?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Yes, RADIUS authentication is supported for both IKEv2 and SSTP VPN.",
+   "hash": "01e65cbde84c53f5a792f2450d1f19ad",
+   "heading": "Does RADIUS authentication work with both IKEv2 and SSTP VPN?",
+   "relevant": true
+  },
+  {
+   "hash": "84feb0cf09fbb2085d8af48543ba29de",
+   "heading": "Does RADIUS authentication work with the OpenVPN client?",
+   "relevant": false
+  },
+  {
+   "hash": "b8d131142fdaa0c0f2b3b065cde0e291",
+   "heading": "Does RADIUS authentication work with the OpenVPN client?",
+   "relevant": false
+  },
+  {
+   "hash": "e3fff552b05b787ac681319514abaf4c",
+   "heading": "VNet-to-VNet and multi-site connections",
+   "relevant": false
+  },
+  {
+   "hash": "b27520dfa55b9dc7d96cc830a56777f5",
+   "heading": "VNet-to-VNet and multi-site connections",
+   "relevant": false
+  },
+  {
+   "hash": "ab2ac269bca336cf2b5d724aaf902f50",
+   "heading": "Does Azure charge for traffic between VNets?",
+   "relevant": false
+  },
+  {
+   "hash": "60d92d4eaf850c7086563a6e25f120d0",
+   "heading": "Does Azure charge for traffic between VNets?",
+   "relevant": false
+  },
+  {
+   "hash": "548dab0645086781c6bb7791bdc342b0",
+   "heading": "Does VNet-to-VNet traffic travel across the internet?",
+   "relevant": false
+  },
+  {
+   "hash": "a09332b2d6445ea4b569f3acd6efd18d",
+   "heading": "Does VNet-to-VNet traffic travel across the internet?",
+   "relevant": false
+  },
+  {
+   "hash": "2525c653fecbee445df27f8c3b8e4489",
+   "heading": "Can I establish a VNet-to-VNet connection across Microsoft Entra tenants?",
+   "relevant": false
+  },
+  {
+   "hash": "9c476f69817f07e0434cf1bea791d201",
+   "heading": "Can I establish a VNet-to-VNet connection across Microsoft Entra tenants?",
+   "relevant": false
+  },
+  {
+   "hash": "d559c6ed906558a838d7831586393dda",
+   "heading": "Is VNet-to-VNet traffic secure?",
+   "relevant": false
+  },
+  {
+   "excerpt": "IPsec and IKE encryption help protect VNet-to-VNet traffic.",
+   "hash": "0996be80b211e9b7648be55bbfd536cf",
+   "heading": "Is VNet-to-VNet traffic secure?",
+   "relevant": true
+  },
+  {
+   "hash": "fb1c0fbcd4f91c7e551a503631d04b45",
+   "heading": "Do I need a VPN device to connect VNets together?",
+   "relevant": false
+  },
+  {
+   "hash": "3ee2eb0c093c0b8168b3d75ff8b7d8e6",
+   "heading": "Do I need a VPN device to connect VNets together?",
+   "relevant": false
+  },
+  {
+   "hash": "a6af64e2f2c2e5a4679c38807d0e03fe",
+   "heading": "Do my VNets need to be in the same region?",
+   "relevant": false
+  },
+  {
+   "hash": "1c7df87738adc6a6a5676ea49e221f11",
+   "heading": "Do my VNets need to be in the same region?",
+   "relevant": false
+  },
+  {
+   "hash": "fd998c5cfb8fea19e0bf333b455e7904",
+   "heading": "If VNets aren't in the same subscription, do the subscriptions need to be associated with the same…",
+   "relevant": false
+  },
+  {
+   "hash": "3b20ece829b0bd68ea5ad35b61c6b4c2",
+   "heading": "If VNets aren't in the same subscription, do the subscriptions need to be associated with the same…",
+   "relevant": false
+  },
+  {
+   "hash": "e0427016e0cfa7b53443a142ce8ca22f",
+   "heading": "Can I use VNet-to-VNet to connect virtual networks in separate Azure instances?",
+   "relevant": false
+  },
+  {
+   "hash": "ef7cd067c0d0c8bea6c47b4b402f2db8",
+   "heading": "Can I use VNet-to-VNet to connect virtual networks in separate Azure instances?",
+   "relevant": false
+  },
+  {
+   "hash": "9864a0289d98809058b848981a7799be",
+   "heading": "Can I use VNet-to-VNet along with multi-site connections?",
+   "relevant": false
+  },
+  {
+   "hash": "2b79dda7f64699c86318a0047e6df740",
+   "heading": "Can I use VNet-to-VNet along with multi-site connections?",
+   "relevant": false
+  },
+  {
+   "hash": "77d224b4473b8f6446f136e1b7abf703",
+   "heading": "How many on-premises sites and virtual networks can one virtual network connect to?",
+   "relevant": false
+  },
+  {
+   "hash": "9df44fab08d010c6e15cfedbd073e743",
+   "heading": "How many on-premises sites and virtual networks can one virtual network connect to?",
+   "relevant": false
+  },
+  {
+   "hash": "48761b182bf342ae5c2826d9462535ce",
+   "heading": "Can I use VNet-to-VNet to connect VMs or cloud services outside a VNet?",
+   "relevant": false
+  },
+  {
+   "hash": "cf41f4d970602d5d0f384f7470daf501",
+   "heading": "Can I use VNet-to-VNet to connect VMs or cloud services outside a VNet?",
+   "relevant": false
+  },
+  {
+   "hash": "e5c8982346a738705a564bb1cc86651e",
+   "heading": "Can a cloud service or a load-balancing endpoint span VNets?",
+   "relevant": false
+  },
+  {
+   "hash": "fbdbe29ba447c7e010a83facd43d6778",
+   "heading": "Can a cloud service or a load-balancing endpoint span VNets?",
+   "relevant": false
+  },
+  {
+   "hash": "f40c3251773d30eb624d5a5217cc79a2",
+   "heading": "Can I use a policy-based VPN type for VNet-to-VNet or multi-site connections?",
+   "relevant": false
+  },
+  {
+   "hash": "6f77f96e8e8e6ac08cc99238604a5ebf",
+   "heading": "Can I use a policy-based VPN type for VNet-to-VNet or multi-site connections?",
+   "relevant": false
+  },
+  {
+   "hash": "f9b404082660ed068a32013ffb9a1dda",
+   "heading": "Can I connect a VNet with a route-based VPN type to another VNet with a policy-based VPN type?",
+   "relevant": false
+  },
+  {
+   "hash": "d783f2561129fcd04e81c1913ba0f1c4",
+   "heading": "Can I connect a VNet with a route-based VPN type to another VNet with a policy-based VPN type?",
+   "relevant": false
+  },
+  {
+   "hash": "9ba0c291004707ec02717fea33d49ef8",
+   "heading": "Do VPN tunnels share bandwidth?",
+   "relevant": false
+  },
+  {
+   "hash": "508a2cc24348a9c1cfba8ce5ce903657",
+   "heading": "Do VPN tunnels share bandwidth?",
+   "relevant": false
+  },
+  {
+   "hash": "fb6a370ae66e77bf9fa32e3653ac8b36",
+   "heading": "Are redundant tunnels supported?",
+   "relevant": false
+  },
+  {
+   "hash": "869de9087d9b2ec99e5acc57700cad86",
+   "heading": "Are redundant tunnels supported?",
+   "relevant": false
+  },
+  {
+   "hash": "d85c629f2b39c679f53fcdf95a57e5a3",
+   "heading": "Can I have overlapping address spaces for VNet-to-VNet configurations?",
+   "relevant": false
+  },
+  {
+   "hash": "65bb3766a5087c61090dc85c3e438d39",
+   "heading": "Can I have overlapping address spaces for VNet-to-VNet configurations?",
+   "relevant": false
+  },
+  {
+   "hash": "3c9b248e9a34d3b648713fa3ab4b4664",
+   "heading": "Can there be overlapping address spaces among connected virtual networks and on-premises local site…",
+   "relevant": false
+  },
+  {
+   "hash": "65bb3766a5087c61090dc85c3e438d39",
+   "heading": "Can there be overlapping address spaces among connected virtual networks and on-premises local site…",
+   "relevant": false
+  },
+  {
+   "hash": "a7b28333e818996da9622e111d703fd6",
+   "heading": "How do I configure a cross tenant scenario?",
+   "relevant": false
+  },
+  {
+   "hash": "1b1fec00f1ce6789d7773b95e8b99168",
+   "heading": "How do I configure a cross tenant scenario?",
+   "relevant": false
+  },
+  {
+   "hash": "eb8fbcd65eb6ba42c531649be8287e9d",
+   "heading": "How do I configure a cross tenant scenario?",
+   "relevant": false
+  },
+  {
+   "hash": "ee663dd77ebb8ae241d843533072ebdd",
+   "heading": "How do I configure a cross tenant scenario?",
+   "relevant": false
+  },
+  {
+   "hash": "7408dd42d150cac321c9cb446f5b5c76",
+   "heading": "How do I configure a cross tenant scenario?",
+   "relevant": false
+  },
+  {
+   "hash": "c45d03a4d40031a919d1910001a3a205",
+   "heading": "How do I enable routing between my site-to-site VPN connection and ExpressRoute?",
+   "relevant": false
+  },
+  {
+   "hash": "bb7dc8f649a3133000abef036462dc01",
+   "heading": "How do I enable routing between my site-to-site VPN connection and ExpressRoute?",
+   "relevant": false
+  },
+  {
+   "hash": "1300a4a603e62db7789c2cb15a6882b8",
+   "heading": "Can I use a VPN gateway to transit traffic between my on-premises sites or to another virtual netwo…",
+   "relevant": false
+  },
+  {
+   "hash": "a2386d4ed10af8bf00182ecd59df38fb",
+   "heading": "Can I use a VPN gateway to transit traffic between my on-premises sites or to another virtual netwo…",
+   "relevant": false
+  },
+  {
+   "hash": "072606e081cba20f558d0605f9d04d5f",
+   "heading": "Can I use a VPN gateway to transit traffic between my on-premises sites or to another virtual netwo…",
+   "relevant": false
+  },
+  {
+   "hash": "f68dcfb6b9af963207acd5898ea690da",
+   "heading": "Can I use a VPN gateway to transit traffic between my on-premises sites or to another virtual netwo…",
+   "relevant": false
+  },
+  {
+   "hash": "37a24e39d3aa124240e62ecfa8bb2c4e",
+   "heading": "Can I use a VPN gateway to transit traffic between my on-premises sites or to another virtual netwo…",
+   "relevant": false
+  },
+  {
+   "excerpt": "Does Azure generate the same IPsec/IKE preshared key for all my VPN connections for the same virtua…",
+   "hash": "37d044263bcd16afbf150d9b71719936",
+   "heading": "Does Azure generate the same IPsec/IKE preshared key for all my VPN connections for the same virtua…",
+   "relevant": true
+  },
+  {
+   "excerpt": "No. By default, Azure generates different preshared keys for different VPN connections. However, yo…",
+   "hash": "cce9d7e0ca0b34246dda5859f64338b4",
+   "heading": "Does Azure generate the same IPsec/IKE preshared key for all my VPN connections for the same virtua…",
+   "relevant": true
+  },
+  {
+   "hash": "8276fa48a82da095d2c11e4807ce3157",
+   "heading": "Do I get more bandwidth with more site-to-site VPNs than for a single virtual network?",
+   "relevant": false
+  },
+  {
+   "hash": "ba8b3f40414d878515b52ea01048ccf0",
+   "heading": "Do I get more bandwidth with more site-to-site VPNs than for a single virtual network?",
+   "relevant": false
+  },
+  {
+   "hash": "134ba86adade461be99e3d9f7d56555a",
+   "heading": "Can I configure multiple tunnels between my virtual network and my on-premises site by using multi-…",
+   "relevant": false
+  },
+  {
+   "hash": "55a2fed7dc48254684ef7835c82d68e2",
+   "heading": "Can I configure multiple tunnels between my virtual network and my on-premises site by using multi-…",
+   "relevant": false
+  },
+  {
+   "hash": "f25d0b9b0192829f575dfb7b59e8657d",
+   "heading": "Does Azure VPN Gateway honor AS path prepending to influence routing decisions between multiple con…",
+   "relevant": false
+  },
+  {
+   "hash": "00677701773fff769a2ee30318dc7ca0",
+   "heading": "Does Azure VPN Gateway honor AS path prepending to influence routing decisions between multiple con…",
+   "relevant": false
+  },
+  {
+   "hash": "c907463d797ff767726db409f2679a7e",
+   "heading": "Can I use the RoutingWeight property when creating a new VPN VirtualNetworkGateway connection?",
+   "relevant": false
+  },
+  {
+   "hash": "46d087808d39c13efe5052e471e4bf4e",
+   "heading": "Can I use the RoutingWeight property when creating a new VPN VirtualNetworkGateway connection?",
+   "relevant": false
+  },
+  {
+   "hash": "41db6e0cb9b2058b0e1378eab97dc374",
+   "heading": "Can I use point-to-site VPNs with my virtual network with multiple VPN tunnels?",
+   "relevant": false
+  },
+  {
+   "hash": "4da52fa5fc241132e204f18ddc04c7aa",
+   "heading": "Can I use point-to-site VPNs with my virtual network with multiple VPN tunnels?",
+   "relevant": false
+  },
+  {
+   "hash": "c970278cf9bf9bae3795dcce349dd7f0",
+   "heading": "Can I connect a virtual network with IPsec VPNs to my ExpressRoute circuit?",
+   "relevant": false
+  },
+  {
+   "hash": "706e4a0ab85dd924cc672afd231a1944",
+   "heading": "Can I connect a virtual network with IPsec VPNs to my ExpressRoute circuit?",
+   "relevant": false
+  },
+  {
+   "excerpt": "IPsec/IKE policy",
+   "hash": "e96042ce9b10ca7de2a9b7c678dd8619",
+   "heading": "IPsec/IKE policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Is a custom IPsec/IKE policy supported on all Azure VPN Gateway SKUs?",
+   "hash": "3cdee47cb55668ecfcf772899cd94625",
+   "heading": "Is a custom IPsec/IKE policy supported on all Azure VPN Gateway SKUs?",
+   "relevant": true
+  },
+  {
+   "excerpt": "A custom IPsec/IKE policy is supported on all Azure VPN Gateway SKUs except the Basic SKU.",
+   "hash": "59f3876ef02bf0068d3327a48a3e55bc",
+   "heading": "Is a custom IPsec/IKE policy supported on all Azure VPN Gateway SKUs?",
+   "relevant": true
+  },
+  {
+   "hash": "4001b069314a9f03996d67f2e6781090",
+   "heading": "How many policies can I specify on a connection?",
+   "relevant": false
+  },
+  {
+   "hash": "6c5a7f48c5244c9c299f2e9471e85c81",
+   "heading": "How many policies can I specify on a connection?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Can I specify a partial policy on a connection (for example, only IKE algorithms but not IPsec)?",
+   "hash": "89be4bea637a7115e055189d56089d23",
+   "heading": "Can I specify a partial policy on a connection (for example, only IKE algorithms but not IPsec)?",
+   "relevant": true
+  },
+  {
+   "excerpt": "No, you must specify all algorithms and parameters for both IKE (Main Mode) and IPsec (Quick Mode).…",
+   "hash": "1c4058cb59367523b8c7f72472ac7a1e",
+   "heading": "Can I specify a partial policy on a connection (for example, only IKE algorithms but not IPsec)?",
+   "relevant": true
+  },
+  {
+   "hash": "516547c0639a13911d0e4824c67fb73e",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "f9be7a09729ac0b7955094bd978b4908",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "excerpt": "IPsec/IKEv2 Options",
+   "hash": "fb7debfd35286c3eda3df9ac51c3db41",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKEv2 encryption GCMAES256, GCMAES128, AES256, AES192, AES128",
+   "hash": "8c869b8ad5c44fa2171bb90c4f8ce991",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKEv2 integrity SHA384, SHA256, SHA1, MD5",
+   "hash": "e73b204fa297cb590c4a6e5c6ebcb0f0",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "DH group DHGroup24, ECP384, ECP256, DHGroup14, DHGroup2048, DHGroup2, DHGroup1, None",
+   "hash": "704b1c5ff61f6f063f6aa54e779ecdbe",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IPsec encryption GCMAES256, GCMAES192, GCMAES128, AES256, AES192, AES128, DES3, DES, None",
+   "hash": "7b63cc79d7b6e3d3cf28d93d42a858f7",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IPsec integrity GCMAES256, GCMAES192, GCMAES128, SHA256, SHA1, MD5",
+   "hash": "1ccf6fdaf329f155df0c3727a20e8cad",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "PFS group PFS24, ECP384, ECP256, PFS2048, PFS2, PFS1, None",
+   "hash": "41d45494efb9334ba7fd265331f708cb",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "hash": "75624b7b690e0a8b18f700e7411784a7",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "64f55a1420624fe5f5159f3a96588210",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "f656566bf53dfee46fecb7d2ce268f2a",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Your on-premises VPN device configuration must match or contain the following algorithms and parame…",
+   "hash": "dbaa7c37d9879577de4506c3e9d62473",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE encryption algorithm (Main Mode, Phase 1)",
+   "hash": "8a5fc93c2018dcf035fe65130ba74e99",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE integrity algorithm (Main Mode, Phase 1)",
+   "hash": "d7e3f8845d5197e3e5c7ccf2de323810",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "DH group (Main Mode, Phase 1)",
+   "hash": "e990ec7322f4f026bbe164ee39e2cc7a",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "hash": "fdab59a2a71ced00eb83af3bd5306376",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "2b09cdd9f513286fdf9e34d459abea08",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "2510ad942e9b359cbfee049590338bcd",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "8554caa04bc135510e6a38a0353e206c",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "5d2ab1ad166092748b9cc84ec4cc614b",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "excerpt": "If you use GCMAES for the IPsec encryption algorithm, you must select the same GCMAES algorithm and…",
+   "hash": "bc17549b242d25f8cad71b4033eb3c04",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "hash": "815130da4812ccc032da6e985d944c6a",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKE corresponds to Main Mode or Phase 1.",
+   "hash": "8f960ca0a289f53212859406bb7ad732",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "hash": "da18d8ce0be778b04e1684fc6fb9bf61",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "excerpt": "DH group specifies the Diffie-Hellman group used in Main Mode or Phase 1.",
+   "hash": "77419c84d72c411a5f0d6766b682bd77",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "PFS group specifies the Diffie-Hellman group used in Quick Mode or Phase 2.",
+   "hash": "80eb3d1d3f0c7e81ccbe402a40ba3f51",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE Main Mode SA lifetime is fixed at 28,800 seconds on the Azure VPN gateways.",
+   "hash": "edfb6e00c321272346060a9677f9589f",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "hash": "9229257457429cd5e239c9e85c93fbfd",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "f9a73ed048d1dbd712624ae9c6b35133",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "929aeb10c557f55ad5352a0ad46aa597",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "8df5ab65e775149e8eff2a732847c393",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "5ba6019591c9e1862fd9851603e4e324",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "512c79a351afb0215f24c6fa40b327c6",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "0b93185c4288984c5cca2253b7d025ea",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "f31fbd9adeb738adbe62d0b83ba0c8b4",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Setting the timeout to shorter periods causes IKE to rekey more aggressively. The connection can th…",
+   "hash": "a498a6778df007275a6055ec22fba6b2",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "hash": "28734340102ca8f8721afd0839e5f032",
+   "heading": "How do I troubleshoot a PFS group mismatch?",
+   "relevant": false
+  },
+  {
+   "excerpt": "The PFS group in a custom IPsec/IKE policy is the Diffie-Hellman group used for Quick Mode (Phase 2…",
+   "hash": "52ec75876aab208e4e2d48a1d37fea5b",
+   "heading": "How do I troubleshoot a PFS group mismatch?",
+   "relevant": true
+  },
+  {
+   "hash": "7d5cab543ee1c350cf1f437163c9cc09",
+   "heading": "How do I troubleshoot a PFS group mismatch?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Which Diffie-Hellman groups does the custom policy support?",
+   "hash": "3973088da9e1e55b64cc08ac92ce9bed",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table lists the corresponding Diffie-Hellman groups that the custom policy supports:",
+   "hash": "1e67e33b2bc938976563a9a202a7e7f9",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Diffie-Hellman group DHGroup PFSGroup Key length",
+   "hash": "520ee52b823c342b4a971d80da7bc446",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "1 DHGroup1 PFS1 768-bit MODP",
+   "hash": "1ffdaa3d113284db7fca9953d99eae15",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "2 DHGroup2 PFS2 1024-bit MODP",
+   "hash": "95643cd515748623db716dc4f3cf54c1",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "14 DHGroup14 DHGroup2048 PFS2048 2048-bit MODP",
+   "hash": "234538260a95574a1d857f114deb6db3",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "19 ECP256 ECP256 256-bit ECP",
+   "hash": "69b4be95206af21f03bae36b7877e6ec",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "20 ECP384 ECP384 384-bit ECP",
+   "hash": "5036f6c1faeeec2b796ab894146388a8",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "24 DHGroup24 PFS24 2048-bit MODP",
+   "hash": "ff57bd46dfefbd636911d31302d781ea",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "For more information, refer to RFC3526 and RFC5114 .",
+   "hash": "30d287c9ec60fb66391ce9dde1b774d4",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Does the custom policy replace the default IPsec/IKE policy sets for VPN gateways?",
+   "hash": "9ece93fe2d2133b92eefa820604e9cf6",
+   "heading": "Does the custom policy replace the default IPsec/IKE policy sets for VPN gateways?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Yes. After you specify a custom policy on a connection, Azure VPN Gateway uses only that policy on…",
+   "hash": "949a60a34cb04103cc0ebfc4c8c3f161",
+   "heading": "Does the custom policy replace the default IPsec/IKE policy sets for VPN gateways?",
+   "relevant": true
+  },
+  {
+   "excerpt": "If I remove a custom IPsec/IKE policy, does the connection become unprotected?",
+   "hash": "ce78fc286e8c296bccee72f150f88a81",
+   "heading": "If I remove a custom IPsec/IKE policy, does the connection become unprotected?",
+   "relevant": true
+  },
+  {
+   "excerpt": "No, IPsec/IKE still helps protect the connection. After you remove the custom policy from a connect…",
+   "hash": "3febc9a495129f96112c587be5551a4e",
+   "heading": "If I remove a custom IPsec/IKE policy, does the connection become unprotected?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Would adding or updating an IPsec/IKE policy disrupt my VPN connection?",
+   "hash": "e8b0bdeb653d407e7d7c97b51da7de37",
+   "heading": "Would adding or updating an IPsec/IKE policy disrupt my VPN connection?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Yes. It could cause a small disruption (a few seconds) as the VPN gateway tears down the existing c…",
+   "hash": "6e0dc56274818f8e330f7b1c4436e65a",
+   "heading": "Would adding or updating an IPsec/IKE policy disrupt my VPN connection?",
+   "relevant": true
+  },
+  {
+   "hash": "dad9e9c39366d2ca46fa2d8ba31a6069",
+   "heading": "Can I use different policies on different connections?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Yes. A custom policy is applied on a per-connection basis. You can create and apply different IPsec…",
+   "hash": "bd2315a00f11d7d8850a800e827d23bd",
+   "heading": "Can I use different policies on different connections?",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can also choose to apply custom policies on a subset of connections. The remaining ones use the…",
+   "hash": "04ab1206e99f209335d4d1fc88d52876",
+   "heading": "Can I use different policies on different connections?",
+   "relevant": true
+  },
+  {
+   "hash": "a7835fff306afd7fc75e16c4caeec4eb",
+   "heading": "Can I use a custom policy on VNet-to-VNet connections?",
+   "relevant": false
+  },
+  {
+   "hash": "f4e9944e0c00235b9734758151e2c09e",
+   "heading": "Can I use a custom policy on VNet-to-VNet connections?",
+   "relevant": false
+  },
+  {
+   "hash": "e242f8c2fd45e36ba66042f5a3743b38",
+   "heading": "Do I need to specify the same policy on both VNet-to-VNet connection resources?",
+   "relevant": false
+  },
+  {
+   "hash": "b0b5445a2c5e059c3456362050a44bc3",
+   "heading": "Do I need to specify the same policy on both VNet-to-VNet connection resources?",
+   "relevant": false
+  },
+  {
+   "hash": "07b79ac38863d98303aa06cf3f9e4424",
+   "heading": "What is the default DPD timeout value? Can I specify a different DPD timeout?",
+   "relevant": false
+  },
+  {
+   "hash": "8129d14b8c62dbd2316ec42fe7f0dcde",
+   "heading": "What is the default DPD timeout value? Can I specify a different DPD timeout?",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "What is the default DPD timeout value? Can I specify a different DPD timeout?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Setting the timeout to shorter periods causes IKE to rekey more aggressively. The connection can th…",
+   "hash": "a498a6778df007275a6055ec22fba6b2",
+   "heading": "What is the default DPD timeout value? Can I specify a different DPD timeout?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Does a custom IPsec/IKE policy work on ExpressRoute connections?",
+   "hash": "99c6710da99fe333f94e217ee3f9df33",
+   "heading": "Does a custom IPsec/IKE policy work on ExpressRoute connections?",
+   "relevant": true
+  },
+  {
+   "excerpt": "No. An IPsec/IKE policy works only on S2S VPN and VNet-to-VNet connections via the VPN gateways.",
+   "hash": "c7386045fbf80f7aaf6cc7e179247afc",
+   "heading": "Does a custom IPsec/IKE policy work on ExpressRoute connections?",
+   "relevant": true
+  },
+  {
+   "excerpt": "How do I create connections with the IKEv1 or IKEv2 protocol type?",
+   "hash": "bf2f55decc86e4cfd2b7f2a626c71eb7",
+   "heading": "How do I create connections with the IKEv1 or IKEv2 protocol type?",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can create IKEv1 connections on all route-based VPN-type SKUs, except the Basic SKU, Standard S…",
+   "hash": "db9494b0f5a1bfd2a839d248069c0e54",
+   "heading": "How do I create connections with the IKEv1 or IKEv2 protocol type?",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can specify a connection protocol type of IKEv1 or IKEv2 while creating connections. If you don…",
+   "hash": "67297b0bf1c0c1ae3717017f24c606e4",
+   "heading": "How do I create connections with the IKEv1 or IKEv2 protocol type?",
+   "relevant": true
+  },
+  {
+   "excerpt": "For information about SKU types and support for IKEv1 and IKEv2, see Connect a VPN gateway to multi…",
+   "hash": "3460d90668650717c0a95994b6aa626a",
+   "heading": "How do I create connections with the IKEv1 or IKEv2 protocol type?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Is transit between IKEv1 and IKEv2 connections allowed?",
+   "hash": "72be7506cc491200ef8404814b415c9d",
+   "heading": "Is transit between IKEv1 and IKEv2 connections allowed?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Yes.",
+   "hash": "78cca5adebe0763f024235ef54e19f2e",
+   "heading": "Is transit between IKEv1 and IKEv2 connections allowed?",
+   "relevant": true
+  },
+  {
+   "hash": "fabf9fea9c1dc72e356032bd38f4efca",
+   "heading": "Can I have IKEv1 site-to-site connections on the Basic SKU for the route-based VPN type?",
+   "relevant": false
+  },
+  {
+   "hash": "2128942023ae0a8ba190d28f68444391",
+   "heading": "Can I have IKEv1 site-to-site connections on the Basic SKU for the route-based VPN type?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Can I change the connection protocol type after the connection is created (IKEv1 to IKEv2 and vice…",
+   "hash": "8f501b868fa57ad0d59c2cb49dacc5bd",
+   "heading": "Can I change the connection protocol type after the connection is created (IKEv1 to IKEv2 and vice…",
+   "relevant": true
+  },
+  {
+   "excerpt": "No. After you create the connection, you can't change IKEv1 and IKEv2 protocols. You must delete an…",
+   "hash": "29361865e3edc72c5020f8db0b0e2437",
+   "heading": "Can I change the connection protocol type after the connection is created (IKEv1 to IKEv2 and vice…",
+   "relevant": true
+  },
+  {
+   "hash": "ca42761b37e819ec12c10e9524c6eea4",
+   "heading": "Why is my IKEv1 connection frequently reconnecting?",
+   "relevant": false
+  },
+  {
+   "excerpt": "If your static routing or route-based IKEv1 connection is disconnecting at routine intervals, it's…",
+   "hash": "1f8749668b8e683c7abc8dc58c4faa15",
+   "heading": "Why is my IKEv1 connection frequently reconnecting?",
+   "relevant": true
+  },
+  {
+   "hash": "8ebf21b012e025e0592285d13ddfc257",
+   "heading": "Why is my IKEv1 connection frequently reconnecting?",
+   "relevant": false
+  },
+  {
+   "hash": "c17129f1e313f1ce5f9874feb9ddd744",
+   "heading": "Where can I find more information and steps for configuration?",
+   "relevant": false
+  },
+  {
+   "hash": "266ade2bded06698dd8dc875eb0f05bb",
+   "heading": "Where can I find more information and steps for configuration?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configure custom IPsec/IKE connection policies for S2S VPN and VNet-to-VNet: Azure portal",
+   "hash": "adbb52b7cc43909ca225c182c29e17bc",
+   "heading": "Where can I find more information and steps for configuration?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure custom IPsec/IKE connection policies for S2S VPN and VNet-to-VNet: PowerShell",
+   "hash": "5d266067ac472a61a92fc7f38dc4d618",
+   "heading": "Where can I find more information and steps for configuration?",
+   "relevant": true
+  },
+  {
+   "hash": "8ac9b089e54281dd458a2b8977dcf7d2",
+   "heading": "BGP and routing",
+   "relevant": false
+  },
+  {
+   "hash": "10349ea433519961f702a24c05957825",
+   "heading": "Is BGP supported on all Azure VPN Gateway SKUs?",
+   "relevant": false
+  },
+  {
+   "hash": "4eef2676d3990134107e82d45d636de9",
+   "heading": "Is BGP supported on all Azure VPN Gateway SKUs?",
+   "relevant": false
+  },
+  {
+   "hash": "ad4fd65c321e89db3e53ad94d1ca2e67",
+   "heading": "Can I use BGP with Azure Policy VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "30f52b0660f0aa3ca23b9daf70b5327d",
+   "heading": "Can I use BGP with Azure Policy VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "06b523aae175ee114f5872bc0e53efa8",
+   "heading": "What ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "bbe9adb835a93d9c8c10b365c107268c",
+   "heading": "What ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "f0a1745cf80cea857ff7964442015d9d",
+   "heading": "What ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "661839c88c4d15ee18dc745ec81e762c",
+   "heading": "What ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "5f619b9178f38d3158e8dfc7a48e3c3c",
+   "heading": "What ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "73d0b9cf30c821ad7f9d82a4d0d6b900",
+   "heading": "What ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "7632f957fa89ebe063632bf89e7ea316",
+   "heading": "What ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "ce1969613bbb26a87eb65d61f14bc4c7",
+   "heading": "What ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "d42cb68ae5c7dddc9b90a4a319461525",
+   "heading": "What ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "fef9768fc0a16cd4e838fc36efa415e2",
+   "heading": "Can I use 32-bit (4-byte) ASNs?",
+   "relevant": false
+  },
+  {
+   "hash": "a132c4bcb0efcd65aaea4f4e8ea7fb1f",
+   "heading": "Can I use 32-bit (4-byte) ASNs?",
+   "relevant": false
+  },
+  {
+   "hash": "9e134380f3dbdbbfbc878590eeaa0d02",
+   "heading": "What private ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "6251b7c7ae45b57f7f280bc007f3b82a",
+   "heading": "What private ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "69b033ad931d34ef6b8ae208311e09bd",
+   "heading": "What private ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "1c06b24b4dd04122c98dd195312167ac",
+   "heading": "What private ASNs can I use?",
+   "relevant": false
+  },
+  {
+   "hash": "66adecf2907fb9befdc3f27f596f7428",
+   "heading": "What address does Azure VPN Gateway use for BGP peer IP?",
+   "relevant": false
+  },
+  {
+   "hash": "b0fa79860a478a8420687be4fd42667b",
+   "heading": "What address does Azure VPN Gateway use for BGP peer IP?",
+   "relevant": false
+  },
+  {
+   "hash": "d8e65f70143d745cb2f0b6fe761d1f3b",
+   "heading": "What address does Azure VPN Gateway use for BGP peer IP?",
+   "relevant": false
+  },
+  {
+   "hash": "295a525939adf1dd52361a9a2193de62",
+   "heading": "What address does Azure VPN Gateway use for BGP peer IP?",
+   "relevant": false
+  },
+  {
+   "hash": "5ba22e788115c1521af7e5796b9e50e5",
+   "heading": "What are the requirements for the BGP peer IP addresses on my VPN device?",
+   "relevant": false
+  },
+  {
+   "hash": "f186f566e472f6bb6a28297a3dc5e6cf",
+   "heading": "What are the requirements for the BGP peer IP addresses on my VPN device?",
+   "relevant": false
+  },
+  {
+   "hash": "644a741140bd94dcaaa68856b28eb9ab",
+   "heading": "What are the requirements for the BGP peer IP addresses on my VPN device?",
+   "relevant": false
+  },
+  {
+   "hash": "2fa4130044c64fce33fc8cc269e5ffb2",
+   "heading": "What should I specify as my address prefixes for the local network gateway when I use BGP?",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "What should I specify as my address prefixes for the local network gateway when I use BGP?",
+   "relevant": false
+  },
+  {
+   "hash": "283e7c078cd6d2976bdbda6f9ca7ebd3",
+   "heading": "What should I specify as my address prefixes for the local network gateway when I use BGP?",
+   "relevant": false
+  },
+  {
+   "hash": "0ce859c365f4dc9cfdcd769bbf46dbf3",
+   "heading": "What should I specify as my address prefixes for the local network gateway when I use BGP?",
+   "relevant": false
+  },
+  {
+   "hash": "b643cebc53cd2b361480f41ac073d913",
+   "heading": "What should I specify as my address prefixes for the local network gateway when I use BGP?",
+   "relevant": false
+  },
+  {
+   "hash": "1dc0bc87630032970df191c648d7bf3c",
+   "heading": "Can I use the same ASN for both on-premises VPN networks and Azure virtual networks?",
+   "relevant": false
+  },
+  {
+   "hash": "96d771ceb124cbf69592338c5b2ea05a",
+   "heading": "Can I use the same ASN for both on-premises VPN networks and Azure virtual networks?",
+   "relevant": false
+  },
+  {
+   "hash": "d60b506cf5346b6dd8abd0d1c9c5790e",
+   "heading": "Can I use the same ASN for both on-premises VPN networks and Azure virtual networks?",
+   "relevant": false
+  },
+  {
+   "hash": "52cdf3b3e18f8829db78438d7e67954c",
+   "heading": "What address prefixes do Azure VPN gateways advertise to me?",
+   "relevant": false
+  },
+  {
+   "hash": "39cdb464b1d3f13d986cc77f34aca366",
+   "heading": "What address prefixes do Azure VPN gateways advertise to me?",
+   "relevant": false
+  },
+  {
+   "hash": "2dcab78e0eca1c10222ced8f72c8b9d0",
+   "heading": "What address prefixes do Azure VPN gateways advertise to me?",
+   "relevant": false
+  },
+  {
+   "hash": "91832e036a6c1b348dc12361eebe52df",
+   "heading": "What address prefixes do Azure VPN gateways advertise to me?",
+   "relevant": false
+  },
+  {
+   "hash": "979594c8970ea56377a0983b86703938",
+   "heading": "What address prefixes do Azure VPN gateways advertise to me?",
+   "relevant": false
+  },
+  {
+   "hash": "fb4e5c1cd00b7525c01afea4317fde4e",
+   "heading": "How many prefixes can I advertise to Azure VPN Gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "c861c19cfd15314208e05041f1fc8290",
+   "heading": "How many prefixes can I advertise to Azure VPN Gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "571125c94ad3bb2607839710a3da5349",
+   "heading": "Can I advertise the default route (0.0.0.0/0) to VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "f4af01278e64b4476994bb5747d487f0",
+   "heading": "Can I advertise the default route (0.0.0.0/0) to VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "ecd7950a726892b6a76548f53b96f838",
+   "heading": "In site-to-site tunnel setups, can I advertise the exact prefixes as my virtual network prefixes?",
+   "relevant": false
+  },
+  {
+   "hash": "ee56153b393aefce8b4b0559893455ef",
+   "heading": "In site-to-site tunnel setups, can I advertise the exact prefixes as my virtual network prefixes?",
+   "relevant": false
+  },
+  {
+   "hash": "571159eb72a68d0c090511a8f62772ad",
+   "heading": "In site-to-site tunnel setups, can I advertise the exact prefixes as my virtual network prefixes?",
+   "relevant": false
+  },
+  {
+   "hash": "6a5d7ca3ddcd6312230501bd5d88e94b",
+   "heading": "In site-to-site tunnel setups, can I advertise the exact prefixes as my virtual network prefixes?",
+   "relevant": false
+  },
+  {
+   "hash": "682916348b6130002329cef86c22ac1e",
+   "heading": "Can I use BGP with my connections between virtual networks?",
+   "relevant": false
+  },
+  {
+   "hash": "764eb74fdb3be268b637cc555057a650",
+   "heading": "Can I use BGP with my connections between virtual networks?",
+   "relevant": false
+  },
+  {
+   "hash": "6171ddc845a6a4a9ef03fdfaf1984e41",
+   "heading": "Can I mix BGP with non-BGP connections for my Azure VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "557f38a48dde4fc5800216b5e7dc19ec",
+   "heading": "Can I mix BGP with non-BGP connections for my Azure VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "7a9a6fbde693cad810e57c709f5b8302",
+   "heading": "Does Azure VPN Gateway support BGP transit routing?",
+   "relevant": false
+  },
+  {
+   "hash": "580efaf6593977cadb6811c3e3dbb447",
+   "heading": "Does Azure VPN Gateway support BGP transit routing?",
+   "relevant": false
+  },
+  {
+   "hash": "b3a53feb8014c8909e21da80dde92980",
+   "heading": "Can I have more than one tunnel between a VPN gateway and my on-premises network?",
+   "relevant": false
+  },
+  {
+   "hash": "b9e6632ff7c7b6e0c9debac233d3ed48",
+   "heading": "Can I have more than one tunnel between a VPN gateway and my on-premises network?",
+   "relevant": false
+  },
+  {
+   "hash": "4fe0db35e46aeab719ff7d806afc019f",
+   "heading": "Can I have more than one tunnel between a VPN gateway and my on-premises network?",
+   "relevant": false
+  },
+  {
+   "hash": "a5a9a7619a278a1319272a9843e307ed",
+   "heading": "Can I have multiple tunnels between two Azure virtual networks with BGP?",
+   "relevant": false
+  },
+  {
+   "hash": "9b7478a9b48dd6726460df56e23ccaa6",
+   "heading": "Can I have multiple tunnels between two Azure virtual networks with BGP?",
+   "relevant": false
+  },
+  {
+   "hash": "06a081b354a003562c642f5cafc487bc",
+   "heading": "Can I use BGP for an S2S VPN in an Azure ExpressRoute and S2S VPN coexistence configuration?",
+   "relevant": false
+  },
+  {
+   "hash": "78cca5adebe0763f024235ef54e19f2e",
+   "heading": "Can I use BGP for an S2S VPN in an Azure ExpressRoute and S2S VPN coexistence configuration?",
+   "relevant": false
+  },
+  {
+   "hash": "41042357c052a81bfffd010a05a8a80f",
+   "heading": "What should I add to my on-premises VPN device for the BGP peering session?",
+   "relevant": false
+  },
+  {
+   "hash": "c01d2561dad7b4e9b1239632286789bc",
+   "heading": "What should I add to my on-premises VPN device for the BGP peering session?",
+   "relevant": false
+  },
+  {
+   "hash": "00a6d834f850e3c76edbb18e2b31d468",
+   "heading": "What should I add to my on-premises VPN device for the BGP peering session?",
+   "relevant": false
+  },
+  {
+   "hash": "c39b1e4a57ef0bd496cea00c4b2122c1",
+   "heading": "Does the Azure VPN Gateway support BFD for site-to-site (S2S) VPN connections with BGP?",
+   "relevant": false
+  },
+  {
+   "hash": "ebff95f71c7ed58b7f5f4507ac8c87bf",
+   "heading": "Does the Azure VPN Gateway support BFD for site-to-site (S2S) VPN connections with BGP?",
+   "relevant": false
+  },
+  {
+   "hash": "0159cf8d413114a301b7efb4bff91fbe",
+   "heading": "What are the BGP timer settings for site-to-site (S2S) VPN connections?",
+   "relevant": false
+  },
+  {
+   "hash": "434fe7a94048ac804c8ab64b880f1579",
+   "heading": "What are the BGP timer settings for site-to-site (S2S) VPN connections?",
+   "relevant": false
+  },
+  {
+   "hash": "ca7fbda02a938061d278166a31ce6144",
+   "heading": "Do VPN gateways initiate BGP peering sessions or connections?",
+   "relevant": false
+  },
+  {
+   "hash": "3550ad4a155543c6476898a2eee54d28",
+   "heading": "Do VPN gateways initiate BGP peering sessions or connections?",
+   "relevant": false
+  },
+  {
+   "hash": "717463549fbce4279b1f6d3eafa213e3",
+   "heading": "Can I configure forced tunneling?",
+   "relevant": false
+  },
+  {
+   "hash": "a0a725458c4c78286579eae5da9ac07e",
+   "heading": "Can I configure forced tunneling?",
+   "relevant": false
+  },
+  {
+   "hash": "d919a100ce6b45524d415d52d088d581",
+   "heading": "NAT",
+   "relevant": false
+  },
+  {
+   "hash": "a354a66b42307a77c657a53756c7ef2a",
+   "heading": "Is NAT supported on all Azure VPN Gateway SKUs?",
+   "relevant": false
+  },
+  {
+   "hash": "f208f9a4bcd1a7770b907478b06203ce",
+   "heading": "Is NAT supported on all Azure VPN Gateway SKUs?",
+   "relevant": false
+  },
+  {
+   "hash": "fe6d0cf2a89be93b2932fcb577b01895",
+   "heading": "Can I use NAT on VNet-to-VNet or P2S connections?",
+   "relevant": false
+  },
+  {
+   "hash": "3b20ece829b0bd68ea5ad35b61c6b4c2",
+   "heading": "Can I use NAT on VNet-to-VNet or P2S connections?",
+   "relevant": false
+  },
+  {
+   "hash": "e213457d36c27abaf68b990d710c6950",
+   "heading": "How many NAT rules can I use on a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "3459b3cfe76ed89ee3d8920f175227af",
+   "heading": "How many NAT rules can I use on a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "99b3e46c83efc59a4831464e9edd8532",
+   "heading": "Can I use a slash (/) in a NAT rule name?",
+   "relevant": false
+  },
+  {
+   "hash": "560c95423f0fce78932000c58375f38d",
+   "heading": "Can I use a slash (/) in a NAT rule name?",
+   "relevant": false
+  },
+  {
+   "hash": "4cbe6cea438c38b1c4d02ae3e79eba90",
+   "heading": "Is NAT applied to all connections on a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "b97efd28ce4a8862d299fe146e4b7283",
+   "heading": "Is NAT applied to all connections on a VPN gateway?",
+   "relevant": false
+  },
+  {
+   "hash": "dbc5c61a00732ea912c79c5ddc406d42",
+   "heading": "What types of NAT do VPN gateways support?",
+   "relevant": false
+  },
+  {
+   "hash": "371ae490ab4220ec6f01c08f4121751f",
+   "heading": "What types of NAT do VPN gateways support?",
+   "relevant": false
+  },
+  {
+   "hash": "9fc8e3e3b9d0b8a538d0e557ec79fa79",
+   "heading": "Does NAT work on active-active VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "4203249a220c6c66cec832a3f3b3f3db",
+   "heading": "Does NAT work on active-active VPN gateways?",
+   "relevant": false
+  },
+  {
+   "hash": "b5d2225fc347330ea3630b71f9aa62fd",
+   "heading": "Does NAT work with BGP connections?",
+   "relevant": false
+  },
+  {
+   "hash": "4558e9233781f20b346e91ff0f481f6e",
+   "heading": "Does NAT work with BGP connections?",
+   "relevant": false
+  },
+  {
+   "hash": "e6b188dc93228f5aa004b24775cda30d",
+   "heading": "Does NAT work with BGP connections?",
+   "relevant": false
+  },
+  {
+   "hash": "a911717ad95fc6c09750ea77cfebb586",
+   "heading": "Does NAT work with BGP connections?",
+   "relevant": false
+  },
+  {
+   "hash": "740b192177748c3cfee74d9505b58858",
+   "heading": "Does NAT work with BGP connections?",
+   "relevant": false
+  },
+  {
+   "hash": "34c2d6161d6c3e8f518fe762bf7dcc90",
+   "heading": "Do I need to create the matching DNAT rules for the SNAT rule?",
+   "relevant": false
+  },
+  {
+   "hash": "3fea2527901a37a6cb51c3161b651aa3",
+   "heading": "Do I need to create the matching DNAT rules for the SNAT rule?",
+   "relevant": false
+  },
+  {
+   "hash": "ce7b0cdd570d516ce10f8f1933ef866e",
+   "heading": "Do I need to create the matching DNAT rules for the SNAT rule?",
+   "relevant": false
+  },
+  {
+   "hash": "959669eda24e3dcd799fe48fd6c8f7a7",
+   "heading": "Do I need to create the matching DNAT rules for the SNAT rule?",
+   "relevant": false
+  },
+  {
+   "hash": "eb81a09c454f578f8fba1fda918d45b0",
+   "heading": "Do I need to create the matching DNAT rules for the SNAT rule?",
+   "relevant": false
+  },
+  {
+   "hash": "bcee8361202e41a3a84d304c58de1ccf",
+   "heading": "What do I do if my VNet or local network gateway address space has two or more prefixes? Can I appl…",
+   "relevant": false
+  },
+  {
+   "hash": "6e8e929c5a09f96741db7a289b603df6",
+   "heading": "What do I do if my VNet or local network gateway address space has two or more prefixes? Can I appl…",
+   "relevant": false
+  },
+  {
+   "hash": "597c45876138afcf2a3f56188b6ee925",
+   "heading": "What do I do if my VNet or local network gateway address space has two or more prefixes? Can I appl…",
+   "relevant": false
+  },
+  {
+   "hash": "ee3450985363237b3ea5ba4ba43b473e",
+   "heading": "What do I do if my VNet or local network gateway address space has two or more prefixes? Can I appl…",
+   "relevant": false
+  },
+  {
+   "hash": "6e7be86dbc5da3b40572de8b7fb978bd",
+   "heading": "What do I do if my VNet or local network gateway address space has two or more prefixes? Can I appl…",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "What do I do if my VNet or local network gateway address space has two or more prefixes? Can I appl…",
+   "relevant": false
+  },
+  {
+   "hash": "813c152fd3d64d73899b5d8f41a80e64",
+   "heading": "What do I do if my VNet or local network gateway address space has two or more prefixes? Can I appl…",
+   "relevant": false
+  },
+  {
+   "hash": "9a35673578cded03bd92c1c3d2efe66b",
+   "heading": "What IP ranges can I use for external mapping?",
+   "relevant": false
+  },
+  {
+   "hash": "7011270f8e0c404c07112bf4b0e63235",
+   "heading": "What IP ranges can I use for external mapping?",
+   "relevant": false
+  },
+  {
+   "hash": "5e45efbc2a36bfc14a30829385f8f56d",
+   "heading": "Can I use different EgressSNAT rules to translate my VNet address space to different prefixes for o…",
+   "relevant": false
+  },
+  {
+   "hash": "33d8bbb6981d22937a1eb3be46176d3f",
+   "heading": "Can I use different EgressSNAT rules to translate my VNet address space to different prefixes for o…",
+   "relevant": false
+  },
+  {
+   "hash": "38cbdef52a76bede0ca968d4857206c1",
+   "heading": "Can I use the same IngressSNAT rule on different connections?",
+   "relevant": false
+  },
+  {
+   "hash": "8b18daac6b2bd5d43343d47c35499486",
+   "heading": "Can I use the same IngressSNAT rule on different connections?",
+   "relevant": false
+  },
+  {
+   "hash": "589d22257c1c54d5858bbf20c98bccf0",
+   "heading": "Do I need both ingress and egress rules on a NAT connection?",
+   "relevant": false
+  },
+  {
+   "hash": "1f68eb25abf44befdd1d8c6a4061b456",
+   "heading": "Do I need both ingress and egress rules on a NAT connection?",
+   "relevant": false
+  },
+  {
+   "hash": "d557e7d44292123d3bb74d9dcbabe43f",
+   "heading": "What do I choose as the IP configuration ID?",
+   "relevant": false
+  },
+  {
+   "hash": "3553c0cad9f84842fc16b7184ab123dc",
+   "heading": "What do I choose as the IP configuration ID?",
+   "relevant": false
+  },
+  {
+   "hash": "659c9c0bceb4b5cb10df7cace2793548",
+   "heading": "Cross-premises connectivity and VMs",
+   "relevant": false
+  },
+  {
+   "hash": "b016e1f52b9d2b29f6883dfffa0aaa69",
+   "heading": "If my virtual machine is in a virtual network and I have a cross-premises connection, how should I…",
+   "relevant": false
+  },
+  {
+   "hash": "12005ce54cdbce8c074517c86d153f8c",
+   "heading": "If my virtual machine is in a virtual network and I have a cross-premises connection, how should I…",
+   "relevant": false
+  },
+  {
+   "hash": "b5eab02b4ef83352c45d4d202d7f8832",
+   "heading": "If my virtual machine is in a virtual network and I have a cross-premises connection, how should I…",
+   "relevant": false
+  },
+  {
+   "hash": "e91864653a959ba8bc0817017aef6a0b",
+   "heading": "If my virtual machine is in a virtual network with cross-premises connectivity, does all the traffi…",
+   "relevant": false
+  },
+  {
+   "hash": "ba9014a95221fe5ecc7461f3b53277e0",
+   "heading": "If my virtual machine is in a virtual network with cross-premises connectivity, does all the traffi…",
+   "relevant": false
+  },
+  {
+   "hash": "5782c6ed9b85875ca4d5215bca2cd779",
+   "heading": "If my virtual machine is in a virtual network with cross-premises connectivity, does all the traffi…",
+   "relevant": false
+  },
+  {
+   "hash": "5b8c0845bca28d8edac88f0d417ca24f",
+   "heading": "How do I troubleshoot an RDP connection to a VM",
+   "relevant": false
+  },
+  {
+   "hash": "337c5ef0a354501705aa935799c385db",
+   "heading": "How do I troubleshoot an RDP connection to a VM",
+   "relevant": false
+  },
+  {
+   "hash": "5d38c4602b6bc52830ee336fb40a3d13",
+   "heading": "How do I troubleshoot an RDP connection to a VM",
+   "relevant": false
+  },
+  {
+   "hash": "34e4a2ae72b215a7e2b4f3832c6e1184",
+   "heading": "How do I troubleshoot an RDP connection to a VM",
+   "relevant": false
+  },
+  {
+   "hash": "5fb41fc6931f1db0ac8b67e95970b23f",
+   "heading": "How do I troubleshoot an RDP connection to a VM",
+   "relevant": false
+  },
+  {
+   "hash": "deb70bd37bbe648069d2801857639237",
+   "heading": "How do I troubleshoot an RDP connection to a VM",
+   "relevant": false
+  },
+  {
+   "hash": "2d445a0e42ca06a4956ad4106692b6e6",
+   "heading": "How do I troubleshoot an RDP connection to a VM",
+   "relevant": false
+  },
+  {
+   "hash": "c6c780550b51380107a15d225f706ff5",
+   "heading": "How do I troubleshoot an RDP connection to a VM",
+   "relevant": false
+  },
+  {
+   "hash": "a767796bfdb403746bd394e954663578",
+   "heading": "How do I troubleshoot an RDP connection to a VM",
+   "relevant": false
+  },
+  {
+   "hash": "6f2b0616500954a287db04b05b92d7b2",
+   "heading": "Customer-controlled gateway maintenance",
+   "relevant": false
+  },
+  {
+   "hash": "5162f9093fe7de175c175449e47abb84",
+   "heading": "Which services are included in maintenance configuration for the Network Gateways scope?",
+   "relevant": false
+  },
+  {
+   "hash": "88590bba1034bd452eb514a0ad2a63de",
+   "heading": "Which services are included in maintenance configuration for the Network Gateways scope?",
+   "relevant": false
+  },
+  {
+   "hash": "482e957665b89ad902f2963913fadbe5",
+   "heading": "Which services are included in maintenance configuration for the Network Gateways scope?",
+   "relevant": false
+  },
+  {
+   "hash": "e23d19dee6c67c61a049cd2c1d63a64d",
+   "heading": "Which services are included in maintenance configuration for the Network Gateways scope?",
+   "relevant": false
+  },
+  {
+   "hash": "d8321feab98be3544732d57e4a397a31",
+   "heading": "Which services are included in maintenance configuration for the Network Gateways scope?",
+   "relevant": false
+  },
+  {
+   "hash": "591503db53d8605562e7501a284c0d08",
+   "heading": "Which services are included in maintenance configuration for the Network Gateways scope?",
+   "relevant": false
+  },
+  {
+   "hash": "d0101bff273991861bad880d42b74091",
+   "heading": "Which services are included in maintenance configuration for the Network Gateways scope?",
+   "relevant": false
+  },
+  {
+   "hash": "11360fdaf8ad13a5c3a1a8d96b6a02a1",
+   "heading": "Which maintenance does customer-controlled maintenance support?",
+   "relevant": false
+  },
+  {
+   "hash": "2e07b6a626541a41a3aff1d6b196f151",
+   "heading": "Which maintenance does customer-controlled maintenance support?",
+   "relevant": false
+  },
+  {
+   "hash": "2cbd7f09a86abffd32a2864a5a4d2681",
+   "heading": "Can I get advanced notification of the maintenance?",
+   "relevant": false
+  },
+  {
+   "hash": "edb9e41d9589b4734878e63133453ccf",
+   "heading": "Can I get advanced notification of the maintenance?",
+   "relevant": false
+  },
+  {
+   "hash": "cc31a3edbef44209883c0421a9bd647e",
+   "heading": "Can I configure a maintenance window shorter than five hours?",
+   "relevant": false
+  },
+  {
+   "hash": "a1dffa0b1988dd4de88d51abb9dad163",
+   "heading": "Can I configure a maintenance window shorter than five hours?",
+   "relevant": false
+  },
+  {
+   "hash": "586cde006d75ccde92c82a9fa29cba88",
+   "heading": "Can I configure a maintenance window other than a daily schedule?",
+   "relevant": false
+  },
+  {
+   "hash": "856054eea30fc2789074703843b1506c",
+   "heading": "Can I configure a maintenance window other than a daily schedule?",
+   "relevant": false
+  },
+  {
+   "hash": "20213901fe6c6020b53af3b1cb78f3c2",
+   "heading": "Are there cases where I can't control certain updates?",
+   "relevant": false
+  },
+  {
+   "hash": "03946be05aac7be401c84da405f813f6",
+   "heading": "Are there cases where I can't control certain updates?",
+   "relevant": false
+  },
+  {
+   "hash": "e7bc074174e6772f1ee32ddbf580877b",
+   "heading": "Are there cases where I can't control certain updates?",
+   "relevant": false
+  },
+  {
+   "hash": "62bd0e6b0fde92d2f6279b2b2f529b1b",
+   "heading": "Do maintenance configuration resources need to be in the same region as the gateway resource?",
+   "relevant": false
+  },
+  {
+   "hash": "78cca5adebe0763f024235ef54e19f2e",
+   "heading": "Do maintenance configuration resources need to be in the same region as the gateway resource?",
+   "relevant": false
+  },
+  {
+   "hash": "d96bfb4e85b9f6b5eb50a926d727d531",
+   "heading": "Which gateway SKUs can I configure to use customer-controlled maintenance?",
+   "relevant": false
+  },
+  {
+   "hash": "435e456755f47f6237f9be17b30bd3ce",
+   "heading": "Which gateway SKUs can I configure to use customer-controlled maintenance?",
+   "relevant": false
+  },
+  {
+   "hash": "94100c3d4f48e890b84aa86f48b1d3bf",
+   "heading": "How long does it take for a maintenance configuration policy to become effective after it's assigne…",
+   "relevant": false
+  },
+  {
+   "hash": "821e436fabcc0ca13aa900e55fbe36c8",
+   "heading": "How long does it take for a maintenance configuration policy to become effective after it's assigne…",
+   "relevant": false
+  },
+  {
+   "hash": "2447af389a288113288bc530d0a38838",
+   "heading": "Are there any limitations on using customer-controlled maintenance based on the Basic SKU public IP…",
+   "relevant": false
+  },
+  {
+   "hash": "b068d020b1a6376bff64bdf5c60b57ac",
+   "heading": "Are there any limitations on using customer-controlled maintenance based on the Basic SKU public IP…",
+   "relevant": false
+  },
+  {
+   "hash": "fceff3dca8a54edc701a0e2465034567",
+   "heading": "How should I plan maintenance windows when using VPN and ExpressRoute in a coexistence scenario?",
+   "relevant": false
+  },
+  {
+   "hash": "390a45abe3ad2a37c4a04292cdc0ca82",
+   "heading": "How should I plan maintenance windows when using VPN and ExpressRoute in a coexistence scenario?",
+   "relevant": false
+  },
+  {
+   "hash": "51f97b33239d648a62244e54448158a0",
+   "heading": "I scheduled a maintenance window for a future date for one of my resources. Are maintenance activit…",
+   "relevant": false
+  },
+  {
+   "hash": "4033352a644a3703b1b3d6792eb102bb",
+   "heading": "I scheduled a maintenance window for a future date for one of my resources. Are maintenance activit…",
+   "relevant": false
+  },
+  {
+   "hash": "d4e8a6c7b4c81cfbf1a271118f8775ef",
+   "heading": "How do I find out more about customer-controlled gateway maintenance?",
+   "relevant": false
+  },
+  {
+   "hash": "06a4c270eb780dc0bc03dab7a521c16a",
+   "heading": "How do I find out more about customer-controlled gateway maintenance?",
+   "relevant": false
+  },
+  {
+   "hash": "96aa985125d912e782fd198c3cf14e5e",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "08fcfcfd77941d1a989d57e4a717b48d",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "00f28444e9acbdb65b1a0ccadd15c783",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "8aca6acedbea0dc931694ce08cc9af1d",
+   "heading": "Related content",
+   "relevant": false
+  }
+ ],
+ "etag": "\"EKCXXM2G7F/mw1V6D6eWBEVpuqQ=\"",
+ "extractor_version": 1,
+ "last_modified": "Wed, 16 Dec 2026 23:22:00 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-vpn-faq"
+}

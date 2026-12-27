@@ -1,0 +1,359 @@
+{
+ "blocks": [
+  {
+   "hash": "b5a35942340a14bf53b8e0f327075592",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1baecdf51f3fab611461c784d29d15fe",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "On Linux, TLS 1.3 support is available starting with SQL Server 2025 (17.x). SQL Server 2022 (16.x)…",
+   "hash": "b814aae3abe019814eef8650f692870c",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Even with TLS 1.3 support for TDS connections, TLS 1.2 is still required for starting up SQL Server…",
+   "hash": "89fc49b8d2386f94c6b26489548344c4",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "SQL Server 2019 (15.x) and earlier versions don't support TLS 1.3.",
+   "hash": "71aec0337cfd23c00cacd65229efb29f",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Differences between TLS 1.2 and TLS 1.3",
+   "hash": "29e3339145c79dc0f4c38f76654c3818",
+   "heading": "Differences between TLS 1.2 and TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.3 reduces the number of round trips from two to one during the handshake phase, making it fas…",
+   "hash": "feeaa18e86ce08280a5f371395394838",
+   "heading": "Differences between TLS 1.2 and TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Here's a list of algorithms and ciphers removed in TLS 1.3:",
+   "hash": "c3c9395dc39667b751d916618f9a2758",
+   "heading": "Differences between TLS 1.2 and TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "RC4 stream cipher",
+   "hash": "f2808de637473600e470400dfd42dd43",
+   "heading": "Differences between TLS 1.2 and TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "RSA key exchange",
+   "hash": "3d18714509abb7a35a88cedf267bc5cf",
+   "heading": "Differences between TLS 1.2 and TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "SHA-1 hash function",
+   "hash": "a202629157a73fed69a8e48aa6304866",
+   "heading": "Differences between TLS 1.2 and TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "CBC (block) mode ciphers",
+   "hash": "d67a0296d7a6e0ed5b39687764fa1707",
+   "heading": "Differences between TLS 1.2 and TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "MD5 algorithm",
+   "hash": "6f43e5e87cfba028e848cb40c79171e9",
+   "heading": "Differences between TLS 1.2 and TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Various nonephemeral Diffie-Hellman groups",
+   "hash": "c2712e221189daac3a2440ffa9970d73",
+   "heading": "Differences between TLS 1.2 and TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "EXPORT-strength ciphers",
+   "hash": "4b0e34227a97edadf13ebb48de65eaf3",
+   "heading": "Differences between TLS 1.2 and TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "DES",
+   "hash": "7b24c1ad239d4a6b2c73716e122644f4",
+   "heading": "Differences between TLS 1.2 and TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "3DES",
+   "hash": "03273f1c5eef0e2b692e1abef094b6c1",
+   "heading": "Differences between TLS 1.2 and TLS 1.3",
+   "relevant": true
+  },
+  {
+   "hash": "bb1e003543dea941d62a5e6066849ffe",
+   "heading": "Driver support",
+   "relevant": false
+  },
+  {
+   "excerpt": "Review the Driver feature support matrix to determine what drivers currently support TLS 1.3.",
+   "hash": "002140d994c90cd536f254a7f12461c7",
+   "heading": "Driver support",
+   "relevant": true
+  },
+  {
+   "hash": "bd7e59b0d403a47663138fe65d3fc973",
+   "heading": "Operating system support",
+   "relevant": false
+  },
+  {
+   "excerpt": "Currently, the following operating systems support TLS 1.3:",
+   "hash": "66f2adb1fc0179897e6913574b1b54b6",
+   "heading": "Operating system support",
+   "relevant": true
+  },
+  {
+   "hash": "00a94f0d08211de194eb4a48f8f9ca11",
+   "heading": "Operating system support",
+   "relevant": false
+  },
+  {
+   "hash": "5695ae352bed51280cfc1d81375c54ef",
+   "heading": "Operating system support",
+   "relevant": false
+  },
+  {
+   "hash": "131c1733b1e6d723a43e2847dbe71c8d",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "excerpt": "SQL Server 2025 (17.x) introduces TLS 1.3 support for the following features:",
+   "hash": "9939d0c5d9e620e829daf5f73b5c7b73",
+   "heading": "SQL Server 2025 support",
+   "relevant": true
+  },
+  {
+   "hash": "3f393b19acf5286c71279cf700c8c3de",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "e575fccd0ea7c5fb1fa59b892d8129bb",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "ce032bc1b001d5353dbf412629a1fe26",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "c3059c01f6d984d05e70ee1ccb12165a",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "ba582ef53c85db0cec657483bfea7544",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "3b394268e49580afe3164bb43050ae10",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "43ae85131db0ff5642b7026e6ab50c93",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "9da70e8ac435233ee4f7c697b4cd96dc",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "483fecfd89b4d57a2bad32bd6c90ad23",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "7b120bf59d2ba00f8b42106a9ad71d7e",
+   "heading": "Setup limitations",
+   "relevant": false
+  },
+  {
+   "excerpt": "SQL Server 2025 setup fails when TLS 1.3 is the only TLS version enabled on the operating system. T…",
+   "hash": "bb54c3ad4a60c2d159d1612aa031065b",
+   "heading": "Setup limitations",
+   "relevant": true
+  },
+  {
+   "hash": "e4d50eb4bee7f6f40b3f29a8e88726c4",
+   "heading": "Setup limitations",
+   "relevant": false
+  },
+  {
+   "hash": "467193895e9d12e059a8aa5315aea517",
+   "heading": "Certificate requirements",
+   "relevant": false
+  },
+  {
+   "hash": "34b138ff447a7536c46af2138ec9b84a",
+   "heading": "Certificate requirements",
+   "relevant": false
+  },
+  {
+   "hash": "ac4d7b2c32ce79438c9152f0b1185025",
+   "heading": "Certificate requirements",
+   "relevant": false
+  },
+  {
+   "hash": "dbca128f16550f9ed88aa7cdae50c5ef",
+   "heading": "Certificate requirements",
+   "relevant": false
+  },
+  {
+   "hash": "dcd0f6ee57e751cc4cd1cee368f632ee",
+   "heading": "Certificate requirements",
+   "relevant": false
+  },
+  {
+   "hash": "9a7d635fa590460467c8759a100cfeca",
+   "heading": "Certificate requirements",
+   "relevant": false
+  },
+  {
+   "hash": "b8c6890473fecdedae34ef445aa0dcbd",
+   "heading": "Certificate requirements",
+   "relevant": false
+  },
+  {
+   "hash": "85e724b090076f1dc725e00483f474dc",
+   "heading": "Secure-by-default configurations in SQL Server 2025",
+   "relevant": false
+  },
+  {
+   "hash": "113095f445d00a7234f867036187610c",
+   "heading": "Secure-by-default configurations in SQL Server 2025",
+   "relevant": false
+  },
+  {
+   "excerpt": "SQL Server Agent : Uses Microsoft OLE DB Driver for SQL Server version 19 with Encrypt=Mandatory an…",
+   "hash": "ed92d7e833d7fa18c6f1ddbc5d602984",
+   "heading": "Secure-by-default configurations in SQL Server 2025",
+   "relevant": true
+  },
+  {
+   "hash": "072759b995982e145637d6510235d1da",
+   "heading": "Secure-by-default configurations in SQL Server 2025",
+   "relevant": false
+  },
+  {
+   "hash": "101c4dc62d171bac50693c370314a0eb",
+   "heading": "Secure-by-default configurations in SQL Server 2025",
+   "relevant": false
+  },
+  {
+   "excerpt": "Log shipping : Uses Microsoft OLE DB Driver for SQL Server version 19 with Encrypt=Mandatory and re…",
+   "hash": "963eaf68c728b8166f94a3d225fd0149",
+   "heading": "Secure-by-default configurations in SQL Server 2025",
+   "relevant": true
+  },
+  {
+   "hash": "026b319e2812417921b160a9f161fe3d",
+   "heading": "Secure-by-default configurations in SQL Server 2025",
+   "relevant": false
+  },
+  {
+   "excerpt": "Database Mail : The default settings are Encrypt=Optional and TrustServerCertificate=Yes . When TLS…",
+   "hash": "b9a6c38c8a6c830de5a5e102b784ea15",
+   "heading": "Secure-by-default configurations in SQL Server 2025",
+   "relevant": true
+  },
+  {
+   "hash": "49e6a28319042cd862e097c02baf657d",
+   "heading": "Secure-by-default configurations in SQL Server 2025",
+   "relevant": false
+  },
+  {
+   "excerpt": "SQL VSS Writer : When connecting to a SQL Server 2025 instance with Encryption=Strict , SQL VSS Wri…",
+   "hash": "e4403fb92da6b175f256db3e40dab308",
+   "heading": "Secure-by-default configurations in SQL Server 2025",
+   "relevant": true
+  },
+  {
+   "hash": "d79fbb81cee38297551882b6bbe8cf17",
+   "heading": "Component-specific requirements",
+   "relevant": false
+  },
+  {
+   "excerpt": "SQL Server Agent with TLS 1.3 : You must use Force Strict Encryption (TDS 8.0) when TLS 1.3 is the…",
+   "hash": "0227608302bd82486ea739ec2d34368d",
+   "heading": "Component-specific requirements",
+   "relevant": true
+  },
+  {
+   "hash": "3c0a5491fbb8b13fcbc685696b97dd93",
+   "heading": "Component-specific requirements",
+   "relevant": false
+  },
+  {
+   "hash": "4ad7b2c7bf6b6607c101d80c3a4f50b4",
+   "heading": "Component-specific requirements",
+   "relevant": false
+  },
+  {
+   "hash": "d9542807d6ef50cd2f27d778f3113f37",
+   "heading": "Component-specific requirements",
+   "relevant": false
+  },
+  {
+   "hash": "96aa985125d912e782fd198c3cf14e5e",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "338c8c326f6c4ff7becb2c9a6f6a9180",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "44425dec5d937fe172a147a12c85c721",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configure TLS 1.3",
+   "hash": "86eed0477148878989105b233e92e4e5",
+   "heading": "Related content",
+   "relevant": true
+  }
+ ],
+ "etag": "\"eetiSYcJALl6+IPreNPKE1NPXw4=\"",
+ "extractor_version": 1,
+ "last_modified": "Sat, 12 Dec 2026 22:05:36 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/sql/relational-databases/security/networking/tls-1-3"
+}

@@ -1,0 +1,315 @@
+{
+ "blocks": [
+  {
+   "hash": "c0d16c0242743aa6c554f0aec4a4525c",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "d68844b654c7e94cef12b719ca6324ae",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "16053ceeb88518ae0c9555637abcaa38",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "c66104ca1bbd5a4657e7118da9fb5d2c",
+   "heading": "Service-specific security",
+   "relevant": false
+  },
+  {
+   "hash": "0752a9e8461248aa3f1ec4aa1fec050f",
+   "heading": "Service-specific security",
+   "relevant": false
+  },
+  {
+   "hash": "f5682dde61a3ac6d637d237c2c20e1cb",
+   "heading": "Service-specific security",
+   "relevant": false
+  },
+  {
+   "hash": "47223d1d3fac03eca0cd53d19e735691",
+   "heading": "Service-specific security",
+   "relevant": false
+  },
+  {
+   "hash": "3ca29ca9f5c34f5d4a8bbf854adb340f",
+   "heading": "Service-specific security",
+   "relevant": false
+  },
+  {
+   "hash": "d02b0817e01318dd34074b02576b9a39",
+   "heading": "Service-specific security",
+   "relevant": false
+  },
+  {
+   "hash": "84d0258886c5d5a4167b41f5869afb34",
+   "heading": "Service-specific security",
+   "relevant": false
+  },
+  {
+   "hash": "50f9b250aa780ff3c76000de815274cc",
+   "heading": "Service-specific security",
+   "relevant": false
+  },
+  {
+   "hash": "1f17b9bab5013005bb9fb0ddfd9a7ce4",
+   "heading": "Network security",
+   "relevant": false
+  },
+  {
+   "hash": "72e3fc8cccb96d57fa333f0d200512ac",
+   "heading": "Network security",
+   "relevant": false
+  },
+  {
+   "hash": "edd7658bbc9279dac30fd69425f9d6be",
+   "heading": "Network security",
+   "relevant": false
+  },
+  {
+   "hash": "4e19260dcf2daeaa220ccce628310808",
+   "heading": "Network security",
+   "relevant": false
+  },
+  {
+   "hash": "7fe8c0d86d69dcf091930f81d5c7778a",
+   "heading": "Network security",
+   "relevant": false
+  },
+  {
+   "hash": "281e4a5507d8c3665f06fff4debe1ee0",
+   "heading": "Network security",
+   "relevant": false
+  },
+  {
+   "hash": "a03586c8162e87eb0f065ff3aa05e44c",
+   "heading": "Network security",
+   "relevant": false
+  },
+  {
+   "hash": "ff6007b7fee4c75b4a9c6d52758b1099",
+   "heading": "Network security",
+   "relevant": false
+  },
+  {
+   "hash": "2f249b78e1da8c440353b70b98bc8ad9",
+   "heading": "Network security",
+   "relevant": false
+  },
+  {
+   "excerpt": "Enforce TLS version control on clients : Azure Key Vault supports TLS 1.2 and 1.3. Because the Key…",
+   "hash": "6c9e90ac6c2027926389cf1b0b862a44",
+   "heading": "Network security",
+   "relevant": true
+  },
+  {
+   "hash": "625cf1bdda873e8a5f0d7d3583143858",
+   "heading": "Identity and access management",
+   "relevant": false
+  },
+  {
+   "hash": "b372c22a9c9afd889e036dd06d456ad8",
+   "heading": "Identity and access management",
+   "relevant": false
+  },
+  {
+   "hash": "a49573103eb71978a497c92c3b114f88",
+   "heading": "Identity and access management",
+   "relevant": false
+  },
+  {
+   "hash": "64c5be18effb86a5a91abe5ea75ffee5",
+   "heading": "Identity and access management",
+   "relevant": false
+  },
+  {
+   "hash": "184164d5d05ae04da0eb78e795d44bde",
+   "heading": "Identity and access management",
+   "relevant": false
+  },
+  {
+   "hash": "2048e4c70d466364684c1087a57d1cc6",
+   "heading": "Identity and access management",
+   "relevant": false
+  },
+  {
+   "hash": "0a936215fbb3355760eb85be480547f9",
+   "heading": "Identity and access management",
+   "relevant": false
+  },
+  {
+   "hash": "15d0d8e0832f392351d291e638a6e947",
+   "heading": "Identity and access management",
+   "relevant": false
+  },
+  {
+   "hash": "5bf10ae0af27cd54bb15686e7531c203",
+   "heading": "Identity and access management",
+   "relevant": false
+  },
+  {
+   "hash": "bec1188aae24e2f7244446f405abc12d",
+   "heading": "Identity and access management",
+   "relevant": false
+  },
+  {
+   "hash": "2b0d80858a046493f2b5cce93cafb897",
+   "heading": "Identity and access management",
+   "relevant": false
+  },
+  {
+   "hash": "4b7fc161c400ded3ef85a04a5ab6f681",
+   "heading": "Data protection",
+   "relevant": false
+  },
+  {
+   "hash": "f8316d7ae80ccd01d25eff9ea436fc1d",
+   "heading": "Data protection",
+   "relevant": false
+  },
+  {
+   "hash": "b914071fcf1965fc56d3249c1128a2ed",
+   "heading": "Data protection",
+   "relevant": false
+  },
+  {
+   "hash": "e17b5c3fd840bd06241ffc57feb20fae",
+   "heading": "Data protection",
+   "relevant": false
+  },
+  {
+   "hash": "6f8386e7a7bcc23ead137272729c9372",
+   "heading": "Data protection",
+   "relevant": false
+  },
+  {
+   "hash": "58eeba4e127162cc6d3320581a3302d3",
+   "heading": "Logging and monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "19afbe7933bda96259e905981bf17aef",
+   "heading": "Logging and monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "eb1827b3afcdcff6fe81cc09e6043437",
+   "heading": "Logging and monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "7d5e434a09e988211d42ed645ac56e81",
+   "heading": "Logging and monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "5018b631bffc9c4b60f41bbce8f4e1ea",
+   "heading": "Logging and monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "79b14f2efb90d60665adfa86ac6c03dc",
+   "heading": "Logging and monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "cad58c315d83942fa16799b57dbbb636",
+   "heading": "Compliance and governance",
+   "relevant": false
+  },
+  {
+   "hash": "b8a64c2a04a19b6dffc2f1f82aaf2c14",
+   "heading": "Compliance and governance",
+   "relevant": false
+  },
+  {
+   "hash": "fcaf784c1349fa10adf9b8f19deb8f10",
+   "heading": "Compliance and governance",
+   "relevant": false
+  },
+  {
+   "hash": "effd07ebe146700aad68c0f5835e7ddc",
+   "heading": "Backup and recovery",
+   "relevant": false
+  },
+  {
+   "hash": "26ab7448f213b59c18966292bd64d535",
+   "heading": "Backup and recovery",
+   "relevant": false
+  },
+  {
+   "hash": "9c2b3d94f05b163dfdcac8c3121c63ad",
+   "heading": "Backup and recovery",
+   "relevant": false
+  },
+  {
+   "hash": "01bcc40497a5774908e8cccac9c3ce7d",
+   "heading": "Backup and recovery",
+   "relevant": false
+  },
+  {
+   "hash": "fc8807af153801399cc5fb6ed9c501ca",
+   "heading": "Backup and recovery",
+   "relevant": false
+  },
+  {
+   "hash": "f49ed84ab04d6e0fac5aec0892ad6033",
+   "heading": "Backup and recovery",
+   "relevant": false
+  },
+  {
+   "hash": "9698f8b9fd3291e265dbd34fb5f3980c",
+   "heading": "Related security articles",
+   "relevant": false
+  },
+  {
+   "hash": "97f45355190bda0d2feff09138328a23",
+   "heading": "Related security articles",
+   "relevant": false
+  },
+  {
+   "hash": "10862b6113590411c53193bd2d7d1774",
+   "heading": "Related security articles",
+   "relevant": false
+  },
+  {
+   "hash": "7a24eb712a37a0264a018a41961452a5",
+   "heading": "Related security articles",
+   "relevant": false
+  },
+  {
+   "hash": "7df6abb0942cd20ccc550e3262c715b9",
+   "heading": "Related security articles",
+   "relevant": false
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "bc1127634574c4f5f4a2e887dc476a18",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "06a99f724c36d3f7fef10d28a6f8db7c",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "2da0dfc1e071e81276802ea8965a77b1",
+   "heading": "Next steps",
+   "relevant": false
+  }
+ ],
+ "etag": "\"kEOumbv8AxUN5mxSThoi8Ln9wCk=\"",
+ "extractor_version": 1,
+ "last_modified": "Thu, 29 Oct 2026 17:38:32 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/key-vault/general/secure-key-vault"
+}

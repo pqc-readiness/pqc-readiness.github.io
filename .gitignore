@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Dashboard
+node_modules/
+dashboard/dist/
+# Generated from catalog/*.yaml by scripts/build_catalog.py
+dashboard/public/catalog.json
+
+# Monitoring output (accepted baselines in monitoring/snapshots are committed)
+reports/
+
+# Local tools and secrets
+.claude/
+.env
+.env.*
+.DS_Store

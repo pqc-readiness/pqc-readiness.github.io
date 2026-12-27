@@ -1,0 +1,64 @@
+# A fictional record used only by the tests.
+schema_version: "1.0"
+service:
+  id: valid-service
+  name: Example Service
+  provider: Microsoft Azure
+  category: networking
+  resource_types: [Microsoft.Example/things]
+  summary: Example summary.
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: Example basis.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs: [doc]
+    algorithms: [{ name: X25519MLKEM768, class: hybrid_pqc }]
+    connection_scope:
+      supported: [{ connection: client_to_edge, detail: Example. }]
+      not_covered: [{ connection: edge_to_origin, detail: Example. }]
+      not_verified: []
+    requirements: [TLS 1.3]
+    fallback: { behavior: classical, description: Example. }
+    limitations: []
+  - id: tls-1-3
+    name: TLS 1.3
+    type: transport_security
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: Example basis.
+    pqc_relevance: prerequisite
+    evidence_status: confirmed
+    evidence_refs: [doc]
+    algorithms: []
+    connection_scope:
+      supported: [{ connection: client_to_edge, detail: Example. }]
+      not_covered: []
+      not_verified: []
+    requirements: []
+    fallback: { behavior: older_protocol, description: Example. }
+    limitations: []
+configuration:
+  customer_action_required: false
+  configurable: false
+  summary: Example.
+  policies: []
+  prerequisites: []
+evidence:
+  - id: doc
+    type: microsoft_learn
+    title: Example page
+    url: https://learn.microsoft.com/en-us/azure/example
+    published_date: null
+    last_checked: "2026-01-10"
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-01-10"
+  method: Test fixture.
+notes: []

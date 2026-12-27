@@ -1,0 +1,123 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-control: var(--control);
+  --color-accent: var(--accent);
+  --color-band: var(--band);
+  --color-band-ink: var(--band-ink);
+  --color-band-muted: var(--band-muted);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-violet: var(--violet);
+  --color-violet-soft: var(--violet-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+}
+
+:root {
+  color-scheme: light;
+  --page: #f3f6f7;
+  --surface: #ffffff;
+  --sunken: #e9eff0;
+  --ink: #12242b;
+  --muted: #4b6069;
+  --line: #d3dde0;
+  --control: #78909a;
+  --accent: #0a6570;
+  --band: #0d3b45;
+  --band-ink: #f2fafa;
+  --band-muted: #b5d0d3;
+  --ok: #0b6548;
+  --ok-soft: #dcf2e8;
+  --info: #1b4f94;
+  --info-soft: #e0ebfa;
+  --violet: #5f3a9c;
+  --violet-soft: #ece4f9;
+  --warn: #834500;
+  --warn-soft: #fcecd2;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0c181c;
+    --surface: #13242a;
+    --sunken: #1b3037;
+    --ink: #e5eff0;
+    --muted: #a3b8be;
+    --line: #29424a;
+    --control: #6d8790;
+    --accent: #74d3cc;
+    --band: #0a2930;
+    --band-ink: #f2fafa;
+    --band-muted: #a9c8cc;
+    --ok: #82dcb5;
+    --ok-soft: #123b30;
+    --info: #a5c8fb;
+    --info-soft: #17324f;
+    --violet: #cdb5f7;
+    --violet-soft: #33264f;
+    --warn: #f8c780;
+    --warn-soft: #452d0c;
+  }
+}
+
+@layer base {
+  html {
+    background: var(--page);
+    color: var(--ink);
+    scrollbar-gutter: stable;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+  header :focus-visible {
+    outline-color: var(--band-ink);
+  }
+  /* Focused by script after navigation, not a control. */
+  h1:focus,
+  main:focus {
+    outline: none;
+  }
+}
+
+@layer components {
+  .link {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+  .link:hover {
+    text-decoration-thickness: 2px;
+  }
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+  }
+  .control {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0 0.75rem;
+    background: var(--surface);
+    border: 1px solid var(--control);
+    border-radius: 0.375rem;
+  }
+}

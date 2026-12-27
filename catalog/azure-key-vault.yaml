@@ -1,0 +1,180 @@
+schema_version: "1.0"
+
+service:
+  id: azure-key-vault
+  name: Azure Key Vault
+  provider: Microsoft Azure
+  category: security
+  resource_types:
+    - Microsoft.KeyVault/vaults
+  summary: >-
+    AES-256 keys in Key Vault Premium are documented as quantum-resistant for key wrapping and encryption. That is
+    separate from hybrid post-quantum key exchange, which is not publicly confirmed for Key Vault connections.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: null
+    status: not_publicly_confirmed
+    status_basis: >-
+      The reviewed Microsoft pages do not state that this service negotiates hybrid post-quantum key exchange. This
+      is a gap in public documentation, not evidence that the service lacks support.
+    pqc_relevance: hybrid_pqc
+    evidence_status: insufficient_for_confirmation
+    evidence_refs:
+      - key-vault-security
+      - saf-tls-1-3
+    algorithms: []
+    connection_scope:
+      supported: []
+      not_covered: []
+      not_verified:
+        - connection: client_to_service
+          detail: Clients connect over TLS 1.2 or 1.3. The key exchange groups are not documented.
+    requirements: []
+    fallback:
+      behavior: not_documented
+      description: No hybrid post-quantum negotiation is publicly documented, so no fallback behavior is documented
+        either.
+    limitations:
+      - Quantum-resistant AES-256 keys stored in a vault do not make the TLS connection to the vault post-quantum.
+      - >-
+        Microsoft's list of products with documented hybrid TLS 1.3 support does not name this service. Microsoft
+        describes that list as growing.
+
+  - id: aes-256-key-wrapping
+    name: AES-256 key wrapping and encryption (oct-HSM)
+    type: key_wrapping
+    protocol: null
+    protocol_version: null
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: quantum_resistant
+    evidence_status: confirmed
+    evidence_refs:
+      - key-vault-key-details
+      - key-vault-about-keys
+    algorithms:
+      - name: AES-256-KW
+        class: symmetric
+      - name: AES-256-GCM
+        class: symmetric
+      - name: AES-256-CBC
+        class: symmetric
+    connection_scope:
+      supported: []
+      not_covered:
+        - connection: client_to_service
+          detail: This describes operations on stored keys, not the network connection to Key Vault.
+      not_verified: []
+    requirements:
+      - Key Vault Premium tier.
+      - An oct-HSM key with a 256-bit key size.
+    fallback:
+      behavior: not_applicable
+      description: The caller chooses the key and algorithm. Nothing is negotiated.
+    limitations:
+      - Only 256-bit keys are described as quantum-resistant. The 128-bit and 192-bit sizes are not.
+      - RSA and EC keys are not quantum-resistant.
+      - Input to these operations is limited to 4,096 bytes before Base64 encoding.
+
+  - id: pqc-digital-signatures
+    name: Post-quantum digital signatures
+    type: digital_signature
+    protocol: null
+    protocol_version: null
+    status: not_publicly_confirmed
+    status_basis: >-
+      The reviewed key reference lists RSA, EC and HMAC sign and verify algorithms. It lists no post-quantum signature
+      algorithm such as ML-DSA.
+    pqc_relevance: quantum_resistant
+    evidence_status: insufficient_for_confirmation
+    evidence_refs:
+      - key-vault-key-details
+    algorithms: []
+    connection_scope:
+      supported: []
+      not_covered:
+        - connection: client_to_service
+          detail: This would describe operations on stored keys, not the network connection.
+      not_verified: []
+    requirements: []
+    fallback:
+      behavior: not_applicable
+      description: No post-quantum signature operation is documented.
+    limitations:
+      - This record will change only if public documentation lists a post-quantum key type.
+
+  - id: tls-1-3
+    name: TLS 1.3
+    type: transport_security
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: prerequisite
+    evidence_status: confirmed
+    evidence_refs:
+      - key-vault-security
+    algorithms: []
+    connection_scope:
+      supported:
+        - connection: client_to_service
+          detail: Key Vault supports TLS 1.2 and TLS 1.3.
+      not_covered: []
+      not_verified: []
+    requirements:
+      - The client must support TLS 1.3.
+    fallback:
+      behavior: older_protocol
+      description: TLS 1.2 is supported for clients that do not use TLS 1.3.
+    limitations:
+      - The minimum version is controlled on the client. The front end is shared between customers.
+      - TLS 1.3 is required for hybrid key exchange but does not provide it.
+
+configuration:
+  customer_action_required: null
+  configurable: null
+  summary: >-
+    No hybrid post-quantum setting is publicly documented for this service. To use quantum-resistant key wrapping,
+    create a 256-bit oct-HSM key in a Premium vault.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: key-vault-key-details
+    type: microsoft_learn
+    title: Key types, algorithms, and operations
+    url: https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys-details
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: key-vault-about-keys
+    type: microsoft_learn
+    title: About keys
+    url: https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: key-vault-security
+    type: microsoft_learn
+    title: Secure your Azure Key Vault
+    url: https://learn.microsoft.com/en-us/azure/key-vault/general/secure-key-vault
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: saf-tls-1-3
+    type: microsoft_learn
+    title: Implement TLS 1.3 with hybrid post-quantum key exchange
+    url: https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: insufficient_for_confirmation
+  last_verified: "2026-12-26"
+  method: AI-assisted review of the cited public Microsoft documentation. Maintainer review pending.
+
+notes:
+  - Azure Key Vault Managed HSM is a separate resource type and is not assessed in this record.

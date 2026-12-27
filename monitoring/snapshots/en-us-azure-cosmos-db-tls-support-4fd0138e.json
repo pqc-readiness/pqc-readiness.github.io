@@ -1,0 +1,109 @@
+{
+ "blocks": [
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Effective March 31, 2025 support for TLS 1.3 will be enabled for Azure Cosmos DB.",
+   "hash": "966b5563308383e6900a6929e8115f57",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Starting August 31, 2025, we are officially deprecating TLS 1.0/1.1. . Only TLS 1.2 or higher is su…",
+   "hash": "a0aaf7b296c98c308e4a862ac49f6a79",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Azure Cosmos DB enables TLS 1.3 support on public endpoints across its platform globally to align w…",
+   "hash": "fdeae2902d044a0758f634c17ca6b214",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.3 introduces substantial enhancements compared to its predecessors. TLS 1.3 improvements focu…",
+   "hash": "fc7971b078b140cff66fc0d86b4f0641",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Clients that utilize the latest available TLS version automatically pick TLS 1.3 when it's availabl…",
+   "hash": "940389a07c4dc021ec2d16b597254f89",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "These issues are some of the known issues with TLS 1.3 enablement, potential effect, and mitigation.",
+   "hash": "0db10182842f1bbf872f80ebe7b5a48c",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "fd4203b9e06ba831dc3247ea45ae5ae4",
+   "heading": "Known issues, affect, and mitigation",
+   "relevant": false
+  },
+  {
+   "excerpt": "JDK Related Issues : The io.netty versions between 4.1.68.Final and 4.1.86.Final inclusive contain…",
+   "hash": "9420a425f28225ed92d9eed91707a95b",
+   "heading": "Known issues, affect, and mitigation",
+   "relevant": true
+  },
+  {
+   "excerpt": "Caused by: io.netty.handler.codec.DecoderException: javax.net.ssl.SSLHandshakeException: General Op…",
+   "hash": "4f60f09120d042d66c1cd42d834fff71",
+   "heading": "Known issues, affect, and mitigation",
+   "relevant": true
+  },
+  {
+   "hash": "22de440ebefe21b14831cf1a677d06cb",
+   "heading": "Known issues, affect, and mitigation",
+   "relevant": false
+  },
+  {
+   "hash": "e83f367e560412ce4db85b7c276861c4",
+   "heading": "Known issues, affect, and mitigation",
+   "relevant": false
+  },
+  {
+   "hash": "abdae1561cefcfd6221bc5c2c15fd196",
+   "heading": "Known issues, affect, and mitigation",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Known issues, affect, and mitigation",
+   "relevant": false
+  },
+  {
+   "excerpt": "Enabling client to use TLS 1.3 requires Java runtime to support TLS 1.3",
+   "hash": "d3d5438c3388b2ac47edba2fa90f124d",
+   "heading": "Known issues, affect, and mitigation",
+   "relevant": true
+  },
+  {
+   "hash": "96aa985125d912e782fd198c3cf14e5e",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "8a6057db0513ef7600d28162591b620f",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "excerpt": "Moving to TLS 1.2 for Azure Cosmos DB",
+   "hash": "40c43dc0cbce9c238f4c18beed66da62",
+   "heading": "Related content",
+   "relevant": true
+  }
+ ],
+ "etag": "\"nI9hmK+rm2uQMQuwcTbed70N6Sk=\"",
+ "extractor_version": 1,
+ "last_modified": "Mon, 24 Aug 2026 17:08:46 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/tls-support"
+}

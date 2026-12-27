@@ -1,0 +1,338 @@
+{
+ "blocks": [
+  {
+   "hash": "08d6e8871f90dec181c1b6b0eafc8ca9",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "3093fdf183e5f2d03e9e0b3cb349c97e",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Vaults Software-protected and HSM-protected (HSM key types in Premium SKU) RSA, EC, and (Premium on…",
+   "hash": "ff59e54bf2642dbffb199e40b12ae7d6",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Managed HSMs HSM-protected RSA-HSM, EC-HSM, and oct-HSM (symmetric/AES) https://<hsm-name>.managedh…",
+   "hash": "f9a1bc04bb9099e221797bbc4b336248",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "3874e44ab8c2fb0358c8e87f1b537ddd",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b188c6efd570ae797259453e6d38c8cb",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "86c5aa850a0942bed53c48c7844e33ac",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "8d9c8a0507667639ebf8fda9471aa5de",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "a79a9863874015a38e1eb63834977a43",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "807ed4b502761fd4477de77d7361d87b",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "592137eafa3a42d9c9617013b3ed6ce8",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "4a257138872005649549bd392c1224c5",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "41949534988fccf92a94b19e200677a2",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "0f7aabdd917124e1137f6e5eb864b83b",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "bcc1a9e96f87d65daf528024b4079d3f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "f2ca401d6089773db406354503f4908c",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "923f36c3edf0ecf76f00670d5e8d78ce",
+   "heading": "Key types and protection methods",
+   "relevant": false
+  },
+  {
+   "hash": "acf312ceffd1baa1d33f79de1db05234",
+   "heading": "Key types and protection methods",
+   "relevant": false
+  },
+  {
+   "hash": "18349a44c5e6f082224068139ffab301",
+   "heading": "HSM-protected keys (Key Vault Premium)",
+   "relevant": false
+  },
+  {
+   "hash": "d58cb80c3b7a970187200330d68712e0",
+   "heading": "HSM-protected keys (Key Vault Premium)",
+   "relevant": false
+  },
+  {
+   "excerpt": "EC-HSM : Elliptic Curve key P-256, P-384, P-521, secp256k1/P-256K",
+   "hash": "4b992b3eed35ad7fcb4838b1d47fe5bd",
+   "heading": "HSM-protected keys (Key Vault Premium)",
+   "relevant": true
+  },
+  {
+   "hash": "6a117b9e499e5a438ec5742fcdf62a42",
+   "heading": "HSM-protected keys (Key Vault Premium)",
+   "relevant": false
+  },
+  {
+   "excerpt": "oct-HSM : Symmetric (AES) key 128-bit, 192-bit, 256-bit",
+   "hash": "e7cd2569886b270eab0b5588c91a13aa",
+   "heading": "HSM-protected keys (Key Vault Premium)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Symmetric keys (oct-HSM)",
+   "hash": "287ca7301b0ded1f6ebd49ca3c36b406",
+   "heading": "Symmetric keys (oct-HSM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Azure Key Vault Premium supports HSM-protected symmetric keys through the oct-HSM key type. Symmetr…",
+   "hash": "1d808b7509b9ed6a5d7dc7532a2f3213",
+   "heading": "Symmetric keys (oct-HSM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Supported sizes: 128-bit, 192-bit, and 256-bit.",
+   "hash": "b3872783ae8b51a9110d97050926f9e7",
+   "heading": "Symmetric keys (oct-HSM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Supported operations: encrypt , decrypt , wrapKey , and unwrapKey .",
+   "hash": "21c07c859aed2d105424bb95eaa174f8",
+   "heading": "Symmetric keys (oct-HSM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Supported algorithms: AES-KW, AES-GCM, and AES-CBC for encryption and wrapping; HS256, HS384, and H…",
+   "hash": "d3efd1eb4179295132aeccca3c4bf771",
+   "heading": "Symmetric keys (oct-HSM)",
+   "relevant": true
+  },
+  {
+   "hash": "965bab4f3ddf0bea174f7eff3cc42c9e",
+   "heading": "Example: Create an AES key",
+   "relevant": false
+  },
+  {
+   "excerpt": "az keyvault key create \\ --vault-name <vault-name> \\ --name sample-aes-key \\ --kty oct-HSM \\ --size…",
+   "hash": "bdf906bd7ae692ae215b46cc9666bf1f",
+   "heading": "Example: Create an AES key",
+   "relevant": true
+  },
+  {
+   "hash": "2bc1dc2ebb3dc04358a972d7ae643519",
+   "heading": "Example: Encrypt data",
+   "relevant": false
+  },
+  {
+   "hash": "d6b0187ccf386421b5491201e2fde29a",
+   "heading": "Example: Encrypt data",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Example: Encrypt data",
+   "relevant": false
+  },
+  {
+   "hash": "0ad9b7baeca9355481aaad594860656e",
+   "heading": "Example: Encrypt data",
+   "relevant": false
+  },
+  {
+   "hash": "a39785b09d6a7b8d6d46624e75bd9343",
+   "heading": "Software-protected keys (Key Vault Standard and Premium)",
+   "relevant": false
+  },
+  {
+   "hash": "d58cb80c3b7a970187200330d68712e0",
+   "heading": "Software-protected keys (Key Vault Standard and Premium)",
+   "relevant": false
+  },
+  {
+   "hash": "41095a2ff98c14aa689e7f10879e5914",
+   "heading": "Software-protected keys (Key Vault Standard and Premium)",
+   "relevant": false
+  },
+  {
+   "excerpt": "EC : Software-protected Elliptic Curve key P-256, P-384, P-521, secp256k1/P-256K",
+   "hash": "efe8d900b8d942c5a2201e2cc48dcee0",
+   "heading": "Software-protected keys (Key Vault Standard and Premium)",
+   "relevant": true
+  },
+  {
+   "hash": "17a8b2a23ddd8dbdc4a28502180fe374",
+   "heading": "Software-protected keys (Key Vault Standard and Premium)",
+   "relevant": false
+  },
+  {
+   "hash": "29a3e14798aa2363dc0ca5d6cf18f3a0",
+   "heading": "Compliance",
+   "relevant": false
+  },
+  {
+   "hash": "c42d376bb09621e1e0fbe183f8e393df",
+   "heading": "Compliance",
+   "relevant": false
+  },
+  {
+   "hash": "526f5f7829607b72fea578bddfe9bb38",
+   "heading": "Compliance",
+   "relevant": false
+  },
+  {
+   "hash": "3605742d80bc0a43fd096b128da2a1f6",
+   "heading": "Compliance",
+   "relevant": false
+  },
+  {
+   "hash": "097bc1c571ecb7e372e8c26de7453a4b",
+   "heading": "Compliance",
+   "relevant": false
+  },
+  {
+   "excerpt": "Quantum-resistant, quantum-safe, or post-quantum cryptography",
+   "hash": "70d5fe44975821566e9a051f7fbd741c",
+   "heading": "Quantum-resistant, quantum-safe, or post-quantum cryptography",
+   "relevant": true
+  },
+  {
+   "excerpt": "\"Quantum-resistant\", \"quantum-safe\", and \"post-quantum\" cryptography are all terms used to describe…",
+   "hash": "9713bc187c056744c2473076c4442189",
+   "heading": "Quantum-resistant, quantum-safe, or post-quantum cryptography",
+   "relevant": true
+  },
+  {
+   "excerpt": "See Key types, algorithms, and operations for details about each key type, algorithms, operations,…",
+   "hash": "3b6115fa9f7a8446a58c27225f1a5eee",
+   "heading": "Quantum-resistant, quantum-safe, or post-quantum cryptography",
+   "relevant": true
+  },
+  {
+   "hash": "70b91afbf4689ce6a9f00f88657817c9",
+   "heading": "Usage scenarios",
+   "relevant": false
+  },
+  {
+   "hash": "befc032fbc2fab30f7ed5c3dd1c0cf90",
+   "heading": "Usage scenarios",
+   "relevant": false
+  },
+  {
+   "hash": "1bf7ceec07cd31d5db2e67ad583110fe",
+   "heading": "Usage scenarios",
+   "relevant": false
+  },
+  {
+   "hash": "5a7cf7fc583d5c6378c10abdd4d0f7ea",
+   "heading": "Usage scenarios",
+   "relevant": false
+  },
+  {
+   "hash": "387deba71bc577bea02c565238867752",
+   "heading": "Usage scenarios",
+   "relevant": false
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "adee7b1dd04178f6d0c5dcfddb67d02a",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "7ef7512de2745651a9e4c3b57323c850",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "6e955d70c55e13213d103fd0f40cb61d",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "88c8724dc53ce9e040ad4dd53a254df2",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "ed7cc98f1f1811ed307d50d0d322202b",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "263c719f01da6aedcbdb2af39851320d",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "ed5e072eff0824a231d17da0a7f452f6",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "65f8e1375bc41470a3eedaf8d9c722af",
+   "heading": "Next steps",
+   "relevant": false
+  }
+ ],
+ "etag": "\"prop6MGNixSYX/1KC3YKFgchyfI=\"",
+ "extractor_version": 1,
+ "last_modified": "Tue, 17 Nov 2026 00:42:05 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys"
+}

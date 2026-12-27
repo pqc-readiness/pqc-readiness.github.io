@@ -1,0 +1,266 @@
+{
+ "blocks": [
+  {
+   "excerpt": "Post Quantum Crypto Tech Blog",
+   "hash": "0b0d31c93e55f9596ae3a31714c1240a",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Azure Front Door now Supports Post-Quantum Resilient Hybrid TLS 1.3",
+   "hash": "5363a7d9b61216ad4879a0ec4c341867",
+   "heading": "Azure Front Door now Supports Post-Quantum Resilient Hybrid TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "MichaelHoward-MSFT",
+   "hash": "a4507197ec1aac0a18d5325490c936c6",
+   "heading": "Azure Front Door now Supports Post-Quantum Resilient Hybrid TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Microsoft",
+   "hash": "9fbf261b62c1d7c00db73afb81dd97fd",
+   "heading": "Azure Front Door now Supports Post-Quantum Resilient Hybrid TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Azure Front Door now supports TLS 1.3 hybrid key-establishment groups, providing post-quantum-resil…",
+   "hash": "17882ca47d4d2e2747372708560063ce",
+   "heading": "Azure Front Door now supports TLS 1.3 hybrid key-establishment groups, providing post-quantum-resil…",
+   "relevant": true
+  },
+  {
+   "hash": "d3db5338aae140c5cc04ac37690aa4f9",
+   "heading": "Introduction",
+   "relevant": false
+  },
+  {
+   "excerpt": "Azure Front Door provides a global edge for modern applications, combining content delivery, HTTP l…",
+   "hash": "b78414f4c4b9edd57532378f43e32aec",
+   "heading": "Introduction",
+   "relevant": true
+  },
+  {
+   "excerpt": "The Azure Front Door team has enabled hybrid post-quantum key establishment for inbound TLS 1.3. Fr…",
+   "hash": "f0675bec86367eeff72fb4f3b944ef51",
+   "heading": "Introduction",
+   "relevant": true
+  },
+  {
+   "excerpt": "When a client supports hybrid post-quantum TLS, the session uses quantum-resilient key establishmen…",
+   "hash": "66ae29621559c9dc93a82a71976574ff",
+   "heading": "Introduction",
+   "relevant": true
+  },
+  {
+   "excerpt": "The immediate risk is harvest now, decrypt later (HNDL): adversaries can retain traffic captured to…",
+   "hash": "b72a89347f85f1890dd35330d30dd906",
+   "heading": "Introduction",
+   "relevant": true
+  },
+  {
+   "hash": "cc0fe042ae0261022aec80614aecb473",
+   "heading": "What the AFD team built",
+   "relevant": false
+  },
+  {
+   "excerpt": "Azure Front Door terminates client-facing TLS at the edge and uses a separate connection to Azure s…",
+   "hash": "b29bc9744b5e29ae16ae27ceca5049bf",
+   "heading": "What the AFD team built",
+   "relevant": true
+  },
+  {
+   "excerpt": "For the client-facing segment shown in red below, Front Door supports Post Quantum groups such as S…",
+   "hash": "1a50657a671cbba1018db70d5e6e9252",
+   "heading": "What the AFD team built",
+   "relevant": true
+  },
+  {
+   "hash": "e725d2d28853cd4f2a74efd8ed704e13",
+   "heading": "What the AFD team built",
+   "relevant": false
+  },
+  {
+   "hash": "598b475fb52360da98db2a85805a99a0",
+   "heading": "How Azure Front Door works in this model",
+   "relevant": false
+  },
+  {
+   "hash": "11b492d2ba3408ab9bb47d768db3b51b",
+   "heading": "How Azure Front Door works in this model",
+   "relevant": false
+  },
+  {
+   "excerpt": "This managed edge capability lets customers begin PQC migration without immediately updating every…",
+   "hash": "7f8315233f8c0d4674a3ff1fbfa3eada",
+   "heading": "How Azure Front Door works in this model",
+   "relevant": true
+  },
+  {
+   "excerpt": "Over time, Azure Front Door will extend hybrid PQC TLS 1.3 From Azure Front Door Edge locations to…",
+   "hash": "a3e9fda28d4d323d961fddb9a74fb81e",
+   "heading": "How Azure Front Door works in this model",
+   "relevant": true
+  },
+  {
+   "hash": "8a5e7f60a278e20b2f7dc95843291385",
+   "heading": "Cryptographic design",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLS 1.3 hybrid key establishment combines classical elliptic-curve exchange with ML-KEM. The sessio…",
+   "hash": "b98d30c711f9ac0f2742f865894137dc",
+   "heading": "Cryptographic design",
+   "relevant": true
+  },
+  {
+   "hash": "d5f646788aaa22027e5f373eb0f72ffa",
+   "heading": "Cryptographic design",
+   "relevant": false
+  },
+  {
+   "hash": "05085ac74900a6175df6418c661bff0e",
+   "heading": "Validation and performance",
+   "relevant": false
+  },
+  {
+   "excerpt": "Validation used three gates: compatibility testing, synthetic load testing, and matched production…",
+   "hash": "2c54f1720061a76fdea45832c1fd9f47",
+   "heading": "Validation and performance",
+   "relevant": true
+  },
+  {
+   "excerpt": "Synthetic tests showed low CPU overhead (less than 1%) for the primary ML-KEM-768 groups, while mat…",
+   "hash": "69fa1bed77538d7abd267954b16200fe",
+   "heading": "Validation and performance",
+   "relevant": true
+  },
+  {
+   "hash": "4ce65b7db22121c36f313451954239d2",
+   "heading": "Customer configuration and rollout",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLS 1.3 hybrid PQC is enabled by default; no customer action is required. Customers can additionall…",
+   "hash": "4ad6c65da790356ba7918ad8ae75d7b2",
+   "heading": "Customer configuration and rollout",
+   "relevant": true
+  },
+  {
+   "hash": "fba3b808ea82bd587b771a72c0304378",
+   "heading": "User Interface",
+   "relevant": false
+  },
+  {
+   "excerpt": "Below is an example of the new UI in the Azure Portal, notice how you can select a custom policy so…",
+   "hash": "d4b5be565e40456cbd7581e0f482e20e",
+   "heading": "User Interface",
+   "relevant": true
+  },
+  {
+   "hash": "de173ec9272e102dcb515a2bfc4bd424",
+   "heading": "Podcast Episode",
+   "relevant": false
+  },
+  {
+   "excerpt": "In Azure Security Podcast episode 134, Michael interviews Vlad and Kunal from the AFD team about th…",
+   "hash": "9ffa21c21574ce5c743c72ca609b3fbb",
+   "heading": "Podcast Episode",
+   "relevant": true
+  },
+  {
+   "hash": "761b7ad8ad439b2855fcbb611331c646",
+   "heading": "Summary",
+   "relevant": false
+  },
+  {
+   "excerpt": "Azure Front Door now supports. by default, TLS 1.3 hybrid ML-KEM key establishment, with classical…",
+   "hash": "f03119307d549aa03582e59695e9af39",
+   "heading": "Summary",
+   "relevant": true
+  },
+  {
+   "hash": "6ab936ad3728e6799990e5aee8e5d102",
+   "heading": "Summary",
+   "relevant": false
+  },
+  {
+   "hash": "a6a2729cbf6bcadce577a31f7f76201d",
+   "heading": "Thanks",
+   "relevant": false
+  },
+  {
+   "hash": "f806fc8c658f8f9b54c32310fd7fbc9b",
+   "heading": "Thanks",
+   "relevant": false
+  },
+  {
+   "hash": "f207b6ed8bef96c45fc9ea28eeac52e3",
+   "heading": "Thanks",
+   "relevant": false
+  },
+  {
+   "hash": "e76b18013e69dbf00fe73ef15316debe",
+   "heading": "Thanks",
+   "relevant": false
+  },
+  {
+   "hash": "68d0e0551201e49b8efda41f6f330bbc",
+   "heading": "Thanks",
+   "relevant": false
+  },
+  {
+   "hash": "d36ef41d07b2f32fbc042f4fb91e0031",
+   "heading": "Thanks",
+   "relevant": false
+  },
+  {
+   "hash": "c5829e4e113a94a4f2663079f13d7f6a",
+   "heading": "Thanks",
+   "relevant": false
+  },
+  {
+   "hash": "f78f5cc2d4e159b07cac57ca22d478bf",
+   "heading": "Thanks",
+   "relevant": false
+  },
+  {
+   "hash": "a4507197ec1aac0a18d5325490c936c6",
+   "heading": "Thanks",
+   "relevant": false
+  },
+  {
+   "hash": "9fbf261b62c1d7c00db73afb81dd97fd",
+   "heading": "Thanks",
+   "relevant": false
+  },
+  {
+   "hash": "d278f5d66e043bb4f42e4949a5bdfcc6",
+   "heading": "Thanks",
+   "relevant": false
+  },
+  {
+   "hash": "f42fb560ca6e1f91ec0cbffc7e9378fb",
+   "heading": "Thanks",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post Quantum Crypto Tech Blog",
+   "hash": "0b0d31c93e55f9596ae3a31714c1240a",
+   "heading": "Thanks",
+   "relevant": true
+  },
+  {
+   "excerpt": "Practical, Technical Microsoft and Azure Post Quantum Cryptography Information",
+   "hash": "6b08b2e9d79e400864209f69e08abcbd",
+   "heading": "Thanks",
+   "relevant": true
+  }
+ ],
+ "etag": "\"11085ypryjpbnlo-gzip\"",
+ "extractor_version": 1,
+ "last_modified": null,
+ "retrieved_on": "2026-12-27",
+ "url": "https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/azure-front-door-now-supports-post-quantum-resilient-hybrid-tls-1-3/4571081"
+}

@@ -1,0 +1,539 @@
+{
+ "blocks": [
+  {
+   "hash": "0cd0193fd4327cf4c48e71629c61a8de",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "c8c10d32528e84514293016dd2c95ceb",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "5f23186c66d1d390fcbb389083e4c0d3",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "426407e886f2320e9886c039578888d8",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "5c78494deff0416080befa999bb873f6",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "430110efb816b41aeb7c6f08008bc47e",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "c39d59428034da778a47f63b6fa7eba6",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "032a82aa894307d912869961933f0f8f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "a8adfd2e81e2a3b18d3482c6f13747a4",
+   "heading": "Networking and connectivity",
+   "relevant": false
+  },
+  {
+   "hash": "85dfde1560ee082d1d74b538226ec288",
+   "heading": "Networking and connectivity",
+   "relevant": false
+  },
+  {
+   "hash": "dbab2eb3ff871d95118bccb5356c024c",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "d6e63607dbef5536c48e2623e863e240",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "215075166299de8d034dce4adc358f60",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "d0960501f8971be812f2e5494426e08c",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "86f51b17077aee2d7885528286a00aa6",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "c51f323a889c82080ec150373304daa9",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "c11426922d036a428d7a181eec12da00",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "8cf6bbfa3284a8419990a9fc51bc3759",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "bd28595096b5bba933391d69518ed71c",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "2802fca195a9aaae0035698380ecb07c",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "c22eeef5e1ece819494c7d8ffe781bef",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "7cfd8fe47e979806a5c4e936189838bc",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "954e0b266c315e39b43c7da367b136ec",
+   "heading": "Deny public network access",
+   "relevant": false
+  },
+  {
+   "hash": "cb5be7a5954d337850ce1c6962fb9d07",
+   "heading": "Deny public network access",
+   "relevant": false
+  },
+  {
+   "hash": "d4df0dbd9a775ab3a34fffecfc2eae96",
+   "heading": "Deny public network access",
+   "relevant": false
+  },
+  {
+   "hash": "757a027ab4466f9d5a5828406ebfb2c0",
+   "heading": "Deny public network access",
+   "relevant": false
+  },
+  {
+   "hash": "5c3b708d5c37e9ec3326672fa6967131",
+   "heading": "Deny public network access",
+   "relevant": false
+  },
+  {
+   "hash": "0a12a86df93f0d7afe9aa0ed2866c6cb",
+   "heading": "Deny public network access",
+   "relevant": false
+  },
+  {
+   "hash": "17493f4f4f261bc8c382d7f9fcc5ce3a",
+   "heading": "Deny public network access",
+   "relevant": false
+  },
+  {
+   "hash": "32447d8bbfd362b334d01a65e913adca",
+   "heading": "Minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "374b811bd290e238da458fd5c9053869",
+   "heading": "Minimum TLS version",
+   "relevant": false
+  },
+  {
+   "excerpt": "Setting a minimum TLS version ensures a baseline level of compliance and guarantees support for new…",
+   "hash": "c607150318a7b9f26f344cfb031ff14a",
+   "heading": "Minimum TLS version",
+   "relevant": true
+  },
+  {
+   "excerpt": "Currently, the lowest minimum TLS version supported by Azure SQL Database is TLS 1.2. This version…",
+   "hash": "3199a91f8444eeeda61bcd78a0df9115",
+   "heading": "Minimum TLS version",
+   "relevant": true
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Minimum TLS version",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLS 1.0 and 1.1 are retired and no longer available.",
+   "hash": "4245567dfc11b989d7537d662f81dedc",
+   "heading": "Minimum TLS version",
+   "relevant": true
+  },
+  {
+   "hash": "f2eac9ff138d185ea8f9017f588cd1d2",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "82b418962cd6d711063d5e99a455d319",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "3cf083c28255868b5f464f8ed39b1db9",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "excerpt": "The default for the minimum TLS version is to allow all versions TLS 1.2 and above. After you enfor…",
+   "hash": "39e5a0e4f6387cee713c0feb374b7f3c",
+   "heading": "Configure minimum TLS version",
+   "relevant": true
+  },
+  {
+   "hash": "3e06689f1efe4c04d84451a823c7d513",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "adbf0bcc6986b51d285415fef9b09b54",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "5bf61180e4b9abc531c93f02f0b047a1",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "ed6e6d472acf39c4ff7670589d8ab1f2",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "08a34e8ebd1ced2efea4bf7ab36edcf7",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "d0960501f8971be812f2e5494426e08c",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "86f51b17077aee2d7885528286a00aa6",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "c51f323a889c82080ec150373304daa9",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "8cf6bbfa3284a8419990a9fc51bc3759",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "bd28595096b5bba933391d69518ed71c",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "8477e4a7b723ec4f6bab58418f4891b0",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "b40113314e9dd4cf6487f236db34f3ba",
+   "heading": "Identify client connections",
+   "relevant": false
+  },
+  {
+   "excerpt": "You can use the Azure portal and SQL audit logs to identify clients that are connecting using TLS 1…",
+   "hash": "0dcb8909df01377662b4c27339111385",
+   "heading": "Identify client connections",
+   "relevant": true
+  },
+  {
+   "hash": "a3a8f9e65e42348737562c5beb8c8369",
+   "heading": "Identify client connections",
+   "relevant": false
+  },
+  {
+   "hash": "7bc80f815fda3ed26ff4e38a64b9ba2e",
+   "heading": "Identify client connections",
+   "relevant": false
+  },
+  {
+   "hash": "9a53d5238b9259424f8e6c77a3028284",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "99a7dac18c9b4a2c6f9635fabaa27df1",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "5de802030b764c1ee0db15b8179a2816",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "13dcd6b182a485177e8dcc5581027970",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "d0960501f8971be812f2e5494426e08c",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "86f51b17077aee2d7885528286a00aa6",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "c51f323a889c82080ec150373304daa9",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "15a0e3766b942728629c0cd0cea86f82",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "e7701c0a086cce39a9450b91c13da5a1",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "bd28595096b5bba933391d69518ed71c",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "f9634ee5f7c575c29088856d930bf15e",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "Upcoming TLS 1.0 and 1.1 retirement changes FAQ",
+   "hash": "d8c5f716df2db7e3d428704f253268de",
+   "heading": "Upcoming TLS 1.0 and 1.1 retirement changes FAQ",
+   "relevant": true
+  },
+  {
+   "excerpt": "Azure has announced that support for older TLS versions (TLS 1.0, and 1.1) ends August 31, 2025. Fo…",
+   "hash": "3d40a16b4a08684dd156a2d5f60c8091",
+   "heading": "Upcoming TLS 1.0 and 1.1 retirement changes FAQ",
+   "relevant": true
+  },
+  {
+   "excerpt": "Starting November 2024, you'll no longer be able to set the minimal TLS version for Azure SQL Datab…",
+   "hash": "bb3420f2b57c3142490400d46cc2a52c",
+   "heading": "Upcoming TLS 1.0 and 1.1 retirement changes FAQ",
+   "relevant": true
+  },
+  {
+   "excerpt": "Why is TLS 1.0 and 1.1 being retired?",
+   "hash": "10d0b6e23dda7e2e8ed1aa7de6876fb8",
+   "heading": "Why is TLS 1.0 and 1.1 being retired?",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS versions 1.0 and 1.1 are outdated and no longer meet modern security standards. They're being r…",
+   "hash": "b2b4e8c3b83374ae2ad85ecf88a7db07",
+   "heading": "Why is TLS 1.0 and 1.1 being retired?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Reduce exposure to known vulnerabilities.",
+   "hash": "6ca9f67093a0d6e1b9ccaebfa3092aac",
+   "heading": "Why is TLS 1.0 and 1.1 being retired?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Align with industry best practices and compliance requirements.",
+   "hash": "814a3850a0b0eb3eea77974ee362ce9b",
+   "heading": "Why is TLS 1.0 and 1.1 being retired?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Ensure clients are using stronger encryption protocols like TLS 1.2 or TLS 1.3.",
+   "hash": "5d02befbe057966d3dce5e70ec9ca63d",
+   "heading": "Why is TLS 1.0 and 1.1 being retired?",
+   "relevant": true
+  },
+  {
+   "excerpt": "What happens if TLS 1.0 and 1.1 are used after August 31, 2025?",
+   "hash": "819890570deee6c25e765d1bdc29855c",
+   "heading": "What happens if TLS 1.0 and 1.1 are used after August 31, 2025?",
+   "relevant": true
+  },
+  {
+   "excerpt": "After August 31, 2025, TLS 1.0 and 1.1 will no longer be supported, and connections using TLS 1.0 a…",
+   "hash": "5656df2e90ff198e3620f66039ba53eb",
+   "heading": "What happens if TLS 1.0 and 1.1 are used after August 31, 2025?",
+   "relevant": true
+  },
+  {
+   "excerpt": "How can I check if my SQL Database, SQL Managed Instance, Cosmos DB, or MySQL instances are using T…",
+   "hash": "e824a3b85e764594727f40c1dd1e77d3",
+   "heading": "How can I check if my SQL Database, SQL Managed Instance, Cosmos DB, or MySQL instances are using T…",
+   "relevant": true
+  },
+  {
+   "excerpt": "To identify clients that are connecting to your Azure SQL Database using TLS 1.0 and 1.1, SQL audit…",
+   "hash": "48d6d4398ee087e0d77505b3eff5a424",
+   "heading": "How can I check if my SQL Database, SQL Managed Instance, Cosmos DB, or MySQL instances are using T…",
+   "relevant": true
+  },
+  {
+   "excerpt": "To identify clients that are connecting to your Azure SQL Managed Instance using TLS 1.0 and 1.1, a…",
+   "hash": "95190bd1534029b100a770e0d0ecc7fd",
+   "heading": "How can I check if my SQL Database, SQL Managed Instance, Cosmos DB, or MySQL instances are using T…",
+   "relevant": true
+  },
+  {
+   "excerpt": "To verify the minimum TLS version of your Azure Cosmos DB, get the current value of the minimalTlsV…",
+   "hash": "c7b37de32433d5292b8cef04c08e25aa",
+   "heading": "How can I check if my SQL Database, SQL Managed Instance, Cosmos DB, or MySQL instances are using T…",
+   "relevant": true
+  },
+  {
+   "excerpt": "To verify the minimum TLS version configured for your Azure Database for MySQL Server, check the va…",
+   "hash": "92753321bd5ee871f977eded69ea5a7a",
+   "heading": "How can I check if my SQL Database, SQL Managed Instance, Cosmos DB, or MySQL instances are using T…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Why was my service flagged if I've already configured TLS 1.2?",
+   "hash": "add894d84aaa518bfd0641842a0ed2af",
+   "heading": "Why was my service flagged if I've already configured TLS 1.2?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Services might be incorrectly flagged due to:",
+   "hash": "b94d228e0c8218b767723a12f8ac5f66",
+   "heading": "Why was my service flagged if I've already configured TLS 1.2?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Intermittent fallback to older TLS versions by legacy clients.",
+   "hash": "3a6d0d05776bec9e1a4e25948d63269f",
+   "heading": "Why was my service flagged if I've already configured TLS 1.2?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Misconfigured client libraries or connection strings that don't enforce TLS 1.2.",
+   "hash": "b04d9da2353341fcd2617262bd81a5ca",
+   "heading": "Why was my service flagged if I've already configured TLS 1.2?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Telemetry lag or false positives in detection logic.",
+   "hash": "51b8cd1b65b4961ad059124cc20ada6b",
+   "heading": "Why was my service flagged if I've already configured TLS 1.2?",
+   "relevant": true
+  },
+  {
+   "hash": "2f27777e4296c9750eb01532d6dd6856",
+   "heading": "What should I do if I received a retirement notice in error?",
+   "relevant": false
+  },
+  {
+   "excerpt": "If your server or database is already configured with minimum TLS 1.2, or configured with no minimu…",
+   "hash": "58dd137c83b6b4311ec6400a678f3f36",
+   "heading": "What should I do if I received a retirement notice in error?",
+   "relevant": true
+  },
+  {
+   "excerpt": "What happens if my application or client library doesn't support TLS 1.2?",
+   "hash": "5f51612bbdedee9acef84abad434b125",
+   "heading": "What happens if my application or client library doesn't support TLS 1.2?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Connections will fail once TLS 1.0/1.1 are disabled. You must upgrade your client libraries, driver…",
+   "hash": "88ba945d1d9e9f0dd836ee0a94b07343",
+   "heading": "What happens if my application or client library doesn't support TLS 1.2?",
+   "relevant": true
+  },
+  {
+   "hash": "9bebffdcd6a3502e76621cb643e0a1f5",
+   "heading": "What if my server is configured with no minimum TLS version?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Servers configured with no minimum TLS version and connecting with TLS 1.0/1.1 should be upgraded t…",
+   "hash": "ae6a18ce355d8ff178b07bd7476128af",
+   "heading": "What if my server is configured with no minimum TLS version?",
+   "relevant": true
+  },
+  {
+   "hash": "35578fb323bb7a5781f171d99e204fe6",
+   "heading": "How will I be notified about TLS retirement for my resources?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Email reminders will continue leading up to the retirement of TLS 1.0 and 1.1 in August.",
+   "hash": "bc1924d8334c7601a7cb7de6b175e529",
+   "heading": "How will I be notified about TLS retirement for my resources?",
+   "relevant": true
+  },
+  {
+   "hash": "b9bbaa4d7e33261b01e293d6e5212bba",
+   "heading": "Who can I contact if I need help with validating or with updating my TLS settings?",
+   "relevant": false
+  },
+  {
+   "hash": "2445b5eda1753f96f67ddaeed4cb9fec",
+   "heading": "Who can I contact if I need help with validating or with updating my TLS settings?",
+   "relevant": false
+  },
+  {
+   "hash": "96aa985125d912e782fd198c3cf14e5e",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "6e2b740ac844733591486ec71c14b08a",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "4f3dfdb8349bc738d581101db4e9a2ce",
+   "heading": "Related content",
+   "relevant": false
+  }
+ ],
+ "etag": "\"EXtfl2URf7XQiFFB3+5Hyjrrh9U=\"",
+ "extractor_version": 1,
+ "last_modified": "Sat, 12 Dec 2026 22:04:38 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/azure-sql/database/connectivity-settings"
+}

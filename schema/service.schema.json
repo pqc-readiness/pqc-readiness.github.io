@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azure-pqc-readiness.invalid/schema/service.schema.json",
+  "title": "Azure PQC service record",
+  "description": "One Azure service and its DOCUMENTED cryptographic capabilities. Rules that JSON Schema cannot express live in scripts/catalog_lib.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "service", "capabilities", "configuration", "evidence", "verification", "notes"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "service": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "provider", "category", "resource_types", "summary"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "name": { "$ref": "#/$defs/text" },
+        "provider": { "const": "Microsoft Azure" },
+        "category": {
+          "enum": ["networking", "compute", "containers", "storage", "databases", "security"]
+        },
+        "resource_types": {
+          "description": "Azure Resource Manager types. The join key for a future readiness scanner.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^Microsoft\\.[A-Za-z]+(/[A-Za-z]+)+$" }
+        },
+        "summary": { "$ref": "#/$defs/text" }
+      }
+    },
+    "capabilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/capability" }
+    },
+    "configuration": {
+      "description": "Configuration for hybrid PQC key exchange. Flags are null when no such capability is publicly confirmed.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["customer_action_required", "configurable", "summary", "policies", "prerequisites"],
+      "properties": {
+        "customer_action_required": { "type": ["boolean", "null"] },
+        "configurable": { "type": ["boolean", "null"] },
+        "summary": { "$ref": "#/$defs/text" },
+        "policies": { "type": "array", "items": { "$ref": "#/$defs/policy" } },
+        "prerequisites": { "$ref": "#/$defs/textList" }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/evidence" }
+    },
+    "verification": {
+      "description": "Verification of the service's hybrid PQC key exchange record.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["evidence_status", "last_verified", "method"],
+      "properties": {
+        "evidence_status": { "$ref": "#/$defs/evidenceStatus" },
+        "last_verified": { "$ref": "#/$defs/nullableDate" },
+        "method": { "$ref": "#/$defs/text" }
+      }
+    },
+    "notes": { "$ref": "#/$defs/textList" }
+  },
+  "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 80 },
+    "text": { "type": "string", "minLength": 1, "pattern": "\\S" },
+    "textList": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+    "nullableDate": {
+      "description": "ISO 8601 calendar date, or null when unknown. Never guess.",
+      "type": ["string", "null"],
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "evidenceStatus": {
+      "enum": ["confirmed", "partially_confirmed", "insufficient_for_confirmation", "conflicting_evidence"]
+    },
+    "capability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "name", "type", "protocol", "protocol_version", "status", "status_basis", "pqc_relevance",
+        "evidence_status", "evidence_refs", "algorithms", "connection_scope", "requirements", "fallback", "limitations"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "name": { "$ref": "#/$defs/text" },
+        "type": {
+          "enum": ["key_exchange", "digital_signature", "transport_security", "symmetric_encryption", "key_wrapping", "certificate_management"]
+        },
+        "protocol": { "type": ["string", "null"], "minLength": 1 },
+        "protocol_version": {
+          "description": "Null when the documentation does not state a version.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "status": {
+          "description": "private_preview is a known value, but validation rejects it in this public catalog.",
+          "enum": ["generally_available", "public_preview", "private_preview", "phased_rollout", "planned", "not_publicly_confirmed", "deprecated"]
+        },
+        "status_basis": {
+          "description": "Why this status was chosen, especially where Microsoft does not use the same label.",
+          "$ref": "#/$defs/text"
+        },
+        "pqc_relevance": {
+          "description": "hybrid_pqc: concerns hybrid post-quantum key exchange. quantum_resistant: documented as quantum-resistant but not hybrid key exchange. prerequisite: needed for hybrid PQC, not evidence of it. none: no post-quantum claim.",
+          "enum": ["hybrid_pqc", "quantum_resistant", "prerequisite", "none"]
+        },
+        "evidence_status": { "$ref": "#/$defs/evidenceStatus" },
+        "evidence_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/slug" }
+        },
+        "algorithms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "class"],
+            "properties": {
+              "name": { "$ref": "#/$defs/text" },
+              "class": { "enum": ["hybrid_pqc", "pqc", "classical", "symmetric"] }
+            }
+          }
+        },
+        "connection_scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["supported", "not_covered", "not_verified"],
+          "properties": {
+            "supported": { "$ref": "#/$defs/connectionList" },
+            "not_covered": { "$ref": "#/$defs/connectionList" },
+            "not_verified": { "$ref": "#/$defs/connectionList" }
+          }
+        },
+        "requirements": { "$ref": "#/$defs/textList" },
+        "fallback": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["behavior", "description"],
+          "properties": {
+            "behavior": { "enum": ["classical", "older_protocol", "none", "not_documented", "not_applicable"] },
+            "description": { "$ref": "#/$defs/text" }
+          }
+        },
+        "limitations": { "$ref": "#/$defs/textList" }
+      }
+    },
+    "connectionList": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["connection", "detail"],
+        "properties": {
+          "connection": {
+            "enum": [
+              "client_to_edge", "edge_to_origin",
+              "client_to_service", "service_to_service",
+              "client_to_gateway", "gateway_to_backend", "site_to_gateway", "gateway_to_gateway",
+              "client_to_frontend", "frontend_to_worker",
+              "client_to_file_share_smb", "client_to_file_share_nfs", "client_to_file_share_rest",
+              "client_to_api_server", "api_server_to_node", "client_to_ingress", "ingress_to_pod", "pod_to_pod"
+            ]
+          },
+          "detail": { "$ref": "#/$defs/text" }
+        }
+      }
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "description", "is_default", "hybrid_groups", "classical_groups", "group_selection"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "name": { "$ref": "#/$defs/text" },
+        "description": { "$ref": "#/$defs/text" },
+        "is_default": { "type": "boolean" },
+        "hybrid_groups": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" } },
+        "classical_groups": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" } },
+        "group_selection": {
+          "description": "fixed: all listed groups are enabled. customer_selected: the customer picks from the listed groups.",
+          "enum": ["fixed", "customer_selected"]
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "title", "url", "published_date", "last_checked"],
+      "properties": {
+        "id": { "$ref": "#/$defs/slug" },
+        "type": { "enum": ["microsoft_learn", "azure_announcement", "microsoft_blog"] },
+        "title": { "$ref": "#/$defs/text" },
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "published_date": { "$ref": "#/$defs/nullableDate" },
+        "last_checked": {
+          "description": "When the page was last retrieved and read. Not the same as verification.last_verified.",
+          "$ref": "#/$defs/nullableDate"
+        }
+      }
+    }
+  }
+}

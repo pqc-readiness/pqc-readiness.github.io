@@ -1,0 +1,286 @@
+{
+ "blocks": [
+  {
+   "hash": "d1b948bd6d8cdaf1a8dd654ae409d55e",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "97705ed4926b9184282d95dd4edfdead",
+   "heading": "How minimum TLS version enforcement works in Azure Cosmos DB",
+   "relevant": false
+  },
+  {
+   "hash": "265b2fea04a4a3a2b49c4cdd87bb636d",
+   "heading": "How minimum TLS version enforcement works in Azure Cosmos DB",
+   "relevant": false
+  },
+  {
+   "excerpt": "The minimum service-wide accepted version is TLS 1.2 . This selection can be changed on a per-accou…",
+   "hash": "9343cf6248282c54f691c0e4a3919889",
+   "heading": "How minimum TLS version enforcement works in Azure Cosmos DB",
+   "relevant": true
+  },
+  {
+   "hash": "098220b5188635cd9625e801f88f7c4f",
+   "heading": "How to set the minimum TLS version for my Cosmos DB database account",
+   "relevant": false
+  },
+  {
+   "hash": "a7f00f05ed6dff29caed2ad820f95e93",
+   "heading": "How to set the minimum TLS version for my Cosmos DB database account",
+   "relevant": false
+  },
+  {
+   "excerpt": "Tls12 for setting the minimum version to TLS 1.2",
+   "hash": "d70e4088002f6d3b3d728f166d21b255",
+   "heading": "How to set the minimum TLS version for my Cosmos DB database account",
+   "relevant": true
+  },
+  {
+   "hash": "4c86b1d7596309046d45956843a0d52c",
+   "heading": "How to set the minimum TLS version for my Cosmos DB database account",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "How to set the minimum TLS version for my Cosmos DB database account",
+   "relevant": false
+  },
+  {
+   "excerpt": "Starting August 31, 2025, all Cosmos DB database accounts must use Transport Layer Security (TLS) 1…",
+   "hash": "ade62d383f8733d98f02941e255dfa5e",
+   "heading": "How to set the minimum TLS version for my Cosmos DB database account",
+   "relevant": true
+  },
+  {
+   "excerpt": "Effective March 31, 2025, support for TLS 1.3 is enabled for Azure Cosmos DB.",
+   "hash": "50eb555912bf7744e429e06954116abd",
+   "heading": "How to set the minimum TLS version for my Cosmos DB database account",
+   "relevant": true
+  },
+  {
+   "hash": "47a56caf6e6cde9c2cba1f0dc46ff2dc",
+   "heading": "Set minimum TLS protocol using the Azure portal",
+   "relevant": false
+  },
+  {
+   "excerpt": "This self-serve feature is available in the Azure portal while creating and editing an account. Azu…",
+   "hash": "f8a5c43d5a8d41a5f0ae3eb37d0cd2dc",
+   "heading": "Set minimum TLS protocol using the Azure portal",
+   "relevant": true
+  },
+  {
+   "excerpt": "MongoDB: TLS 1.2",
+   "hash": "d37aa012efc2c2b04db60439d0ede0d3",
+   "heading": "Set minimum TLS protocol using the Azure portal",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cassandra: TLS 1.2",
+   "hash": "d2c2bc26032cfbe3792682b745eea2d2",
+   "heading": "Set minimum TLS protocol using the Azure portal",
+   "relevant": true
+  },
+  {
+   "excerpt": "Table, SQL and Graph: TLS 1.2",
+   "hash": "b94e6466e7078803bbe21059b1474af9",
+   "heading": "Set minimum TLS protocol using the Azure portal",
+   "relevant": true
+  },
+  {
+   "hash": "a5f483733285092570234f7beb2ae6d4",
+   "heading": "Steps to set minimum TLS protocol while creating an account",
+   "relevant": false
+  },
+  {
+   "excerpt": "If you're using an API Kind that only supports TLS 1.2, you'll notice in the Networking tab that th…",
+   "hash": "ac5d37259296c2686803d356589b3ae4",
+   "heading": "Steps to set minimum TLS protocol while creating an account",
+   "relevant": true
+  },
+  {
+   "hash": "0f111133721a0b32a7be1b720bea53fb",
+   "heading": "Steps to set minimum TLS protocol while creating an account",
+   "relevant": false
+  },
+  {
+   "hash": "17bf2f1e0d744b46cd00a6ce943bad20",
+   "heading": "Steps to set minimum TLS protocol while creating an account",
+   "relevant": false
+  },
+  {
+   "hash": "7d0cc0c52276cb05458edef5c251e741",
+   "heading": "Steps to set the minimum TLS protocol while editing an account",
+   "relevant": false
+  },
+  {
+   "hash": "5f95ecfa2809c3159615692194b0e5ee",
+   "heading": "Steps to set the minimum TLS protocol while editing an account",
+   "relevant": false
+  },
+  {
+   "hash": "e4761a62a06485a613aa70be0e120583",
+   "heading": "Steps to set the minimum TLS protocol while editing an account",
+   "relevant": false
+  },
+  {
+   "excerpt": "You'll find the Minimum Transport Layer Security Protocol option. If you're using an API Kind that…",
+   "hash": "e5706dbbe890567e29789526a5ff040b",
+   "heading": "Steps to set the minimum TLS protocol while editing an account",
+   "relevant": true
+  },
+  {
+   "hash": "f241a4c028fc17b13eb18fc591f56977",
+   "heading": "Steps to set the minimum TLS protocol while editing an account",
+   "relevant": false
+  },
+  {
+   "hash": "256b0b35c0829c72993e0238fbb65cef",
+   "heading": "Steps to set the minimum TLS protocol while editing an account",
+   "relevant": false
+  },
+  {
+   "hash": "21a709728d91f4dabd3c02ee218fe6fd",
+   "heading": "Set via Azure CLI",
+   "relevant": false
+  },
+  {
+   "hash": "c42ed8c2ce3cc61c956e29ba2bf94245",
+   "heading": "Set via Azure CLI",
+   "relevant": false
+  },
+  {
+   "hash": "5b03aaa56d06efa08ed5ee38dca1dfa0",
+   "heading": "Set via Azure CLI",
+   "relevant": false
+  },
+  {
+   "hash": "86dd6b3dbab738ec5b5cc9cb93e0fd14",
+   "heading": "Set via Azure PowerShell",
+   "relevant": false
+  },
+  {
+   "hash": "3a561b70cbe8242864910f2b0ad777b8",
+   "heading": "Set via Azure PowerShell",
+   "relevant": false
+  },
+  {
+   "hash": "057186d4d4195d04b7abab8a1a164eff",
+   "heading": "Set via Azure PowerShell",
+   "relevant": false
+  },
+  {
+   "hash": "7a38e394eecb0b6b018db1fa1c9f4e24",
+   "heading": "Set via ARM template",
+   "relevant": false
+  },
+  {
+   "hash": "daf350247c2455c8bd6b5e21970b9f11",
+   "heading": "Set via ARM template",
+   "relevant": false
+  },
+  {
+   "hash": "024a94a9a644227f18c0efa26b7eb24a",
+   "heading": "Set via ARM template",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Set via ARM template",
+   "relevant": false
+  },
+  {
+   "hash": "3a7f1b8bbad6053551a5e8353eec2a28",
+   "heading": "Set via ARM template",
+   "relevant": false
+  },
+  {
+   "hash": "ce37e44ea9a711a1c229b49d777d573a",
+   "heading": "For new accounts",
+   "relevant": false
+  },
+  {
+   "hash": "3979da74b3fd727b4ead3c1f104a050b",
+   "heading": "For new accounts",
+   "relevant": false
+  },
+  {
+   "hash": "3abf5ce8ac9379574236a1bd4cf371f4",
+   "heading": "For new accounts",
+   "relevant": false
+  },
+  {
+   "hash": "936166dd059a721c799f180a23f73c6c",
+   "heading": "For new accounts",
+   "relevant": false
+  },
+  {
+   "hash": "1ba8fc204ccb9ed82f5784d2c89c8f34",
+   "heading": "How to verify minimum TLS version enforcement",
+   "relevant": false
+  },
+  {
+   "hash": "81bd19b309a7efb40c80c589dc91ed0a",
+   "heading": "How to verify minimum TLS version enforcement",
+   "relevant": false
+  },
+  {
+   "hash": "e207494cb625ddde63086dcef325d2ff",
+   "heading": "How to verify minimum TLS version enforcement",
+   "relevant": false
+  },
+  {
+   "hash": "c57b031e575540bc87fc1752ae8649d1",
+   "heading": "Get current value via Azure CLI",
+   "relevant": false
+  },
+  {
+   "hash": "0d43fdf637ecbc8facb65b171e7fd2f3",
+   "heading": "Get current value via Azure CLI",
+   "relevant": false
+  },
+  {
+   "hash": "f6a7addf9272b1f1eacbc085ca2b2c66",
+   "heading": "Get current value via Azure CLI",
+   "relevant": false
+  },
+  {
+   "hash": "181933c0a2ed28e9e27ae8530e3fe403",
+   "heading": "Get current value via Azure PowerShell",
+   "relevant": false
+  },
+  {
+   "hash": "b891c4cf19e0ae1765362284d1e12732",
+   "heading": "Get current value via Azure PowerShell",
+   "relevant": false
+  },
+  {
+   "hash": "2f1e027e1c785cb5deb7b1e418755210",
+   "heading": "Get current value via Azure PowerShell",
+   "relevant": false
+  },
+  {
+   "hash": "96aa985125d912e782fd198c3cf14e5e",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "excerpt": "Prepare for upcoming TLS 1.3 support for Azure Cosmos DB",
+   "hash": "4fb0e539bf2bef9799580d31414bcc64",
+   "heading": "Related content",
+   "relevant": true
+  },
+  {
+   "excerpt": "Moving to TLS 1.2 for Azure Cosmos DB",
+   "hash": "40c43dc0cbce9c238f4c18beed66da62",
+   "heading": "Related content",
+   "relevant": true
+  }
+ ],
+ "etag": "\"vXn+4KJzu2no8cTP4l0ypqxTRrQ=\"",
+ "extractor_version": 1,
+ "last_modified": "Mon, 24 Aug 2026 17:08:46 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/self-serve-minimum-tls-enforcement"
+}

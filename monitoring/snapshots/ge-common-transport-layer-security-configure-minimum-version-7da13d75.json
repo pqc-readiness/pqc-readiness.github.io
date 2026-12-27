@@ -1,0 +1,612 @@
+{
+ "blocks": [
+  {
+   "hash": "36564ce1a6208acfc6bed5d7518a04e7",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "c2b25c936886d1799fb7b95468a6d8a6",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "6243e644142fbcde00710b0d19d0353d",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Azure Storage supports two versions of the TLS protocol: 1.2 and 1.3. While Azure Storage now suppo…",
+   "hash": "b9a0d6abdbbe5b0521da49333109e696",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "97380187a878903ffe722b7bfd8d8ba9",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "763c3b6e85469623c6a2cf42f697276f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "491909372b69cfee89c19648b92bc588",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "f4ccffb313da23c2e215319753078546",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "5ffbdb2158c26e6483321e46f37cad29",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "The cipher suite used when clients send data to and receive data from a storage account depends on…",
+   "hash": "d23394a18180d08079af3709d3c2c7be",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "cb845ac080e1f84f53dba09a038feb09",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "93d7c04d0c62b73c48764e57e6e3f299",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "8b8052e28d12d52d136e5470f11ccf66",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "2ecd064cdb4c45b2c0dac0133a9ee5b7",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "c2076c90b328dd61beebab493854accc",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "34ea9acaac851171f82d79dbfae76245",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "e3cbab7ecd12e9f9694cc8fab341a284",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "23c301fa59ea81ffe5669a874f4adb59",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "5a7eeca57802c1e003fc496446911d32",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "4ed34ada8044f5517b5b5376cdfff419",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "d42528a82e44b9cc0ad4bc057f7ebfdf",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "6455cdc6cde340d9d92890a3d8d0e8ab",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "51144d507c59588855ce505446e8fbe4",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "e97bc4e4827937add9eef55912d1ec70",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "171042752e0a536e0726304ff0ab19c5",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "869caa219a95176296e3c577bcb9d11f",
+   "heading": "Detect the TLS version used by client applications",
+   "relevant": false
+  },
+  {
+   "hash": "33156ae24f0b6a49cd5b40d9a7775038",
+   "heading": "Query logged requests by TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "119ebe215d89c5549735a38861e916f6",
+   "heading": "Query logged requests by TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "a64d8f830674915809248889e18c0dd9",
+   "heading": "Query logged requests by TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "62c8b8e1e8411fa75f00287c58bd38b5",
+   "heading": "Query logged requests by TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "a4df9d038b94ff17e9e45054e998600c",
+   "heading": "Query logged requests by TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "32f179d5e8c94c58a240a41bd03a550d",
+   "heading": "Query logged requests by caller IP address and user agent header",
+   "relevant": false
+  },
+  {
+   "hash": "45fb3bda35bb70e48612489ed301b00b",
+   "heading": "Query logged requests by caller IP address and user agent header",
+   "relevant": false
+  },
+  {
+   "excerpt": "To determine which clients made requests with a version of TLS older than TLS 1.2 over the past sev…",
+   "hash": "c8b781f321e391fc7d6c34e7dbc5362d",
+   "heading": "Query logged requests by caller IP address and user agent header",
+   "relevant": true
+  },
+  {
+   "excerpt": "StorageBlobLogs | where TimeGenerated > ago(7d) and AccountName == \"<account-name>\" and TlsVersion…",
+   "hash": "90319c53233115667f6b0161b8a800ee",
+   "heading": "Query logged requests by caller IP address and user agent header",
+   "relevant": true
+  },
+  {
+   "hash": "97953bbd74ce0f81ec40c0d6b81fd88b",
+   "heading": "Remediate security risks with a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "df14273cf6f8d5f342ad8aac0956dbcf",
+   "heading": "Remediate security risks with a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Remediate security risks with a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "bb31ab16248ae44411510cb67ede00d7",
+   "heading": "Remediate security risks with a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "e854461b921741cbe60b95ec464827b7",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "4b79b52085a93e3abf0970040b87271c",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "20fae80226e3cf1785399bc60b367fbb",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "31f46361065fe810a6472237a287f307",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "d0960501f8971be812f2e5494426e08c",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "86f51b17077aee2d7885528286a00aa6",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "c51f323a889c82080ec150373304daa9",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "5cde0f1298f41f7d1c8b907a36992a7a",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "562ab60c9387c323405fad07f4c2fe91",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "d5eda9a6c2e7d494cbc34f39d92d0590",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "23c301fa59ea81ffe5669a874f4adb59",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "6097e880930e83b1221cc77e1f559df5",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "30a64f03e311561ea46bcb4c4cae62df",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "d086255dfb2c03b904aca92d2b9a88b5",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "0804b96d499dea0c11b62cfc9b6ce0ff",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "510cd1f1c6d83db8cc0a47bd65bb9421",
+   "heading": "Check the minimum required TLS version for multiple accounts",
+   "relevant": false
+  },
+  {
+   "hash": "5c1b8b371670652719652d056ee2e446",
+   "heading": "Check the minimum required TLS version for multiple accounts",
+   "relevant": false
+  },
+  {
+   "hash": "8eda5f33b84198301f273e688e88754f",
+   "heading": "Check the minimum required TLS version for multiple accounts",
+   "relevant": false
+  },
+  {
+   "hash": "7b1e6d01319c9d47b434ee53d0eb5e04",
+   "heading": "Check the minimum required TLS version for multiple accounts",
+   "relevant": false
+  },
+  {
+   "hash": "69fd649f23ea2dee483cef19a96fe9bc",
+   "heading": "Test the minimum TLS version from a client",
+   "relevant": false
+  },
+  {
+   "hash": "754a5c5cd0d22b90f0078135431b7ea0",
+   "heading": "Test the minimum TLS version from a client",
+   "relevant": false
+  },
+  {
+   "hash": "f53ffd37e2ee8f68396b25d0b052252c",
+   "heading": "Test the minimum TLS version from a client",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Test the minimum TLS version from a client",
+   "relevant": false
+  },
+  {
+   "hash": "36e2ae3c3a6a94ce9956f93b54b05ec9",
+   "heading": "Test the minimum TLS version from a client",
+   "relevant": false
+  },
+  {
+   "hash": "d90d5380c2d5f7fa0b720d1aebe2b959",
+   "heading": "Use Azure Policy to audit for compliance",
+   "relevant": false
+  },
+  {
+   "hash": "5df9ea12c4b9786796f58e26d87bb644",
+   "heading": "Use Azure Policy to audit for compliance",
+   "relevant": false
+  },
+  {
+   "hash": "afa7fa55abd98eb3b40f869c07bf8e87",
+   "heading": "Create a policy with an Audit effect",
+   "relevant": false
+  },
+  {
+   "hash": "b313c7aa9216329a2be895cbcffbb0a1",
+   "heading": "Create a policy with an Audit effect",
+   "relevant": false
+  },
+  {
+   "hash": "fa6aaa01e5d81a792dc2e8b920461097",
+   "heading": "Create a policy with an Audit effect",
+   "relevant": false
+  },
+  {
+   "hash": "24908331393b8ab2c695b27307cee744",
+   "heading": "Create a policy with an Audit effect",
+   "relevant": false
+  },
+  {
+   "hash": "1d31a17678348f34a1f53e0846ed7795",
+   "heading": "Create a policy with an Audit effect",
+   "relevant": false
+  },
+  {
+   "hash": "3ef39e065da5aea08c72fae2c25646dc",
+   "heading": "Create a policy with an Audit effect",
+   "relevant": false
+  },
+  {
+   "hash": "717814ed2d01196fbfe1d7cf37339f4b",
+   "heading": "Create a policy with an Audit effect",
+   "relevant": false
+  },
+  {
+   "hash": "b29b5f66d9f0884813b215284c1115cd",
+   "heading": "Create a policy with an Audit effect",
+   "relevant": false
+  },
+  {
+   "hash": "ebd259077b9e1fea9cf77009d83a08be",
+   "heading": "Create a policy with an Audit effect",
+   "relevant": false
+  },
+  {
+   "excerpt": "{ \"policyRule\": { \"if\": { \"allOf\": [ { \"field\": \"type\", \"equals\": \"Microsoft.Storage/storageAccount…",
+   "hash": "2add8324dad508e72f88588680bab1ba",
+   "heading": "Create a policy with an Audit effect",
+   "relevant": true
+  },
+  {
+   "hash": "ca8df6203b9b0e1ec8b1dc41621182b7",
+   "heading": "Create a policy with an Audit effect",
+   "relevant": false
+  },
+  {
+   "hash": "696a522413a80551bde40aeb0323c328",
+   "heading": "Assign the policy",
+   "relevant": false
+  },
+  {
+   "hash": "0c053c3baab500a88dc870c2bbd61aa1",
+   "heading": "Assign the policy",
+   "relevant": false
+  },
+  {
+   "hash": "8d08f63e36609c77652f5a1871829c77",
+   "heading": "Assign the policy",
+   "relevant": false
+  },
+  {
+   "hash": "24908331393b8ab2c695b27307cee744",
+   "heading": "Assign the policy",
+   "relevant": false
+  },
+  {
+   "hash": "e806a8f56fffba638265318f58b9e448",
+   "heading": "Assign the policy",
+   "relevant": false
+  },
+  {
+   "hash": "a1390345ac958ce3f976f4e39c15c767",
+   "heading": "Assign the policy",
+   "relevant": false
+  },
+  {
+   "hash": "e5a6d01fd279b8898a3c91f1556b5509",
+   "heading": "Assign the policy",
+   "relevant": false
+  },
+  {
+   "hash": "8a22982cc1cad796b3eb9dfa839ff438",
+   "heading": "Assign the policy",
+   "relevant": false
+  },
+  {
+   "hash": "642d5770b47549037da30487ad183d55",
+   "heading": "Assign the policy",
+   "relevant": false
+  },
+  {
+   "hash": "a6dabb1d4820091740429b7abe736b22",
+   "heading": "Assign the policy",
+   "relevant": false
+  },
+  {
+   "hash": "1d9a56937a5bcd7e1d4aa340ba3880f6",
+   "heading": "Assign the policy",
+   "relevant": false
+  },
+  {
+   "hash": "74eb7d06cd0e64973ac2cbbb578175be",
+   "heading": "View compliance report",
+   "relevant": false
+  },
+  {
+   "hash": "e93b98072f2926ab8142301b4ab4f8f2",
+   "heading": "View compliance report",
+   "relevant": false
+  },
+  {
+   "hash": "afd7d1fb3adc6e84b515017c9e8e749d",
+   "heading": "View compliance report",
+   "relevant": false
+  },
+  {
+   "hash": "6ea8179ee5b169f4e95c19a0b8ceb781",
+   "heading": "View compliance report",
+   "relevant": false
+  },
+  {
+   "hash": "24908331393b8ab2c695b27307cee744",
+   "heading": "View compliance report",
+   "relevant": false
+  },
+  {
+   "hash": "01bfd1717455f85e8114347aa0932684",
+   "heading": "View compliance report",
+   "relevant": false
+  },
+  {
+   "hash": "91e2ec59b16e71a1d9d7cc3ff0af414c",
+   "heading": "View compliance report",
+   "relevant": false
+  },
+  {
+   "hash": "b300771905e561500029dda9e3acca4a",
+   "heading": "View compliance report",
+   "relevant": false
+  },
+  {
+   "hash": "dfa9f914b8e3654d3ff91a54bfa68337",
+   "heading": "Use Azure Policy to enforce the minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "ac736bcbe73ea2e7aeba2cb3983e63c8",
+   "heading": "Use Azure Policy to enforce the minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "b4926c06bbac34e8d481badc419a49ab",
+   "heading": "Use Azure Policy to enforce the minimum TLS version",
+   "relevant": false
+  },
+  {
+   "excerpt": "To create a policy with a Deny effect for a minimum TLS version that's less than TLS 1.2, follow th…",
+   "hash": "da0d087009ac861c8531cba727b815ca",
+   "heading": "Use Azure Policy to enforce the minimum TLS version",
+   "relevant": true
+  },
+  {
+   "excerpt": "{ \"policyRule\": { \"if\": { \"allOf\": [ { \"field\": \"type\", \"equals\": \"Microsoft.Storage/storageAccount…",
+   "hash": "4888d1f132a0f9915629e2f3c83ac7df",
+   "heading": "Use Azure Policy to enforce the minimum TLS version",
+   "relevant": true
+  },
+  {
+   "hash": "dc633d1f8cacc0e0ca0aa3174611e406",
+   "heading": "Use Azure Policy to enforce the minimum TLS version",
+   "relevant": false
+  },
+  {
+   "excerpt": "The following image shows the error that occurs if you try to create a storage account with the min…",
+   "hash": "806edf5ab717906046800853429980e5",
+   "heading": "Use Azure Policy to enforce the minimum TLS version",
+   "relevant": true
+  },
+  {
+   "hash": "9d987b70c54beee7e3ea7b7536cc1604",
+   "heading": "Permissions necessary to require a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "7883f16ab133164199171d5c5880e880",
+   "heading": "Permissions necessary to require a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "e6b1ce990dea9c937ef19f23ad485dc5",
+   "heading": "Permissions necessary to require a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "bf9d6020d53cdf48a256234eae40c965",
+   "heading": "Permissions necessary to require a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "4ce59774c8fd6d4e2dd3a18e6d9d9ff2",
+   "heading": "Permissions necessary to require a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "1554e45d0317b7df2cba8a869d6e2606",
+   "heading": "Permissions necessary to require a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "42f481cf90468fdf628a966b2be3c169",
+   "heading": "Permissions necessary to require a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "1c7a51d3e0d39b5fca1179a8f55c65b8",
+   "heading": "Permissions necessary to require a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Permissions necessary to require a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "8ac1c2e2fcef5916501614ae0a67d6eb",
+   "heading": "Permissions necessary to require a minimum version of TLS",
+   "relevant": false
+  },
+  {
+   "hash": "fa80d5ac8dd79f75516ab27a702924b0",
+   "heading": "Network considerations",
+   "relevant": false
+  },
+  {
+   "hash": "d9290de23cb4ef7523e98a56f9360d80",
+   "heading": "Network considerations",
+   "relevant": false
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "681468d889c3e7b1079b3698996aac0f",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "f8ae7e9209109591f2e816578daf88b1",
+   "heading": "Next steps",
+   "relevant": false
+  }
+ ],
+ "etag": "\"mVFODxtvttkGs0XqiZETf1Qx+KQ=\"",
+ "extractor_version": 1,
+ "last_modified": "Mon, 26 Oct 2026 11:48:28 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/storage/common/transport-layer-security-configure-minimum-version"
+}

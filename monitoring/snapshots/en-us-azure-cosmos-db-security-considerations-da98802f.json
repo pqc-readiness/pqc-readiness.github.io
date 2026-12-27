@@ -1,0 +1,239 @@
+{
+ "blocks": [
+  {
+   "hash": "24c09d46c693d4655c2b56d652994683",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "98de6fb81c76f599e71ed4152605f9b5",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "6da624dba5235ba1f3901c904a78ea41",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "d0053766df2afe40fd39561039de9794",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "6264e6d91c6a50b84cd4b60f16e9c8c5",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "5ecd0f682bae4c61411ec2daadadbf47",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "09310f625e9a31a9437994b2f38cde08",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "02d7b8d4fbd77fec31f621b3448e20c5",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "58c2b8d481e4190195c4f83ffebe7215",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "5acdffa8d0344b48288733d2649e04a6",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "468ed29f0c7b179f2b60d41e666125fa",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "91c0c3602278a84581c3ffe021f78729",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "9e616bd0b67ed39c16a48e694d94c4e9",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "776d7132fdbd9444fd6ec539160b113c",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "642d73d8b847ebf5b1fa3e708139bb24",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "c37496ebeb21ca4a163c4e505b4285b2",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "e831beb04c008e58eea5cdccffa998e5",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "389477194db29525d54ac46dbb388635",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "29e536183155b5e7d3f999d589f3c810",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "1b13ba1251a91c197f82557e6a1aec07",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "ff6db0c1fd3a1d3f790ea0acf413b68d",
+   "heading": "Checklist",
+   "relevant": false
+  },
+  {
+   "hash": "aeed7212a83149649639e8756a5d5825",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "4fd6b0c779560a68cda9c852f773adfb",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "c0c0b16bbe7d9f096b833f789a8b8160",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "c11f7fc9662193ed3bbb000dac8aab20",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "74c81cb1e351079b9abfb53e6409e50c",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "de25158be43c40e0a9e4f3b0d643c352",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "e2b87d7491471e763c3844f2d97e3787",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "382d53c08f356fa70610654926bb2a4d",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "f7481599d11eb5f5e1f26a87d4aa0637",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "40e8811f98ea9d79a98683de4f2c1a6a",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "3164942b163bedc1f1364aa1e6e78fa1",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "87869dfa166d7a9d581943a93846d8bb",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "6e35b4b90bf554917179a054e0762015",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "239ebb76b28db34e53cff1bc1d4b4be2",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "196cd8a4d05c50e45820f3b7f17320f8",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "b0e8fd7b408beef53860696552dc6a59",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "8806d8efd703b0570d193abc0b06225e",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "6c17d4d7fe275ec6cf2716ff51544e79",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "e884ddb82675809922d1a260152bc03b",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "9a399ba475d6f1975140eef76560f058",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "336036490d7dee6458256b6d1512e752",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "e56a9c6bed16c3f820b07dbc6a82eb4f",
+   "heading": "How does Azure Cosmos DB secure my database?",
+   "relevant": false
+  },
+  {
+   "hash": "96aa985125d912e782fd198c3cf14e5e",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "2e56539424959fb4aeca6d3966791010",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "16191ff58bebcae51e1499e5b53e724e",
+   "heading": "Related content",
+   "relevant": false
+  }
+ ],
+ "etag": "\"EOQ9nd4RgxkMRt4H4F9MayvUumI=\"",
+ "extractor_version": 1,
+ "last_modified": "Mon, 24 Aug 2026 17:08:46 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/security-considerations"
+}

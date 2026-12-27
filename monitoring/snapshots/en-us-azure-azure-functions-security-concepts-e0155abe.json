@@ -1,0 +1,709 @@
+{
+ "blocks": [
+  {
+   "hash": "92a0bf2e85714e983753e3b7eb018ec4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "3da9781247d1568a43c6d7c4fdef2c3a",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "015e593cb58ef32a5fcbe39a5cad92fd",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "d8acd1b11c1f316a8e16cf825f5a203e",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "e46db833c851972acffd5c95e8de584a",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1eaadb8d4f8ae2c5c66ac086880793da",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "d15f36bca9ab09c00c406a4f14d99b8b",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "a0e01be11b3e4fa28c2b1be2a1624057",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b16d8ddd09b04a9b3a895dc2b18ad980",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "3cdd7ef67ea5c6323dd2d8f9b0911bcd",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "04acee39c069b8220a78715498e22e89",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "9ddcb46ed9f67b9bb937668a11dadf05",
+   "heading": "Secure operation",
+   "relevant": false
+  },
+  {
+   "hash": "add3e43b69b06e1d41611b1fb6c39684",
+   "heading": "Secure operation",
+   "relevant": false
+  },
+  {
+   "hash": "39e9e7f2a953e575a2d8abed223c33a7",
+   "heading": "Defender for Cloud",
+   "relevant": false
+  },
+  {
+   "hash": "31ea4e425b4e47f554decda4a880eeb0",
+   "heading": "Defender for Cloud",
+   "relevant": false
+  },
+  {
+   "hash": "64bb8c026e3a025c097b4ca709100e47",
+   "heading": "Log and monitor",
+   "relevant": false
+  },
+  {
+   "hash": "18598d1f31ae9319a1b33e41b141876b",
+   "heading": "Log and monitor",
+   "relevant": false
+  },
+  {
+   "hash": "4c6c4fa1fc8d953284de5c51b486aa9f",
+   "heading": "Log and monitor",
+   "relevant": false
+  },
+  {
+   "hash": "af36bedf4aff03ecc7c0a052228c6559",
+   "heading": "Log and monitor",
+   "relevant": false
+  },
+  {
+   "hash": "58380e0bea1057dd0451bc05891f443e",
+   "heading": "Log and monitor",
+   "relevant": false
+  },
+  {
+   "hash": "6ff496fe959cbd5bb77a089545fb069d",
+   "heading": "Secure HTTP endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "93efbd82a2edaa458b3548a80f725036",
+   "heading": "Secure HTTP endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "1baef36f874bc2ddcc752b6d88b3a0f7",
+   "heading": "Secure HTTP endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "936060551939f9df5ca514ba941e4012",
+   "heading": "Secure HTTP endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "aa63d9b537fd89fd28f510184e11763e",
+   "heading": "Secure HTTP endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "0a4d75dc6a1d1cc756b36ce9c6d2157c",
+   "heading": "Secure HTTP endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "d180db588c4c8275e296e1dd96a3e619",
+   "heading": "Secure HTTP endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "c2a020bb3625bd690aee3313dd50c3e8",
+   "heading": "Secure HTTP endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "1baef36f874bc2ddcc752b6d88b3a0f7",
+   "heading": "Require HTTPS",
+   "relevant": false
+  },
+  {
+   "hash": "ad4a7097f49598251ca6d6f325d78a10",
+   "heading": "Require HTTPS",
+   "relevant": false
+  },
+  {
+   "hash": "5a1bf0fc5a713a36c0645949d8cfff9a",
+   "heading": "Require HTTPS",
+   "relevant": false
+  },
+  {
+   "hash": "1d0acba2dc8bacc200991ed6091cc023",
+   "heading": "Require HTTPS",
+   "relevant": false
+  },
+  {
+   "excerpt": "You only need to manage certificates when you use a custom domain name, need your function code to…",
+   "hash": "9377006a5ad5bdbd52e4b876d31a9167",
+   "heading": "Require HTTPS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum TLS key exchange",
+   "hash": "b02bd5323c7558b9c3ee1d32dbc4ad77",
+   "heading": "Post-quantum TLS key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Azure Functions apps hosted on App Service infrastructure in public Azure support the hybrid TLS 1.…",
+   "hash": "8eddeec9885b34cdb82bb679ae69772a",
+   "heading": "Post-quantum TLS key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Negotiation is platform managed. You don't need to change function code or host configuration, and…",
+   "hash": "98400ab85caffffc3092ba7ab858e887",
+   "heading": "Post-quantum TLS key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Azure Functions on Azure Container Apps aren't included because they use Azure Container Apps ingre…",
+   "hash": "f2608f0865cfa11370af58adffe21202",
+   "heading": "Post-quantum TLS key exchange",
+   "relevant": true
+  },
+  {
+   "hash": "b1abde71db36dc3cd93a605a24500dc1",
+   "heading": "Function access keys",
+   "relevant": false
+  },
+  {
+   "hash": "e53e6f39ba1d9f46c79937fb46295427",
+   "heading": "Function access keys",
+   "relevant": false
+  },
+  {
+   "hash": "987e6af945e07d5e320876923c1687fd",
+   "heading": "Function access keys",
+   "relevant": false
+  },
+  {
+   "hash": "a54ee2e836eb1313e55a7cd06f0fca25",
+   "heading": "Function access keys",
+   "relevant": false
+  },
+  {
+   "hash": "52f978d8703b36d4ae5a4aec9ffe16cb",
+   "heading": "Disable administrative endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "a5aa15bf90210723bab1717338125f42",
+   "heading": "Disable administrative endpoints",
+   "relevant": false
+  },
+  {
+   "hash": "aa63d9b537fd89fd28f510184e11763e",
+   "heading": "Enable App Service Authentication/Authorization",
+   "relevant": false
+  },
+  {
+   "hash": "39d81998c21dec45cdea3fe840ec10dd",
+   "heading": "Enable App Service Authentication/Authorization",
+   "relevant": false
+  },
+  {
+   "hash": "0a4d75dc6a1d1cc756b36ce9c6d2157c",
+   "heading": "Use Azure API Management (APIM) to authenticate requests",
+   "relevant": false
+  },
+  {
+   "hash": "2be5441427ebe463f1f40a1a219f4658",
+   "heading": "Use Azure API Management (APIM) to authenticate requests",
+   "relevant": false
+  },
+  {
+   "hash": "4fe3cdd404ea0290bad96d3e1ccd9297",
+   "heading": "Permissions",
+   "relevant": false
+  },
+  {
+   "hash": "d47ed1f63aa6e4df8c38df5a8c154323",
+   "heading": "Permissions",
+   "relevant": false
+  },
+  {
+   "hash": "d7dae193da1210ef716a35294700c589",
+   "heading": "User management permissions",
+   "relevant": false
+  },
+  {
+   "hash": "cdb8dc4718b70c3c2f7765fd9959a9fe",
+   "heading": "User management permissions",
+   "relevant": false
+  },
+  {
+   "hash": "f9a37aa5fe386a30e904eaf856bd34ac",
+   "heading": "User management permissions",
+   "relevant": false
+  },
+  {
+   "hash": "e9a586e24c96ee9703b3146ae4ce8f42",
+   "heading": "Organize functions by privilege",
+   "relevant": false
+  },
+  {
+   "hash": "3f46f20389057aa44a7420174332eb9c",
+   "heading": "Organize functions by privilege",
+   "relevant": false
+  },
+  {
+   "hash": "8d9df7cf98d7ac373bc421390d400290",
+   "heading": "Managed identities",
+   "relevant": false
+  },
+  {
+   "hash": "6838a71495686f0edcbbbeb4c9fdfe37",
+   "heading": "Managed identities",
+   "relevant": false
+  },
+  {
+   "hash": "696c44c91a7b204e1928209e52a0ec8e",
+   "heading": "Managed identities",
+   "relevant": false
+  },
+  {
+   "hash": "de83bf872c28afaa6e32171753d13677",
+   "heading": "Managed identities",
+   "relevant": false
+  },
+  {
+   "hash": "bd7130c757e774073e40abdf6c8f7cb3",
+   "heading": "Managed identities",
+   "relevant": false
+  },
+  {
+   "hash": "68fd94a024dc66377a18db3940d4a41b",
+   "heading": "Managed identities",
+   "relevant": false
+  },
+  {
+   "hash": "7ca3f9da830b17910d4add51096fbd27",
+   "heading": "Managed identities",
+   "relevant": false
+  },
+  {
+   "hash": "5ff4ab9aea495f15a5c316e5d63fbe66",
+   "heading": "Restrict CORS access",
+   "relevant": false
+  },
+  {
+   "hash": "ff70892dac8c09876415607d468cd7d1",
+   "heading": "Restrict CORS access",
+   "relevant": false
+  },
+  {
+   "hash": "4b01dd66c9de57c57e22b1566e33930a",
+   "heading": "Restrict CORS access",
+   "relevant": false
+  },
+  {
+   "hash": "dd291e08c99caa7be7bcd4ad50cad1f8",
+   "heading": "Managing secrets",
+   "relevant": false
+  },
+  {
+   "hash": "be03b450f2db27dd66ba49f490c49d81",
+   "heading": "Managing secrets",
+   "relevant": false
+  },
+  {
+   "hash": "3e7583d23fc92fc2149dc3d70846ca17",
+   "heading": "Managing secrets",
+   "relevant": false
+  },
+  {
+   "hash": "7c1ad52412e2ef25e853c81508376846",
+   "heading": "Application settings",
+   "relevant": false
+  },
+  {
+   "hash": "1126428cf900155721cd46c81cb08160",
+   "heading": "Application settings",
+   "relevant": false
+  },
+  {
+   "hash": "4932bad44ad23caa28a75a771e3d92e5",
+   "heading": "Application settings",
+   "relevant": false
+  },
+  {
+   "hash": "1083b24167290f2cb49c51cb5df405d8",
+   "heading": "Application settings",
+   "relevant": false
+  },
+  {
+   "hash": "f7907c9f3f18c0663d38e99efa9d48a6",
+   "heading": "Application settings",
+   "relevant": false
+  },
+  {
+   "hash": "6a3cdd0689004b94a4a2efd8eef63615",
+   "heading": "Key Vault references",
+   "relevant": false
+  },
+  {
+   "hash": "ce6a96a8212d3ace34d213d3645c0764",
+   "heading": "Key Vault references",
+   "relevant": false
+  },
+  {
+   "hash": "53fc1c7f69f76513804b2537b9bc2b39",
+   "heading": "Key Vault references",
+   "relevant": false
+  },
+  {
+   "hash": "c823cbfb5e81ef00d17c6b9c9700c798",
+   "heading": "Identity-based connections",
+   "relevant": false
+  },
+  {
+   "hash": "bdacf74364514056191606881a8cf72f",
+   "heading": "Identity-based connections",
+   "relevant": false
+  },
+  {
+   "hash": "456c742a05f41698e76e90a8cdd43629",
+   "heading": "Identity-based connections",
+   "relevant": false
+  },
+  {
+   "hash": "9bbfb566273767f87eeae362d41eec87",
+   "heading": "Identity-based connections",
+   "relevant": false
+  },
+  {
+   "hash": "c83aa1cd85f844b4244834d8f0d7af2a",
+   "heading": "Set usage quotas",
+   "relevant": false
+  },
+  {
+   "hash": "a484de4eda583d7d9bd1169a94bd271c",
+   "heading": "Set usage quotas",
+   "relevant": false
+  },
+  {
+   "hash": "2900103f3f055561f5aa42072c8390ca",
+   "heading": "Data validation",
+   "relevant": false
+  },
+  {
+   "hash": "e8518f5f8ea03a5f8da606a389deeb08",
+   "heading": "Data validation",
+   "relevant": false
+  },
+  {
+   "hash": "22b48afd851931e957ccc14c9af7888e",
+   "heading": "Data validation",
+   "relevant": false
+  },
+  {
+   "hash": "b42a092cace762503921e6121ea6791e",
+   "heading": "Handle errors",
+   "relevant": false
+  },
+  {
+   "hash": "20c257b7460c0fa4d90b692c9405722f",
+   "heading": "Handle errors",
+   "relevant": false
+  },
+  {
+   "hash": "41a2b8bac2984ff24b4ea0970617d00d",
+   "heading": "Disable remote debugging",
+   "relevant": false
+  },
+  {
+   "hash": "11b856f4ccb2d85c42785011d7fbd0c6",
+   "heading": "Disable remote debugging",
+   "relevant": false
+  },
+  {
+   "hash": "5ff4ab9aea495f15a5c316e5d63fbe66",
+   "heading": "Restrict CORS access",
+   "relevant": false
+  },
+  {
+   "hash": "a9cd5bb7fd7921525f8084619cdf2030",
+   "heading": "Restrict CORS access",
+   "relevant": false
+  },
+  {
+   "hash": "d38444b6a09f6247fed7c05355992ef3",
+   "heading": "Restrict CORS access",
+   "relevant": false
+  },
+  {
+   "hash": "d45282fd7df3885ef4edade0d1e9251e",
+   "heading": "Store data encrypted",
+   "relevant": false
+  },
+  {
+   "hash": "8140ecc99fd56ae64fc0ec75a645074d",
+   "heading": "Store data encrypted",
+   "relevant": false
+  },
+  {
+   "hash": "0047e74e4e4425e4548b872bf2bf8c34",
+   "heading": "Store data encrypted",
+   "relevant": false
+  },
+  {
+   "hash": "85de5291cae23788d2c96338f2de40ac",
+   "heading": "Secure related resources",
+   "relevant": false
+  },
+  {
+   "hash": "2cfce52c5f3cc0e24ca459e02c874470",
+   "heading": "Secure related resources",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Secure related resources",
+   "relevant": false
+  },
+  {
+   "hash": "0f1bd59717e37ecde32e1c140471f32d",
+   "heading": "Secure related resources",
+   "relevant": false
+  },
+  {
+   "hash": "6af6b97e08bdab099119bae85b723ef9",
+   "heading": "Secure related resources",
+   "relevant": false
+  },
+  {
+   "hash": "0c19f24b48e3704aa8120ee833fc78a2",
+   "heading": "Secure deployment",
+   "relevant": false
+  },
+  {
+   "hash": "9d32d989bf2962c813cbd1a4f320177e",
+   "heading": "Secure deployment",
+   "relevant": false
+  },
+  {
+   "hash": "94b08259dc171497004d711f8b0f7acc",
+   "heading": "Deployment credentials",
+   "relevant": false
+  },
+  {
+   "hash": "5c1f5b9f75c839d15d66dde82c42ca51",
+   "heading": "Deployment credentials",
+   "relevant": false
+  },
+  {
+   "hash": "e1adc0fa4beb1d683ebde0c1244c562f",
+   "heading": "Deployment credentials",
+   "relevant": false
+  },
+  {
+   "hash": "fe670cb89bf842a1a32bb62f31325659",
+   "heading": "Deployment credentials",
+   "relevant": false
+  },
+  {
+   "hash": "78114d78f6f5f3e9a6d4caf273cb48cc",
+   "heading": "Deployment credentials",
+   "relevant": false
+  },
+  {
+   "hash": "b5b8e9441f8c26594ca4c4a0b5b6cab7",
+   "heading": "Deployment credentials",
+   "relevant": false
+  },
+  {
+   "hash": "5ff174088ba8168d8bf8b7945340a8f4",
+   "heading": "Deployment credentials",
+   "relevant": false
+  },
+  {
+   "hash": "d7c24e9e501ee30be717b0516ad9c241",
+   "heading": "Deployment credentials",
+   "relevant": false
+  },
+  {
+   "hash": "fa443e4891006defebeaecef132beff0",
+   "heading": "Disable FTP",
+   "relevant": false
+  },
+  {
+   "hash": "0ddf7f25c2a761f8185be52a94d167b5",
+   "heading": "Disable FTP",
+   "relevant": false
+  },
+  {
+   "hash": "d95282415680c77d7456a77ee68d45ea",
+   "heading": "Disable FTP",
+   "relevant": false
+  },
+  {
+   "hash": "8a746cd8b1f66206998b66127fdbab80",
+   "heading": "Disable FTP",
+   "relevant": false
+  },
+  {
+   "hash": "42dd542e67237985f81534772c583c88",
+   "heading": "Secure the scm endpoint",
+   "relevant": false
+  },
+  {
+   "hash": "03041d28f35d1e71df9acc56f39e62bb",
+   "heading": "Secure the scm endpoint",
+   "relevant": false
+  },
+  {
+   "hash": "f71815e7ce8df4ef2d1742281c280c1b",
+   "heading": "Secure the scm endpoint",
+   "relevant": false
+  },
+  {
+   "hash": "b957e54e0159e855e4a239fb51f15672",
+   "heading": "Continuous security validation",
+   "relevant": false
+  },
+  {
+   "hash": "8e29bd3e57c7144ac25b727eca1b8c78",
+   "heading": "Continuous security validation",
+   "relevant": false
+  },
+  {
+   "hash": "1f17b9bab5013005bb9fb0ddfd9a7ce4",
+   "heading": "Network security",
+   "relevant": false
+  },
+  {
+   "hash": "3c65c9123562292b1af874592a55d4c5",
+   "heading": "Network security",
+   "relevant": false
+  },
+  {
+   "hash": "a985833e3e67c87997005ba69d2304a3",
+   "heading": "Set access restrictions",
+   "relevant": false
+  },
+  {
+   "hash": "1866667a57c081cf309c23c054315994",
+   "heading": "Set access restrictions",
+   "relevant": false
+  },
+  {
+   "hash": "41d5016e357e5f5b334f5273059e7519",
+   "heading": "Secure the storage account",
+   "relevant": false
+  },
+  {
+   "hash": "628c5b55c5fd84b63cd9cb8153b0b2ac",
+   "heading": "Secure the storage account",
+   "relevant": false
+  },
+  {
+   "hash": "d180db588c4c8275e296e1dd96a3e619",
+   "heading": "Deploy your function app to a virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "c3f200e76677c824836f45b5889aaf19",
+   "heading": "Deploy your function app to a virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "96998c802a9ae9f1e4180cababa47284",
+   "heading": "Deploy your function app to a virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "a2f1b9ed7e5c710cb371a3338c80834e",
+   "heading": "Deploy your function app to a virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "13c9f7674374dbf41f1cb5395fe38006",
+   "heading": "Deploy your function app to a virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "7b83b68751d426d73d61e130a50c6a7a",
+   "heading": "Deploy your function app to a virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "bd4d8e586b26576f3b6a75c8d1b47422",
+   "heading": "Deploy your function app to a virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "2b828450e84a3ad67d6733d034cc2853",
+   "heading": "Deploy your function app to a virtual network",
+   "relevant": false
+  },
+  {
+   "hash": "c2a020bb3625bd690aee3313dd50c3e8",
+   "heading": "Deploy your function app in isolation",
+   "relevant": false
+  },
+  {
+   "hash": "9ac4ec01288cbfc265685fac82df8c6f",
+   "heading": "Deploy your function app in isolation",
+   "relevant": false
+  },
+  {
+   "hash": "c684769a5804d217375c91e490386b3c",
+   "heading": "Use a gateway service",
+   "relevant": false
+  },
+  {
+   "hash": "fda3b4b224e388db106486d0d4fffd75",
+   "heading": "Use a gateway service",
+   "relevant": false
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "75c10e1364eeee057ff4c8c2da111678",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "de6d4b44dfe0af27de609547d99cd72d",
+   "heading": "Next steps",
+   "relevant": false
+  }
+ ],
+ "etag": "\"FWslq5Z62oKhFn+vfMzrzWVYH+4=\"",
+ "extractor_version": 1,
+ "last_modified": "Sun, 08 Nov 2026 12:48:54 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/azure-functions/security-concepts"
+}

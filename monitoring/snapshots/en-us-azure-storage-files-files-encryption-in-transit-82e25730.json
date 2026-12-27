@@ -1,0 +1,361 @@
+{
+ "blocks": [
+  {
+   "hash": "c0526aa4dc912f39c37404edb2aa9fff",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "SMB : SMB 3.x channel encryption. See SMB .",
+   "hash": "4371fdb298858cc897a7ed49eb2cdfbd",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "7569ad22a47a167d7dc5549f4477f25f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "2197ccc1dc44a29b45f9cc471e5843ed",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "2c3838847addf44e980ea0c653ab116e",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "2d004fa89e1f0e2bf908690a7f644d9f",
+   "heading": "Encryption in transit settings",
+   "relevant": false
+  },
+  {
+   "hash": "27206933fb223c5a99cc6d35bc4925b0",
+   "heading": "Encryption in transit settings",
+   "relevant": false
+  },
+  {
+   "hash": "e914351355acb603574483c25845f5c0",
+   "heading": "Encryption in transit settings",
+   "relevant": false
+  },
+  {
+   "hash": "d272078ff0abad41a36d8165823472cc",
+   "heading": "Encryption in transit settings",
+   "relevant": false
+  },
+  {
+   "hash": "ec2b1390a8f6c9668a1ef148be72b039",
+   "heading": "Encryption in transit settings",
+   "relevant": false
+  },
+  {
+   "hash": "e537e7fb78c70e7390004ad008ec84c5",
+   "heading": "Encryption in transit settings",
+   "relevant": false
+  },
+  {
+   "hash": "1ce6ff22497381be64a455a909b7b0b3",
+   "heading": "Encryption in transit settings",
+   "relevant": false
+  },
+  {
+   "hash": "db0272298572a478cb5e996df82ca012",
+   "heading": "Encryption in transit settings",
+   "relevant": false
+  },
+  {
+   "hash": "28fc619e0db6a31cac6d814c36715ae7",
+   "heading": "Encryption in transit settings",
+   "relevant": false
+  },
+  {
+   "hash": "c4ff6429db3cb45aa950c502656e9b24",
+   "heading": "Encryption in transit settings",
+   "relevant": false
+  },
+  {
+   "hash": "758230c79c3c15edac28c1c2ef73c1e5",
+   "heading": "Encryption in transit settings",
+   "relevant": false
+  },
+  {
+   "hash": "ddc59701c6bdd9c44c766cee10d51ad3",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "excerpt": "Azure Files encrypts SMB traffic by using SMB 3.x channel encryption. The Require Encryption in Tra…",
+   "hash": "38b5b6d8e6daa25f6558150a0c180446",
+   "heading": "SMB",
+   "relevant": true
+  },
+  {
+   "excerpt": "For the supported SMB channel encryption algorithms and the other SMB security settings, see SMB se…",
+   "hash": "4ab350d5dffbde30ac2a5addbe08d6b6",
+   "heading": "SMB",
+   "relevant": true
+  },
+  {
+   "hash": "d0960501f8971be812f2e5494426e08c",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "86f51b17077aee2d7885528286a00aa6",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "c51f323a889c82080ec150373304daa9",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "a3fde233c19922fb56a33bf37fc7ef44",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "3a179ffa3e957edccf29b2025b251a75",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "3dcbf212d6bc49ef8b4634c3a70643b4",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "d55967065a5ed853403857b97d7b048b",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "15eac5fba67d2172039bda41fc97acad",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "3bd38265c1dcec34f0914a5d5867e516",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "d7d28a9e0b7870368a8e9e592303e014",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "b5c257740f3b8158e130205bd1903e4a",
+   "heading": "NFS",
+   "relevant": false
+  },
+  {
+   "hash": "7908201fd864df6574b3a847ea1712da",
+   "heading": "NFS",
+   "relevant": false
+  },
+  {
+   "hash": "2f57c2da81837a01926aaf9076904bf4",
+   "heading": "How encryption in transit works",
+   "relevant": false
+  },
+  {
+   "excerpt": "Azure Files uses stunnel , an open-source TLS wrapper, to encrypt the TCP connection between the NF…",
+   "hash": "e0ce07c2c335036b0b81f7fedbf7c07d",
+   "heading": "How encryption in transit works",
+   "relevant": true
+  },
+  {
+   "hash": "8a4b3bc3e0fa7b7cbc9bdc1d2fb67108",
+   "heading": "How encryption in transit works",
+   "relevant": false
+  },
+  {
+   "hash": "cea202062d130c3bb5e028b96827a423",
+   "heading": "How encryption in transit works",
+   "relevant": false
+  },
+  {
+   "hash": "c33484112266f2776d79fcbe0a987ce7",
+   "heading": "How encryption in transit works",
+   "relevant": false
+  },
+  {
+   "hash": "59b01b531353225ff19a4bde7f47e4df",
+   "heading": "How encryption in transit works",
+   "relevant": false
+  },
+  {
+   "hash": "380e283f0185c29b75892e02b28a3cf9",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "be3ff6785d81eb26c0be1eccfe266d0b",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "d0960501f8971be812f2e5494426e08c",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "86f51b17077aee2d7885528286a00aa6",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "c51f323a889c82080ec150373304daa9",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "4e5a8ba50bd5fe3bb3b8aedbad3f8a45",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "3a179ffa3e957edccf29b2025b251a75",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "3dcbf212d6bc49ef8b4634c3a70643b4",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "d55967065a5ed853403857b97d7b048b",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "da337587f360982996c14550f33a5ad3",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "3bd38265c1dcec34f0914a5d5867e516",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "4a346ae5e22bf2c10eba64e7600a0e52",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "1613046857f473a97b00af4a59abe313",
+   "heading": "FileREST",
+   "relevant": false
+  },
+  {
+   "hash": "8fce9573d0187b9923863d8fc6812c04",
+   "heading": "FileREST",
+   "relevant": false
+  },
+  {
+   "hash": "ee883e02bf34d1458cd15c512f221237",
+   "heading": "FileREST",
+   "relevant": false
+  },
+  {
+   "excerpt": "Minimum TLS version : Azure Files accepts TLS 1.2 and TLS 1.3 for HTTPS. Azure Storage no longer ac…",
+   "hash": "43de0cdeb2d0cdbdf3a22a29db156188",
+   "heading": "FileREST",
+   "relevant": true
+  },
+  {
+   "hash": "8792619404b195e7fe7588812984adf6",
+   "heading": "FileREST",
+   "relevant": false
+  },
+  {
+   "excerpt": "Current versions of the Azure Storage client libraries, Azure PowerShell, and Azure CLI use TLS 1.2…",
+   "hash": "bdde7eed5f896d081c42cfacde7e2ed0",
+   "heading": "FileREST",
+   "relevant": true
+  },
+  {
+   "hash": "68bf3c15fbf4571bb49e83f75d79965a",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": false
+  },
+  {
+   "excerpt": "The following steps require secure transfer and set the minimum TLS version to TLS 1.2 for a storag…",
+   "hash": "c3111e83bc4c1fc757e3a927df892098",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": true
+  },
+  {
+   "hash": "d0960501f8971be812f2e5494426e08c",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": false
+  },
+  {
+   "hash": "86f51b17077aee2d7885528286a00aa6",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": false
+  },
+  {
+   "hash": "c51f323a889c82080ec150373304daa9",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": false
+  },
+  {
+   "hash": "ca486a99518119773a8557ae40b883f9",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": false
+  },
+  {
+   "hash": "3a179ffa3e957edccf29b2025b251a75",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": false
+  },
+  {
+   "hash": "5467b8310e4cfd76e99f3761ad57150b",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": false
+  },
+  {
+   "hash": "d5ab35f2cb5202f642a5680a44c302b2",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": false
+  },
+  {
+   "hash": "2d03f3a98042012afca85fd734a481f5",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": false
+  },
+  {
+   "hash": "3bd38265c1dcec34f0914a5d5867e516",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": false
+  },
+  {
+   "hash": "96aa985125d912e782fd198c3cf14e5e",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "36d6dca90326ebd1facc0c9594381bf5",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "f2c89b5f57d55f15ba3da3b5d7648318",
+   "heading": "Related content",
+   "relevant": false
+  }
+ ],
+ "etag": "\"A4a5YH4IkyK5cYBRYUlWz+cVqic=\"",
+ "extractor_version": 1,
+ "last_modified": "Thu, 26 Nov 2026 06:17:32 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/storage/files/files-encryption-in-transit"
+}

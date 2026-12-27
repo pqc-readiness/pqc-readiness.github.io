@@ -1,0 +1,711 @@
+{
+ "blocks": [
+  {
+   "hash": "ce5f7087021fffb819850f9274a27a13",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "The following table shows a summary of key types and supported algorithms in Key Vault. For full de…",
+   "hash": "8cde717be9a59972bc15934232dd55e4",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "9501fe1cee2fc1a98af6502a55a8b79c",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "075d2ef0019748de62e7da2b0c0a84c1",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "157bfa83831ad883f381006651d953b5",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "oct-HSM 128, 192, 256 (Premium) AES-KW AES-GCM AES-CBC HS256 HS384 HS512",
+   "hash": "c28c64205db17b51cfa04d7c38c54de5",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "5bbc96612c353248e850b1bb99f234fd",
+   "heading": "EC algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "04c51ca580218a6ac1bfe421b3bf9e4a",
+   "heading": "EC algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "30457615b3bb4bfb1439645f05abbdcc",
+   "heading": "Curve types",
+   "relevant": false
+  },
+  {
+   "hash": "22ee1b710d2a788d56feee8b047755f0",
+   "heading": "Curve types",
+   "relevant": false
+  },
+  {
+   "excerpt": "P-256K - The SEC curve SECP256K1, defined at SEC 2: Recommended Elliptic Curve Domain Parameters .",
+   "hash": "c414758fba0b5c6e78dc78a9da607513",
+   "heading": "Curve types",
+   "relevant": true
+  },
+  {
+   "hash": "0959150d305aa77d0be2203246fd6d39",
+   "heading": "Curve types",
+   "relevant": false
+  },
+  {
+   "hash": "ec0672239dfd2e8ae1fa81305d33a64d",
+   "heading": "Curve types",
+   "relevant": false
+  },
+  {
+   "hash": "8aede704d204772566de1a514439e25f",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "0cbefe75fc93b0b10923ba31921a12e6",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "cd3f5bb395ebad83a578f71e14c440f8",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "2cd2c92363e8481f1105612302065045",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "bfe95aec3fb79534bb08ba86917a6557",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "81425de93fbc26c522b4776e3bdc1805",
+   "heading": "RSA algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "b66e5289e64a1f348fdd1da5012ac394",
+   "heading": "RSA algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "9eb2d7338823e3adf7bf1f7669a98a57",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": false
+  },
+  {
+   "hash": "840d37049bb0677a6558c4d14935bed5",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": false
+  },
+  {
+   "hash": "7876a9551c293eac0440eb6ba0738dad",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": false
+  },
+  {
+   "hash": "8eabef2d43e71f6ebad6234f9acd7742",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": false
+  },
+  {
+   "hash": "4bd9354bb652233497a0f42647464b81",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": false
+  },
+  {
+   "hash": "35517aabc94f8292b534e5dbb29efa49",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": false
+  },
+  {
+   "hash": "6d9a40da75165e833d5607914586db37",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": false
+  },
+  {
+   "hash": "8aede704d204772566de1a514439e25f",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "aa353aabb8fd9379e8339281b3c37a1e",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "d6f72ef29091da10e6d392220b6507e6",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "c3a9881bf6a46439d6bc908b42acbae6",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "d9fd98036a325905319333ac9bb45156",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "ea6de7236ea4a1f4bb6e72c36ac14e1b",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "7fc7c36b4bb2b720f9b4972ded80d93c",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "a56c0caf129e5cbc487a8e6766640963",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "174d77233a7d112f8400608207b57280",
+   "heading": "SIGN/VERIFY",
+   "relevant": false
+  },
+  {
+   "hash": "10bc5b0fd51315f7f51b997767f6d165",
+   "heading": "Symmetric key algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "02df6688a13259c40de316b665a805ce",
+   "heading": "Symmetric key algorithms",
+   "relevant": false
+  },
+  {
+   "excerpt": "The following algorithm identifiers are supported with oct-HSM (symmetric/AES) keys in Azure Key Va…",
+   "hash": "33bb5005ebbc5b78b6cd4b35e1a98043",
+   "heading": "Symmetric key algorithms",
+   "relevant": true
+  },
+  {
+   "hash": "9eb2d7338823e3adf7bf1f7669a98a57",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": false
+  },
+  {
+   "hash": "b454cce952c88c94a673e0765aaf98de",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": false
+  },
+  {
+   "hash": "b3b685b1a487ab0b7e66394f4773bdc7",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": false
+  },
+  {
+   "hash": "2b12902db54fbae1f53ba579e3855bd7",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": false
+  },
+  {
+   "excerpt": "For oct-HSM keys in Azure Key Vault Premium, the input to an encrypt , decrypt , wrapKey , or unwra…",
+   "hash": "55537fd92cf4d166169ba6239f195337",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": true
+  },
+  {
+   "excerpt": "When used with 256-bit keys, these algorithms are quantum-resistant according to the Commercial Nat…",
+   "hash": "1b580de882f97e279b62392f1b4872f2",
+   "heading": "WRAPKEY/UNWRAPKEY, ENCRYPT/DECRYPT",
+   "relevant": true
+  },
+  {
+   "hash": "3bfe3a2147bf224601adefea32e83491",
+   "heading": "SIGN/VERIFY (HMAC)",
+   "relevant": false
+  },
+  {
+   "hash": "97ea8c82fca53dcb76806d10def870c8",
+   "heading": "SIGN/VERIFY (HMAC)",
+   "relevant": false
+  },
+  {
+   "hash": "8c14cee6cb2b9203b98d0051bde0fc9c",
+   "heading": "SIGN/VERIFY (HMAC)",
+   "relevant": false
+  },
+  {
+   "hash": "cdd8a9c438aaaba9ae0e71fe6a226662",
+   "heading": "SIGN/VERIFY (HMAC)",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "SIGN/VERIFY (HMAC)",
+   "relevant": false
+  },
+  {
+   "hash": "6d33b3371cf596a1bea60c64bf272094",
+   "heading": "SIGN/VERIFY (HMAC)",
+   "relevant": false
+  },
+  {
+   "excerpt": "For symmetric (oct-HSM) key algorithm support in Managed HSM, see Key types, algorithms, and operat…",
+   "hash": "a03b71f156699d925282e59225fcf1a6",
+   "heading": "SIGN/VERIFY (HMAC)",
+   "relevant": true
+  },
+  {
+   "hash": "d3a470c500bd49774808badfbb74ac41",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "4c1042a572273ecb0a7c7809d469a53d",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "88ddd651177f0f215069e8ef2e51b6d3",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "b65e426ed14b315ac5af5276c77c2aaf",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "5f475016e3fbb55a23fb5caa79517168",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "aec3fb0b5dba53a61265513be6e11d1f",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "5e728e87ee0599e4646fd6f49c6f6401",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "2cc20ae9aea389c6e54c2c820a95acb2",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "81a8f81d48867280326d1835bbdb2e30",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "f85af92ac43bd61a965e50fba4d0d6a6",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "dd1fd8eac2bd59d68ae9011d4e60350d",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "79216fd823532a5b464c627464d56cca",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "f8386277c016789f13d22f5db26ba618",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "5b6f23910476ca5569b649ccf321cc2d",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "326b554f2a72e13255425466d7e2a511",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "65d6e6276e6290fdc995916ae9c80697",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "99a5bddffb7729b62fdc0bdb798b4ff6",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "14ffac695a861de3dc1dc267e3007aa1",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "fddf20ac0d9fea2818eb2b8215ee3f35",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "b99289130fc5d4f0dc6f3b43e659ac44",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "c4ca2604d7963165b46986154c73b5c3",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "6abd8a8f55999f1f777f8376d5c54eed",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "9dbbf7eaea01e811a85a21237aa7bb71",
+   "heading": "Key operations",
+   "relevant": false
+  },
+  {
+   "hash": "f66f84990d6f08f98044df057aa129f8",
+   "heading": "Key rotation policy operations",
+   "relevant": false
+  },
+  {
+   "hash": "35689c872cd15cfbe4ce829c671153d6",
+   "heading": "Key rotation policy operations",
+   "relevant": false
+  },
+  {
+   "hash": "826f1771456f99d0aa57e599baf94ec2",
+   "heading": "Key rotation policy operations",
+   "relevant": false
+  },
+  {
+   "hash": "92108c4cbf144357aba4f5f472e3b712",
+   "heading": "Key rotation policy operations",
+   "relevant": false
+  },
+  {
+   "hash": "c9b8350841e8d6fb84f17f66f3fabed5",
+   "heading": "Key attributes",
+   "relevant": false
+  },
+  {
+   "hash": "a3bf47331bba9a64cf1e2a1ae2b88eb9",
+   "heading": "Key attributes",
+   "relevant": false
+  },
+  {
+   "hash": "c90f26cfe427a621cf47a2cca8efe0be",
+   "heading": "Key attributes",
+   "relevant": false
+  },
+  {
+   "hash": "68c975ba268449332a024ed9eac561d2",
+   "heading": "Key attributes",
+   "relevant": false
+  },
+  {
+   "hash": "103e1d567cb11a8f52d00ce3bc8d5dcd",
+   "heading": "Key attributes",
+   "relevant": false
+  },
+  {
+   "hash": "875546b565caee88bae79a1b43041db6",
+   "heading": "Key attributes",
+   "relevant": false
+  },
+  {
+   "hash": "f482a46394afbf9c0e224a445ba6d6d9",
+   "heading": "Key attributes",
+   "relevant": false
+  },
+  {
+   "hash": "1827977add775158ed833558392d850d",
+   "heading": "Key attributes",
+   "relevant": false
+  },
+  {
+   "hash": "36286e44ee266797a09831ecbfc93de3",
+   "heading": "Date-time controlled operations",
+   "relevant": false
+  },
+  {
+   "hash": "2bc0546b9fd4d51d003ac5a560506d8e",
+   "heading": "Date-time controlled operations",
+   "relevant": false
+  },
+  {
+   "hash": "a4fb69ad9a8ff3c109cc2edb2b6e3a6a",
+   "heading": "Date-time controlled operations",
+   "relevant": false
+  },
+  {
+   "hash": "ed1fe20bac71130f2b8accf7193c5342",
+   "heading": "Date-time controlled operations",
+   "relevant": false
+  },
+  {
+   "hash": "c023c9c2d927469b06d0e718ea031759",
+   "heading": "Date-time controlled operations",
+   "relevant": false
+  },
+  {
+   "hash": "3e47703c37c88a7be8a8bb7fa7d57642",
+   "heading": "Date-time controlled operations",
+   "relevant": false
+  },
+  {
+   "hash": "43082db59c6d0944af75f5df039ecfe2",
+   "heading": "Date-time controlled operations",
+   "relevant": false
+  },
+  {
+   "hash": "cd8c87c68601cdda3fe039050364b526",
+   "heading": "Date-time controlled operations",
+   "relevant": false
+  },
+  {
+   "hash": "140387c965af06beeaace3604476ac6f",
+   "heading": "Date-time controlled operations",
+   "relevant": false
+  },
+  {
+   "hash": "9f7e67055f3c4df02d3b8d19884611c8",
+   "heading": "Date-time controlled operations",
+   "relevant": false
+  },
+  {
+   "hash": "0b9f489c9ca6ef5f016c734fd6462795",
+   "heading": "Key tags",
+   "relevant": false
+  },
+  {
+   "hash": "a3d217a12b1737f63c5569af247e3575",
+   "heading": "Key tags",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Key tags",
+   "relevant": false
+  },
+  {
+   "hash": "3600bc29f6e24a587c05a70971a8d348",
+   "heading": "Key tags",
+   "relevant": false
+  },
+  {
+   "hash": "da0ee34e99b88e7efccf527129269e46",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "ed6278facb79cda69c1b89669d8aba42",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "4076e542c3d45177bb62ef4b9cde5f80",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "41405f97ef830ae7f28cdaf12c16f49a",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "9578e48964ba3791c728affd734f8297",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "849ce6a5819a6412a1b104d92e15896d",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "036e26e80dc1b4bc43912cdf151bf58b",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "b7c158b18acd11461ee3a0a00daccb26",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "b3eeec4eb5d1f3c848d55c597f339ba6",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "35caa055299f101140377228d1a11b72",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "30e23b21ac2d6cb1e8c4fb0d9b4f2970",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "5e92e0e16317ba31a2aebd175541c9f9",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "7e838c0d7fb8b3cc20c914504c7aca59",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "62b9e9c43497f0284393da412f04b9e2",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "85730bac2fa223ed1b7d21d3a72d3447",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "48f740d800a74d3a513c46c379d23ebe",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "ca26aaabaf172641be907820eb2da718",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "129e281783cafbdc0ef284a915313be4",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "946d3c71c6dbf8ab085c556f467ad4f0",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "317b18c2354a50c0c674122bc61022e3",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "612903133b9e415cbf6ceccd98e91cb1",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "b353348a207323844219c3bb131d518d",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "fb778f9a27e94360806fc2db1e2cf839",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "f96220a28475493ca73b502130f6b104",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "02e0003501b3a8ecee6d48cd6a1d9727",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "d3f4fc4c5d8a1ecf19f45b35280bc422",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "fc776dbef36812468e4769a7fa0cad60",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "ebb6e2a008c1bec6ac20e26170534989",
+   "heading": "Key access control",
+   "relevant": false
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "7ef7512de2745651a9e4c3b57323c850",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "6e955d70c55e13213d103fd0f40cb61d",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "4e6638eade1675ccfc737c8be4a9f60d",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "88c8724dc53ce9e040ad4dd53a254df2",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "ed7cc98f1f1811ed307d50d0d322202b",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "263c719f01da6aedcbdb2af39851320d",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "ed5e072eff0824a231d17da0a7f452f6",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "65f8e1375bc41470a3eedaf8d9c722af",
+   "heading": "Next steps",
+   "relevant": false
+  }
+ ],
+ "etag": "\"HcX9VPuq9dUTj+7E1ThQe8Epe2U=\"",
+ "extractor_version": 1,
+ "last_modified": "Tue, 17 Nov 2026 10:34:20 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys-details"
+}

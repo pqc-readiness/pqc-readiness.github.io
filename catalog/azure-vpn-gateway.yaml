@@ -1,0 +1,172 @@
+schema_version: "1.0"
+
+service:
+  id: azure-vpn-gateway
+  name: Azure VPN Gateway
+  provider: Microsoft Azure
+  category: networking
+  resource_types:
+    - Microsoft.Network/virtualNetworkGateways
+    - Microsoft.Network/connections
+  summary: >-
+    Post-quantum key exchange is not publicly confirmed for IPsec/IKE or OpenVPN tunnels. The documented IKE Diffie-Hellman
+    and PFS options are classical.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum key exchange
+    type: key_exchange
+    protocol: IKEv2 / TLS
+    protocol_version: null
+    status: not_publicly_confirmed
+    status_basis: >-
+      The reviewed Microsoft pages do not state that this service negotiates hybrid post-quantum key exchange. This
+      is a gap in public documentation, not evidence that the service lacks support.
+    pqc_relevance: hybrid_pqc
+    evidence_status: insufficient_for_confirmation
+    evidence_refs:
+      - vpn-crypto-requirements
+      - vpn-point-to-site
+      - saf-tls-1-3
+    algorithms: []
+    connection_scope:
+      supported: []
+      not_covered: []
+      not_verified:
+        - connection: site_to_gateway
+          detail: Site-to-site IPsec/IKE. The documented group options are classical.
+        - connection: gateway_to_gateway
+          detail: VNet-to-VNet IPsec/IKE. The documented group options are classical.
+        - connection: client_to_gateway
+          detail: Point-to-site over IKEv2, OpenVPN or SSTP. No post-quantum group is documented.
+    requirements: []
+    fallback:
+      behavior: not_documented
+      description: No hybrid post-quantum negotiation is publicly documented, so no fallback behavior is documented
+        either.
+    limitations:
+      - IPsec/IKE does not use TLS, so TLS 1.3 hybrid groups do not apply to site-to-site tunnels.
+      - AES-256 in an IPsec policy protects the data channel. It is not post-quantum key exchange.
+
+  - id: ipsec-ike-key-exchange
+    name: IPsec/IKE custom policy key exchange
+    type: key_exchange
+    protocol: IKE
+    protocol_version: null
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: none
+    evidence_status: confirmed
+    evidence_refs:
+      - vpn-crypto-requirements
+      - vpn-faq
+    algorithms:
+      - name: ECP384
+        class: classical
+      - name: ECP256
+        class: classical
+      - name: DHGroup24
+        class: classical
+      - name: DHGroup14
+        class: classical
+      - name: DHGroup2048
+        class: classical
+      - name: DHGroup2
+        class: classical
+      - name: DHGroup1
+        class: classical
+    connection_scope:
+      supported:
+        - connection: site_to_gateway
+          detail: Configurable per site-to-site connection.
+        - connection: gateway_to_gateway
+          detail: Configurable per VNet-to-VNet connection.
+      not_covered: []
+      not_verified:
+        - connection: client_to_gateway
+          detail: Point-to-site uses its own policy tables, which are not recorded here.
+    requirements:
+      - Any gateway SKU except Basic.
+      - All IKE and IPsec parameters must be specified together.
+    fallback:
+      behavior: none
+      description: The on-premises device must match the configured policy. There is no partial policy.
+    limitations:
+      - All listed groups are classical.
+      - DHGroup1 and DHGroup2 are weak even against classical attacks. Prefer ECP384 or ECP256.
+
+  - id: tls-1-3
+    name: TLS 1.3
+    type: transport_security
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: prerequisite
+    evidence_status: confirmed
+    evidence_refs:
+      - vpn-point-to-site
+    algorithms: []
+    connection_scope:
+      supported:
+        - connection: client_to_gateway
+          detail: Point-to-site OpenVPN supports TLS 1.2 and TLS 1.3. TLS 1.3 cipher suites are supported only with
+            OpenVPN.
+      not_covered:
+        - connection: site_to_gateway
+          detail: Site-to-site tunnels use IPsec/IKE, not TLS.
+        - connection: gateway_to_gateway
+          detail: VNet-to-VNet tunnels use IPsec/IKE, not TLS.
+      not_verified: []
+    requirements:
+      - A point-to-site configuration that uses OpenVPN.
+      - A client that supports TLS 1.3.
+    fallback:
+      behavior: older_protocol
+      description: TLS 1.2 is supported.
+    limitations:
+      - TLS 1.3 is required for hybrid key exchange but does not provide it.
+
+configuration:
+  customer_action_required: null
+  configurable: null
+  summary: >-
+    No hybrid post-quantum setting is publicly documented for this service. Custom IPsec/IKE policies let you choose
+    stronger classical groups.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: vpn-crypto-requirements
+    type: microsoft_learn
+    title: About cryptographic requirements and Azure VPN gateways
+    url: https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-compliance-crypto
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: vpn-point-to-site
+    type: microsoft_learn
+    title: About point-to-site VPN
+    url: https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: vpn-faq
+    type: microsoft_learn
+    title: VPN Gateway FAQ
+    url: https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-vpn-faq
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: saf-tls-1-3
+    type: microsoft_learn
+    title: Implement TLS 1.3 with hybrid post-quantum key exchange
+    url: https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: insufficient_for_confirmation
+  last_verified: "2026-12-26"
+  method: AI-assisted review of the cited public Microsoft documentation. Maintainer review pending.
+
+notes: []

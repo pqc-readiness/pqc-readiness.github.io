@@ -1,0 +1,935 @@
+{
+ "blocks": [
+  {
+   "hash": "865156ae2da3bb4b595b71d3d0c4d4df",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "a18603086e5bdf9df88ccc9f5a083fed",
+   "heading": "Support",
+   "relevant": false
+  },
+  {
+   "hash": "5c3815e71c91dd1f5387eee960534783",
+   "heading": "Does AKS offer a service-level agreement?",
+   "relevant": false
+  },
+  {
+   "hash": "026f95130f3450d6252a4017b355b306",
+   "heading": "Does AKS offer a service-level agreement?",
+   "relevant": false
+  },
+  {
+   "hash": "2af80297bccedd0b98aa79ca0988a6f2",
+   "heading": "What is platform support, and what does it include?",
+   "relevant": false
+  },
+  {
+   "hash": "7fd264b44f6bb45aaf2702ae0055bcb7",
+   "heading": "What is platform support, and what does it include?",
+   "relevant": false
+  },
+  {
+   "hash": "68495d44eda742b34765cb59a3a2fc3f",
+   "heading": "What is platform support, and what does it include?",
+   "relevant": false
+  },
+  {
+   "hash": "74bf0f953b0bf44dcff51ac68a096afb",
+   "heading": "Does AKS automatically upgrade my unsupported clusters?",
+   "relevant": false
+  },
+  {
+   "hash": "5143078107778a3081c53fd0f6731ba3",
+   "heading": "Does AKS automatically upgrade my unsupported clusters?",
+   "relevant": false
+  },
+  {
+   "hash": "852db96c510d9e5940ee57b9d7d7443f",
+   "heading": "Does AKS automatically upgrade my unsupported clusters?",
+   "relevant": false
+  },
+  {
+   "hash": "36c13649373f498f44e94a5d5f8fa551",
+   "heading": "Can I apply Azure reservation discounts to my AKS agent nodes?",
+   "relevant": false
+  },
+  {
+   "hash": "f70fe939c4e51d0325c538d3ddfc66b6",
+   "heading": "Can I apply Azure reservation discounts to my AKS agent nodes?",
+   "relevant": false
+  },
+  {
+   "hash": "74de07c4e919534b1b460e3465bb216c",
+   "heading": "Operations",
+   "relevant": false
+  },
+  {
+   "hash": "07d8984718d5d23f43f2d01800f412ae",
+   "heading": "Can I run Windows Server containers on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "e1edc210ff06ba9fef34a51e01c81a10",
+   "heading": "Can I run Windows Server containers on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "98ae63cef233f639ce14f70b78e26a25",
+   "heading": "What Linux operating systems (OS) are supported on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "e99dd543d71b874dc112357f3490b253",
+   "heading": "What Linux operating systems (OS) are supported on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "921929479600a29f4d7aa24ae8da5c5c",
+   "heading": "What operating systems (OS) versions are supported on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "e497ea65529c42c2762b09e4cb9a1672",
+   "heading": "What operating systems (OS) versions are supported on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "5243a6d12b0794fc534cb3b2e6863e28",
+   "heading": "Can I move or migrate my cluster between Azure tenants?",
+   "relevant": false
+  },
+  {
+   "hash": "63e825da2887fe61cf6b955d6bc29d74",
+   "heading": "Can I move or migrate my cluster between Azure tenants?",
+   "relevant": false
+  },
+  {
+   "hash": "90d2f4e308ca41372d5037cb1c5a8c55",
+   "heading": "Can I move or migrate my cluster between subscriptions?",
+   "relevant": false
+  },
+  {
+   "hash": "80442cd49e93728c729d7fcf70ec9727",
+   "heading": "Can I move or migrate my cluster between subscriptions?",
+   "relevant": false
+  },
+  {
+   "hash": "b8764a8b90508397c9afc83ec96f1367",
+   "heading": "Can I move or migrate my cluster to another virtual network?",
+   "relevant": false
+  },
+  {
+   "hash": "b5ceb7a78e82d054417e9162ba0aec0d",
+   "heading": "Can I move or migrate my cluster to another virtual network?",
+   "relevant": false
+  },
+  {
+   "hash": "6cd92504930474d2551a949873294652",
+   "heading": "Can I move my AKS cluster or AKS infrastructure resources to other resource groups or rename them?",
+   "relevant": false
+  },
+  {
+   "hash": "81d96ceae3ecf5426058d0568749e56c",
+   "heading": "Can I move my AKS cluster or AKS infrastructure resources to other resource groups or rename them?",
+   "relevant": false
+  },
+  {
+   "hash": "b37222f8a66714eb637a20619aa76914",
+   "heading": "Can I restore my cluster after I delete it?",
+   "relevant": false
+  },
+  {
+   "hash": "c9d840304a30fc7a2e5c1823092457e9",
+   "heading": "Can I restore my cluster after I delete it?",
+   "relevant": false
+  },
+  {
+   "hash": "b9265e746ec8f266d1037ba12ade08fc",
+   "heading": "Can I restore my cluster after I delete it?",
+   "relevant": false
+  },
+  {
+   "hash": "94b3dec0a8462d74b1d4705971bc4ccd",
+   "heading": "Can I scale my AKS cluster to zero?",
+   "relevant": false
+  },
+  {
+   "hash": "d26ef3f53d5c6edb0fd41d9c34c4a710",
+   "heading": "Can I scale my AKS cluster to zero?",
+   "relevant": false
+  },
+  {
+   "hash": "ac8fdddb7b4c517322b3be927e263429",
+   "heading": "Can I scale my AKS cluster to zero?",
+   "relevant": false
+  },
+  {
+   "hash": "163eb2304bb2e928688858f5a00b7787",
+   "heading": "Can I use the virtual machine scale set APIs to scale manually?",
+   "relevant": false
+  },
+  {
+   "hash": "63956d950556da398189a8a68c6a7c68",
+   "heading": "Can I use the virtual machine scale set APIs to scale manually?",
+   "relevant": false
+  },
+  {
+   "hash": "9311e6b4d500787217f33d8d34a2c1c9",
+   "heading": "Can I use virtual machine scale sets to manually scale to zero nodes?",
+   "relevant": false
+  },
+  {
+   "hash": "75601cb0be4b85298eef6c0a9cf2f1cb",
+   "heading": "Can I use virtual machine scale sets to manually scale to zero nodes?",
+   "relevant": false
+  },
+  {
+   "hash": "53b6544dcd1d7d93509789944db84415",
+   "heading": "Can I stop or deallocate all my VMs?",
+   "relevant": false
+  },
+  {
+   "hash": "28f877599f3a6ab53f544d991e72f1b1",
+   "heading": "Can I stop or deallocate all my VMs?",
+   "relevant": false
+  },
+  {
+   "hash": "f031dc1abbbbc7ff7d209da10311c85a",
+   "heading": "Why are two resource groups created with AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "cca6c0105c98f5be2fc3a4e1a69493cf",
+   "heading": "Why are two resource groups created with AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "fe18fe39ce914af909c9f469156ca14a",
+   "heading": "Why are two resource groups created with AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "1a1d7b5f89ddad967ac533b01f358f82",
+   "heading": "Why are two resource groups created with AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "2dd59292fca4c83cc2ff5d57d1f2799f",
+   "heading": "Why are two resource groups created with AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Why are two resource groups created with AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "149246eeb416bec1086c8547212a195c",
+   "heading": "Why are two resource groups created with AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "ff5c4949e027cee2dd29833e0296810f",
+   "heading": "Can I provide my own name for the AKS node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "e130a4ae87cb7b768f9129a2965b78fd",
+   "heading": "Can I provide my own name for the AKS node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "ca69aeda63fd13cb17af58f7a4e7383f",
+   "heading": "Can I provide my own name for the AKS node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "e49b6b4003fd185577f9abac62df30ba",
+   "heading": "Can I provide my own name for the AKS node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "e196a259c5bb7abeeafc255f2dbcac56",
+   "heading": "Can I provide my own name for the AKS node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "d8e8d47200e999eebd35a379e62f9f92",
+   "heading": "Can I provide my own name for the AKS node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "1096140deabcff30aa3a6198910a46ad",
+   "heading": "Can I provide my own name for the AKS node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "fa392deed5b38f4d4fb1b3115897fb37",
+   "heading": "Can I provide my own name for the AKS node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "48e14413ec5f29b7a09b2fd26d669a72",
+   "heading": "Can I provide my own name for the AKS node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "8aa2f0d774023f0d6c3436452dd50891",
+   "heading": "Can I provide my own name for the AKS node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "1acbff97b4fe700216c334d1a7c98170",
+   "heading": "Can I provide my own name for the AKS node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "65cedfebae9821f37ed8a8db13c8658a",
+   "heading": "Can I modify tags and other properties of the AKS resources in the node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "c8dadb0b02b3c0056b7149bd3945bbf2",
+   "heading": "Can I modify tags and other properties of the AKS resources in the node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "1de97c437bd60f086d3d42470bf01e5f",
+   "heading": "Can I modify tags and other properties of the AKS resources in the node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Can I modify tags and other properties of the AKS resources in the node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "21b043f2f11423effe352a464e2aa674",
+   "heading": "Can I modify tags and other properties of the AKS resources in the node resource group?",
+   "relevant": false
+  },
+  {
+   "hash": "8fbbcdb8ede006a6a55e7524d4793427",
+   "heading": "Why do I see aks-managed prefixed Helm releases on my cluster, and why does their revision count ke…",
+   "relevant": false
+  },
+  {
+   "hash": "e58d9f12057c4a8c40fbc54687e3d5e7",
+   "heading": "Why do I see aks-managed prefixed Helm releases on my cluster, and why does their revision count ke…",
+   "relevant": false
+  },
+  {
+   "hash": "ffc78299e654c97e93d7b1a7bbec8cdd",
+   "heading": "What is AKS desktop, and when should I use it?",
+   "relevant": false
+  },
+  {
+   "hash": "7006f780ead3bb9c419e2ab46b156a9d",
+   "heading": "What is AKS desktop, and when should I use it?",
+   "relevant": false
+  },
+  {
+   "hash": "746b52f50b60d626dbbba3597dc09ebc",
+   "heading": "What is AKS desktop, and when should I use it?",
+   "relevant": false
+  },
+  {
+   "hash": "c0ab4c070259486699d88569a9db26c6",
+   "heading": "What is AKS desktop, and when should I use it?",
+   "relevant": false
+  },
+  {
+   "hash": "86095b2da1399baa5004fc8ba7b8fb74",
+   "heading": "What is AKS desktop, and when should I use it?",
+   "relevant": false
+  },
+  {
+   "hash": "03c6e964a0e56da456610e8759c86cb7",
+   "heading": "What is AKS desktop, and when should I use it?",
+   "relevant": false
+  },
+  {
+   "hash": "0c49673ada3627332e5bd784cbade519",
+   "heading": "What is AKS desktop, and when should I use it?",
+   "relevant": false
+  },
+  {
+   "hash": "1132ff1eea33095e649367e47e53404f",
+   "heading": "What is AKS desktop, and when should I use it?",
+   "relevant": false
+  },
+  {
+   "hash": "b17b7248296a34b2ba49b9ae38fc29f1",
+   "heading": "Quotas, limits, and region availability",
+   "relevant": false
+  },
+  {
+   "hash": "cd26774854d98c6ccdca11863298c2b3",
+   "heading": "Which Azure regions currently provide AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "dd049c6413a616daa56c20bb6465cf32",
+   "heading": "Which Azure regions currently provide AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "e4d8e0d9e5fb186236085f81b5281e7e",
+   "heading": "Can I spread an AKS cluster across regions?",
+   "relevant": false
+  },
+  {
+   "hash": "f46bc89fad8e16e23f919addef4e5341",
+   "heading": "Can I spread an AKS cluster across regions?",
+   "relevant": false
+  },
+  {
+   "hash": "e6b70dc96a648b109ccf76eaa355cec7",
+   "heading": "Can I spread an AKS cluster across availability zones?",
+   "relevant": false
+  },
+  {
+   "hash": "fbc0439b46947b9a1a86927848e59561",
+   "heading": "Can I spread an AKS cluster across availability zones?",
+   "relevant": false
+  },
+  {
+   "hash": "bc386696e0afbe020ffa7329b05340e7",
+   "heading": "Can I have different VM sizes in a single cluster?",
+   "relevant": false
+  },
+  {
+   "hash": "71f53f565def5d85488c3b7e486980db",
+   "heading": "Can I have different VM sizes in a single cluster?",
+   "relevant": false
+  },
+  {
+   "hash": "331dc3ab3e32082a7f7912007aa7ad4b",
+   "heading": "What's the size limit on a container image in AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "638dedc2ee3d9582109561b94a78242b",
+   "heading": "What's the size limit on a container image in AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "ec55f65657a84ff950528bdb30450431",
+   "heading": "What's the size limit on a container image in AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "ce0a5a6d3965bb1242f104608efe468d",
+   "heading": "What's the size limit on a container image in AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "f7ecf739946f5c057a66b7e470fc3bb2",
+   "heading": "Are AKS images required to run as root?",
+   "relevant": false
+  },
+  {
+   "hash": "4dd8cd32f9a93f23e3d106e923b566d2",
+   "heading": "Are AKS images required to run as root?",
+   "relevant": false
+  },
+  {
+   "hash": "3e82b3db82a5c6db3777917f17d25b60",
+   "heading": "Are AKS images required to run as root?",
+   "relevant": false
+  },
+  {
+   "hash": "ecdf062d7bcab2718f7b99f18bdd1772",
+   "heading": "Are AKS images required to run as root?",
+   "relevant": false
+  },
+  {
+   "hash": "4342309a71bde1cd7cdca84ff602a42c",
+   "heading": "Are AKS images required to run as root?",
+   "relevant": false
+  },
+  {
+   "hash": "30924e0d26713489af1eb452da09c6f0",
+   "heading": "Are AKS images required to run as root?",
+   "relevant": false
+  },
+  {
+   "hash": "94f06ff5517378f50ef83510b1a6b479",
+   "heading": "Security, access, and identity",
+   "relevant": false
+  },
+  {
+   "hash": "cf2038f2ad0e47e6da6b656748444ec6",
+   "heading": "Can I limit who has access to the Kubernetes API server?",
+   "relevant": false
+  },
+  {
+   "hash": "b144075c78707308a4d827b11c81980c",
+   "heading": "Can I limit who has access to the Kubernetes API server?",
+   "relevant": false
+  },
+  {
+   "hash": "bcf6766ba7f04cd9150f8b5c7bf76ff9",
+   "heading": "Can I limit who has access to the Kubernetes API server?",
+   "relevant": false
+  },
+  {
+   "hash": "1bf503ca9e0007e695c13b7cd860976b",
+   "heading": "Can I limit who has access to the Kubernetes API server?",
+   "relevant": false
+  },
+  {
+   "hash": "d94210bbbffc630ecf6c8b51797d6a5b",
+   "heading": "Are security updates applied to AKS agent nodes?",
+   "relevant": false
+  },
+  {
+   "hash": "c1274be7dda3c945ed2c2de699991c62",
+   "heading": "Are security updates applied to AKS agent nodes?",
+   "relevant": false
+  },
+  {
+   "hash": "8b41122e7f66a59ca86363c2ed786026",
+   "heading": "Are security updates applied to AKS agent nodes?",
+   "relevant": false
+  },
+  {
+   "hash": "0ed9c7b2e5df365c68cec903fb005c28",
+   "heading": "Are security updates applied to AKS agent nodes?",
+   "relevant": false
+  },
+  {
+   "hash": "c92ec88d610fb80de8291d0f90d70613",
+   "heading": "Are security updates applied to AKS agent nodes?",
+   "relevant": false
+  },
+  {
+   "hash": "3e36731006c8e050f71afc4516cc200e",
+   "heading": "Are there security threats that target AKS that I should be aware of?",
+   "relevant": false
+  },
+  {
+   "hash": "e367e389b9b2bc0c1ed09cd57134259b",
+   "heading": "Are there security threats that target AKS that I should be aware of?",
+   "relevant": false
+  },
+  {
+   "hash": "7b88cd3767b549e33f146cb9dfb5595e",
+   "heading": "Does AKS store any customer data outside the cluster's region?",
+   "relevant": false
+  },
+  {
+   "hash": "3cb1bfe8c053b6bd9f91fc04cb6361c6",
+   "heading": "Does AKS store any customer data outside the cluster's region?",
+   "relevant": false
+  },
+  {
+   "hash": "57deb2302ac37ef52f039ac9ca3448b4",
+   "heading": "How can I avoid permission ownership setting slow issues when the volume has numerous files?",
+   "relevant": false
+  },
+  {
+   "hash": "864ab23c9df90adf679696afa9f03be9",
+   "heading": "How can I avoid permission ownership setting slow issues when the volume has numerous files?",
+   "relevant": false
+  },
+  {
+   "hash": "bc68206a7e86a85e9e76d3e5869165a3",
+   "heading": "How can I avoid permission ownership setting slow issues when the volume has numerous files?",
+   "relevant": false
+  },
+  {
+   "hash": "74f37562c7ada89634bd592e31e2f956",
+   "heading": "How can I avoid permission ownership setting slow issues when the volume has numerous files?",
+   "relevant": false
+  },
+  {
+   "hash": "8631ea752158ec92ae00b0b45d37bfbc",
+   "heading": "How can I avoid permission ownership setting slow issues when the volume has numerous files?",
+   "relevant": false
+  },
+  {
+   "hash": "fefdcdb71779b768562667473b56f837",
+   "heading": "Networking",
+   "relevant": false
+  },
+  {
+   "hash": "b4f673dd45219873bb652fb81c0a3752",
+   "heading": "Can I add more than a single AKS cluster to the same subnets?",
+   "relevant": false
+  },
+  {
+   "hash": "285ac3ae874a2cac076d1da54d05dc3f",
+   "heading": "Can I add more than a single AKS cluster to the same subnets?",
+   "relevant": false
+  },
+  {
+   "hash": "11e3c9d96ad710900febd90038ccc5ee",
+   "heading": "How does the managed control plane communicate with my nodes?",
+   "relevant": false
+  },
+  {
+   "excerpt": "AKS uses a secure tunnel communication to allow the api-server and individual node kubelets to comm…",
+   "hash": "27ea680d912a1e1be90ab373148648e0",
+   "heading": "How does the managed control plane communicate with my nodes?",
+   "relevant": true
+  },
+  {
+   "hash": "4a1ce69300db8873b5b519c41e2e1d76",
+   "heading": "Can my pods use the API server FQDN instead of the cluster IP?",
+   "relevant": false
+  },
+  {
+   "hash": "fc709438bfe8aa3e470072430f322616",
+   "heading": "Can my pods use the API server FQDN instead of the cluster IP?",
+   "relevant": false
+  },
+  {
+   "hash": "a3d438160ef7157b982da41090e86dea",
+   "heading": "Can I configure NSGs with AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "991884da5c1fbcd525821bc743c31c99",
+   "heading": "Can I configure NSGs with AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "67d9313efe590d59f2795f743596de0e",
+   "heading": "How does time synchronization work in AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "bc0abc285a1cb76f4d29c0b8952541be",
+   "heading": "How does time synchronization work in AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "504769ac19daf969111a06428d622869",
+   "heading": "Add-ons, extensions, and integrations",
+   "relevant": false
+  },
+  {
+   "hash": "8583a9f5d60cf40ff81eef742b865883",
+   "heading": "Can I use custom VM extensions?",
+   "relevant": false
+  },
+  {
+   "hash": "b06e375e0024a3f6d5f6a17d9d3b6210",
+   "heading": "Can I use custom VM extensions?",
+   "relevant": false
+  },
+  {
+   "hash": "d3bd7e8637f8bf5347bd1c441464e0a7",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "c758666344728213a4555f4e8ec21b84",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "f1a0b4d88a1aecc44d8afd4179df33ab",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "d83e34412c70e9e3b39522a047480213",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "b549d6b239397fd944e507added3bc44",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "539f398b18fa6884a0e4b9e564d0eb41",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "a53d0584b54d3b0f3ba77bce1595a205",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "e7cbf07e4485b41af242ce03654b9c14",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "e98b759943ce6c92fdd6211947dd5d87",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "2412e269168d783fa3f588623414b591",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "95c1086f32cd18c7b51d04ccf8fbdcc6",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "e7d5a9691e37074995100f979db5db65",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "dbd8f86a7c56bae3981f25ecd717d2b4",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "f74c0650791e2207006acd6a7f179386",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "fbe86bf2960800a5bc2842313f59cf32",
+   "heading": "What Kubernetes admission controllers does AKS support? Can admission controllers be added or remov…",
+   "relevant": false
+  },
+  {
+   "hash": "97e45ad238276ea1eb47b28a06289d6e",
+   "heading": "Can I use admission controller webhooks on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "a4f5c27efefe22f15113a44933494722",
+   "heading": "Can I use admission controller webhooks on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "4ecca9852474165d8b123be2ecd92eaf",
+   "heading": "Can I use admission controller webhooks on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "4edc5eadbdb29b29ef5d2f6affc01f51",
+   "heading": "Can I use admission controller webhooks on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "7b71b8a0583d55166c2743c3ed5313fb",
+   "heading": "Can admission controller webhooks affect kube-system and internal AKS namespaces?",
+   "relevant": false
+  },
+  {
+   "hash": "e12f521c1da6fb198928eee82d61a516",
+   "heading": "Can admission controller webhooks affect kube-system and internal AKS namespaces?",
+   "relevant": false
+  },
+  {
+   "hash": "5b0de4467ae7aa06a117d3283a7fe90e",
+   "heading": "Can admission controller webhooks affect kube-system and internal AKS namespaces?",
+   "relevant": false
+  },
+  {
+   "hash": "6c67c2cc118fa423634c7b283cff277d",
+   "heading": "Can admission controller webhooks affect kube-system and internal AKS namespaces?",
+   "relevant": false
+  },
+  {
+   "hash": "36d6cfb3f07204aa7e3b03e8b6248254",
+   "heading": "Can admission controller webhooks affect kube-system and internal AKS namespaces?",
+   "relevant": false
+  },
+  {
+   "hash": "74a8fe4e9311fa4babc4171f5610996d",
+   "heading": "Is Azure Key Vault integrated with AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "6665474cfbd601945686f1a69a018b69",
+   "heading": "Is Azure Key Vault integrated with AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "e874868863a1e1308ed5be45a0e12f97",
+   "heading": "Can I use FIPS cryptographic libraries with deployments on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "f17ae39ac78794172da2018f180fe3ac",
+   "heading": "Can I use FIPS cryptographic libraries with deployments on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "74079c6bdd0986d0de0258a5ad1ea226",
+   "heading": "How are AKS add-ons updated?",
+   "relevant": false
+  },
+  {
+   "hash": "c2561b8fcc68a1a95744d782c4e72568",
+   "heading": "How are AKS add-ons updated?",
+   "relevant": false
+  },
+  {
+   "hash": "e460c593c726bc675e657164db534451",
+   "heading": "What is the purpose of the AKS Linux extension that I see installed on my Linux virtual machine sca…",
+   "relevant": false
+  },
+  {
+   "hash": "1ba4ead350f1afa7bb6d7521ce91d58d",
+   "heading": "What is the purpose of the AKS Linux extension that I see installed on my Linux virtual machine sca…",
+   "relevant": false
+  },
+  {
+   "hash": "04be9c4eeab327b87437abaca9e255e7",
+   "heading": "What is the purpose of the AKS Linux extension that I see installed on my Linux virtual machine sca…",
+   "relevant": false
+  },
+  {
+   "hash": "e5ef64c35380e16bff7f217759b479a4",
+   "heading": "What is the purpose of the AKS Linux extension that I see installed on my Linux virtual machine sca…",
+   "relevant": false
+  },
+  {
+   "hash": "22d7739baa754db2de3c387300f2ebbd",
+   "heading": "What is the purpose of the AKS Linux extension that I see installed on my Linux virtual machine sca…",
+   "relevant": false
+  },
+  {
+   "hash": "13404a04d11a23122e6062d83d76063e",
+   "heading": "What is the purpose of the AKS Linux extension that I see installed on my Linux virtual machine sca…",
+   "relevant": false
+  },
+  {
+   "hash": "66af558a8671ad00270bb38c526d55ad",
+   "heading": "What is the purpose of the AKS Linux extension that I see installed on my Linux virtual machine sca…",
+   "relevant": false
+  },
+  {
+   "hash": "d2146a5e21b73be923bd0f704d5da3fb",
+   "heading": "What is the purpose of the AKS Linux extension that I see installed on my Linux virtual machine sca…",
+   "relevant": false
+  },
+  {
+   "hash": "0b1b61072af6890cf95f2947ff1bdfa5",
+   "heading": "What is the purpose of the AKS Linux extension that I see installed on my Linux virtual machine sca…",
+   "relevant": false
+  },
+  {
+   "hash": "dc06edc9d17f3e9f6b23ce51ee556bc0",
+   "heading": "What is the purpose of the AKS Linux extension that I see installed on my Linux virtual machine sca…",
+   "relevant": false
+  },
+  {
+   "hash": "a5f4d24e6a398d1c6ea4a0233648b25d",
+   "heading": "What is the purpose of the AKS Linux extension that I see installed on my Linux virtual machine sca…",
+   "relevant": false
+  },
+  {
+   "hash": "245ad777bc48b0e520a4b3a0486495f2",
+   "heading": "Troubleshoot cluster issues",
+   "relevant": false
+  },
+  {
+   "hash": "a9462aa42f59c62522cb639597553214",
+   "heading": "Why is it taking so long to delete my cluster?",
+   "relevant": false
+  },
+  {
+   "hash": "a70f4e6d1e7de48eb6c019e973d017b7",
+   "heading": "Why is it taking so long to delete my cluster?",
+   "relevant": false
+  },
+  {
+   "hash": "7ca4f5fb281977c325cc9a23450bca48",
+   "heading": "Why is it taking so long to create or update my cluster?",
+   "relevant": false
+  },
+  {
+   "hash": "8d65b17066054de4b8a6390a17f0c906",
+   "heading": "Why is it taking so long to create or update my cluster?",
+   "relevant": false
+  },
+  {
+   "hash": "c575d5161f149da7e3ffb05606223f61",
+   "heading": "If I have pods or deployments in NodeLost or Unknown states, can I still upgrade my cluster?",
+   "relevant": false
+  },
+  {
+   "hash": "1dc176a2fa5329a4602ee42645d031b4",
+   "heading": "If I have pods or deployments in NodeLost or Unknown states, can I still upgrade my cluster?",
+   "relevant": false
+  },
+  {
+   "hash": "0619be208d967edd2b29c1fdd32571c9",
+   "heading": "If I have a cluster with one or more nodes in an Unhealthy state, or if it's shut down, can I perfo…",
+   "relevant": false
+  },
+  {
+   "hash": "3e2484c1ecbf3272e0d58298cdf9d28b",
+   "heading": "If I have a cluster with one or more nodes in an Unhealthy state, or if it's shut down, can I perfo…",
+   "relevant": false
+  },
+  {
+   "hash": "cd3c6ee81342bf1dedef3173552580a8",
+   "heading": "I tried to delete my cluster, but I see the error \"[Errno 11001] getaddrinfo failed.\"",
+   "relevant": false
+  },
+  {
+   "hash": "5ef61d9f3fd0c8303099380fe309e3c1",
+   "heading": "I tried to delete my cluster, but I see the error \"[Errno 11001] getaddrinfo failed.\"",
+   "relevant": false
+  },
+  {
+   "hash": "237b291572e94d0c5e837be9e72a33aa",
+   "heading": "I ran an upgrade, but now my pods are in crash loops and readiness probes fail.",
+   "relevant": false
+  },
+  {
+   "hash": "c2ecdae0c4ae9a5d79d929c71629da4b",
+   "heading": "I ran an upgrade, but now my pods are in crash loops and readiness probes fail.",
+   "relevant": false
+  },
+  {
+   "hash": "7c83bf7cff63de3614087cbf76137112",
+   "heading": "My cluster was working, but suddenly I can't provision load balancers or mount persistent volume cl…",
+   "relevant": false
+  },
+  {
+   "hash": "c2ecdae0c4ae9a5d79d929c71629da4b",
+   "heading": "My cluster was working, but suddenly I can't provision load balancers or mount persistent volume cl…",
+   "relevant": false
+  },
+  {
+   "hash": "a2b65c4789b409ad9de30f24c4e380b7",
+   "heading": "Retirements and deprecations",
+   "relevant": false
+  },
+  {
+   "hash": "d4e0d12645402926bedc4a29210587e6",
+   "heading": "Which Linux OS versions are deprecated on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "721bd317759bf412f703c405a94545ef",
+   "heading": "Which Linux OS versions are deprecated on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "2e4751009d3e70b5e93182a62d5c2cf1",
+   "heading": "Which Windows OS versions are deprecated on AKS?",
+   "relevant": false
+  },
+  {
+   "hash": "a6ede67132692eeb08a5bc05e25d1ed3",
+   "heading": "Which Windows OS versions are deprecated on AKS?",
+   "relevant": false
+  }
+ ],
+ "etag": "\"vb5An8oeh+tVG9rWPHIJrRgAlc4=\"",
+ "extractor_version": 1,
+ "last_modified": "Mon, 23 Nov 2026 18:56:20 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/aks/faq"
+}

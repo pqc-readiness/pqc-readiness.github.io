@@ -1,0 +1,422 @@
+{
+ "blocks": [
+  {
+   "hash": "ecee5948e2cc11fec2a4227b9dcd9760",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "As of August 31, 2025 , all clients and backend servers interacting with Azure Application Gateway…",
+   "hash": "adab6d3a9a4f5b385f6f1cdd7c373807",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "00c6a591618ce4fe8aa44938e0c14a5e",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "fb91cbdc21455d913e8c9966fab82c1a",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "a7676c08227316f9453564c5ab65af02",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "28176f1ecc3e094ab64afc82201ee7ef",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "892b1a107d3b81f918bd91e39a6909e7",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "76d7adbbe8d1d10d1bcd8c649efa8b3d",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "6981f953ca240adc7692d79b377a69d7",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "7b3eb5487609566ff6e1304356e92cf5",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "79accf5f5d8c6f162e365821af899bfe",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "26f8d477777fa0152d1d8ba0a4c0ab33",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "22a4fe263a7bbd493aa4bbc6992ec75a",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "8907aeeb62a1dfc6bfd0921a1631320d",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "82fc18e1a82fee6a7794198deacddc55",
+   "heading": "TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "1aeeb47fc7bd65da154e39a011f2faaf",
+   "heading": "Certificates supported for TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "23cb06b29bfcd806ef3d5d88c68f993a",
+   "heading": "Certificates supported for TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "b1d9a909a21264ab786da4fb05b9e6c8",
+   "heading": "Certificates supported for TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "dcd1ac50d40c6de6a3643f56996d196c",
+   "heading": "Certificates supported for TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "7bacca3d477b4c1a9d3fc763b18f5091",
+   "heading": "Certificates supported for TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "c9bae883e622987dc94f23b228c2c844",
+   "heading": "Certificates supported for TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "a691c479e23c76466bc31428116119ce",
+   "heading": "Certificates supported for TLS termination",
+   "relevant": false
+  },
+  {
+   "hash": "282e7243b961e76baf5addea4b892637",
+   "heading": "Size of the certificate",
+   "relevant": false
+  },
+  {
+   "hash": "6d8e45b3000ce6246dcd1e442da465e8",
+   "heading": "Size of the certificate",
+   "relevant": false
+  },
+  {
+   "hash": "6bb8910e9dda31f59b81ae229f7a3ce7",
+   "heading": "End-to-end TLS encryption",
+   "relevant": false
+  },
+  {
+   "hash": "cfa7b01df02495e601d46eabab44f77a",
+   "heading": "End-to-end TLS encryption",
+   "relevant": false
+  },
+  {
+   "hash": "80c2da16551fd0bbe6fa0dbdd2c6d24e",
+   "heading": "End-to-end TLS encryption",
+   "relevant": false
+  },
+  {
+   "hash": "b9a1f7c7396b766a7b83f2b467560ba0",
+   "heading": "End-to-end TLS encryption",
+   "relevant": false
+  },
+  {
+   "excerpt": "In Application Gateway v1 SKU gateways, TLS policy applies the TLS version only to frontend traffic…",
+   "hash": "9505fad2ce43ef4eeb79845f9a98e1e3",
+   "heading": "End-to-end TLS encryption",
+   "relevant": true
+  },
+  {
+   "hash": "22941e75e56f7e0b3983177f69dbe2fd",
+   "heading": "End-to-end TLS encryption",
+   "relevant": false
+  },
+  {
+   "hash": "e23548cc52aab4c2a304a28b1ccf919b",
+   "heading": "End-to-end TLS encryption",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "End-to-end TLS encryption",
+   "relevant": false
+  },
+  {
+   "hash": "1592e4d1306f2cd43a4a1e995cbd2d90",
+   "heading": "End-to-end TLS encryption",
+   "relevant": false
+  },
+  {
+   "excerpt": "In this example, requests using TLS1.2 are routed to backend servers in Pool1 using end to end TLS.",
+   "hash": "fc4ba7d8d5fa28f3c25edf8165d4df58",
+   "heading": "End-to-end TLS encryption",
+   "relevant": true
+  },
+  {
+   "hash": "aca294a81dcf39c537fa5853c662e6ca",
+   "heading": "End to end TLS and allow listing of certificates",
+   "relevant": false
+  },
+  {
+   "hash": "f9ec99e7e6f7db3a7be857a5872bc4d4",
+   "heading": "End to end TLS and allow listing of certificates",
+   "relevant": false
+  },
+  {
+   "hash": "e08cab966b7766d9b495a2754810ed99",
+   "heading": "End-to-end TLS with the v1 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "e9289d982fc0fb18c34887f2129b274e",
+   "heading": "End-to-end TLS with the v1 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "f9d7ef7e8a57b467b0bc102e1d202112",
+   "heading": "End-to-end TLS with the v1 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "fb6316231a6f8904dc8726b4f5a30667",
+   "heading": "End-to-end TLS with the v1 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "End-to-end TLS with the v1 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "1676910c3e761f5681231aa7a3c8e6ae",
+   "heading": "End-to-end TLS with the v1 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "224915406b39447c67c7e71483d21717",
+   "heading": "End-to-end TLS with the v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "7451596b96359e7596897db485666446",
+   "heading": "End-to-end TLS with the v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "cd470bcf91e79de1c43df02a1d8962be",
+   "heading": "End-to-end TLS with the v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "16347081f2e28bd669372c0d37748269",
+   "heading": "End-to-end TLS with the v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "End-to-end TLS with the v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "4764386223764b237f34c2aae911ecf0",
+   "heading": "End-to-end TLS with the v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "39ab3c17ca51e55f6b4115961d4a681e",
+   "heading": "End-to-end TLS with the v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "db3f26e4d64a954f574761e8e99e0a2c",
+   "heading": "End-to-end TLS with the v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "71427d6c8456fbf70f184527b1054176",
+   "heading": "End-to-end TLS with the v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "0148034cdc1acc0171503080e731a507",
+   "heading": "End-to-end TLS with the v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "435af9c1a9fa42e69b02b3a96f7f1f6e",
+   "heading": "SNI differences in the v1 and v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "61c5ab2fc02c36dcb9fa1a56402956cb",
+   "heading": "SNI differences in the v1 and v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "a2950f51f57bb270ae25552e05bed197",
+   "heading": "SNI differences in the v1 and v2 SKU",
+   "relevant": false
+  },
+  {
+   "hash": "48d9183846813aae1215677b539fc6fc",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "f809a80fd33c8a446aa60ae7f0112b58",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "74ecd5f969c818ba96f1cc6929100c7c",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "bf6be8b5e2dbf16b8b889043f429915d",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "0dcc192b289c6ea06372c15200e88e82",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "234db8d5b8e7774f18298bb06e7108f2",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "97380187a878903ffe722b7bfd8d8ba9",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "a8f1b1c8a8c2525d378e02e696c405c5",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "73e656b2afb01c6ae7132d4f66c45bbd",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "6ec505c5fd8642d4de41129df43a7f0c",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "736d8f67c9da1f88a92f2455b5c86daf",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "bec8152477803884f19342c00a334d4c",
+   "heading": "Frontend TLS connection (client to application gateway)",
+   "relevant": false
+  },
+  {
+   "hash": "66181c180df2b41b2760b0faafab411b",
+   "heading": "Backend TLS connection (application gateway to the backend server)",
+   "relevant": false
+  },
+  {
+   "hash": "ef7bdbaeb6906e09cd44042ae473bd05",
+   "heading": "For probe traffic",
+   "relevant": false
+  },
+  {
+   "hash": "f809a80fd33c8a446aa60ae7f0112b58",
+   "heading": "For probe traffic",
+   "relevant": false
+  },
+  {
+   "hash": "4f5a90083f9fa25e12c084529f433f7f",
+   "heading": "For probe traffic",
+   "relevant": false
+  },
+  {
+   "hash": "acf386a5aa01db40c1df16d2a8f4a592",
+   "heading": "For probe traffic",
+   "relevant": false
+  },
+  {
+   "hash": "3a5a36e4c5b8eaf3db18872be734eb4e",
+   "heading": "For live traffic",
+   "relevant": false
+  },
+  {
+   "hash": "f809a80fd33c8a446aa60ae7f0112b58",
+   "heading": "For live traffic",
+   "relevant": false
+  },
+  {
+   "hash": "cf02204f182c97dcd3689b2b3a019587",
+   "heading": "For live traffic",
+   "relevant": false
+  },
+  {
+   "hash": "54bf65c1f6a0a397712bde1ca31b54fe",
+   "heading": "For live traffic",
+   "relevant": false
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "33794c79a94916f35db26117af012856",
+   "heading": "Next steps",
+   "relevant": false
+  }
+ ],
+ "etag": "\"madjDr/KLfVaHxOYaa3kokZSXww=\"",
+ "extractor_version": 1,
+ "last_modified": "Wed, 16 Dec 2026 23:21:59 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/application-gateway/ssl-overview"
+}

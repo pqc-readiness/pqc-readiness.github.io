@@ -1,0 +1,659 @@
+{
+ "blocks": [
+  {
+   "hash": "05694fb5cb743350b9230cc2fb6374c8",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Transport Layer Security (TLS) 1.3 is the first step in protecting data in transit against attacks…",
+   "hash": "60d21d6f8c3d907321cab9b7e1c53eba",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-quantum standards, product support, and threats are evolving, so this guidance can change. Che…",
+   "hash": "b7b470637828ca80945747d015dd4abc",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Why TLS 1.3 matters for post-quantum cryptography",
+   "hash": "442ebfe7f16b3c121351b9ffef6e50ad",
+   "heading": "Why TLS 1.3 matters for post-quantum cryptography",
+   "relevant": true
+  },
+  {
+   "excerpt": "Primary threat: real-time attacks on key exchange and authentication",
+   "hash": "ce4dcb59534dd74fb49546d62f0003f1",
+   "heading": "Primary threat: real-time attacks on key exchange and authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "Every TLS connection starts with two jobs that rely on asymmetric (public-key) cryptography. Authen…",
+   "hash": "88549e5a5357192d8261f0756e55078b",
+   "heading": "Primary threat: real-time attacks on key exchange and authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "That assumption is under pressure from more than one direction.",
+   "hash": "ab65a8b9b852eae4257e91f17df46193",
+   "heading": "Primary threat: real-time attacks on key exchange and authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "First, a cryptographically relevant quantum computer (CRQC) could one day solve these math problems.",
+   "hash": "3dca48a734fe3a81ee8066256e5fd7ae",
+   "heading": "Primary threat: real-time attacks on key exchange and authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "Second, AI is now accelerating the mathematical research that uncovers weaknesses in cryptographic…",
+   "hash": "ac4ffcd96a3148aaa363a2b67b3fc6b9",
+   "heading": "Primary threat: real-time attacks on key exchange and authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "The most urgent risk is an attacker who can break asymmetric cryptography in real time , fast enoug…",
+   "hash": "d720b7b07a7f40f910701138ba10d0be",
+   "heading": "Primary threat: real-time attacks on key exchange and authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "Breaking the key exchange. An active attacker positioned on the network recovers the shared secret…",
+   "hash": "12a0bab4cf016c73274fb07d0c726d4e",
+   "heading": "Primary threat: real-time attacks on key exchange and authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "Spoofing and impersonation. An attacker who can forge a signature, or derive a private key from a p…",
+   "hash": "036b5805b6058bf3d53f5a2cede2429b",
+   "heading": "Primary threat: real-time attacks on key exchange and authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "These attacks matter now because their impact is immediate. They don't depend on how long the data…",
+   "hash": "37ff59435902df3a5034e0ca33d7407e",
+   "heading": "Primary threat: real-time attacks on key exchange and authentication",
+   "relevant": true
+  },
+  {
+   "hash": "7bf3572efa234582f9314680e0685821",
+   "heading": "Secondary threat: harvest now, decrypt later",
+   "relevant": false
+  },
+  {
+   "excerpt": "The second threat is slower but just as real. Attackers can record encrypted network traffic today…",
+   "hash": "41719104cd777c48c4c4f7dc1598b14c",
+   "heading": "Secondary threat: harvest now, decrypt later",
+   "relevant": true
+  },
+  {
+   "excerpt": "How TLS 1.3 helps protect data in transit",
+   "hash": "50e75566c9bbf2c2f01f8e3eb12b031d",
+   "heading": "How TLS 1.3 helps protect data in transit",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.3 doesn't make classical cryptography quantum-safe on its own. What it does is remove weaker…",
+   "hash": "3215d6f9fd39222b1603da526410a07b",
+   "heading": "How TLS 1.3 helps protect data in transit",
+   "relevant": true
+  },
+  {
+   "excerpt": "Always uses ephemeral key exchange. TLS 1.3 removes RSA key transport and static Diffie-Hellman. Ev…",
+   "hash": "ce2038f4a545ac8381a102f528620752",
+   "heading": "How TLS 1.3 helps protect data in transit",
+   "relevant": true
+  },
+  {
+   "excerpt": "Removes legacy and weak options. Older ciphers, CBC modes, compression, renegotiation, and weak has…",
+   "hash": "da7bb823f75456086ecaa29f3d418a46",
+   "heading": "How TLS 1.3 helps protect data in transit",
+   "relevant": true
+  },
+  {
+   "excerpt": "Signs the whole handshake. The server signs a hash of the entire handshake transcript, so an attack…",
+   "hash": "4ca2ed21daf12e12b09a16c585cd9d45",
+   "heading": "How TLS 1.3 helps protect data in transit",
+   "relevant": true
+  },
+  {
+   "excerpt": "Encrypts more of the handshake. Server certificates and most extensions are encrypted after the fir…",
+   "hash": "e3234acef5384a902ea7c6588e8b5423",
+   "heading": "How TLS 1.3 helps protect data in transit",
+   "relevant": true
+  },
+  {
+   "excerpt": "Negotiates algorithms through extensible lists. Key exchange groups and signature algorithms are ne…",
+   "hash": "48530487f3910034f18d8e3bb294275b",
+   "heading": "How TLS 1.3 helps protect data in transit",
+   "relevant": true
+  },
+  {
+   "excerpt": "For a real-time attack, this means you can require an attacker to break two independent algorithms…",
+   "hash": "a363cd303023a550b22617c9474e36cb",
+   "heading": "How TLS 1.3 helps protect data in transit",
+   "relevant": true
+  },
+  {
+   "excerpt": "Why only TLS 1.3 can carry post-quantum key exchange",
+   "hash": "182a87d3accfe8c247bfdba7de66ef92",
+   "heading": "Why only TLS 1.3 can carry post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.0, 1.1, and 1.2 don't support post-quantum key establishment, and they won't. TLS 1.3 negotia…",
+   "hash": "07c4497243cbb4ca07d6fc3c5d3a54bc",
+   "heading": "Why only TLS 1.3 can carry post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "A group is how the client and server establish shared secrets that are used to protect traffic. A c…",
+   "hash": "335071c9439638f8f4ffec561f9a5bcd",
+   "heading": "Why only TLS 1.3 can carry post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "hash": "602707710b212f13bfacf2dd1777bc66",
+   "heading": "What \"hybrid\" means and why it's the recommended default",
+   "relevant": false
+  },
+  {
+   "excerpt": "Hybrid key exchange runs a classical exchange (such as X25519 or NIST P-256) and ML-KEM together, a…",
+   "hash": "0843be565bd29c755ce06a3f39e134f4",
+   "heading": "What \"hybrid\" means and why it's the recommended default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Microsoft recommends using hybrid key exchange. Where a specific requirement calls for pure post-qu…",
+   "hash": "034cdbe9fe23d7149bcad66c4a9ba117",
+   "heading": "What \"hybrid\" means and why it's the recommended default",
+   "relevant": true
+  },
+  {
+   "excerpt": "The hybrid groups defined for TLS 1.3 are:",
+   "hash": "72d1d8ae6d6c1711e52a1c7476bd2be7",
+   "heading": "What \"hybrid\" means and why it's the recommended default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Group Classical component Post-quantum component When to use",
+   "hash": "e3a9ce9f2ce9e425d379ab7311fa4a89",
+   "heading": "What \"hybrid\" means and why it's the recommended default",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519MLKEM768 X25519 ML-KEM-768 Best browser interoperability and the usual first choice. Not avai…",
+   "hash": "c59489ee56131e6280c68ef62a9104c1",
+   "heading": "What \"hybrid\" means and why it's the recommended default",
+   "relevant": true
+  },
+  {
+   "excerpt": "SecP256r1MLKEM768 NIST P-256 ML-KEM-768 Environments that need NIST-curve classical components.",
+   "hash": "6c9124007a20f59de32c8c730d12d21d",
+   "heading": "What \"hybrid\" means and why it's the recommended default",
+   "relevant": true
+  },
+  {
+   "excerpt": "SecP384r1MLKEM1024 NIST P-384 ML-KEM-1024 Highest security level, for example where CNSA 2.0 is in…",
+   "hash": "f8cfb50a5dd79ef15b83b05cefac5d23",
+   "heading": "What \"hybrid\" means and why it's the recommended default",
+   "relevant": true
+  },
+  {
+   "excerpt": "What hybrid key exchange does and doesn't protect",
+   "hash": "e2fc91bc3c7b9e43ae54e224c8621f04",
+   "heading": "What hybrid key exchange does and doesn't protect",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid key exchange protects the secrets that are negotiated in the TLS handshake. An attacker who…",
+   "hash": "eef2d0070b62e17ca14eb9f3de3e3237",
+   "heading": "What hybrid key exchange does and doesn't protect",
+   "relevant": true
+  },
+  {
+   "excerpt": "Implement TLS 1.3 on Windows",
+   "hash": "ff2b6c3b23130fd1cd9bc4112f80e8ec",
+   "heading": "Implement TLS 1.3 on Windows",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.3 is on by default",
+   "hash": "c6761dd8af1808f4b28c6330b3f54de4",
+   "heading": "TLS 1.3 is on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 11 and Windows Server 2022 and later support TLS 1.3 in the Schannel security provider for…",
+   "hash": "92fab22e4bab57accccab3b9cdbcd8ea",
+   "heading": "TLS 1.3 is on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid post-quantum key exchange is not on by default",
+   "hash": "4adb8ad77ba126912ebcb34f7966ff23",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Having TLS 1.3 doesn't give you post-quantum protection. The ML-KEM hybrid groups are available in…",
+   "hash": "52d2e6bae469a4688a111244663c0c43",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "To enable hybrid key exchange:",
+   "hash": "c08e9ff399dfc8c86ebe097a5b4ea99e",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Confirm the operating system and update level: Windows 11 24H2 or 25H2 with KB5089573 or later, Win…",
+   "hash": "bcbb3fd4fd9c45fe098ac449f945f285",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Add the hybrid groups to the TLS supported groups list and put the one you prefer first. Use Group…",
+   "hash": "bda5e5fd947ea677843111d675325541",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Keep the classical groups in the list after the hybrid groups so that clients and servers that don'…",
+   "hash": "4035ed8dabc67d8d13b9432571f199cd",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "A restart is rarely needed when groups are changed.",
+   "hash": "43c2a48b25b0c41a9cacf7aa469e3817",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Verify which group is negotiated (see Verify the negotiated group later in this article).",
+   "hash": "257918fd45cfb3c01c927b7e3fb68316",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "# Place the hybrid group first in the preferred list Enable-TlsEccCurve -Name \"x25519_mlkem768\" -Po…",
+   "hash": "f69af04d0ea063c394883f9fd7a31a12",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Important",
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Group Policy overrides the PowerShell setting. Don't mix both methods on the same machine. If the g…",
+   "hash": "877d107e3ac3a8a70e4a00e8025b28f1",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "This example is a simple configuration for testing. In a production system, you'll probably use a m…",
+   "hash": "5f3e21b748860bce893770b076e901fb",
+   "heading": "Hybrid post-quantum key exchange is not on by default",
+   "relevant": true
+  },
+  {
+   "excerpt": "Implement TLS 1.3 on Azure",
+   "hash": "34fba9daa65010f155112868e062f82c",
+   "heading": "Implement TLS 1.3 on Azure",
+   "relevant": true
+  },
+  {
+   "excerpt": "For Azure services that terminate TLS for you, Microsoft manages much of the work. The key point is…",
+   "hash": "ca4a91b618ac5bde8e1de706d949f272",
+   "heading": "Implement TLS 1.3 on Azure",
+   "relevant": true
+  },
+  {
+   "hash": "43e8472daaab427b3968bfd823cb6f16",
+   "heading": "Azure Front Door",
+   "relevant": false
+  },
+  {
+   "excerpt": "Azure Front Door Standard and Premium support TLS 1.3 and hybrid post-quantum key exchange on the c…",
+   "hash": "cc51db94a3c9319de94c66b808277357",
+   "heading": "Azure Front Door",
+   "relevant": true
+  },
+  {
+   "excerpt": "Key exchange policy Supported groups Use it when",
+   "hash": "49a8dd41ba168e987e24f7beac64cc93",
+   "heading": "Azure Front Door",
+   "relevant": true
+  },
+  {
+   "excerpt": "Standard (default) SecP256r1MLKEM768, X25519MLKEM768, prime256v1, secp384r1, secp521r1 You want the…",
+   "hash": "a373eb6376303a360fe6b14720727ba9",
+   "heading": "Azure Front Door",
+   "relevant": true
+  },
+  {
+   "excerpt": "Enhanced SecP256r1MLKEM768, prime256v1, secp384r1, secp521r1 You want to exclude X25519-based key e…",
+   "hash": "a6622ad9e97e4bbc1bf85506d2439a0f",
+   "heading": "Azure Front Door",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom Any of the supported hybrid and classical groups, including SecP384r1MLKEM1024 and X25519 Yo…",
+   "hash": "f0249114881c86b1ddae979af6382780",
+   "heading": "Azure Front Door",
+   "relevant": true
+  },
+  {
+   "excerpt": "If you allow TLS 1.2, include at least one classical group in a custom policy. A policy that contai…",
+   "hash": "2518939e66c0d521891cbd71ab974679",
+   "heading": "Azure Front Door",
+   "relevant": true
+  },
+  {
+   "hash": "199ef7ace619076606ff719082584264",
+   "heading": "Azure App Service and Azure Functions",
+   "relevant": false
+  },
+  {
+   "excerpt": "Azure App Service and Azure Functions are rolling out support for the X25519MLKEM768 hybrid group f…",
+   "hash": "ae9a9ef48fc95237c27e81679da308a7",
+   "heading": "Azure App Service and Azure Functions",
+   "relevant": true
+  },
+  {
+   "hash": "bbcf59146e257fce6af04634f51e5c57",
+   "heading": "Azure App Service and Azure Functions",
+   "relevant": false
+  },
+  {
+   "hash": "595dcfaf1f0365063b4175966433be3e",
+   "heading": "Layer 4 and pass-through services",
+   "relevant": false
+  },
+  {
+   "excerpt": "Services that pass TLS through without terminating it, such as Azure Load Balancer, don't negotiate…",
+   "hash": "30ea99baa73acce167292f3ee20460e3",
+   "heading": "Layer 4 and pass-through services",
+   "relevant": true
+  },
+  {
+   "excerpt": "For services that terminate TLS at the edge, such as Azure Front Door, you can begin the migration…",
+   "hash": "fc72695b610b7dd332eb770d91c568bc",
+   "heading": "Layer 4 and pass-through services",
+   "relevant": true
+  },
+  {
+   "hash": "4fae358d9e912ab0f4348c0997d91a4a",
+   "heading": "Developer guidance",
+   "relevant": false
+  },
+  {
+   "excerpt": "Most applications get post-quantum key exchange from the TLS stack beneath them, not from their own…",
+   "hash": "296d14391e3daeb8e460c316885939bc",
+   "heading": "Developer guidance",
+   "relevant": true
+  },
+  {
+   "hash": "8571476ebeb50cca3bb9c796ebd6d9bd",
+   "heading": "Use the platform TLS stack and let it negotiate",
+   "relevant": false
+  },
+  {
+   "hash": "cee6108197fb8e9aa029fa8373d316b0",
+   "heading": "Use the platform TLS stack and let it negotiate",
+   "relevant": false
+  },
+  {
+   "excerpt": "Allow TLS 1.3. Don't cap the protocol version at TLS 1.2 in application, framework, or proxy settin…",
+   "hash": "3f6e027a9630e01a74f7bd1f2a9a9fff",
+   "heading": "Use the platform TLS stack and let it negotiate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Don't hard-code key exchange groups or curves. Pinning a list of classical curves in code or config…",
+   "hash": "8bb62dd5936c9bbb0a6c40bd3844c574",
+   "heading": "Use the platform TLS stack and let it negotiate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Keep groups and cipher suites separate. A cipher suite restriction doesn't enable or disable a hybr…",
+   "hash": "3378d0bf88da329e1ee59ac3b898686f",
+   "heading": "Use the platform TLS stack and let it negotiate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Update the runtime and libraries. On Windows, applications that rely on Schannel inherit the system…",
+   "hash": "fbc1b77d6ad455dd7df7c95cec9f1ef8",
+   "heading": "Use the platform TLS stack and let it negotiate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Build for crypto-agility. Treat algorithms, groups, and key sizes as configuration. Hybrid is the f…",
+   "hash": "602ed93e9ed876a1271cdc3e51ccabbd",
+   "heading": "Use the platform TLS stack and let it negotiate",
+   "relevant": true
+  },
+  {
+   "hash": "200435d2d13128467731f2061ad03488",
+   "heading": "Test with larger handshakes",
+   "relevant": false
+  },
+  {
+   "excerpt": "A hybrid handshake carries more data. An ML-KEM-768 public key is 1,184 bytes, compared with 32 byt…",
+   "hash": "5170781d1813379467855ec2367daf81",
+   "heading": "Test with larger handshakes",
+   "relevant": true
+  },
+  {
+   "excerpt": "Call post-quantum APIs directly only when you need to",
+   "hash": "6e20ce15f375a939e9ad0d431d13657f",
+   "heading": "Call post-quantum APIs directly only when you need to",
+   "relevant": true
+  },
+  {
+   "excerpt": "If your application implements its own protocol or encrypts application-layer data, it can use ML-K…",
+   "hash": "8d1063dc45cc6f69e28dee9d9a3d392d",
+   "heading": "Call post-quantum APIs directly only when you need to",
+   "relevant": true
+  },
+  {
+   "hash": "cf379a4b89afa3d37ab8fa8839d377f9",
+   "heading": "Verify the negotiated group",
+   "relevant": false
+  },
+  {
+   "hash": "19a53b815c7ecb7a199fde6465e6f973",
+   "heading": "Verify the negotiated group",
+   "relevant": false
+  },
+  {
+   "excerpt": "# OpenSSL 3.5 or later: offer only the hybrid group over TLS 1.3 openssl s_client -connect contoso.…",
+   "hash": "75f75801d2815b5995d65834dfb6e3be",
+   "heading": "Verify the negotiated group",
+   "relevant": true
+  },
+  {
+   "excerpt": "In the output, look for the negotiated TLS 1.3 group. In a browser, the security panel in developer…",
+   "hash": "3dba65204a12ccf988fee9dcb11b5f67",
+   "heading": "Verify the negotiated group",
+   "relevant": true
+  },
+  {
+   "hash": "e831cd8c1b9ca3d61fd14453840cb368",
+   "heading": "Known impacts to consider",
+   "relevant": false
+  },
+  {
+   "excerpt": "Hybrid post-quantum TLS 1.3 is designed to be a low-friction change, and on managed Azure services…",
+   "hash": "d5fb53c65cde065d813a89feb4e56606",
+   "heading": "Known impacts to consider",
+   "relevant": true
+  },
+  {
+   "hash": "b2c88493f52cdc0e07432f7d1f18d6c9",
+   "heading": "Known impacts to consider",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLS 1.2 and earlier get no protection Connections that negotiate TLS 1.2 or earlier use classical k…",
+   "hash": "ab1c6e121beb033902c53a0778ac9f36",
+   "heading": "Known impacts to consider",
+   "relevant": true
+  },
+  {
+   "hash": "39ed6cae3cc903e79ca56b7e27eb85a7",
+   "heading": "Known impacts to consider",
+   "relevant": false
+  },
+  {
+   "hash": "fa2b17ab2204267708272ca392f5a8ed",
+   "heading": "Known impacts to consider",
+   "relevant": false
+  },
+  {
+   "excerpt": "Larger handshakes ML-KEM keys and ciphertexts are much larger than elliptic curve keys. The handsha…",
+   "hash": "b6cd8a8bf8a4102195affe4a923ee985",
+   "heading": "Known impacts to consider",
+   "relevant": true
+  },
+  {
+   "excerpt": "Middleboxes and inspection devices Firewalls, load balancers, proxies, and TLS inspection or monito…",
+   "hash": "94170a50988a8079faa8f823d32db8ef",
+   "heading": "Known impacts to consider",
+   "relevant": true
+  },
+  {
+   "excerpt": "Protection is per hop Each TLS connection negotiates separately. Hybrid key exchange on the client-…",
+   "hash": "930e6343e34e6fc0759311f9e550f202",
+   "heading": "Known impacts to consider",
+   "relevant": true
+  },
+  {
+   "excerpt": "Compliance and FIPS considerations Not every hybrid group is available in every validated or regula…",
+   "hash": "f0639ba99d02dd13c841b22e456a6446",
+   "heading": "Known impacts to consider",
+   "relevant": true
+  },
+  {
+   "excerpt": "Authentication is unchanged Hybrid key exchange doesn't make certificates or signatures post-quantu…",
+   "hash": "bf4d8a7674d4bc4ab4cca50010156749",
+   "heading": "Known impacts to consider",
+   "relevant": true
+  },
+  {
+   "hash": "4d42601ba2247c49620735b2e19c59f1",
+   "heading": "Known impacts to consider",
+   "relevant": false
+  },
+  {
+   "excerpt": "Products that support hybrid post-quantum TLS 1.3 today",
+   "hash": "b76036478e27c5fc9531e72e4f871d23",
+   "heading": "Products that support hybrid post-quantum TLS 1.3 today",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following products document support for TLS 1.3 hybrid key exchange as of the last update date…",
+   "hash": "c9f07f489f9f4d725817cfe8f13f0a9b",
+   "heading": "Products that support hybrid post-quantum TLS 1.3 today",
+   "relevant": true
+  },
+  {
+   "excerpt": "Product What is supported Default Documentation",
+   "hash": "9d3214738bdf1dfc4f1ca2f3dd85cd2c",
+   "heading": "Products that support hybrid post-quantum TLS 1.3 today",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 11 (24H2, 25H2, 26H1) Hybrid groups X25519MLKEM768, SecP256r1MLKEM768, and SecP384r1MLKEM10…",
+   "hash": "7a841cb03a1283259c274e33a559a361",
+   "heading": "Products that support hybrid post-quantum TLS 1.3 today",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows Server 2025 Same hybrid groups in Schannel for TLS 1.3 server and client roles, with the re…",
+   "hash": "0d48ce633074c383f279befec56fc126",
+   "heading": "Products that support hybrid post-quantum TLS 1.3 today",
+   "relevant": true
+  },
+  {
+   "excerpt": "Azure Front Door (Standard and Premium) Hybrid key exchange on the client-to-edge connection, with…",
+   "hash": "9f0cb60b3e3e40653b41b732151fcc9d",
+   "heading": "Products that support hybrid post-quantum TLS 1.3 today",
+   "relevant": true
+  },
+  {
+   "excerpt": "Azure App Service and Azure Functions (public Azure) X25519MLKEM768 on inbound TLS 1.3 connections…",
+   "hash": "907009ad64cf383e46bb6039014b73f6",
+   "heading": "Products that support hybrid post-quantum TLS 1.3 today",
+   "relevant": true
+  },
+  {
+   "excerpt": "Microsoft 365 services aren't listed because service-level details for hybrid post-quantum TLS have…",
+   "hash": "6a606dc4e20c9a019f8f574c3d8d451b",
+   "heading": "Products that support hybrid post-quantum TLS 1.3 today",
+   "relevant": true
+  },
+  {
+   "hash": "96aa985125d912e782fd198c3cf14e5e",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "9cc79998bef34fb10068861fe590a69f",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "8c95291178b6b7c7d4ccd7dd42e3dc59",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "excerpt": "Plan cryptographic agility and post-quantum readiness",
+   "hash": "e278e885a25c31aec3b0f489d9dd3189",
+   "heading": "Related content",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum cryptography in AD CS overview : ML-DSA certificates for post-quantum authentication",
+   "hash": "a3123a49e8c6c469a8ff80ae8bb8d337",
+   "heading": "Related content",
+   "relevant": true
+  },
+  {
+   "excerpt": "When bigger PQC keys and signatures break software assumptions",
+   "hash": "cdce7b356721501d45cb26e6b847c653",
+   "heading": "Related content",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum cryptography and crypto-agility",
+   "hash": "7d4b11e8f94414e4539cbf7b75978743",
+   "heading": "Related content",
+   "relevant": true
+  }
+ ],
+ "etag": "\"g3FHJtmSmA8WsQEuqFYDFxYJloA=\"",
+ "extractor_version": 1,
+ "last_modified": "Fri, 18 Dec 2026 18:34:00 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3"
+}

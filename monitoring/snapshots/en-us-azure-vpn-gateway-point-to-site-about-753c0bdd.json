@@ -1,0 +1,758 @@
+{
+ "blocks": [
+  {
+   "hash": "8a20c623e2ca4bda26c8fb4c05096e05",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "9d47d13868d346e43ab7cb9db88919c3",
+   "heading": "What protocol does P2S use?",
+   "relevant": false
+  },
+  {
+   "hash": "3e994eba377ff33f2c43e90359da63d6",
+   "heading": "What protocol does P2S use?",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenVPN® Protocol , an SSL/TLS based VPN protocol. A TLS VPN solution can penetrate firewalls, sinc…",
+   "hash": "137315f962039528bc488c034a54f99e",
+   "heading": "What protocol does P2S use?",
+   "relevant": true
+  },
+  {
+   "hash": "383f7ddbff18f51bf160c19cf1f91917",
+   "heading": "What protocol does P2S use?",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKEv2 VPN , a standards-based IPsec VPN solution. Use IKEv2 VPN to connect from Mac devices (macOS…",
+   "hash": "7a31364946efe18181e22e8fa8241c69",
+   "heading": "What protocol does P2S use?",
+   "relevant": true
+  },
+  {
+   "excerpt": "P2S VPN gateways support IPv6 with IKEv2 and OpenVPN. P2S VPN gateways don't support IPv6 with SSTP.",
+   "hash": "cdc96f6e48d6da2445fa385b25fd49d7",
+   "heading": "What protocol does P2S use?",
+   "relevant": true
+  },
+  {
+   "hash": "6acebc73cf183a6fb033e4a4c43d4247",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": false
+  },
+  {
+   "hash": "f214bf939a836b2bcacc5426c6d90102",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": false
+  },
+  {
+   "hash": "03d66dd08835c1ca3f128cceacd1f31a",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": false
+  },
+  {
+   "hash": "1f6470f315c06e9d76b926b1c178f11d",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": false
+  },
+  {
+   "hash": "77f459cd75e2a2261fd38aa701ed30ae",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": false
+  },
+  {
+   "excerpt": "You can select multiple authentication types for your P2S gateway configuration. If you select mult…",
+   "hash": "702cdc3d44faeda77fbae3a7d13afb1e",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": true
+  },
+  {
+   "hash": "daf232e97636133697ccd4e0f123f454",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": false
+  },
+  {
+   "hash": "535f93dc451eaff202a2252075b44cf7",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": false
+  },
+  {
+   "hash": "362268dff13cfed0b9bd52c63930a9c6",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": false
+  },
+  {
+   "hash": "f3914cdd26810e267904da5a2a86b826",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKEv2 Radius Auth/ Azure Certificate",
+   "hash": "a1292fb31e89d9f8870f5c21927cb130",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKEv2 and OpenVPN Radius Auth/ Azure Certificate/ Microsoft Entra ID and Radius Auth/ Microsoft Ent…",
+   "hash": "08def855eae76b755e75b3658b416fd3",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKEv2 and SSTP Radius Auth/ Azure Certificate",
+   "hash": "8a8d5d5216d924bf685beca854c21b36",
+   "heading": "How are P2S VPN clients authenticated?",
+   "relevant": true
+  },
+  {
+   "hash": "56837590605d9e092733e5575d72ff40",
+   "heading": "Certificate authentication",
+   "relevant": false
+  },
+  {
+   "hash": "95357c5397bac61c7ecc7a3d29ca33c5",
+   "heading": "Certificate authentication",
+   "relevant": false
+  },
+  {
+   "hash": "c938cea29dc4be9d523e20c264b083cc",
+   "heading": "Certificate authentication",
+   "relevant": false
+  },
+  {
+   "hash": "79ebe89d2b500faa66892b296ccc2950",
+   "heading": "Certificate authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "f37cd11bc32c44b320d39f70b1dbb5dd",
+   "heading": "Certificate authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "1c500fc3e3a4ae2cbe52993f7a80e570",
+   "heading": "Certificate authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "8a701e115d4ac5746d61950007aba63e",
+   "heading": "Certificate authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "879cd62bc197fea5149bb1cf491ab0a7",
+   "heading": "Certificate authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "a330f7a376146e0290635659156a036c",
+   "heading": "Certificate authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "777f35badcc6507698f6c9b46b938a00",
+   "heading": "Certificate authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "1fde077ee94d38f41bd576fa0b644c66",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "96ff899d74ad88a97ef0d36589632b6c",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "b8f5bcea798017f7b1bb189be154b29d",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "aec6ba5c6b6905061fc952040777bbbb",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "08a6414b4f92c24f4d16c50b06c5cf18",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "6d5a7e2d08a1d7c8abd09eeea298df2c",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "b4639ee715fa3e15946090248aeaadad",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "ef097281e91bb7520fb643664f177ba8",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "f558a39f93a2509a4a1d44ae76c65612",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "189b34fdbbbd10ccb218c968c1c554da",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "65cbd3434d62b0db1b406815fe3b594b",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "b2d1f6ce76ecff0d438f7e33c1a5355a",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "4bcb649b905894b67bd604d5440b4eef",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "8c47b2a3d564be1aef2cde9a24843f76",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "b69ad707b68b5625214534aeb6791cc3",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "eb22e21f8228fbc26dfa197d8e594c42",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "9ab29edf82b1a43afae34fce393e3b43",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "18ada4e7d8a1237c7548cb50269b119a",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "d41b028109df6b44d1cd46b0f09b3796",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "09e3d4273b8eda035ff5676174832e78",
+   "heading": "Microsoft Entra ID authentication",
+   "relevant": false
+  },
+  {
+   "hash": "588e9eae0bfc3988debea08568abffa9",
+   "heading": "Microsoft Entra ID authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "8c50973a1f3527149d00ca13b78b00d4",
+   "heading": "Microsoft Entra ID authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "7b323b13d3a6acbba69ab0802763e02b",
+   "heading": "Microsoft Entra ID authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "2cd794eef6115ff24fff97556afd8638",
+   "heading": "Microsoft Entra ID authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "8a701e115d4ac5746d61950007aba63e",
+   "heading": "Microsoft Entra ID authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "1ea06ccb7a5c59617d7aa780573f839d",
+   "heading": "Microsoft Entra ID authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "777f35badcc6507698f6c9b46b938a00",
+   "heading": "Microsoft Entra ID authentication workflow",
+   "relevant": false
+  },
+  {
+   "hash": "a5f257caaaa4ac1a43d8ddbfdd14a8bf",
+   "heading": "RADIUS - Active Directory (AD) Domain Server authentication",
+   "relevant": false
+  },
+  {
+   "hash": "e4260506fde3709ccc176d02578e5cbd",
+   "heading": "RADIUS - Active Directory (AD) Domain Server authentication",
+   "relevant": false
+  },
+  {
+   "hash": "4218459601809f93a6b621aeab8e2dde",
+   "heading": "RADIUS - Active Directory (AD) Domain Server authentication",
+   "relevant": false
+  },
+  {
+   "hash": "eba6c6ab08e7885324d5368a37614a49",
+   "heading": "RADIUS - Active Directory (AD) Domain Server authentication",
+   "relevant": false
+  },
+  {
+   "hash": "40c64b58d90dac6f224d023973fcc456",
+   "heading": "RADIUS - Active Directory (AD) Domain Server authentication",
+   "relevant": false
+  },
+  {
+   "hash": "1dcbe2b68ac933c622f9d39ef22c574d",
+   "heading": "RADIUS - Active Directory (AD) Domain Server authentication",
+   "relevant": false
+  },
+  {
+   "hash": "9be87fe19ebd8ed73fdf5f0949f69d76",
+   "heading": "What are the client configuration requirements?",
+   "relevant": false
+  },
+  {
+   "hash": "8672fb9aff6f327c5baaefdadedec46a",
+   "heading": "What are the client configuration requirements?",
+   "relevant": false
+  },
+  {
+   "hash": "df887685819c5647225c3fd5c69cb58a",
+   "heading": "What are the client configuration requirements?",
+   "relevant": false
+  },
+  {
+   "hash": "03d66dd08835c1ca3f128cceacd1f31a",
+   "heading": "What are the client configuration requirements?",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKEv2, SSTP, OpenVPN Windows, macOS, Linux, iOS VPN client configuration - certificate authenticati…",
+   "hash": "cb82c18f7677d94b6cefdad998188f9a",
+   "heading": "What are the client configuration requirements?",
+   "relevant": true
+  },
+  {
+   "hash": "1f6470f315c06e9d76b926b1c178f11d",
+   "heading": "What are the client configuration requirements?",
+   "relevant": false
+  },
+  {
+   "hash": "13ce6bc8ad79a1253293f8e33aff1f2a",
+   "heading": "What are the client configuration requirements?",
+   "relevant": false
+  },
+  {
+   "hash": "9fb953948b815a4f9b136c953ed11d65",
+   "heading": "What versions of the Azure VPN Client are available?",
+   "relevant": false
+  },
+  {
+   "hash": "37aa4b18e81bf22fbef51129e95dd9c7",
+   "heading": "What versions of the Azure VPN Client are available?",
+   "relevant": false
+  },
+  {
+   "hash": "564339d287df1b0a91f259397ccfef0e",
+   "heading": "Which gateway SKUs support P2S VPN?",
+   "relevant": false
+  },
+  {
+   "hash": "3be799c7d437e694bd964a1ac18a336b",
+   "heading": "Which gateway SKUs support P2S VPN?",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Which gateway SKUs support P2S VPN?",
+   "relevant": false
+  },
+  {
+   "excerpt": "The Basic SKU supports IKEv2 for P2S connections but doesn't support IPv6 or RADIUS authentication.…",
+   "hash": "46b81f7c1b164fd162c08a444dc208f1",
+   "heading": "Which gateway SKUs support P2S VPN?",
+   "relevant": true
+  },
+  {
+   "hash": "5d5fd6ab53d01dd6bb9c7df29e9bd3ff",
+   "heading": "What is P2S gateway root certificate migration?",
+   "relevant": false
+  },
+  {
+   "hash": "f60b91e7d5293d0a39874b194d63a6a7",
+   "heading": "What is P2S gateway root certificate migration?",
+   "relevant": false
+  },
+  {
+   "excerpt": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "hash": "d79fe7b786dd1c5dd71195c4eafa8778",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "The tables in this section show the values for the default policies. However, they don't reflect th…",
+   "hash": "03e6b8ea7da480b31a3eb0222fd95f78",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKEv2",
+   "hash": "9bb26fca2ccbb9bc36d93e5d5f2e5716",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cipher Integrity PRF DH Group",
+   "hash": "a0fee7d15a85e41c42f01102964c957e",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 SHA384 GROUP_24",
+   "hash": "b94cc3cf2ecfb984d94f618fb5ab3f5b",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 SHA384 GROUP_14",
+   "hash": "13c4e3bc933b64f8b23b4c14490caaab",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 SHA384 GROUP_ECP384",
+   "hash": "faa30ec3d39078c45d7fc84caec7c33b",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 SHA384 GROUP_ECP256",
+   "hash": "c2f5cf05920e9f0f7ac4263cfc59828d",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 SHA256 GROUP_24",
+   "hash": "920ecaa16349a12bfb4fb6b7d833d9b8",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 SHA256 GROUP_14",
+   "hash": "0f61b23e2ff528a4a41d4ecbcbbe51e9",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 SHA256 GROUP_ECP384",
+   "hash": "c629a6f137ce7d4fb4c803af20d5f9a1",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 SHA256 GROUP_ECP256",
+   "hash": "e2f408f52f1df0e20465dc889891ff28",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA384 SHA384 GROUP_24",
+   "hash": "f3ac0bd15a82e922ab4d2ebaa9a71210",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA384 SHA384 GROUP_14",
+   "hash": "ef4f286d94b427d5ffba88eb445e4d43",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA384 SHA384 GROUP_ECP384",
+   "hash": "b3a151c7b70d56e9d62ef04a898bcbd1",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA384 SHA384 GROUP_ECP256",
+   "hash": "d9fc8b2b48ba129b5cfe7bb672a52d2a",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA256 SHA256 GROUP_24",
+   "hash": "962a0850acce91e5e97ee3c0e581add2",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA256 SHA256 GROUP_14",
+   "hash": "bca260a2a057a12557d6c6f362632cc5",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA256 SHA256 GROUP_ECP384",
+   "hash": "0f05c7731da8a3d56f73f8d0eaeb7e5c",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA256 SHA256 GROUP_ECP256",
+   "hash": "7209bac94f0aa89c54122384f99a1741",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA256 SHA256 GROUP_2",
+   "hash": "130da9e449298631039b35cacbd6dccd",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IPsec",
+   "hash": "be9f13bdf5f5b56126d09f0489cf3f84",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cipher Integrity PFS Group",
+   "hash": "1d2aea60a44e10c161af112f8e20bd2d",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 GROUP_NONE",
+   "hash": "c7410da94e09119786c42002ba20e02f",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 GROUP_24",
+   "hash": "5afacae7d893b2efb6a0a367c4cbc38b",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 GROUP_14",
+   "hash": "f309492c0cf51726f2a2b77532f59b9d",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 GROUP_ECP384",
+   "hash": "9fc3f0402104b315fb1c8e71920d5ec0",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "GCM_AES256 GCM_AES256 GROUP_ECP256",
+   "hash": "4a59ea1e08894e1897c908851aeec6cc",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA256 GROUP_NONE",
+   "hash": "270417d0cef4a88dfde717417d366b5f",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA256 GROUP_24",
+   "hash": "3f4a5946c072a185951c0fd859b8b681",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA256 GROUP_14",
+   "hash": "71982d2b41b6c8e9a98c8834dfe4b43d",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA256 GROUP_ECP384",
+   "hash": "69ed5b013790e944e85b04d595a8bd1b",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA256 GROUP_ECP256",
+   "hash": "b5a25b81e88a4397b40c5839a7cbf89d",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256 SHA1 GROUP_NONE",
+   "hash": "99720c2aa25a049b5305d40921e7f3d2",
+   "heading": "What IKE/IPsec policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "hash": "f45b29a5314b8af638a87432de9d0741",
+   "heading": "What TLS policies are configured on VPN gateways for P2S?",
+   "relevant": false
+  },
+  {
+   "hash": "b7e651cbb43ba0ca3498759c8c3596c3",
+   "heading": "What TLS policies are configured on VPN gateways for P2S?",
+   "relevant": false
+  },
+  {
+   "hash": "5b3a02e57af9b55aae545b599baa6a67",
+   "heading": "What TLS policies are configured on VPN gateways for P2S?",
+   "relevant": false
+  },
+  {
+   "hash": "667e733bcbfe14133988672e2cbe43c5",
+   "heading": "What TLS policies are configured on VPN gateways for P2S?",
+   "relevant": false
+  },
+  {
+   "hash": "4461ca27d3b957a7468b0e1683e59a4b",
+   "heading": "What TLS policies are configured on VPN gateways for P2S?",
+   "relevant": false
+  },
+  {
+   "hash": "88c822240735f8dfcf43c3dce9c4d363",
+   "heading": "What TLS policies are configured on VPN gateways for P2S?",
+   "relevant": false
+  },
+  {
+   "hash": "ddfbfde26a218342c1a85423993d0199",
+   "heading": "What TLS policies are configured on VPN gateways for P2S?",
+   "relevant": false
+  },
+  {
+   "hash": "b39241f8ecb3b9e1c527da1452521e77",
+   "heading": "What TLS policies are configured on VPN gateways for P2S?",
+   "relevant": false
+  },
+  {
+   "hash": "acc798eab3a80be780a00b1f2b2586a4",
+   "heading": "What TLS policies are configured on VPN gateways for P2S?",
+   "relevant": false
+  },
+  {
+   "excerpt": "**Only supported on TLS1.3 with OpenVPN",
+   "hash": "23794f75b677911223e6f19d926caeba",
+   "heading": "What TLS policies are configured on VPN gateways for P2S?",
+   "relevant": true
+  },
+  {
+   "hash": "8a552106f5fa0a360d041f64ac9c2258",
+   "heading": "How do I configure a P2S connection?",
+   "relevant": false
+  },
+  {
+   "hash": "16b38600967d88d08d91b651278219a8",
+   "heading": "How do I configure a P2S connection?",
+   "relevant": false
+  },
+  {
+   "hash": "56837590605d9e092733e5575d72ff40",
+   "heading": "How do I configure a P2S connection?",
+   "relevant": false
+  },
+  {
+   "hash": "1fde077ee94d38f41bd576fa0b644c66",
+   "heading": "How do I configure a P2S connection?",
+   "relevant": false
+  },
+  {
+   "hash": "5ea62f6d0c9f7aec14130631d093b017",
+   "heading": "How do I configure a P2S connection?",
+   "relevant": false
+  },
+  {
+   "hash": "0ccba9c20c1e1119ecf46f843957f4b8",
+   "heading": "To remove the configuration of a P2S connection",
+   "relevant": false
+  },
+  {
+   "hash": "b66db5b73bcc84543c794a738b3498b1",
+   "heading": "To remove the configuration of a P2S connection",
+   "relevant": false
+  },
+  {
+   "hash": "cf7caa23d4157f7fd51e637f4464ded9",
+   "heading": "How does P2S routing work?",
+   "relevant": false
+  },
+  {
+   "hash": "266ade2bded06698dd8dc875eb0f05bb",
+   "heading": "How does P2S routing work?",
+   "relevant": false
+  },
+  {
+   "hash": "f809ed926c242ed70513758f07b6289d",
+   "heading": "How does P2S routing work?",
+   "relevant": false
+  },
+  {
+   "hash": "04d6fd6f0dbe1393410bbad6ebda4892",
+   "heading": "How does P2S routing work?",
+   "relevant": false
+  },
+  {
+   "hash": "ca09c15aeac1a7b505b32ed118153eaa",
+   "heading": "FAQs",
+   "relevant": false
+  },
+  {
+   "hash": "b494054f8e781410dbeae27687d1f240",
+   "heading": "FAQs",
+   "relevant": false
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next Steps",
+   "relevant": false
+  },
+  {
+   "hash": "70523bfbb8d0cef3c25f078e1e6da3b4",
+   "heading": "Next Steps",
+   "relevant": false
+  },
+  {
+   "hash": "1b26d053849377a8aeb120f6db91f699",
+   "heading": "Next Steps",
+   "relevant": false
+  },
+  {
+   "hash": "8aca6acedbea0dc931694ce08cc9af1d",
+   "heading": "Next Steps",
+   "relevant": false
+  }
+ ],
+ "etag": "\"HwIATAaINPrwLlXqb2ch7Jqk/O0=\"",
+ "extractor_version": 1,
+ "last_modified": "Thu, 17 Dec 2026 07:07:55 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about"
+}

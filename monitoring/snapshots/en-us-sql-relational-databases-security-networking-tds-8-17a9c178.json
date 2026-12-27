@@ -1,0 +1,366 @@
+{
+ "blocks": [
+  {
+   "hash": "b5a35942340a14bf53b8e0f327075592",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "4b1139eb892f807ebe536a54d734e3cb",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "12a34dc35bf4f1fce32ed21b917f7c7d",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1352c9be72c83668cd4cb1c9285eefb0",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b38d3b3b72a8dc9de97d821c079b2d8a",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "A benefit to TDS 8.0 compared to previous TDS versions is its compatibility with TLS 1.3, and TLS s…",
+   "hash": "ffb464165f031bd49603052375f378b0",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "621ab3c31c86b5615ed3c01e374fa921",
+   "heading": "How TDS works",
+   "relevant": false
+  },
+  {
+   "hash": "d463e7f8570b79310eb8f8b30e0b795b",
+   "heading": "How TDS works",
+   "relevant": false
+  },
+  {
+   "hash": "79026a732c1d599421e052c67afc0a27",
+   "heading": "How TDS works",
+   "relevant": false
+  },
+  {
+   "hash": "05fd548cb946f6aefd3831fe4f1fd046",
+   "heading": "How TDS works",
+   "relevant": false
+  },
+  {
+   "hash": "b9d90628453938c578c7f826de5e5bd2",
+   "heading": "How TDS works",
+   "relevant": false
+  },
+  {
+   "hash": "8a6f06058b7daebc3430c1ba9a758718",
+   "heading": "How TDS works",
+   "relevant": false
+  },
+  {
+   "hash": "319d69543dd0e52640eee9d52934175c",
+   "heading": "How TDS works",
+   "relevant": false
+  },
+  {
+   "hash": "a1539871b64092f910aa135867f6a420",
+   "heading": "How TDS works",
+   "relevant": false
+  },
+  {
+   "hash": "8c7af336b2c92235bf6a1aa6db814856",
+   "heading": "How TDS works",
+   "relevant": false
+  },
+  {
+   "hash": "54e0f66bdf9eeaa356bf7093d6f1ad4e",
+   "heading": "How TDS works",
+   "relevant": false
+  },
+  {
+   "hash": "485387515162c82eabe2051b2cf1b361",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": false
+  },
+  {
+   "excerpt": "You can enable both TLS 1.2 and TLS 1.3 versions at the OS level, which allows client connections t…",
+   "hash": "af245e366a58135f0ba0d0980e8b0f4a",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Only TDS 7.x supports non-encrypted (optional) communication, TDS 8.0 doesn't support this. TDS 7.x…",
+   "hash": "8a5dad60998e57c747bc1ec639b7d803",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "hash": "48db2b6f6c5073242e6a76a652eba968",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": false
+  },
+  {
+   "excerpt": "Strict TLS 1.3 only (or later) Windows 11 Windows Server 2022 and later Success TLS 1.3 negotiated;…",
+   "hash": "3f27d32c4feb70260a0d0b38be13cc7c",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Strict TLS 1.2 and TLS 1.3 Windows 11 Windows Server 2022 and later Success TLS 1.3 negotiated; TDS…",
+   "hash": "edb6c95e24aee310dbd8a76ffd053ba3",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Strict TLS 1.2 only (or earlier) Windows 11 Windows Server 2022 and later Success TLS 1.2 negotiate…",
+   "hash": "951555c1306640b8b69a717c6d0ca749",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Strict TLS 1.2 only (or earlier) Windows 10 Windows Server 2019 / 2016 Success TLS 1.2 negotiated;…",
+   "hash": "c61318c96168d3f6b26eec0a394811fa",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Mandatory TLS 1.3 only (or later) Windows 11 Windows Server 2022 and later Failure Encrypt=Mandator…",
+   "hash": "7a8eb458edc90930abc9b99b0cb46de1",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Mandatory TLS 1.2 and TLS 1.3 Windows 11 Windows Server 2022 and later Success TLS 1.2 negotiated;…",
+   "hash": "8d3ba91c27006db62adce748e435eb61",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Mandatory TLS 1.2 only (or earlier) Windows 11 Windows Server 2022 and later Success TLS 1.2 negoti…",
+   "hash": "757a27f0410538614afa0f02e3c75177",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Mandatory TLS 1.2 only (or earlier) Windows 10 Windows Server 2019 / 2016 Success TLS 1.2 negotiate…",
+   "hash": "3c8d12e0c16e8dce773666cec79e1f58",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Optional TLS 1.3 only (or later) Windows 11 Windows Server 2022 and later Failure Encrypt=Optional…",
+   "hash": "126e3ca7a7d41f2b02e8f032471307d6",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Optional TLS 1.2 and TLS 1.3 Windows 11 Windows Server 2022 and later Success TLS 1.2 negotiated; T…",
+   "hash": "5a51f4fe6333eb326c52c7e42e9d4820",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Optional TLS 1.2 only (or earlier) Windows 11 Windows Server 2022 and later Success TLS 1.2 negotia…",
+   "hash": "42c770a40ae1123263f9dc1c8d18d098",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Optional TLS 1.2 only (or earlier) Windows 10 Windows Server 2019 / 2016 Success TLS 1.2 negotiated…",
+   "hash": "e30581928c25258521d1bf5ab8d5b581",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Any TLS 1.3 only (or later) Windows 10 Windows Server 2019 / 2016 Failure TLS 1.3 not supported on…",
+   "hash": "928bfae0b194a5b7aba3b2d71294dd28",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": true
+  },
+  {
+   "hash": "6558adb8ffb25513c01696886ed05916",
+   "heading": "Compatibility matrix for TDS, TLS, OS and encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "131c1733b1e6d723a43e2847dbe71c8d",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "9166b3a9b9e8e1de4bdfa323fd0b4779",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "3f393b19acf5286c71279cf700c8c3de",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "1f8c78dc0d7218920bdf7b2433fa3d06",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "8647a7a5c2b20491a6bbe5bb3f53df34",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "79166542ba4575f2f73572cb7e2fbb2d",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "9b3e6988a2155c8efd2c502fb2917042",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "483fecfd89b4d57a2bad32bd6c90ad23",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "691a448fe56ead664e738ec09e25da74",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "e575fccd0ea7c5fb1fa59b892d8129bb",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "b663fb34ec724064d03cd9002d2daabd",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "53493bd388ffc93b82a86fa056d98cba",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "27147ea709b4370c77d89ee314047ebc",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "62ec5e461d244d1eb6d6dbcc0aba089c",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "9793bc70539a27695a357e02f71f4908",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "9b146dd0b48f00e529bac5e7db361b31",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "d9b5fe1848a4fc4045612bbf994a57d1",
+   "heading": "SQL Server 2025 support",
+   "relevant": false
+  },
+  {
+   "hash": "6ca44e1f3a9414840a4b02f2d40338d0",
+   "heading": "Strict connection encryption",
+   "relevant": false
+  },
+  {
+   "hash": "82cf03e15b9e0940e96fffd1ae8ae43c",
+   "heading": "Strict connection encryption",
+   "relevant": false
+  },
+  {
+   "hash": "510286346fbb6547e9b33599d5563001",
+   "heading": "Strict connection encryption",
+   "relevant": false
+  },
+  {
+   "hash": "55f4184e2bedfc6814540b6026e24e05",
+   "heading": "Strict connection encryption",
+   "relevant": false
+  },
+  {
+   "hash": "83882deb5eea70225c1114979ba5d006",
+   "heading": "Strict connection encryption",
+   "relevant": false
+  },
+  {
+   "hash": "3cd347132023980e8976ce3945237590",
+   "heading": "Strict connection encryption",
+   "relevant": false
+  },
+  {
+   "hash": "f1adf50e071529c1d076adda735d6fb5",
+   "heading": "Strict connection encryption",
+   "relevant": false
+  },
+  {
+   "hash": "0d5060d1cf4ec81de8a6b9c9eeb4324d",
+   "heading": "Strict connection encryption",
+   "relevant": false
+  },
+  {
+   "hash": "ff7a0ed17104108a07fb0353005e3900",
+   "heading": "Strict connection encryption",
+   "relevant": false
+  },
+  {
+   "hash": "9849cc322fa0ba33e4df4797f6f7c465",
+   "heading": "Additional changes to connection string encryption properties",
+   "relevant": false
+  },
+  {
+   "hash": "ad78470ea3c1175b7a6207649032d151",
+   "heading": "Additional changes to connection string encryption properties",
+   "relevant": false
+  },
+  {
+   "hash": "73072474ec348a6cf867c63f98f455c7",
+   "heading": "Additional changes to connection string encryption properties",
+   "relevant": false
+  },
+  {
+   "excerpt": "Encrypt false Previous connection string options Valid options are - true , or yes - false , or no…",
+   "hash": "d80bca636310ad71d494f6fad34d5b61",
+   "heading": "Additional changes to connection string encryption properties",
+   "relevant": true
+  },
+  {
+   "hash": "b068a2dcd1411b0fbbdfd89ffd4d8d9d",
+   "heading": "Additional changes to connection string encryption properties",
+   "relevant": false
+  },
+  {
+   "hash": "35dbc291d46be33393bd757d17dcca65",
+   "heading": "Additional changes to connection string encryption properties",
+   "relevant": false
+  },
+  {
+   "hash": "96aa985125d912e782fd198c3cf14e5e",
+   "heading": "Related content",
+   "relevant": false
+  },
+  {
+   "hash": "44425dec5d937fe172a147a12c85c721",
+   "heading": "Related content",
+   "relevant": false
+  }
+ ],
+ "etag": "\"O1WymNa7SNIPIVrIoDgIwB0S5pk=\"",
+ "extractor_version": 1,
+ "last_modified": "Sat, 12 Dec 2026 22:05:37 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/sql/relational-databases/security/networking/tds-8"
+}

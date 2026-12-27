@@ -1,0 +1,269 @@
+{
+ "blocks": [
+  {
+   "hash": "fb08e14a63624d00cd4a3ea22b146877",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "43c2439a83c394915945a4f0a261aafe",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "456cb450ebb821682002afebb3af4a0e",
+   "heading": "About Azure Storage service-side encryption",
+   "relevant": false
+  },
+  {
+   "hash": "6fe80798b0a52f7d4068a5f5bc0a8acc",
+   "heading": "About Azure Storage service-side encryption",
+   "relevant": false
+  },
+  {
+   "hash": "b1cc3eb9827d777a919fb683a867aaa8",
+   "heading": "About Azure Storage service-side encryption",
+   "relevant": false
+  },
+  {
+   "hash": "8559321679996c12459c2940deb50344",
+   "heading": "About Azure Storage service-side encryption",
+   "relevant": false
+  },
+  {
+   "hash": "b3be3fa64f3131daa8883bbc83f36eed",
+   "heading": "About Azure Storage service-side encryption",
+   "relevant": false
+  },
+  {
+   "hash": "584c1ef97d3db0a4b9a68ed2b2d9bbae",
+   "heading": "About Azure Storage service-side encryption",
+   "relevant": false
+  },
+  {
+   "hash": "fa8d7ed29309b5504d26546f42bbfae2",
+   "heading": "About Azure Storage service-side encryption",
+   "relevant": false
+  },
+  {
+   "hash": "b35d94531f4bcbbd0eab8dc1c09ac331",
+   "heading": "About Azure Storage service-side encryption",
+   "relevant": false
+  },
+  {
+   "hash": "0239edd218284cb72269ddb117ba730d",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "7a049bbd2aa5d74f5b451c95c58969fa",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "2f681486c09287ab2ff1c3cc3abe7dec",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "256a9e08843490c4f9c0667fe125960e",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "5132890a448766db09fb9d57ce61d8aa",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "a6141e944214da016f9397a3e90850dd",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "975f1a2b833094adc877706f642b453f",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "06b87f7247e9bb7e24706102cfda6ec3",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "4f4f0bb9800e7ff8d1e9ed4435298f89",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "a8d3a0e51d6963bb7505d268ada059bc",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "ba803c43be6e2bda55f3b4e4cecd4675",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "17eaf4a4b2fe704148e59418fe3c63c9",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "66ecdad03f2f606298622e9bdccfea5a",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "3d9a2ee9388ebe18f311050a91a034c8",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "b4ab92aecc242117c39dea952c48decf",
+   "heading": "About encryption key management",
+   "relevant": false
+  },
+  {
+   "hash": "c0f447eeec9df0c46e6a5dd28d602798",
+   "heading": "Doubly encrypt data with infrastructure encryption",
+   "relevant": false
+  },
+  {
+   "hash": "c24147d500ebfdf5a10a5149d0852c83",
+   "heading": "Doubly encrypt data with infrastructure encryption",
+   "relevant": false
+  },
+  {
+   "hash": "99479d5dcbc6dbd105d963097b14cd68",
+   "heading": "Doubly encrypt data with infrastructure encryption",
+   "relevant": false
+  },
+  {
+   "hash": "32636f7a94000740e4cd74fc4ec2646b",
+   "heading": "Doubly encrypt data with infrastructure encryption",
+   "relevant": false
+  },
+  {
+   "hash": "bece3b0eeeb262735ac9dd6869b9431a",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "a6cb20ef8779b38a21c1b7d0ffa12d71",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "939f9980924a8c6928021f22dc94a45c",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "e84f9decf0d8a7f73e04e3be21e37d44",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "5c72195317acf84f433d14d7615e4f25",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "b8e92e3510d1e40056c40409cce1e49a",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "4bd9354bb652233497a0f42647464b81",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "01dfcc9758205068f4c6e53ee5576172",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "dc246393c7e55bf0b4ada3244164c004",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "0fc296a39743b4d18010678dc575af8a",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "c5598d97ffe29d0b2a5dce7b35dc7145",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "219288b47ba1e86ad883a62a928fa02d",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "e812063485c98977cc92457f279438ed",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "d8b13bc9f7d0f93517ae4e73ddd24eee",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "48e5c9bb5ab844996a457291b5871a2b",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "bc008cdcd0fedf8fe12aafbac9492639",
+   "heading": "Client-side encryption for blobs and queues",
+   "relevant": false
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "0efb908584185f57fe980551e57e8436",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "bdd4375e4af88b93fa9e82da19db296f",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "4c67eaa8188b9467fefe7deac496255b",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "e921ae3242723066984372b01c858455",
+   "heading": "Next steps",
+   "relevant": false
+  }
+ ],
+ "etag": "\"dV8UwuBAk+OHOHnPjqX3iR/VwF4=\"",
+ "extractor_version": 1,
+ "last_modified": "Tue, 27 Oct 2026 11:48:23 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/storage/common/storage-service-encryption"
+}

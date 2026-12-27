@@ -1,0 +1,652 @@
+{
+ "blocks": [
+  {
+   "hash": "fcbe6addafb9d922a760e73f8e628290",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "About IKEv1 and IKEv2 for Azure VPN connections",
+   "hash": "20e12553ae086c0f7968f72fc50ddf23",
+   "heading": "About IKEv1 and IKEv2 for Azure VPN connections",
+   "relevant": true
+  },
+  {
+   "excerpt": "Traditionally we allowed IKEv1 connections for Basic SKUs only and allowed IKEv2 connections for al…",
+   "hash": "c0e96b8bf5fdf2277ee239d061e54491",
+   "heading": "About IKEv1 and IKEv2 for Azure VPN connections",
+   "relevant": true
+  },
+  {
+   "excerpt": "When IKEv1 and IKEv2 connections are applied to the same VPN gateway, the transit between these two…",
+   "hash": "aab008da054c565d53f655a31200579b",
+   "heading": "About IKEv1 and IKEv2 for Azure VPN connections",
+   "relevant": true
+  },
+  {
+   "excerpt": "About IPsec and IKE policy parameters for Azure VPN gateways",
+   "hash": "76c1284e81152383640a95e90faf9889",
+   "heading": "About IPsec and IKE policy parameters for Azure VPN gateways",
+   "relevant": true
+  },
+  {
+   "excerpt": "IPsec and IKE protocol standard supports a wide range of cryptographic algorithms in various combin…",
+   "hash": "053bbf6fb3ef0681a65ce50ad1f9dcaf",
+   "heading": "About IPsec and IKE policy parameters for Azure VPN gateways",
+   "relevant": true
+  },
+  {
+   "hash": "f1d0c32d1be690661cfcf4a183c934be",
+   "heading": "Default policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "The default policy set for Azure VPN gateway is listed in the article: About VPN devices and IPsec/…",
+   "hash": "3b867b72218666d30b0fdc6c52e871ed",
+   "heading": "Default policy",
+   "relevant": true
+  },
+  {
+   "hash": "b5f1f78e3159fbea831224d7d1914ae5",
+   "heading": "Cryptographic requirements",
+   "relevant": false
+  },
+  {
+   "excerpt": "For communications that require specific cryptographic algorithms or parameters, typically due to c…",
+   "hash": "eb1ee9fb7cb8bc19b4b42acb060b00b2",
+   "heading": "Cryptographic requirements",
+   "relevant": true
+  },
+  {
+   "excerpt": "For example, the IKEv2 main mode policies for Azure VPN gateways utilize only Diffie-Hellman Group…",
+   "hash": "e3498b42eadaec458a86843a67ad8224",
+   "heading": "Cryptographic requirements",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom IPsec/IKE policy with Azure VPN gateways",
+   "hash": "5b3f081939f01ba2ef12aca55330da45",
+   "heading": "Custom IPsec/IKE policy with Azure VPN gateways",
+   "relevant": true
+  },
+  {
+   "excerpt": "Azure VPN gateways now support per-connection, custom IPsec/IKE policy. For a Site-to-Site or VNet-…",
+   "hash": "614680f329bfe26864cd14bf7452e786",
+   "heading": "Custom IPsec/IKE policy with Azure VPN gateways",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can create an IPsec/IKE policy and apply to a new or existing connection.",
+   "hash": "432775484bc75b6ca7d6ddf5e2c4c0a9",
+   "heading": "Custom IPsec/IKE policy with Azure VPN gateways",
+   "relevant": true
+  },
+  {
+   "hash": "da7f739f627198465eeab537a6f7a435",
+   "heading": "Workflow",
+   "relevant": false
+  },
+  {
+   "hash": "1b3ad7a7fd99164ccc564afd86ca40ce",
+   "heading": "Workflow",
+   "relevant": false
+  },
+  {
+   "excerpt": "Create an IPsec/IKE policy.",
+   "hash": "754578de26eedd923b91fff1ce6320da",
+   "heading": "Workflow",
+   "relevant": true
+  },
+  {
+   "hash": "aeb5397705386044a1d237772f683858",
+   "heading": "Workflow",
+   "relevant": false
+  },
+  {
+   "hash": "5a4ef7bfff5bccccff662cf3979a451d",
+   "heading": "Workflow",
+   "relevant": false
+  },
+  {
+   "excerpt": "IPsec/IKE policy FAQ",
+   "hash": "cec95350b0a7ad821b1e55839b4ab0eb",
+   "heading": "IPsec/IKE policy FAQ",
+   "relevant": true
+  },
+  {
+   "excerpt": "Is a custom IPsec/IKE policy supported on all Azure VPN Gateway SKUs?",
+   "hash": "3cdee47cb55668ecfcf772899cd94625",
+   "heading": "Is a custom IPsec/IKE policy supported on all Azure VPN Gateway SKUs?",
+   "relevant": true
+  },
+  {
+   "excerpt": "A custom IPsec/IKE policy is supported on all Azure VPN Gateway SKUs except the Basic SKU.",
+   "hash": "59f3876ef02bf0068d3327a48a3e55bc",
+   "heading": "Is a custom IPsec/IKE policy supported on all Azure VPN Gateway SKUs?",
+   "relevant": true
+  },
+  {
+   "hash": "4001b069314a9f03996d67f2e6781090",
+   "heading": "How many policies can I specify on a connection?",
+   "relevant": false
+  },
+  {
+   "hash": "6c5a7f48c5244c9c299f2e9471e85c81",
+   "heading": "How many policies can I specify on a connection?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Can I specify a partial policy on a connection (for example, only IKE algorithms but not IPsec)?",
+   "hash": "89be4bea637a7115e055189d56089d23",
+   "heading": "Can I specify a partial policy on a connection (for example, only IKE algorithms but not IPsec)?",
+   "relevant": true
+  },
+  {
+   "excerpt": "No, you must specify all algorithms and parameters for both IKE (Main Mode) and IPsec (Quick Mode).…",
+   "hash": "1c4058cb59367523b8c7f72472ac7a1e",
+   "heading": "Can I specify a partial policy on a connection (for example, only IKE algorithms but not IPsec)?",
+   "relevant": true
+  },
+  {
+   "hash": "516547c0639a13911d0e4824c67fb73e",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "f9be7a09729ac0b7955094bd978b4908",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "excerpt": "IPsec/IKEv2 Options",
+   "hash": "fb7debfd35286c3eda3df9ac51c3db41",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKEv2 encryption GCMAES256, GCMAES128, AES256, AES192, AES128",
+   "hash": "8c869b8ad5c44fa2171bb90c4f8ce991",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKEv2 integrity SHA384, SHA256, SHA1, MD5",
+   "hash": "e73b204fa297cb590c4a6e5c6ebcb0f0",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "DH group DHGroup24, ECP384, ECP256, DHGroup14, DHGroup2048, DHGroup2, DHGroup1, None",
+   "hash": "704b1c5ff61f6f063f6aa54e779ecdbe",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IPsec encryption GCMAES256, GCMAES192, GCMAES128, AES256, AES192, AES128, DES3, DES, None",
+   "hash": "7b63cc79d7b6e3d3cf28d93d42a858f7",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IPsec integrity GCMAES256, GCMAES192, GCMAES128, SHA256, SHA1, MD5",
+   "hash": "1ccf6fdaf329f155df0c3727a20e8cad",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "PFS group PFS24, ECP384, ECP256, PFS2048, PFS2, PFS1, None",
+   "hash": "41d45494efb9334ba7fd265331f708cb",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "hash": "75624b7b690e0a8b18f700e7411784a7",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "64f55a1420624fe5f5159f3a96588210",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "f656566bf53dfee46fecb7d2ce268f2a",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Your on-premises VPN device configuration must match or contain the following algorithms and parame…",
+   "hash": "dbaa7c37d9879577de4506c3e9d62473",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE encryption algorithm (Main Mode, Phase 1)",
+   "hash": "8a5fc93c2018dcf035fe65130ba74e99",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE integrity algorithm (Main Mode, Phase 1)",
+   "hash": "d7e3f8845d5197e3e5c7ccf2de323810",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "DH group (Main Mode, Phase 1)",
+   "hash": "e990ec7322f4f026bbe164ee39e2cc7a",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "hash": "fdab59a2a71ced00eb83af3bd5306376",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "2b09cdd9f513286fdf9e34d459abea08",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "2510ad942e9b359cbfee049590338bcd",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "8554caa04bc135510e6a38a0353e206c",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "5d2ab1ad166092748b9cc84ec4cc614b",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "excerpt": "If you use GCMAES for the IPsec encryption algorithm, you must select the same GCMAES algorithm and…",
+   "hash": "bc17549b242d25f8cad71b4033eb3c04",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "hash": "815130da4812ccc032da6e985d944c6a",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKE corresponds to Main Mode or Phase 1.",
+   "hash": "8f960ca0a289f53212859406bb7ad732",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "hash": "da18d8ce0be778b04e1684fc6fb9bf61",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "excerpt": "DH group specifies the Diffie-Hellman group used in Main Mode or Phase 1.",
+   "hash": "77419c84d72c411a5f0d6766b682bd77",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "PFS group specifies the Diffie-Hellman group used in Quick Mode or Phase 2.",
+   "hash": "80eb3d1d3f0c7e81ccbe402a40ba3f51",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE Main Mode SA lifetime is fixed at 28,800 seconds on the Azure VPN gateways.",
+   "hash": "edfb6e00c321272346060a9677f9589f",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "hash": "9229257457429cd5e239c9e85c93fbfd",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "f9a73ed048d1dbd712624ae9c6b35133",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "929aeb10c557f55ad5352a0ad46aa597",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "8df5ab65e775149e8eff2a732847c393",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "5ba6019591c9e1862fd9851603e4e324",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "512c79a351afb0215f24c6fa40b327c6",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "0b93185c4288984c5cca2253b7d025ea",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "hash": "f31fbd9adeb738adbe62d0b83ba0c8b4",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Setting the timeout to shorter periods causes IKE to rekey more aggressively. The connection can th…",
+   "hash": "a498a6778df007275a6055ec22fba6b2",
+   "heading": "What algorithms and key strengths does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "hash": "28734340102ca8f8721afd0839e5f032",
+   "heading": "How do I troubleshoot a PFS group mismatch?",
+   "relevant": false
+  },
+  {
+   "excerpt": "The PFS group in a custom IPsec/IKE policy is the Diffie-Hellman group used for Quick Mode (Phase 2…",
+   "hash": "52ec75876aab208e4e2d48a1d37fea5b",
+   "heading": "How do I troubleshoot a PFS group mismatch?",
+   "relevant": true
+  },
+  {
+   "hash": "7d5cab543ee1c350cf1f437163c9cc09",
+   "heading": "How do I troubleshoot a PFS group mismatch?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Which Diffie-Hellman groups does the custom policy support?",
+   "hash": "3973088da9e1e55b64cc08ac92ce9bed",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table lists the corresponding Diffie-Hellman groups that the custom policy supports:",
+   "hash": "1e67e33b2bc938976563a9a202a7e7f9",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Diffie-Hellman group DHGroup PFSGroup Key length",
+   "hash": "520ee52b823c342b4a971d80da7bc446",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "1 DHGroup1 PFS1 768-bit MODP",
+   "hash": "1ffdaa3d113284db7fca9953d99eae15",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "2 DHGroup2 PFS2 1024-bit MODP",
+   "hash": "95643cd515748623db716dc4f3cf54c1",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "14 DHGroup14 DHGroup2048 PFS2048 2048-bit MODP",
+   "hash": "234538260a95574a1d857f114deb6db3",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "19 ECP256 ECP256 256-bit ECP",
+   "hash": "69b4be95206af21f03bae36b7877e6ec",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "20 ECP384 ECP384 384-bit ECP",
+   "hash": "5036f6c1faeeec2b796ab894146388a8",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "24 DHGroup24 PFS24 2048-bit MODP",
+   "hash": "ff57bd46dfefbd636911d31302d781ea",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "For more information, refer to RFC3526 and RFC5114 .",
+   "hash": "30d287c9ec60fb66391ce9dde1b774d4",
+   "heading": "Which Diffie-Hellman groups does the custom policy support?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Does the custom policy replace the default IPsec/IKE policy sets for VPN gateways?",
+   "hash": "9ece93fe2d2133b92eefa820604e9cf6",
+   "heading": "Does the custom policy replace the default IPsec/IKE policy sets for VPN gateways?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Yes. After you specify a custom policy on a connection, Azure VPN Gateway uses only that policy on…",
+   "hash": "949a60a34cb04103cc0ebfc4c8c3f161",
+   "heading": "Does the custom policy replace the default IPsec/IKE policy sets for VPN gateways?",
+   "relevant": true
+  },
+  {
+   "excerpt": "If I remove a custom IPsec/IKE policy, does the connection become unprotected?",
+   "hash": "ce78fc286e8c296bccee72f150f88a81",
+   "heading": "If I remove a custom IPsec/IKE policy, does the connection become unprotected?",
+   "relevant": true
+  },
+  {
+   "excerpt": "No, IPsec/IKE still helps protect the connection. After you remove the custom policy from a connect…",
+   "hash": "3febc9a495129f96112c587be5551a4e",
+   "heading": "If I remove a custom IPsec/IKE policy, does the connection become unprotected?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Would adding or updating an IPsec/IKE policy disrupt my VPN connection?",
+   "hash": "e8b0bdeb653d407e7d7c97b51da7de37",
+   "heading": "Would adding or updating an IPsec/IKE policy disrupt my VPN connection?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Yes. It could cause a small disruption (a few seconds) as the VPN gateway tears down the existing c…",
+   "hash": "6e0dc56274818f8e330f7b1c4436e65a",
+   "heading": "Would adding or updating an IPsec/IKE policy disrupt my VPN connection?",
+   "relevant": true
+  },
+  {
+   "hash": "dad9e9c39366d2ca46fa2d8ba31a6069",
+   "heading": "Can I use different policies on different connections?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Yes. A custom policy is applied on a per-connection basis. You can create and apply different IPsec…",
+   "hash": "bd2315a00f11d7d8850a800e827d23bd",
+   "heading": "Can I use different policies on different connections?",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can also choose to apply custom policies on a subset of connections. The remaining ones use the…",
+   "hash": "04ab1206e99f209335d4d1fc88d52876",
+   "heading": "Can I use different policies on different connections?",
+   "relevant": true
+  },
+  {
+   "hash": "a7835fff306afd7fc75e16c4caeec4eb",
+   "heading": "Can I use a custom policy on VNet-to-VNet connections?",
+   "relevant": false
+  },
+  {
+   "hash": "f4e9944e0c00235b9734758151e2c09e",
+   "heading": "Can I use a custom policy on VNet-to-VNet connections?",
+   "relevant": false
+  },
+  {
+   "hash": "e242f8c2fd45e36ba66042f5a3743b38",
+   "heading": "Do I need to specify the same policy on both VNet-to-VNet connection resources?",
+   "relevant": false
+  },
+  {
+   "hash": "b0b5445a2c5e059c3456362050a44bc3",
+   "heading": "Do I need to specify the same policy on both VNet-to-VNet connection resources?",
+   "relevant": false
+  },
+  {
+   "hash": "07b79ac38863d98303aa06cf3f9e4424",
+   "heading": "What is the default DPD timeout value? Can I specify a different DPD timeout?",
+   "relevant": false
+  },
+  {
+   "hash": "8129d14b8c62dbd2316ec42fe7f0dcde",
+   "heading": "What is the default DPD timeout value? Can I specify a different DPD timeout?",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "What is the default DPD timeout value? Can I specify a different DPD timeout?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Setting the timeout to shorter periods causes IKE to rekey more aggressively. The connection can th…",
+   "hash": "a498a6778df007275a6055ec22fba6b2",
+   "heading": "What is the default DPD timeout value? Can I specify a different DPD timeout?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Does a custom IPsec/IKE policy work on ExpressRoute connections?",
+   "hash": "99c6710da99fe333f94e217ee3f9df33",
+   "heading": "Does a custom IPsec/IKE policy work on ExpressRoute connections?",
+   "relevant": true
+  },
+  {
+   "excerpt": "No. An IPsec/IKE policy works only on S2S VPN and VNet-to-VNet connections via the VPN gateways.",
+   "hash": "c7386045fbf80f7aaf6cc7e179247afc",
+   "heading": "Does a custom IPsec/IKE policy work on ExpressRoute connections?",
+   "relevant": true
+  },
+  {
+   "excerpt": "How do I create connections with the IKEv1 or IKEv2 protocol type?",
+   "hash": "bf2f55decc86e4cfd2b7f2a626c71eb7",
+   "heading": "How do I create connections with the IKEv1 or IKEv2 protocol type?",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can create IKEv1 connections on all route-based VPN-type SKUs, except the Basic SKU, Standard S…",
+   "hash": "db9494b0f5a1bfd2a839d248069c0e54",
+   "heading": "How do I create connections with the IKEv1 or IKEv2 protocol type?",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can specify a connection protocol type of IKEv1 or IKEv2 while creating connections. If you don…",
+   "hash": "67297b0bf1c0c1ae3717017f24c606e4",
+   "heading": "How do I create connections with the IKEv1 or IKEv2 protocol type?",
+   "relevant": true
+  },
+  {
+   "excerpt": "For information about SKU types and support for IKEv1 and IKEv2, see Connect a VPN gateway to multi…",
+   "hash": "3460d90668650717c0a95994b6aa626a",
+   "heading": "How do I create connections with the IKEv1 or IKEv2 protocol type?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Is transit between IKEv1 and IKEv2 connections allowed?",
+   "hash": "72be7506cc491200ef8404814b415c9d",
+   "heading": "Is transit between IKEv1 and IKEv2 connections allowed?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Yes.",
+   "hash": "78cca5adebe0763f024235ef54e19f2e",
+   "heading": "Is transit between IKEv1 and IKEv2 connections allowed?",
+   "relevant": true
+  },
+  {
+   "hash": "fabf9fea9c1dc72e356032bd38f4efca",
+   "heading": "Can I have IKEv1 site-to-site connections on the Basic SKU for the route-based VPN type?",
+   "relevant": false
+  },
+  {
+   "hash": "2128942023ae0a8ba190d28f68444391",
+   "heading": "Can I have IKEv1 site-to-site connections on the Basic SKU for the route-based VPN type?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Can I change the connection protocol type after the connection is created (IKEv1 to IKEv2 and vice…",
+   "hash": "8f501b868fa57ad0d59c2cb49dacc5bd",
+   "heading": "Can I change the connection protocol type after the connection is created (IKEv1 to IKEv2 and vice…",
+   "relevant": true
+  },
+  {
+   "excerpt": "No. After you create the connection, you can't change IKEv1 and IKEv2 protocols. You must delete an…",
+   "hash": "29361865e3edc72c5020f8db0b0e2437",
+   "heading": "Can I change the connection protocol type after the connection is created (IKEv1 to IKEv2 and vice…",
+   "relevant": true
+  },
+  {
+   "hash": "ca42761b37e819ec12c10e9524c6eea4",
+   "heading": "Why is my IKEv1 connection frequently reconnecting?",
+   "relevant": false
+  },
+  {
+   "excerpt": "If your static routing or route-based IKEv1 connection is disconnecting at routine intervals, it's…",
+   "hash": "1f8749668b8e683c7abc8dc58c4faa15",
+   "heading": "Why is my IKEv1 connection frequently reconnecting?",
+   "relevant": true
+  },
+  {
+   "hash": "8ebf21b012e025e0592285d13ddfc257",
+   "heading": "Why is my IKEv1 connection frequently reconnecting?",
+   "relevant": false
+  },
+  {
+   "hash": "c17129f1e313f1ce5f9874feb9ddd744",
+   "heading": "Where can I find more information and steps for configuration?",
+   "relevant": false
+  },
+  {
+   "hash": "266ade2bded06698dd8dc875eb0f05bb",
+   "heading": "Where can I find more information and steps for configuration?",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configure custom IPsec/IKE connection policies for S2S VPN and VNet-to-VNet: Azure portal",
+   "hash": "adbb52b7cc43909ca225c182c29e17bc",
+   "heading": "Where can I find more information and steps for configuration?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure custom IPsec/IKE connection policies for S2S VPN and VNet-to-VNet: PowerShell",
+   "hash": "5d266067ac472a61a92fc7f38dc4d618",
+   "heading": "Where can I find more information and steps for configuration?",
+   "relevant": true
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "excerpt": "See Configure IPsec/IKE policy for step-by-step instructions on configuring custom IPsec/IKE policy…",
+   "hash": "320e525956a40cde1e5b4650be0fe487",
+   "heading": "Next steps",
+   "relevant": true
+  },
+  {
+   "hash": "24d2db1f90d7847aa3d54633b8bb8808",
+   "heading": "Next steps",
+   "relevant": false
+  }
+ ],
+ "etag": "\"s3x3dfonjDqkGExT13YoBSHvZHc=\"",
+ "extractor_version": 1,
+ "last_modified": "Wed, 16 Dec 2026 23:22:00 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-compliance-crypto"
+}

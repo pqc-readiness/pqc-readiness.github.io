@@ -1,0 +1,300 @@
+{
+ "blocks": [
+  {
+   "excerpt": "Azure App Service and Azure Functions are beginning a phased rollout of support for the TLS 1.3 hyb…",
+   "hash": "24791957a14382a067f37d7665702d21",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "This update helps prepare applications for a post-quantum future without requiring you to change yo…",
+   "hash": "d7d5687a53fd38a223b8c2d41a68f0c4",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Why post-quantum key exchange matters",
+   "hash": "c4997a219055f76d8eb7c9026fc49c9f",
+   "heading": "Why post-quantum key exchange matters",
+   "relevant": true
+  },
+  {
+   "excerpt": "Today’s commonly used public-key algorithms could eventually be vulnerable to cryptographically rel…",
+   "hash": "5d6a3043b122e4d599bc4b7f0b63a054",
+   "heading": "Why post-quantum key exchange matters",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum cryptography uses algorithms designed to resist attacks from both classical and quantu…",
+   "hash": "6d5148655399c8cfe44c9f9aae75a62d",
+   "heading": "Why post-quantum key exchange matters",
+   "relevant": true
+  },
+  {
+   "excerpt": "How hybrid key exchange works",
+   "hash": "5d151eecf49db13e42f3ed196df5bab9",
+   "heading": "How hybrid key exchange works",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519MLKEM768 combines two key-establishment mechanisms:",
+   "hash": "fdd9bcc9266440b1dd823d33b40b7912",
+   "heading": "How hybrid key exchange works",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519 , a widely deployed classical elliptic-curve algorithm.",
+   "hash": "b28f7ebef81efecc3eafc54beb4016b8",
+   "heading": "How hybrid key exchange works",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-KEM-768 , a post-quantum key encapsulation mechanism standardized by NIST.",
+   "hash": "0e0836cdbb9675b9660394dd0d4c9125",
+   "heading": "How hybrid key exchange works",
+   "relevant": true
+  },
+  {
+   "excerpt": "Using a hybrid group provides defense in depth during the transition to post-quantum cryptography.…",
+   "hash": "d8e7a86aac5a3ff5b25a9f91483e8e88",
+   "heading": "How hybrid key exchange works",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519MLKEM768 is a TLS supported group for key exchange. It is not a TLS cipher suite , and this r…",
+   "hash": "02450ad17d153d45072669b52a29d934",
+   "heading": "How hybrid key exchange works",
+   "relevant": true
+  },
+  {
+   "hash": "334445fb989d1359f5f0527f4237e09b",
+   "heading": "What this means for your applications",
+   "relevant": false
+  },
+  {
+   "excerpt": "When both the client and the App Service front end support TLS 1.3 and X25519MLKEM768 , they can au…",
+   "hash": "8fd0baaa133028041517cdc056a01456",
+   "heading": "What this means for your applications",
+   "relevant": true
+  },
+  {
+   "excerpt": "Clients that do not support the hybrid group will continue to negotiate an existing classical key e…",
+   "hash": "1c12c33b3e8980cd8daa7e391479784a",
+   "heading": "What this means for your applications",
+   "relevant": true
+  },
+  {
+   "hash": "2de2560539ac8ccd1fd0a9cc011f83af",
+   "heading": "Scope of protection",
+   "relevant": false
+  },
+  {
+   "hash": "62bcfd17f92a37d9270e9e9379e73353",
+   "heading": "Scope of protection",
+   "relevant": false
+  },
+  {
+   "hash": "cf7573ad0907c63689beb148db150ef9",
+   "heading": "Scope of protection",
+   "relevant": false
+  },
+  {
+   "excerpt": "App Service terminates the client connection at the front end. When end-to-end TLS encryption is en…",
+   "hash": "151c770c79167776f50dba267a52d659",
+   "heading": "Scope of protection",
+   "relevant": true
+  },
+  {
+   "excerpt": "End-to-end TLS encryption remains available and continues to protect traffic between the front end…",
+   "hash": "2f0871fdddf3b5ecbb43a0b1cbd81434",
+   "heading": "Scope of protection",
+   "relevant": true
+  },
+  {
+   "hash": "2a573ea5ef024d526db4e7f7445747a3",
+   "heading": "What you need to know",
+   "relevant": false
+  },
+  {
+   "hash": "9d65e44b0b5a4c7cb8b9e2625177e59f",
+   "heading": "What you need to know",
+   "relevant": false
+  },
+  {
+   "hash": "5b06999aff2ada000613251e4b169f81",
+   "heading": "What you need to know",
+   "relevant": false
+  },
+  {
+   "hash": "254cfeb32a3a77780d4ec7754fe3b47c",
+   "heading": "What you need to know",
+   "relevant": false
+  },
+  {
+   "hash": "b925f83e3918065edfa2435eee9f39a6",
+   "heading": "What you need to know",
+   "relevant": false
+  },
+  {
+   "excerpt": "Obtain a post-quantum certificate.",
+   "hash": "51564ff9cb7330b596da7e2ed804080a",
+   "heading": "What you need to know",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid post-quantum key exchange does not change certificate requirements or bindings.",
+   "hash": "bbe651135129ad00a6c382fe5375f649",
+   "heading": "What you need to know",
+   "relevant": true
+  },
+  {
+   "hash": "9dea9061aef0d397c5014e0ec014d0e8",
+   "heading": "What you need to know",
+   "relevant": false
+  },
+  {
+   "excerpt": "The initial release uses platform-managed, opportunistic negotiation. There is no customer setting…",
+   "hash": "1bc5f00f4c5a0426f72bdd7a810ac511",
+   "heading": "What you need to know",
+   "relevant": true
+  },
+  {
+   "hash": "1a626071cfa90a8597a3bab2856cd582",
+   "heading": "Performance and compatibility",
+   "relevant": false
+  },
+  {
+   "excerpt": "Hybrid post-quantum key exchange exchanges more data and requires additional cryptographic work whe…",
+   "hash": "5e4f04c1179709d13340d75fed846c3e",
+   "heading": "Performance and compatibility",
+   "relevant": true
+  },
+  {
+   "excerpt": "Applications and clients that reuse established TLS connections do not repeat the key exchange for…",
+   "hash": "45c4fdf489aac5ec3fade7ddfc4a1629",
+   "heading": "Performance and compatibility",
+   "relevant": true
+  },
+  {
+   "hash": "e9b0a311eb49b1c56618f403e429bd2a",
+   "heading": "Performance and compatibility",
+   "relevant": false
+  },
+  {
+   "hash": "a4fa034cc780dbd72a36bf51ba5ee7af",
+   "heading": "Rollout",
+   "relevant": false
+  },
+  {
+   "hash": "6bf96551e38f70651c3ac8119d025600",
+   "heading": "Rollout",
+   "relevant": false
+  },
+  {
+   "excerpt": "No action is required if a compatible client does not immediately negotiate X25519MLKEM768 . Classi…",
+   "hash": "aabde1844c8d66c81614c677ec3724ce",
+   "heading": "Rollout",
+   "relevant": true
+  },
+  {
+   "excerpt": "See hybrid post-quantum TLS in action",
+   "hash": "b4c4c3d43c76b58c2d8ec03bbc888daa",
+   "heading": "See hybrid post-quantum TLS in action",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following example connects to a Linux Web App running a small .NET probe. First, an HTTPS reque…",
+   "hash": "cb86ca4c41109e4949fed7dd0258910d",
+   "heading": "See hybrid post-quantum TLS in action",
+   "relevant": true
+  },
+  {
+   "excerpt": "To test your own app from PowerShell, use an OpenSSL client on PATH with support for X25519MLKEM768…",
+   "hash": "103aca9f585055a404b09b0c98e09949",
+   "heading": "See hybrid post-quantum TLS in action",
+   "relevant": true
+  },
+  {
+   "excerpt": "$appHost = '<your-app-hostname>' '' | openssl s_client -connect \" ${appHost} :443\" -servername $app…",
+   "hash": "b9d799c2d6c47378db31dc7cafed6d96",
+   "heading": "See hybrid post-quantum TLS in action",
+   "relevant": true
+  },
+  {
+   "excerpt": "A successful handshake includes:",
+   "hash": "bea20d402f3dd3dc734b21b90a0e92f6",
+   "heading": "See hybrid post-quantum TLS in action",
+   "relevant": true
+  },
+  {
+   "excerpt": "Protocol version: TLSv1.3 Verification: OK Negotiated TLS1.3 group: X25519MLKEM768",
+   "hash": "0e11c8791e0cd11552dd3c97e91a1412",
+   "heading": "See hybrid post-quantum TLS in action",
+   "relevant": true
+  },
+  {
+   "excerpt": "This test deliberately offers only the hybrid group. It will fail if the client or serving front en…",
+   "hash": "51ffbf0c6b7bced9992c88cc37cd1796",
+   "heading": "See hybrid post-quantum TLS in action",
+   "relevant": true
+  },
+  {
+   "hash": "bb885d7ec845238b825a06c3ba08f481",
+   "heading": "Learn more",
+   "relevant": false
+  },
+  {
+   "excerpt": "Quantum-safe cryptography overview",
+   "hash": "5f640acc879ee44ed25e8508d3af1df3",
+   "heading": "Learn more",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS supported groups in Windows",
+   "hash": "dc4802aee0450071f8774871ab3fe0f0",
+   "heading": "Learn more",
+   "relevant": true
+  },
+  {
+   "excerpt": "Microsoft’s quantum-safe security strategy",
+   "hash": "32a4f67b7ac829e2e3c1366cadccb32c",
+   "heading": "Learn more",
+   "relevant": true
+  },
+  {
+   "hash": "a1902d76c137b7d1c94a5efb74a13315",
+   "heading": "Learn more",
+   "relevant": false
+  },
+  {
+   "hash": "d84445dd1635cb673aa025fa87f11acb",
+   "heading": "Learn more",
+   "relevant": false
+  },
+  {
+   "hash": "e9de8b8df5cb88f18b8d99dd77074255",
+   "heading": "Share on",
+   "relevant": false
+  },
+  {
+   "hash": "7352f353c460e74c7ae226952d04f8aa",
+   "heading": "Share on",
+   "relevant": false
+  },
+  {
+   "hash": "3d59f7548e1af2151b64135003ce63c0",
+   "heading": "Share on",
+   "relevant": false
+  },
+  {
+   "hash": "84308bea454057aa509a12fbd5212988",
+   "heading": "Share on",
+   "relevant": false
+  }
+ ],
+ "etag": "W/\"6b2b1045-7e11\"",
+ "extractor_version": 1,
+ "last_modified": "Wed, 23 Dec 2026 00:05:25 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html"
+}

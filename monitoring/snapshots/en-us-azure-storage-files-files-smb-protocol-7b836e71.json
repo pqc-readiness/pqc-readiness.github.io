@@ -1,0 +1,734 @@
+{
+ "blocks": [
+  {
+   "hash": "aeee376faa85d1f5d7e340e899d25a26",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "4199d4df6872924e5c8cebe9070fd11c",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "dba40bd2660999ed3d1f7df8efd41741",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "d2b0e2f170823b0b3807d31853fa8763",
+   "heading": "Common scenarios",
+   "relevant": false
+  },
+  {
+   "hash": "db3420eda956d24e132a9f5d35ace6de",
+   "heading": "Common scenarios",
+   "relevant": false
+  },
+  {
+   "hash": "91c19356d0161a9c7063a9fd8afdd90a",
+   "heading": "Common scenarios",
+   "relevant": false
+  },
+  {
+   "hash": "3240187e6bfd74e6b918556ab27782f3",
+   "heading": "Common scenarios",
+   "relevant": false
+  },
+  {
+   "hash": "ac16a228f64c2285978fb4fd963326b2",
+   "heading": "Common scenarios",
+   "relevant": false
+  },
+  {
+   "hash": "5b8a8b56dada6ce7567442b4935298df",
+   "heading": "Features",
+   "relevant": false
+  },
+  {
+   "hash": "77af105cbcf528df2680cbee18f24fce",
+   "heading": "Features",
+   "relevant": false
+  },
+  {
+   "hash": "34d7ed0a1a2188d05191def522ef944b",
+   "heading": "Features",
+   "relevant": false
+  },
+  {
+   "hash": "3def015c7f9b89e7c7089d1616700223",
+   "heading": "Features",
+   "relevant": false
+  },
+  {
+   "hash": "66b941ac9aa6551aa29a64cc732354c4",
+   "heading": "Features",
+   "relevant": false
+  },
+  {
+   "hash": "e38948874a548c8be12a8b7bda6dfd3b",
+   "heading": "Features",
+   "relevant": false
+  },
+  {
+   "hash": "456fe36065125c39b4b6933a6d960c50",
+   "heading": "Features",
+   "relevant": false
+  },
+  {
+   "excerpt": "SMB channel encryption including AES-256-GCM, AES-128-GCM, and AES-128-CCM",
+   "hash": "c21b59ffeb12e1639ab3524aabc7898c",
+   "heading": "Features",
+   "relevant": true
+  },
+  {
+   "hash": "c7d3df69089cd239d1cc7a5ac9126342",
+   "heading": "Features",
+   "relevant": false
+  },
+  {
+   "hash": "bf0d087ddc09569447a3d7eac94392ce",
+   "heading": "Features",
+   "relevant": false
+  },
+  {
+   "hash": "450b577ead6ebb20b0156a024cc5fb03",
+   "heading": "Features",
+   "relevant": false
+  },
+  {
+   "hash": "d24586cd71aaabd51894a8d65ab00406",
+   "heading": "Features",
+   "relevant": false
+  },
+  {
+   "hash": "8d5105742090de5df24fff2b4c91d2f3",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": false
+  },
+  {
+   "excerpt": "The following table shows Windows support for SMB version, SMB Multichannel 1 , and SMB channel enc…",
+   "hash": "b010b9ce26e09c22adc16d7f68e00622",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows version SMB version SMB Multichannel (SSD only) Maximum SMB channel encryption",
+   "hash": "622676ec813ff4596050189ddd9d8c91",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows Server 2025 SMB 3.1.1 Yes AES-256-GCM",
+   "hash": "5c343f42b7e9878c630176c68300264e",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 11, version 24H2 SMB 3.1.1 Yes AES-256-GCM",
+   "hash": "f1ba7dab26526508c863249f9a590ef5",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 11, version 23H2 SMB 3.1.1 Yes AES-256-GCM",
+   "hash": "86af15d9cb9950d8a287c2cd1d756bc8",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 11, version 22H2 SMB 3.1.1 Yes AES-256-GCM",
+   "hash": "ae264e546c4694d9861e4ad7643ce413",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 10, version 22H2 SMB 3.1.1 Yes AES-128-GCM",
+   "hash": "0ada3cf0924bea6e789a4df3893b16ea",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows Server 2022 SMB 3.1.1 Yes AES-256-GCM",
+   "hash": "3ad826fe71f663c7218f73e694b5b175",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 11, version 21H2 SMB 3.1.1 Yes AES-256-GCM",
+   "hash": "1a68a4bdcacdf312f9dc0a667b4523e8",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 10, version 21H2 SMB 3.1.1 Yes AES-128-GCM",
+   "hash": "25b0e3657e0345e0e6e8476a84f1701b",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 10, version 21H1 SMB 3.1.1 Yes, with KB5003690 or newer AES-128-GCM",
+   "hash": "d826af70ae3f42cd1106bb0aebb9fbed",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows Server, version 20H2 SMB 3.1.1 Yes, with KB5003690 or newer AES-128-GCM",
+   "hash": "62a37b231a0230b8ac57877e5e99f2a1",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 10, version 20H2 SMB 3.1.1 Yes, with KB5003690 or newer AES-128-GCM",
+   "hash": "17f3743e85a49395e671361bfe8e41a9",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows Server, version 2004 SMB 3.1.1 Yes, with KB5003690 or newer AES-128-GCM",
+   "hash": "bce9ef409e2a7e1114bbecbaa6ae2956",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 10, version 2004 SMB 3.1.1 Yes, with KB5003690 or newer AES-128-GCM",
+   "hash": "e3e38e8aa7964adcbdaed09091fed8e3",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows Server 2019 SMB 3.1.1 Yes, with KB5003703 or newer AES-128-GCM",
+   "hash": "753f436b40871b48873911404dc75865",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 10, version 1809 SMB 3.1.1 Yes, with KB5003703 or newer AES-128-GCM",
+   "hash": "e46aa8f27fdb997659b6fb51f21dbeb1",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows Server 2016 SMB 3.1.1 Yes, with KB5004238 or newer and applied registry key AES-128-GCM",
+   "hash": "b99fe9d60312c9f9fb3967055db2f2cd",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 10, version 1607 SMB 3.1.1 Yes, with KB5004238 or newer and applied registry key AES-128-GCM",
+   "hash": "46563dc367f95bb141ff15b886d084c8",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 10, version 1507 SMB 3.1.1 Yes, with KB5004249 or newer and applied registry key AES-128-GCM",
+   "hash": "66031b9207641fe0226ef069bc0cca10",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows Server 2012 R2 2 SMB 3.0 No AES-128-CCM",
+   "hash": "51c357c31d3c6aed6cb8fedcc6f20d59",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows Server 2012 2 SMB 3.0 No AES-128-CCM",
+   "hash": "84f14831922c50e1cabcb72a90ba657d",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Windows 8.1 3 SMB 3.0 No AES-128-CCM",
+   "hash": "e073e30cb1caa35ad92d33f2f81cc2a6",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": true
+  },
+  {
+   "hash": "b35d6c8203aaa8724bab1166725f7650",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": false
+  },
+  {
+   "hash": "68ee8ae3f352a880668520f84e843014",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": false
+  },
+  {
+   "hash": "26d6b077bcf972daa9d653c6af1fb311",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": false
+  },
+  {
+   "hash": "2b9e42fd3411cf81673a774b31736b6d",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": false
+  },
+  {
+   "hash": "ed70e376a56f0d6526c785577f1a5f0f",
+   "heading": "Windows SMB support and Azure Files features",
+   "relevant": false
+  },
+  {
+   "hash": "95f07ce40cfe8160663deff5e8cb68ea",
+   "heading": "SMB protocol settings",
+   "relevant": false
+  },
+  {
+   "hash": "60861456121538b1f841afc13342946e",
+   "heading": "SMB protocol settings",
+   "relevant": false
+  },
+  {
+   "hash": "09936c023c6f40d56422d06fd5d67c0f",
+   "heading": "SMB Continuous Availability",
+   "relevant": false
+  },
+  {
+   "hash": "ee98135238c1061f821f9ab2278c616f",
+   "heading": "SMB Continuous Availability",
+   "relevant": false
+  },
+  {
+   "hash": "e32ce851ca90d0919999cdffd4e214f6",
+   "heading": "What continuous availability provides",
+   "relevant": false
+  },
+  {
+   "hash": "8a572115fe463981ddab244cf7b18117",
+   "heading": "What continuous availability provides",
+   "relevant": false
+  },
+  {
+   "hash": "985ed97f69281922f6783172b21bc10f",
+   "heading": "What continuous availability provides",
+   "relevant": false
+  },
+  {
+   "hash": "6a2f3112662137fb2da1ab46d354baae",
+   "heading": "What continuous availability provides",
+   "relevant": false
+  },
+  {
+   "hash": "5312977ca0ccd5af47b918d821a094fe",
+   "heading": "What continuous availability provides",
+   "relevant": false
+  },
+  {
+   "hash": "a42a17ed9683fb9a07e9bc2d659d88c5",
+   "heading": "What continuous availability provides",
+   "relevant": false
+  },
+  {
+   "hash": "dc1b7740e2477c2f0a0478a2da99bed9",
+   "heading": "What continuous availability provides",
+   "relevant": false
+  },
+  {
+   "hash": "04dda6bbdab8670b8b9d879fbaea72c5",
+   "heading": "How continuous availability works",
+   "relevant": false
+  },
+  {
+   "hash": "1c5599ad1cd66492107f8b6a20f3888e",
+   "heading": "How continuous availability works",
+   "relevant": false
+  },
+  {
+   "hash": "a6492cca2b93095c359c43ca1877881e",
+   "heading": "How continuous availability works",
+   "relevant": false
+  },
+  {
+   "hash": "334737978df5a3a8d99bd3b129bb5651",
+   "heading": "How continuous availability works",
+   "relevant": false
+  },
+  {
+   "hash": "ebf2d8ca00cc59f9e66383e3b286cdc1",
+   "heading": "How continuous availability works",
+   "relevant": false
+  },
+  {
+   "hash": "8733bd8cee4613e7d86ffddcc0587795",
+   "heading": "How continuous availability works",
+   "relevant": false
+  },
+  {
+   "hash": "118695d92195cc5e93b48897155de87a",
+   "heading": "Timeout behavior during connectivity loss",
+   "relevant": false
+  },
+  {
+   "hash": "b2a090f6904958eda2b8d370f75691d0",
+   "heading": "Timeout behavior during connectivity loss",
+   "relevant": false
+  },
+  {
+   "hash": "388500739f51c14250cb207031dcc427",
+   "heading": "Timeout behavior during connectivity loss",
+   "relevant": false
+  },
+  {
+   "hash": "c32f7a9cd970f97f14a590f5a59cf996",
+   "heading": "Timeout behavior during connectivity loss",
+   "relevant": false
+  },
+  {
+   "hash": "f1fd8cc6db013b53db91f99d7870d7ae",
+   "heading": "Timeout behavior during connectivity loss",
+   "relevant": false
+  },
+  {
+   "hash": "38ce92f07518a8f5d72bab42accc9987",
+   "heading": "Timeout behavior during connectivity loss",
+   "relevant": false
+  },
+  {
+   "hash": "3a4996610752f8cbd82d4e4885f8af21",
+   "heading": "SMB Multichannel",
+   "relevant": false
+  },
+  {
+   "hash": "fb0f09ca654bef54b1beb668c1eb68d3",
+   "heading": "SMB Multichannel",
+   "relevant": false
+  },
+  {
+   "hash": "5d2d3ceb7abe552344276d47d36a8175",
+   "heading": "Security",
+   "relevant": false
+  },
+  {
+   "hash": "cd227fafd2ad8c9c070dfc6bdd7e37bf",
+   "heading": "Security",
+   "relevant": false
+  },
+  {
+   "hash": "01522174ec2d8f776e821c026a766069",
+   "heading": "Encryption at rest",
+   "relevant": false
+  },
+  {
+   "hash": "4815dca82c6fa9cb370f3e667e672981",
+   "heading": "Encryption at rest",
+   "relevant": false
+  },
+  {
+   "hash": "add3a0da77969f0dc4d12618f32a0bc4",
+   "heading": "Encryption in transit",
+   "relevant": false
+  },
+  {
+   "excerpt": "Azure Files provides a dedicated Require Encryption in Transit for SMB setting that you can use to…",
+   "hash": "954f506ab9c54bc1999a6e687de0dd07",
+   "heading": "Encryption in transit",
+   "relevant": true
+  },
+  {
+   "hash": "e716ca542bf146f8acb6ffa605f3cdbf",
+   "heading": "Encryption in transit",
+   "relevant": false
+  },
+  {
+   "excerpt": "Azure Files supports AES-256-GCM with SMB 3.1.1 when used with Windows Server 2022 or Windows 11. S…",
+   "hash": "c327df74e662072528b629bc067ccab6",
+   "heading": "Encryption in transit",
+   "relevant": true
+  },
+  {
+   "hash": "6b4bc0397d02a8c58fd401e7b89c3860",
+   "heading": "Encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "d1e40433043cdb01b534a3a8a9d95620",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "4cd84b0b67e52fae3bc406ba969ed205",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "3015ae3cf09bd419087537570236ed81",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "1ffe8af610f70f5ea7138d4c95ad52e9",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "86768d996e92fe8f77db8d95bd22e56d",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "excerpt": "Kerberos ticket encryption : Which encryption algorithms are allowed. Supported encryption algorith…",
+   "hash": "2f90ba29326561b2640013e4a938e04a",
+   "heading": "SMB security settings",
+   "relevant": true
+  },
+  {
+   "excerpt": "SMB channel encryption : Which SMB channel encryption algorithms are allowed. Supported encryption…",
+   "hash": "91997c3fe3196b49b9559ae3c8388c92",
+   "heading": "SMB security settings",
+   "relevant": true
+  },
+  {
+   "hash": "cf848f820ae62641d09686a113867ad8",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "d0960501f8971be812f2e5494426e08c",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "86f51b17077aee2d7885528286a00aa6",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "c51f323a889c82080ec150373304daa9",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "7f7e2dc862aaa8a23a754adbdac79a0f",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "e9860f315c795d93238eab4371ee044b",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "3dcbf212d6bc49ef8b4634c3a70643b4",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "f03c0ad0b0abe69efd2c47934c8862d2",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "bf68189c899653aac541fd67a3dd8599",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "excerpt": "Under Profile , select Maximum compatibility , Maximum security , or Custom . Selecting Custom allo…",
+   "hash": "7592364dce67aa8fa7832af3fac47678",
+   "heading": "SMB security settings",
+   "relevant": true
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "excerpt": "Selecting Maximum security or using custom settings might result in some clients not being able to…",
+   "hash": "4a944954731184ff7451e50f9f5b779b",
+   "heading": "SMB security settings",
+   "relevant": true
+  },
+  {
+   "hash": "0efaf578f11fe2419bffec9ad5f5b53f",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "3fec832ee7433b110b7470c2b959d958",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "2c82e8bbd20bfd5ba6665b6076b05e93",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "230f9f028e046bc7106df04318252c2d",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "9334cd6f072c676e342ccb1d9d554a03",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "c7499ea7ffda5f96caa219b0a27b5f6f",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "9974539320494ee73374b1415a16ed40",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "229780a8e5779a036435257b8cc99ce1",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "87695a7f3dd8a85f9ba2b5506d207fdd",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "122e9a83d0fcd466dd58dc7d83779df7",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "cea09c94201983a283034d33c4505407",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "5546e6e981da8ad4c7f269426306b8ba",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "0d593706f8328555b0318f4083ab2256",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "2d916b50437a0f6023e1d2cfc0fab4a0",
+   "heading": "Disable SMB 1 on Linux clients",
+   "relevant": false
+  },
+  {
+   "hash": "d457d71a9f4665d3398627751bdd9621",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "3f75e1e9c681e38d35f64d808234f3c1",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "eb9863a4904df80cfad9ad41fe121831",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "0f41b9d7b5eee962bf77e8a1c3cbf73c",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "c9e098cb7e576653ef9442f1b610320a",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "1ccbef53dd4eea6b6ff213dadd136ae8",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "75bb2fcec5bed4f67fe25c938f819181",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "3fa2e8fd306e191f74965a86c8143767",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "82533beed7d275eeae05012a63c3a3f3",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "418a2369c827637b31f05f9a0ec3640a",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "54f30cdfe6bb8477ce45fe6c4e9f5bc4",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "5db4258c15738291f66415ab1af9d99b",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "f34e54091f623ff49cd5e838afb54c7e",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "d18f849bb8c5ffef9e1b9b8719e3bcbb",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "6f38f5762242070f11add1a279514d6b",
+   "heading": "Regional availability",
+   "relevant": false
+  },
+  {
+   "hash": "6c3c5dea1ba480c407ae38c54b4cd0eb",
+   "heading": "Regional availability",
+   "relevant": false
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "444dd7b64cfad14801007d78d26ad206",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "2c38ded1c52534936e2fcd5d1cb2242a",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "ca647b7beeb62d85017349c9ced3f57d",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "79516404cb645b7339629c1a5ace1252",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "36ce494490d5449d3d4e8138585e7831",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "f737df02d5cebaf876b85f9594e5b3fb",
+   "heading": "Next steps",
+   "relevant": false
+  }
+ ],
+ "etag": "\"EoqxxlEGodNm324TrUrOeUV1VFc=\"",
+ "extractor_version": 1,
+ "last_modified": "Thu, 26 Nov 2026 06:17:26 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://learn.microsoft.com/en-us/azure/storage/files/files-smb-protocol"
+}

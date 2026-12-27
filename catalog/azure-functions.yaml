@@ -1,0 +1,146 @@
+schema_version: "1.0"
+
+service:
+  id: azure-functions
+  name: Azure Functions
+  provider: Microsoft Azure
+  category: compute
+  resource_types:
+    - Microsoft.Web/sites
+    - Microsoft.Web/serverfarms
+  summary: >-
+    Function apps hosted on App Service infrastructure share the App Service phased rollout of hybrid post-quantum
+    key exchange for inbound connections. Functions on Azure Container Apps are excluded.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: phased_rollout
+    status_basis: >-
+      The November 2026 announcement describes a phased rollout, and Microsoft's hybrid TLS guidance says support
+      is still rolling out and can vary by region and front end. The Functions security page says "support" without
+      mentioning the rollout, so this record uses the more cautious status.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - functions-security
+      - app-service-pqc-blog
+      - app-service-tls
+      - saf-tls-1-3
+    algorithms:
+      - name: X25519MLKEM768
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: client_to_frontend
+          detail: >-
+            Client to the App Service front end that serves the function app. Covers Flex Consumption, Consumption,
+            Premium, Dedicated and App Service Environment hosting, on Windows and Linux.
+      not_covered:
+        - connection: frontend_to_worker
+          detail: >-
+            When end-to-end TLS is enabled, the front end to worker connection negotiates separately and is outside
+            this support.
+        - connection: client_to_ingress
+          detail: Azure Functions on Azure Container Apps uses Container Apps ingress, which is explicitly excluded.
+      not_verified:
+        - connection: service_to_service
+          detail: Outbound calls, triggers and bindings are not addressed by the reviewed pages.
+    requirements:
+      - The connection must negotiate TLS 1.3.
+      - The client must support X25519MLKEM768.
+      - The front end serving the connection must already have the rollout.
+      - The app must run on App Service infrastructure in public Azure.
+    fallback:
+      behavior: classical
+      description: Negotiation is opportunistic. Clients without the hybrid group keep using a supported classical
+        key exchange.
+    limitations:
+      - Azure Functions on Azure Container Apps is excluded, because it uses Container Apps ingress.
+      - Availability can vary by region and by the front end serving a connection during the rollout.
+      - There is no setting to enable, prioritize or require the hybrid group.
+      - >-
+        Setting the minimum TLS version to 1.3 does not require post-quantum key exchange. Classical TLS 1.3 clients
+        can still connect.
+      - Certificates, bindings and client certificate authentication are unchanged and are not made post-quantum.
+
+  - id: tls-1-3
+    name: TLS 1.3
+    type: transport_security
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: prerequisite
+    evidence_status: confirmed
+    evidence_refs:
+      - app-service-tls
+      - functions-security
+    algorithms: []
+    connection_scope:
+      supported:
+        - connection: client_to_frontend
+          detail: TLS 1.3 is supported for incoming requests on App Service infrastructure.
+      not_covered: []
+      not_verified:
+        - connection: client_to_ingress
+          detail: Container Apps ingress is a different service and was not reviewed.
+    requirements:
+      - The client must support TLS 1.3.
+      - The app must be hosted on App Service infrastructure.
+    fallback:
+      behavior: older_protocol
+      description: Clients can use an earlier TLS version if the minimum inbound version permits it.
+    limitations:
+      - TLS 1.3 is required for hybrid key exchange but does not provide it.
+
+configuration:
+  customer_action_required: false
+  configurable: false
+  summary: >-
+    Platform managed. No app change, app setting, cipher suite change or post-quantum certificate is needed, and none
+    can turn it on or off.
+  policies: []
+  prerequisites:
+    - Host the function app on App Service infrastructure rather than Azure Container Apps.
+    - Use a client that supports TLS 1.3 and X25519MLKEM768.
+
+evidence:
+  - id: functions-security
+    type: microsoft_learn
+    title: Securing Azure Functions
+    url: https://learn.microsoft.com/en-us/azure/azure-functions/security-concepts
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: app-service-pqc-blog
+    type: microsoft_blog
+    title: Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography
+    url: https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html
+    published_date: "2026-11-09"
+    last_checked: "2026-12-26"
+  - id: app-service-tls
+    type: microsoft_learn
+    title: What is TLS/SSL in Azure App Service?
+    url: https://learn.microsoft.com/en-us/azure/app-service/overview-tls
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: saf-tls-1-3
+    type: microsoft_learn
+    title: Implement TLS 1.3 with hybrid post-quantum key exchange
+    url: https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-26"
+  method: AI-assisted review of the cited public Microsoft documentation. Maintainer review pending.
+
+notes:
+  - >-
+    Resource types are shared with App Service. A function app is a Microsoft.Web/sites resource whose kind includes
+    functionapp.
