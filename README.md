@@ -44,7 +44,7 @@ People edit YAML. Scripts validate it and generate one JSON file, which the dash
 You need Python 3.12 or later and Node.js 22.12 or later.
 
 ```bash
-python -m venv .venv
+python -m venv --clear .venv  # --clear replaces any environment made with another Python version
 source .venv/bin/activate        # Windows PowerShell: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements-dev.txt
 python scripts/build_catalog.py  # Validates the YAML, then writes dashboard/public/catalog.json
