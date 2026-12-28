@@ -1,9 +1,9 @@
-schema_version: "1.0"
+schema_version: "2.0"
 
 service:
   id: azure-front-door
   name: Azure Front Door
-  provider: Microsoft Azure
+  provider: azure
   category: networking
   resource_types:
     - Microsoft.Cdn/profiles
@@ -121,31 +121,31 @@ configuration:
 
 evidence:
   - id: afd-key-exchange-policy
-    type: microsoft_learn
+    type: documentation
     title: TLS key exchange policy in Azure Front Door
     url: https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy
     published_date: null
     last_checked: "2026-12-26"
   - id: afd-pqc-announcement
-    type: microsoft_blog
+    type: blog
     title: Azure Front Door now Supports Post-Quantum Resilient Hybrid TLS 1.3
     url: https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/azure-front-door-now-supports-post-quantum-resilient-hybrid-tls-1-3/4571081
     published_date: "2026-11-06"
     last_checked: "2026-12-23"
   - id: afd-end-to-end-tls
-    type: microsoft_learn
+    type: documentation
     title: TLS encryption with Azure Front Door
     url: https://learn.microsoft.com/en-us/azure/frontdoor/end-to-end-tls
     published_date: null
     last_checked: "2026-12-26"
   - id: afd-tls-policy
-    type: microsoft_learn
+    type: documentation
     title: Configure an Azure Front Door TLS policy
     url: https://learn.microsoft.com/en-us/azure/frontdoor/tls-policy
     published_date: null
     last_checked: "2026-12-26"
   - id: saf-tls-1-3
-    type: microsoft_learn
+    type: documentation
     title: Implement TLS 1.3 with hybrid post-quantum key exchange
     url: https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3
     published_date: null
@@ -155,6 +155,7 @@ verification:
   evidence_status: confirmed
   last_verified: "2026-12-26"
   method: AI-assisted review of the cited public Microsoft documentation. Maintainer review pending.
+  reviewed_by: null
 
 notes:
   - The announcement describes extending hybrid key exchange to Azure service connections as future work and gives no date. This record does not treat it as a capability.

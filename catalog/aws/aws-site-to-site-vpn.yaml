@@ -1,0 +1,81 @@
+schema_version: "2.0"
+
+service:
+  id: aws-site-to-site-vpn
+  name: AWS Site-to-Site VPN
+  provider: aws
+  category: networking
+  resource_types:
+    - AWS::EC2::VPNConnection
+  summary: >-
+    IKEv2 tunnels support hybrid post-quantum key exchange by adding ML-KEM rounds after the first Diffie-Hellman
+    exchange. It is off until you configure it.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum IKEv2 key exchange
+    type: key_exchange
+    protocol: IKEv2
+    protocol_version: null
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - vpn-tunnel-options
+    algorithms:
+      - name: DH + ML-KEM-512
+        class: hybrid_pqc
+      - name: DH + ML-KEM-768
+        class: hybrid_pqc
+      - name: DH + ML-KEM-1024
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: site_to_gateway
+          detail: IKEv2 tunnels with an additional key exchange round that uses ML-KEM.
+      not_covered: []
+      not_verified: []
+    requirements:
+      - IKEv2. The option is not available with IKEv1.
+      - >-
+        An additional key exchange round for phase 1 and phase 2 that permits method 35, 36 or 37.
+      - A customer gateway device that supports RFC 9370 and ML-KEM.
+    fallback:
+      behavior: classical
+      description: >-
+        By default no additional round is configured, and the tunnel uses only the Diffie-Hellman exchange. A round
+        can be marked as required.
+    limitations:
+      - Existing tunnels do not change unless you configure these options.
+      - >-
+        The initial Diffie-Hellman exchange remains classical. Protection comes from combining it with ML-KEM.
+
+configuration:
+  customer_action_required: true
+  configurable: true
+  summary: >-
+    Add an additional key exchange round for phase 1 and phase 2 in the tunnel options and permit an ML-KEM method.
+    Configure the customer gateway device to match.
+  policies: []
+  prerequisites:
+    - IKEv2 on both ends.
+    - A customer gateway device with ML-KEM support.
+
+evidence:
+  - id: vpn-tunnel-options
+    type: documentation
+    title: Configure tunnel options for AWS Site-to-Site VPN
+    url: https://docs.aws.amazon.com/vpn/latest/s2svpn/tunnel-configure.html
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-26"
+  method: AI-assisted review of the cited public AWS documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes:
+  - AWS Client VPN is a separate service and is not assessed in this record.

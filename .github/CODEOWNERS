@@ -1,0 +1,17 @@
+# Reviewers by provider. GitHub asks the owner of a matching folder to review a pull request.
+#
+# These lines are inactive until you add real usernames or teams with write access:
+# remove the leading "#" and replace the name. The last matching line wins.
+# A provider folder without an owner is unmaintained. Say so in docs/contributing.md.
+
+# *                        @your-username
+
+# /catalog/aws/            @aws-reviewer
+# /catalog/azure/          @azure-reviewer
+# /catalog/cloudflare/     @cloudflare-reviewer
+# /catalog/google-cloud/   @google-cloud-reviewer
+
+# Rules that decide what may be published
+# /schema/                 @your-username
+# /scripts/                @your-username
+# /.github/                @your-username

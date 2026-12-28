@@ -1,0 +1,1366 @@
+{
+ "blocks": [
+  {
+   "excerpt": "Supported IKE ciphers",
+   "hash": "17f5bec366f3f423de0496cbd239024d",
+   "heading": "Supported IKE ciphers",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cloud VPN supports the following ciphers and configuration parameters for peer VPN devices or VPN s…",
+   "hash": "f709f8765a5be581022570dcbcd930c7",
+   "heading": "Supported IKE ciphers",
+   "relevant": true
+  },
+  {
+   "excerpt": "For configuration instructions, see Configure the peer VPN gateway .",
+   "hash": "9f0272c40c30003b58366f3b512afeda",
+   "heading": "Supported IKE ciphers",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cloud VPN operates in IPsec ESP Tunnel Mode.",
+   "hash": "c02aaf04c65550fea714115cb2bacab4",
+   "heading": "Supported IKE ciphers",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following IKE ciphers are supported for Classic VPN and HA VPN.",
+   "hash": "591dc3e1891814a373cd2f40ef2fa4a3",
+   "heading": "Supported IKE ciphers",
+   "relevant": true
+  },
+  {
+   "excerpt": "IPv6 address support for HA VPN gateway interfaces is in Preview .",
+   "hash": "4dd86365765ad28f97e504131192f5eb",
+   "heading": "Supported IKE ciphers",
+   "relevant": true
+  },
+  {
+   "hash": "5f5742d30c0a96ab9fabedd9072e60bb",
+   "heading": "Proposal order",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cloud VPN can act as an initiator or a responder to IKE requests depending on the origin of traffic…",
+   "hash": "3646c0a110f836a2e301fa9137bb2f2c",
+   "heading": "Proposal order",
+   "relevant": true
+  },
+  {
+   "hash": "cfd846e224573750fc7be1343458f04c",
+   "heading": "Proposal order",
+   "relevant": false
+  },
+  {
+   "hash": "d3f05f14899bcdf453c5b8aeebba4b51",
+   "heading": "Proposal order",
+   "relevant": false
+  },
+  {
+   "hash": "4bb29904fcfcc82c17f9a3c214c5f984",
+   "heading": "Proposal order",
+   "relevant": false
+  },
+  {
+   "excerpt": "To prevent frequent changes in cipher selection, configure your peer VPN gateway and the Cloud VPN…",
+   "hash": "af4bdae1d0c8bc8e21e3868bd20749ca",
+   "heading": "Proposal order",
+   "relevant": true
+  },
+  {
+   "hash": "5682d700fb8ea01738deb2961519cecc",
+   "heading": "Proposal order",
+   "relevant": false
+  },
+  {
+   "excerpt": "For HA VPN tunnel pairs, configure both HA VPN tunnels on your peer VPN gateway to use the same cip…",
+   "hash": "60ec3363dfe848b9c273e3bf03b8d7d0",
+   "heading": "Proposal order",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE fragmentation",
+   "hash": "39b068b6dfad0cd1d582b365211b01d6",
+   "heading": "IKE fragmentation",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cloud VPN supports IKE fragmentation as described by the IKEv2 fragmentation protocol ( RFC 7383 ).",
+   "hash": "8ad1016736dda0c0e8160b2c0fb0162d",
+   "heading": "IKE fragmentation",
+   "relevant": true
+  },
+  {
+   "excerpt": "For best results, Google recommends that you enable IKE fragmentation, if it is not already enabled…",
+   "hash": "6e48fc4443ecc8a2f40418638b6e307d",
+   "heading": "IKE fragmentation",
+   "relevant": true
+  },
+  {
+   "excerpt": "If you don't have IKE fragmentation enabled, IKE packets from Google Cloud to the peer VPN device t…",
+   "hash": "001cdc65ca32ef293576e51e0ab923dd",
+   "heading": "IKE fragmentation",
+   "relevant": true
+  },
+  {
+   "excerpt": "Some IKE messages can't be fragmented, including the following messages:",
+   "hash": "1c212ca065f8401819a628b3ffecb9e7",
+   "heading": "IKE fragmentation",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE_SA_INIT",
+   "hash": "2d2c1ff334be6a2769d6ed8f605fce95",
+   "heading": "IKE fragmentation",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE_SESSION_RESUME",
+   "hash": "6fed8e8367485d2079f1cbd38c5deebb",
+   "heading": "IKE fragmentation",
+   "relevant": true
+  },
+  {
+   "excerpt": "For more information, see the Limitations section in RFC 7383 .",
+   "hash": "58e977d6df972b6758a7bb43f81c718a",
+   "heading": "IKE fragmentation",
+   "relevant": true
+  },
+  {
+   "hash": "f8951eb96230406c6a99d0555e822281",
+   "heading": "Supported cipher tables",
+   "relevant": false
+  },
+  {
+   "hash": "80490ecf0d3ea13d62454a434c41001e",
+   "heading": "Supported cipher tables",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKEv2 ciphers that use AEAD",
+   "hash": "8b0dad1202db4c50acc2b65c6326f127",
+   "heading": "IKEv2 ciphers that use AEAD",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following ciphers use authenticated encryption with associated data (AEAD) .",
+   "hash": "ed680126b0831ab37287ba9560d2a85d",
+   "heading": "IKEv2 ciphers that use AEAD",
+   "relevant": true
+  },
+  {
+   "hash": "2568aaa204dd2d1b66f7f2f7887bc0bc",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "779bb229bee40d7c4b77d3bb847eabac",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "68618743ec3f07fb073af5476ac5e352",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "78e469b2970f8b569e8a2c0d90415097",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "6e5ff957ea62bb0bb4796f86a4e1d266",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "15c5f2c4d6a02782dfe8e786e8223c85",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "78e469b2970f8b569e8a2c0d90415097",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "6e5ff957ea62bb0bb4796f86a4e1d266",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "15c5f2c4d6a02782dfe8e786e8223c85",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "683470ded6e75fe2a21b72d06601b8d1",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "3fc51c9bf399765424be9297492c2880",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "7683569a311712406afd0833066675b4",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "excerpt": "PRF-AES128-XCBC",
+   "hash": "f674f40a73b0acb35387627c84bc9575",
+   "heading": "Phase 1",
+   "relevant": true
+  },
+  {
+   "excerpt": "PRF-AES128-CMAC",
+   "hash": "ce94c02d24beeea3aec280de15f2f838",
+   "heading": "Phase 1",
+   "relevant": true
+  },
+  {
+   "hash": "69b0a613960c595ba81868f00c6eff97",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "a3e6fe5a6184cba9377bd1ee9b733563",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "d4908081875ca8a64ea1272f48272983",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "8187f6e32457e9f3fa1e99a61a8fe3bd",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "0c7970484a788329928e2c952fbdf059",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "excerpt": "PRF-AES128-XCBC",
+   "hash": "f674f40a73b0acb35387627c84bc9575",
+   "heading": "Phase 1",
+   "relevant": true
+  },
+  {
+   "excerpt": "PRF-AES128-CMAC",
+   "hash": "ce94c02d24beeea3aec280de15f2f838",
+   "heading": "Phase 1",
+   "relevant": true
+  },
+  {
+   "hash": "69b0a613960c595ba81868f00c6eff97",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "a3e6fe5a6184cba9377bd1ee9b733563",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "d4908081875ca8a64ea1272f48272983",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "8187f6e32457e9f3fa1e99a61a8fe3bd",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "0c7970484a788329928e2c952fbdf059",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "excerpt": "Diffie-Hellman (DH) The modp_8192 cipher is not supported for HA VPN gateways with IPv6 interfaces…",
+   "hash": "9263cc89e277e546cf18b69663e65290",
+   "heading": "Phase 1",
+   "relevant": true
+  },
+  {
+   "hash": "0b8a1c0f615148150726b22040f73371",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "50b596ced428a8b0b1079c553b9fde45",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "353e1fd93a8f3b2e940b3796af1d5d1b",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "c1597c749cf379b22ddf6082af8ee4fa",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "41f9f33037bf034bb73c16b853863ae5",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "023094ac4d0f87da1e60d01512c65c0e",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "a4a7e4c17b0c043b9c43134dd247398f",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "de3d425bfafcbbcecf584867d5264f60",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "3fbb020e890a97f65e932c7d110be1e7",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "36bfc5cec27e17dc9d1c756f52a86fb9",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "c566affcce5bd4b7aeaab25bb4d294d4",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "02c0a78cc1336323a68da24d8a2158a6",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "059ea51c83866d2ffa31f9d20a526574",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "8451a0d9c8cbd1a08390f09547222f62",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "6e53aff1b179d327894cf2beefd568a3",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "18b1993e2cc00f145a45d30057dd1136",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "e4f275555ef6c86acd9a4e0ff35c4c09",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "970333ca4a0273048d6337805647016c",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "57faf74e8236f739afd8e7cd6c387db0",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "d71a736c75df015e4bd759e7b790251c",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "eb6aa2348f6f0bbbaf0d4eb30dacb7ac",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "93ac81f23b8bfe05a55555aea613a4f2",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "db117ef06f1efa6cb432c46dd859cda2",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "fd2d31a25d03fdaf4853a94944661fbc",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "001efdc7431b2d1a712877f59a09860a",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "3b65617c0874e6b6fd66b0b8f0e22657",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "5ae7ad2a8fe843347276deeb3dad7493",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "b48ab14c941506c9e1ba8a0bdedf7292",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "779bb229bee40d7c4b77d3bb847eabac",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "68618743ec3f07fb073af5476ac5e352",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "78e469b2970f8b569e8a2c0d90415097",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "15c5f2c4d6a02782dfe8e786e8223c85",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "6e5ff957ea62bb0bb4796f86a4e1d266",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "78e469b2970f8b569e8a2c0d90415097",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "15c5f2c4d6a02782dfe8e786e8223c85",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "6e5ff957ea62bb0bb4796f86a4e1d266",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "6215910c941857b550daa8c46a8a4a10",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "4e1d54206f509d0543b49a5bee6bf25c",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "0b8a1c0f615148150726b22040f73371",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "50b596ced428a8b0b1079c553b9fde45",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "353e1fd93a8f3b2e940b3796af1d5d1b",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "c1597c749cf379b22ddf6082af8ee4fa",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "41f9f33037bf034bb73c16b853863ae5",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "023094ac4d0f87da1e60d01512c65c0e",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "a4a7e4c17b0c043b9c43134dd247398f",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "de3d425bfafcbbcecf584867d5264f60",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "3fbb020e890a97f65e932c7d110be1e7",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "36bfc5cec27e17dc9d1c756f52a86fb9",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "c566affcce5bd4b7aeaab25bb4d294d4",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "02c0a78cc1336323a68da24d8a2158a6",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "059ea51c83866d2ffa31f9d20a526574",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "8451a0d9c8cbd1a08390f09547222f62",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "6e53aff1b179d327894cf2beefd568a3",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "18b1993e2cc00f145a45d30057dd1136",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "e4f275555ef6c86acd9a4e0ff35c4c09",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "970333ca4a0273048d6337805647016c",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "57faf74e8236f739afd8e7cd6c387db0",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "d71a736c75df015e4bd759e7b790251c",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "eb6aa2348f6f0bbbaf0d4eb30dacb7ac",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "93ac81f23b8bfe05a55555aea613a4f2",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "db117ef06f1efa6cb432c46dd859cda2",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "fd2d31a25d03fdaf4853a94944661fbc",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "001efdc7431b2d1a712877f59a09860a",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "3b65617c0874e6b6fd66b0b8f0e22657",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "excerpt": "Diffie-Hellman (DH) Refer to Phase 1. Refer to Phase 1. If your VPN gateway requires DH settings fo…",
+   "hash": "7897fe31a293a27b71ab623f37fcdaaf",
+   "heading": "Phase 2",
+   "relevant": true
+  },
+  {
+   "hash": "08843575a011c79e100652e7c955918d",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKEv2 ciphers that don't use AEAD",
+   "hash": "0010c7432cc0c30163e25d247bda7102",
+   "heading": "IKEv2 ciphers that don't use AEAD",
+   "relevant": true
+  },
+  {
+   "hash": "2568aaa204dd2d1b66f7f2f7887bc0bc",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "779bb229bee40d7c4b77d3bb847eabac",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "bf86075ceab2af34c4bf04695936f652",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "94c7eeb01f9a17db8cf285c42d335ac2",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "c0eb1dff5da95ffc145a7baa02607f5d",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "adc4c2b2d7c4cd29206e6233b64c1359",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "ea1d65a52e1258e612abec224f76d1a5",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "94c7eeb01f9a17db8cf285c42d335ac2",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "c0eb1dff5da95ffc145a7baa02607f5d",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "adc4c2b2d7c4cd29206e6233b64c1359",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "ea1d65a52e1258e612abec224f76d1a5",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "78587c41ed99a3375022dc28be882f72",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "d9544ba0931e493561316f09be67b872",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "55ee57e925e5c47483ac64cae3f11e41",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "db422b652b3a4a326ed2ac98c8832e8b",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "df519158c8932fe8ba3e45eb9eeb09e9",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "c8224ede07bba9188ec877424f51072c",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "6ae19c05df585a3091a790d0e59ffdc2",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "c8f16f09f4bf9d10a109675b9ac99334",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "d9544ba0931e493561316f09be67b872",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "55ee57e925e5c47483ac64cae3f11e41",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "db422b652b3a4a326ed2ac98c8832e8b",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "df519158c8932fe8ba3e45eb9eeb09e9",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "c8224ede07bba9188ec877424f51072c",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "6ae19c05df585a3091a790d0e59ffdc2",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "c8f16f09f4bf9d10a109675b9ac99334",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "c146cfef146cb263849fd56e9527387c",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "7683569a311712406afd0833066675b4",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "excerpt": "PRF-AES-128-XCBC",
+   "hash": "b118c52310d95ad6aacaad11efb79cd6",
+   "heading": "Phase 1",
+   "relevant": true
+  },
+  {
+   "excerpt": "PRF-AES-128-CMAC",
+   "hash": "6b83e6e253aebdf1935f86f2c94448b4",
+   "heading": "Phase 1",
+   "relevant": true
+  },
+  {
+   "hash": "69b0a613960c595ba81868f00c6eff97",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "a3e6fe5a6184cba9377bd1ee9b733563",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "d4908081875ca8a64ea1272f48272983",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "8187f6e32457e9f3fa1e99a61a8fe3bd",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "0c7970484a788329928e2c952fbdf059",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "excerpt": "PRF-AES128-XCBC",
+   "hash": "f674f40a73b0acb35387627c84bc9575",
+   "heading": "Phase 1",
+   "relevant": true
+  },
+  {
+   "excerpt": "PRF-AES128-CMAC",
+   "hash": "ce94c02d24beeea3aec280de15f2f838",
+   "heading": "Phase 1",
+   "relevant": true
+  },
+  {
+   "hash": "69b0a613960c595ba81868f00c6eff97",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "a3e6fe5a6184cba9377bd1ee9b733563",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "d4908081875ca8a64ea1272f48272983",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "8187f6e32457e9f3fa1e99a61a8fe3bd",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "0c7970484a788329928e2c952fbdf059",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "excerpt": "Diffie-Hellman (DH) The modp_8192 cipher is not supported for HA VPN gateways with IPv6 interfaces…",
+   "hash": "9263cc89e277e546cf18b69663e65290",
+   "heading": "Phase 1",
+   "relevant": true
+  },
+  {
+   "hash": "0b8a1c0f615148150726b22040f73371",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "50b596ced428a8b0b1079c553b9fde45",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "353e1fd93a8f3b2e940b3796af1d5d1b",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "c1597c749cf379b22ddf6082af8ee4fa",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "41f9f33037bf034bb73c16b853863ae5",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "023094ac4d0f87da1e60d01512c65c0e",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "a4a7e4c17b0c043b9c43134dd247398f",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "de3d425bfafcbbcecf584867d5264f60",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "3fbb020e890a97f65e932c7d110be1e7",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "36bfc5cec27e17dc9d1c756f52a86fb9",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "c566affcce5bd4b7aeaab25bb4d294d4",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "02c0a78cc1336323a68da24d8a2158a6",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "059ea51c83866d2ffa31f9d20a526574",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "8451a0d9c8cbd1a08390f09547222f62",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "6e53aff1b179d327894cf2beefd568a3",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "18b1993e2cc00f145a45d30057dd1136",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "e4f275555ef6c86acd9a4e0ff35c4c09",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "970333ca4a0273048d6337805647016c",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "57faf74e8236f739afd8e7cd6c387db0",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "d71a736c75df015e4bd759e7b790251c",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "eb6aa2348f6f0bbbaf0d4eb30dacb7ac",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "93ac81f23b8bfe05a55555aea613a4f2",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "db117ef06f1efa6cb432c46dd859cda2",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "fd2d31a25d03fdaf4853a94944661fbc",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "001efdc7431b2d1a712877f59a09860a",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "3b65617c0874e6b6fd66b0b8f0e22657",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "fcc3bc7dbab23f539e1cdcbcd54ec5d4",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "b48ab14c941506c9e1ba8a0bdedf7292",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "779bb229bee40d7c4b77d3bb847eabac",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "bf86075ceab2af34c4bf04695936f652",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "94c7eeb01f9a17db8cf285c42d335ac2",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "adc4c2b2d7c4cd29206e6233b64c1359",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "c0eb1dff5da95ffc145a7baa02607f5d",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "94c7eeb01f9a17db8cf285c42d335ac2",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "adc4c2b2d7c4cd29206e6233b64c1359",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "c0eb1dff5da95ffc145a7baa02607f5d",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "78587c41ed99a3375022dc28be882f72",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "c8224ede07bba9188ec877424f51072c",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "c8f16f09f4bf9d10a109675b9ac99334",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "db422b652b3a4a326ed2ac98c8832e8b",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "c8224ede07bba9188ec877424f51072c",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "c8f16f09f4bf9d10a109675b9ac99334",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "db422b652b3a4a326ed2ac98c8832e8b",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "c146cfef146cb263849fd56e9527387c",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "4e1d54206f509d0543b49a5bee6bf25c",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "0b8a1c0f615148150726b22040f73371",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "50b596ced428a8b0b1079c553b9fde45",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "353e1fd93a8f3b2e940b3796af1d5d1b",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "c1597c749cf379b22ddf6082af8ee4fa",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "41f9f33037bf034bb73c16b853863ae5",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "023094ac4d0f87da1e60d01512c65c0e",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "a4a7e4c17b0c043b9c43134dd247398f",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "de3d425bfafcbbcecf584867d5264f60",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "3fbb020e890a97f65e932c7d110be1e7",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "36bfc5cec27e17dc9d1c756f52a86fb9",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "c566affcce5bd4b7aeaab25bb4d294d4",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "02c0a78cc1336323a68da24d8a2158a6",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "059ea51c83866d2ffa31f9d20a526574",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "8451a0d9c8cbd1a08390f09547222f62",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "6e53aff1b179d327894cf2beefd568a3",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "18b1993e2cc00f145a45d30057dd1136",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "e4f275555ef6c86acd9a4e0ff35c4c09",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "970333ca4a0273048d6337805647016c",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "57faf74e8236f739afd8e7cd6c387db0",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "d71a736c75df015e4bd759e7b790251c",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "eb6aa2348f6f0bbbaf0d4eb30dacb7ac",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "93ac81f23b8bfe05a55555aea613a4f2",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "db117ef06f1efa6cb432c46dd859cda2",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "fd2d31a25d03fdaf4853a94944661fbc",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "001efdc7431b2d1a712877f59a09860a",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "3b65617c0874e6b6fd66b0b8f0e22657",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "excerpt": "Diffie-Hellman (DH) Refer to Phase 1. Refer to Phase 1. If your VPN gateway requires DH settings fo…",
+   "hash": "7897fe31a293a27b71ab623f37fcdaaf",
+   "heading": "Phase 2",
+   "relevant": true
+  },
+  {
+   "hash": "49b2a7d49b9c810947f742c4e819fe92",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "2a89c5dec918cbaf95c4afe37579ba7f",
+   "heading": "IKEv1 ciphers",
+   "relevant": false
+  },
+  {
+   "hash": "2568aaa204dd2d1b66f7f2f7887bc0bc",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "d709a6f2b05cc631b6468d96e6be39cc",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "940fa6e03fe77823f0af17ab8f36e6e6",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "d19b8f5c80ccaf2112e3a83e84a40a8b",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "dc7df8ff3f518bc47562159c4db79664",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "excerpt": "Diffie-Hellman (DH) modp_1024 (Group 2)",
+   "hash": "77af3a226953eb037f7b80ea9b670123",
+   "heading": "Phase 1",
+   "relevant": true
+  },
+  {
+   "hash": "57a3e6d15a69e6e5c4987984368f3725",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "d9816c179191f890ca04b3b1561c7419",
+   "heading": "Phase 1",
+   "relevant": false
+  },
+  {
+   "hash": "b48ab14c941506c9e1ba8a0bdedf7292",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "d709a6f2b05cc631b6468d96e6be39cc",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "940fa6e03fe77823f0af17ab8f36e6e6",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "d19b8f5c80ccaf2112e3a83e84a40a8b",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "hash": "0cc2325fcd8d1ec8aca7e1928ebb844a",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "excerpt": "Diffie-Hellman (DH) If you need to specify DH for your VPN gateway, use the same setting that you u…",
+   "hash": "a35b69a479962e49952148578856a216",
+   "heading": "Phase 2",
+   "relevant": true
+  },
+  {
+   "hash": "49b2a7d49b9c810947f742c4e819fe92",
+   "heading": "Phase 2",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKE SA and IPsec SA lifetimes",
+   "hash": "8a1b9292745fb20ecf8e4f8aa381bb5d",
+   "heading": "IKE SA and IPsec SA lifetimes",
+   "relevant": true
+  },
+  {
+   "excerpt": "To establish an encrypted VPN tunnel, Cloud VPN and your peer VPN gateway negotiate security associ…",
+   "hash": "f511d76d89b6f93c83c69c99e91df63a",
+   "heading": "IKE SA and IPsec SA lifetimes",
+   "relevant": true
+  },
+  {
+   "excerpt": "Peer VPN device configuration templates are downloadable configuration files available in the Googl…",
+   "hash": "8d633771704b839dad7bf87bb9fdee18",
+   "heading": "IKE SA and IPsec SA lifetimes",
+   "relevant": true
+  },
+  {
+   "excerpt": "Depending on the peer device vendor, the downloadable templates might generate shorter lifetime val…",
+   "hash": "1152658665b9c071e809ad8d650cce23",
+   "heading": "IKE SA and IPsec SA lifetimes",
+   "relevant": true
+  },
+  {
+   "excerpt": "Use the following table to synchronize your lifetime settings. Ensure that the lifetime values conf…",
+   "hash": "bb61621af16319c0770c614bba1697cd",
+   "heading": "IKE SA and IPsec SA lifetimes",
+   "relevant": true
+  },
+  {
+   "excerpt": "Security Association (SA) phase Google Cloud VPN default UI configuration template value Best pract…",
+   "hash": "09d4b98dbd782ba45c651430e465c9fe",
+   "heading": "IKE SA and IPsec SA lifetimes",
+   "relevant": true
+  },
+  {
+   "excerpt": "Phase 1 (IKE SA) Lifetime 36000 seconds (10 hours) 28800 or 36000 seconds (depending on vendor) Ens…",
+   "hash": "cbcacb94a8cb8ec58de7301c56f88599",
+   "heading": "IKE SA and IPsec SA lifetimes",
+   "relevant": true
+  },
+  {
+   "excerpt": "Phase 2 (IPsec/Child SA) Lifetime 10800 seconds (3 hours) 3600 or 10800 seconds (depending on vendo…",
+   "hash": "a1700a3a9e6fdd520b19e19dcfcf4e05",
+   "heading": "IKE SA and IPsec SA lifetimes",
+   "relevant": true
+  },
+  {
+   "hash": "512eb35161d0c0cf18dc4e43cd4c06c6",
+   "heading": "What's next",
+   "relevant": false
+  },
+  {
+   "hash": "0cd8d7933c2741213b7e6660c21f3942",
+   "heading": "What's next",
+   "relevant": false
+  },
+  {
+   "hash": "ce867d1f4de4fd499202d76ea7dbd2ea",
+   "heading": "What's next",
+   "relevant": false
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": "Thu, 10 Dec 2026 18:02:47 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.cloud.google.com/network-connectivity/docs/vpn/concepts/supported-ike-ciphers"
+}

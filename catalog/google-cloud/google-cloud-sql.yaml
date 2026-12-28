@@ -1,0 +1,69 @@
+schema_version: "2.0"
+
+service:
+  id: google-cloud-sql
+  name: Cloud SQL
+  provider: google-cloud
+  category: databases
+  resource_types:
+    - sqladmin.googleapis.com/Instance
+  summary: >-
+    The reviewed Cloud SQL pages describe SSL/TLS certificates but do not mention post-quantum key exchange.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: null
+    status: not_publicly_confirmed
+    status_basis: >-
+      The reviewed Cloud SQL for PostgreSQL pages do not mention post-quantum or hybrid key exchange.
+    pqc_relevance: hybrid_pqc
+    evidence_status: insufficient_for_confirmation
+    evidence_refs:
+      - sql-ssl-configure
+      - sql-ssl-overview
+    algorithms: []
+    connection_scope:
+      supported: []
+      not_covered: []
+      not_verified:
+        - connection: client_to_service
+          detail: Connections from clients to a database instance.
+    requirements: []
+    fallback:
+      behavior: not_documented
+      description: No hybrid key exchange is documented.
+    limitations:
+      - Only the PostgreSQL pages are cited. Other engines may differ.
+
+configuration:
+  customer_action_required: null
+  configurable: null
+  summary: No hybrid post-quantum setting is publicly documented for Cloud SQL.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: sql-ssl-configure
+    type: documentation
+    title: Configure SSL/TLS certificates (PostgreSQL)
+    url: https://docs.cloud.google.com/sql/docs/postgres/configure-ssl-instance
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: sql-ssl-overview
+    type: documentation
+    title: Authorize with SSL/TLS certificates (PostgreSQL)
+    url: https://docs.cloud.google.com/sql/docs/postgres/authorize-ssl
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: insufficient_for_confirmation
+  last_verified: "2026-12-26"
+  method: >-
+    AI-assisted review of the cited public Google Cloud documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes: []

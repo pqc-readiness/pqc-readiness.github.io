@@ -1,0 +1,79 @@
+{
+ "blocks": [
+  {
+   "hash": "8eea82c1a8796c2a828540502c562aee",
+   "heading": "Data encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "07a3a35191bb0fe8a9cd453d9f2fa951",
+   "heading": "Data encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "bd7398028969f09d88894a21e02062ba",
+   "heading": "Data encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "5884bca82126ad1bef3f50e6116472f3",
+   "heading": "Data encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "85165ec6da5fc6488a9383f1dae50a51",
+   "heading": "Data encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "e9504e8839b3b74d7c011198d88191a3",
+   "heading": "Data encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "f2948e63acffd3b915f58c052b243a58",
+   "heading": "Comparing encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "826e32d3295f11c7b1cdad85796f4041",
+   "heading": "Comparing encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "4198ad7969b42723fcbb4c91db3fd932",
+   "heading": "Comparing encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "56db17546bb58494accd8ddfa2dd8029",
+   "heading": "Comparing encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "d3d30b09768178c4c595c170d57d82a3",
+   "heading": "Comparing encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "1a3606913c924b2c5380993400157d1a",
+   "heading": "Comparing encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "512eb35161d0c0cf18dc4e43cd4c06c6",
+   "heading": "What's next",
+   "relevant": false
+  },
+  {
+   "hash": "577a7f219f10e58c6eb2d8bc9af6619a",
+   "heading": "What's next",
+   "relevant": false
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": "Mon, 14 Dec 2026 15:06:21 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.cloud.google.com/storage/docs/encryption"
+}

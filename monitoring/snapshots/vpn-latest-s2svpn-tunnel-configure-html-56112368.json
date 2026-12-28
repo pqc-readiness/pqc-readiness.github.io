@@ -1,0 +1,764 @@
+{
+ "blocks": [
+  {
+   "hash": "46f6c3529bee5ea4aeef1a97e2734f22",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "This section provides comprehensive guidance on configuring tunnel options for AWS Site-to-Site VPN…",
+   "hash": "dae900505036b4ab36195468b4edb60b",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "a0f99ed16af94716761fba0c8c6f5aa4",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "Some tunnel options have multiple default values. For example, IKE versions has two default tunnel…",
+   "hash": "976905559abe3a04c1e30faf50ce0def",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key exchange",
+   "hash": "ef147c210d7772b58e4a7111c4f7e208",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Site-to-Site VPN supports hybrid post-quantum key exchange for IKEv2 tunnels. You can add up to sev…",
+   "hash": "dbab98109818220365faa35dc3dc275f",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "69d6ab06deabd96ac0d6dee9edda8070",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "58c77e3d5dec81a6d0f5a6e10f506132",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "f0c858c22a2c3636a2b8ada3077992af",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "ae7a1a4025246d0304c79ddc0ef8de24",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "e353fec2871aca09c20e7b0c42ae3d98",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "Clear : End the IKE session when DPD timeout occurs (stop the tunnel and clear the routes)",
+   "hash": "b2733cc85925f3c625f903c054bcf0b1",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "63ded9a8b4bcbc7ed9f420674610a04c",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "Restart : Restart the IKE session when DPD timeout occurs",
+   "hash": "84dbec6520e7e2ce29ff2869d36a0c38",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "ba088cb31798ec4f681076bc4861fca0",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "ee3846464ea7a179e4c7ecf8d0d27bfe",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "f4c0d13eb593be3356bc4a3ca2d7df94",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "With Site-to-Site VPN logs, you can gain access to details on IP Security (IPsec) tunnel establishm…",
+   "hash": "1124aea30ba6ddac6cef20457663fd3e",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "c8cd921724abf3cf996a837a575cd3af",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "2085e1ba804bad1cba88263c3cd85e82",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKE versions",
+   "hash": "828cc7ca7443b35bfe5495d8cb19e5f6",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "The IKE versions that are permitted for the VPN tunnel. You can specify one or more of the default…",
+   "hash": "a8984ad2e91645982104eacbcc60750d",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Defaults: ikev1 , ikev2",
+   "hash": "628872dc27b4cfe0f934494aa6099336",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "019a9f66a4bb88c6ef0c470a6034afe6",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "32884ee75c527313eea87d532e423380",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "6134dec647d92ddc192a0175e4808b5a",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "aa3a82000dc60dad9c83bc6f51156e91",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "0fc968927497f1bee152131c304d2fc3",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "bfe14216781a5e40fb2821beaca9e260",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "2264c0f45be552983bf214280a0eb327",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "f97500958c037d52702acab1ef11d419",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "0339a7a6e6673169ff0dc2bea766e068",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "9f0018bd9161d837d023572b6b0be6c0",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "6eb30da2833c411eaa2e6014e8c6b76a",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "8e31a15aff3158414d7eaf88fb104808",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "c679fd1632c408790e05c0a6ae96a975",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "22dd8d366d5fa55d882dfa1cff5b9eec",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "15432272d46ad91cc8040b81ce0623a2",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "38988da50aeffd1591501b99f4ea16c7",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "3c201e2d1c9b4334da81be9cb60bdc04",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "c7eae1ebb4007ce9ed3f163a87a4faea",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "25d94ddb45871da953ecdbfb4690c737",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "7fb2a76287ad7ac78bf44713be6bf03d",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "1c02c6ecdf485a06aa63b9b039a910a2",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "29841c65e4e86c7d229bf4ea9fffe303",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "be507f7005f80c413ba057218e43a4f1",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "6cfee307eb23638e4a7a57c1e87ba208",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "899e5b6f226ef33886457b99c4690f52",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "0fa7e8aedeb1f7c20f570b24c010e9a5",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "7b9f70089355fa6f5ac814b48adedb42",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "c73c0b76fd6727148271cbca5fe84bf3",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "52924793c96e07d65e37b6937e0ec816",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "16510afc8fc45a0a6a65507bbd76fd46",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "2f70101a1e8f4e1c141e6d13a2e8f180",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "b995bebbe59ad77106e037195de608bc",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "(IPv4 VPN connection only) The CIDR range used during IKE phase 2 negotiation for the customer (on-…",
+   "hash": "0280553641b282c641509e1c8e2db9ef",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "3bbe6e74e10e521cc42856165d41625c",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "275682d5f1fc6cf5e620ab599a81badf",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "(IPv4 VPN connection only) The CIDR range used during IKE phase 2 negotiation for the AWS side of t…",
+   "hash": "77eecee182a4cd8487dc75b5a7a83f34",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "3bbe6e74e10e521cc42856165d41625c",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "2dd032a97a66694d3534fff652a397a1",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "40706e743fdfb90a4a7c26f2b7ee67ca",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "a52b2bef382238aa9123337be4a3d332",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "01f28b588788c09eb7abfb0baa898260",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "6e7a65b97726c507ea32b95d93edcc64",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "a52b2bef382238aa9123337be4a3d332",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "Phase 1 Diffie-Hellman (DH) group numbers",
+   "hash": "cb450e45a935e09f018e57390ff9cb75",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "The DH group numbers that are permitted for the VPN tunnel for phase 1 of the IKE negotiations. You…",
+   "hash": "8178c2a6c9eda271825e27726d9436aa",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "a815dcb6beff8c32bbdb50b6dbea5c45",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "Phase 2 Diffie-Hellman (DH) group numbers",
+   "hash": "5df541e6e2a6ebbdd72afe4c9e87e753",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "The DH group numbers that are permitted for the VPN tunnel for phase 2 of the IKE negotiations. You…",
+   "hash": "c8bac729b67961a04c233327268a15bb",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "04937ecab84d488aa138d883f59ba552",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "Phase 1 additional key exchanges",
+   "hash": "3279fbb6918aceb24a60bc9016a5fc94",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "One or more additional key exchange rounds that are permitted for the VPN tunnel for phase 1 of the…",
+   "hash": "0e4adf22ab28afe679a318055eb450a0",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Round : The additional key exchange round number. Each round must have a unique round number. You c…",
+   "hash": "168f7042995366a164a0b1ab8a931661",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Key exchange methods : The key exchange method numbers that are permitted for the round. The method…",
+   "hash": "e9c6e7c36adf89a2a66ce1e65ffca999",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "b810a61751d8612a1aa116925eba9683",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "186dec3ba0c13167a002a5a3e7b3c422",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "e7c8b8f0c5a3137eb5c8e49d5121deaf",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKEv2 requires that the initial Diffie-Hellman exchange and each required round use a different key…",
+   "hash": "7ab3cdff4e65288861fa85295fec506c",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Additional key exchanges are supported only with IKEv2. You can't specify a required round if IKE v…",
+   "hash": "e48de53b782a9edc9045381e6912699f",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Default: An empty list. No additional key exchange rounds are configured, and the tunnel uses only…",
+   "hash": "caf76ea6ad13e3c4b1c5ed00432c93dd",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Phase 2 additional key exchanges",
+   "hash": "92aa2bdd7fb5a1ed3383651356e8ec76",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "One or more additional key exchange rounds that are permitted for the VPN tunnel for phase 2 of the…",
+   "hash": "1e5c174af53c8713a32a952febdc2f0d",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Additional key exchanges are supported only with IKEv2. You can't specify a required round if IKE v…",
+   "hash": "e48de53b782a9edc9045381e6912699f",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Default: An empty list. No additional key exchange rounds are configured, and the tunnel uses only…",
+   "hash": "caf76ea6ad13e3c4b1c5ed00432c93dd",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "ffb0016d83b00f2b7425cd742f41552b",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "The encryption algorithms that are permitted for the VPN tunnel for phase 1 of the IKE negotiations…",
+   "hash": "9ed7c0533d3c50d162bf05e6f9672233",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Defaults: AES128, AES256, AES128-GCM-16, AES256-GCM-16",
+   "hash": "bc6ca7d513e3b5ab0a6097d321b11165",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "809b1d4e5468f56e222daa68d90c67d9",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "The encryption algorithms that are permitted for the VPN tunnel for phase 2 IKE negotiations. You c…",
+   "hash": "96f2be0967720d0b3dd0df651fd289ae",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Defaults: AES128, AES256, AES128-GCM-16, AES256-GCM-16",
+   "hash": "bc6ca7d513e3b5ab0a6097d321b11165",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "5507bbaec3d48ce92e4520a9ecca5f99",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "The integrity algorithms that are permitted for the VPN tunnel for phase 1 of the IKE negotiations.…",
+   "hash": "3d5a8f07c986ac02b27b9a2cfcdd031a",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "00c24f36b8b9879549d830398b6d9377",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "765fa3f6fd982ec2d02f496f9a1d4c41",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "The integrity algorithms that are permitted for the VPN tunnel for phase 2 of the IKE negotiations.…",
+   "hash": "ffa0c8c07072b7c0e6f83a33bbd1e80b",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "00c24f36b8b9879549d830398b6d9377",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "0d44b05c17912f8d46a113c5fac08456",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "f2b6a6a494d0d4be2eba499c7834bdc4",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "The lifetime in seconds for phase 1 of the IKE negotiations. You can specify a number between 900 a…",
+   "hash": "a1badafe6d6b0d3a81dbf438accba796",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "8adde00c0c72a9bff3d88085adf48e5f",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "23fe5511d42eac811a0b7108f2e410de",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "f2b6a6a494d0d4be2eba499c7834bdc4",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "The lifetime in seconds for phase 2 of the IKE negotiations. You can specify a number between 900 a…",
+   "hash": "f6edba333f788dd208fe759dc1880cb6",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "ea3bb81edef9b142cc30d36b7a934b5b",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "eccdb0565822135c437362339672435f",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "The pre-shared key (PSK) to establish the initial internet key exchange (IKE) security association…",
+   "hash": "a1aedb5acf0b1b1d3710e559b563ecb8",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "66221681d4160ce95f0e2d3f99decae6",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "77ed46a03b76f74e4e567e44f61641d6",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "1966f66ec0db5492c96f724070fd509e",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "f09061bb9dcb2984cb11492aa81db655",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "be6b59f15fe2f0ff163cea6a945ec4a2",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "7e8467080cede13c972528570a7a25eb",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "0e0e0c7ea1221f18b2be32647f99bf1f",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "The margin time in seconds before the phase 1 and phase 2 lifetime expires, during which the AWS si…",
+   "hash": "6b9a75640bb7be8c7f8f5e5d24a57fce",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "39f4de6d86a54f41f7146abed6bba067",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "a12546283882397b9a9652090e8a0952",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "e0e04291d79f9d3c776c48f495d23d42",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "6022a4f68648402bdf2528b0109ffc35",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "The number of packets in an IKE replay window.",
+   "hash": "aa46d2a641bbe9758efd5bc25376d0a0",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "7fd9764cd83d34b3b58651d8f1c4bacc",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "18a36f9ad636f6bcfb170698c0cd4857",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "1b0a640f38f56e35be22bb674f8b0f7b",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "755bb1b8c122d8037142474ecad2ca52",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "Start : AWS initiates the IKE negotiation to bring the tunnel up. Only supported if your customer g…",
+   "hash": "89cbec596ad48d8b24c440c08f735c48",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Add : Your customer gateway device must initiate the IKE negotiation to bring the tunnel up.",
+   "hash": "3d6e59d7b2ab28bba2a839994982a229",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": true
+  },
+  {
+   "hash": "ba088cb31798ec4f681076bc4861fca0",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "27195c3bd8a9f4e042b35f755ab76a7b",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "ab78f788d473d26a8b722a8a50b0283d",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "abe5d210d38e4e41930490922879af44",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "82649aad7da17b1ccc14ef472ae6de12",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "cd81b8e4e9bed31beb89160da9e1333f",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "53e9360441849de09a58795f6b4951f7",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "2d01bde89d1f23379810781cf5b4019d",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  },
+  {
+   "hash": "9ed79e86d29c229615d79d916017e177",
+   "heading": "Configure tunnel options for AWS Site-to-Site VPN",
+   "relevant": false
+  }
+ ],
+ "etag": "\"+qnxQ52lZfbpFaffPjtmopuRL/U=-gzip\"",
+ "extractor_version": 1,
+ "last_modified": "Fri, 25 Dec 2026 13:00:13 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.aws.amazon.com/vpn/latest/s2svpn/tunnel-configure.html"
+}

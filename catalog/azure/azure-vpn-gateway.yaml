@@ -1,9 +1,9 @@
-schema_version: "1.0"
+schema_version: "2.0"
 
 service:
   id: azure-vpn-gateway
   name: Azure VPN Gateway
-  provider: Microsoft Azure
+  provider: azure
   category: networking
   resource_types:
     - Microsoft.Network/virtualNetworkGateways
@@ -140,25 +140,25 @@ configuration:
 
 evidence:
   - id: vpn-crypto-requirements
-    type: microsoft_learn
+    type: documentation
     title: About cryptographic requirements and Azure VPN gateways
     url: https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-about-compliance-crypto
     published_date: null
     last_checked: "2026-12-26"
   - id: vpn-point-to-site
-    type: microsoft_learn
+    type: documentation
     title: About point-to-site VPN
     url: https://learn.microsoft.com/en-us/azure/vpn-gateway/point-to-site-about
     published_date: null
     last_checked: "2026-12-26"
   - id: vpn-faq
-    type: microsoft_learn
+    type: documentation
     title: VPN Gateway FAQ
     url: https://learn.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-vpn-faq
     published_date: null
     last_checked: "2026-12-26"
   - id: saf-tls-1-3
-    type: microsoft_learn
+    type: documentation
     title: Implement TLS 1.3 with hybrid post-quantum key exchange
     url: https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3
     published_date: null
@@ -168,5 +168,6 @@ verification:
   evidence_status: insufficient_for_confirmation
   last_verified: "2026-12-26"
   method: AI-assisted review of the cited public Microsoft documentation. Maintainer review pending.
+  reviewed_by: null
 
 notes: []

@@ -1,0 +1,51 @@
+name: Report a documentation change
+description: A provider published or changed a page that may affect the catalog.
+title: "[Documentation change] "
+labels: [documentation-report]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Do not post confidential, NDA or private preview information, customer data or secrets.
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed?
+      description: Describe it in your own words. A short quote is fine.
+    validations:
+      required: true
+  - type: input
+    id: record
+    attributes:
+      label: Affected record, if you know it
+      placeholder: google-cloud/google-cloud-storage
+  - type: input
+    id: source
+    attributes:
+      label: Official page
+      description: The provider's own public page.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: connection
+    attributes:
+      label: Connection covered
+      description: The connection the change is about. Write "not stated" if it does not say.
+      placeholder: For example, client to load balancer
+    validations:
+      required: true
+  - type: input
+    id: date_read
+    attributes:
+      label: Date you read the page
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you submit
+      options:
+        - label: Everything here comes from public pages. It includes nothing confidential, under NDA or from a private preview.
+          required: true

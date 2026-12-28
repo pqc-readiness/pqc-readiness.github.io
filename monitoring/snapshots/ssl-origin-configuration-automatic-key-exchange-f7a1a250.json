@@ -1,0 +1,423 @@
+{
+ "blocks": [
+  {
+   "excerpt": "Cloudflare uses automatic key exchange to choose which key share ↗︎ to send first to your origins.…",
+   "hash": "0e0df77a491191a1a86087e0d772023a",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "When Cloudflare starts a TLS 1.3 connection, it sends the preferred key share in its first message…",
+   "hash": "1da6ce4c6f637d7fc79a986943f7ef4d",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Your SSL/TLS encryption mode controls whether Cloudflare uses HTTPS and validates the origin certif…",
+   "hash": "65e266fef1b3f2dd32fafa54b11feb03",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "3e3457381a4ff51adf9952dfac30fc78",
+   "heading": "Requirements and scope",
+   "relevant": false
+  },
+  {
+   "hash": "b255ade535253876c8fa5923b0b18557",
+   "heading": "Requirements and scope",
+   "relevant": false
+  },
+  {
+   "excerpt": "Automatic key exchange is available on all plans. The zone's preference applies to new TLS 1.3 conn…",
+   "hash": "5f29c8e561787301e2a4f5ebcf8e7441",
+   "heading": "Requirements and scope",
+   "relevant": true
+  },
+  {
+   "hash": "8994097c5ab077d654b0b4bd530f0d3b",
+   "heading": "Requirements and scope",
+   "relevant": false
+  },
+  {
+   "hash": "96ae30236f9b052b06b666dc655b4d74",
+   "heading": "Requirements and scope",
+   "relevant": false
+  },
+  {
+   "hash": "fd5b4f74660d4f32497c641625cc1db7",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cloudflare schedules a scan about once a month. The first scan can take several weeks. If your scan…",
+   "hash": "d6fb02de95d829a2ad280d49ffda8702",
+   "heading": "How automatic selection works",
+   "relevant": true
+  },
+  {
+   "excerpt": "The key exchange scan tests TLS 1.3 handshakes. It does not request web pages or check the validity…",
+   "hash": "7b119b04f9fb5f7c67cfe313d1c799df",
+   "heading": "How automatic selection works",
+   "relevant": true
+  },
+  {
+   "excerpt": "A key exchange group specifies how the two sides agree on a key. A hybrid group combines a classica…",
+   "hash": "3d172fbab8008bd2572adac8f3596f11",
+   "heading": "How automatic selection works",
+   "relevant": true
+  },
+  {
+   "hash": "a894d29551d46972ca4d6567b0156c52",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "hash": "969498f4c87c25bbda560d813ebb812a",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "excerpt": "Enterprise Cloudflare offers only classical groups ( X25519 , P-256 , P-384 , and P-521 ). The orig…",
+   "hash": "480edc0837eee523b8c15a028679b040",
+   "heading": "How automatic selection works",
+   "relevant": true
+  },
+  {
+   "excerpt": "Free, Pro, and Business Cloudflare also offers X25519MLKEM768 and sends an X25519 key share first.",
+   "hash": "fe1c762b885f035f99be4195ddaac7c9",
+   "heading": "How automatic selection works",
+   "relevant": true
+  },
+  {
+   "excerpt": "After Cloudflare saves a preference, it can offer X25519MLKEM768 on any plan, even if it sends a cl…",
+   "hash": "18cb4dd4047b9bc3708b857d79243bbb",
+   "heading": "How automatic selection works",
+   "relevant": true
+  },
+  {
+   "hash": "d0817177cc4e07d606758555c5290f9e",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cloudflare ranks the groups that each hostname supports. It prefers X25519MLKEM768 , then older hyb…",
+   "hash": "76c5e478ae2dece1219ea86870df72b1",
+   "heading": "How automatic selection works",
+   "relevant": true
+  },
+  {
+   "hash": "6e3f99566214f664f6fee063c915705c",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "hash": "9f7b61430eb6019b0895c16f59de0851",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "hash": "4b3559d0b74eafb22c3a3dff1cc9e096",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "hash": "105c84a7596ffece367f8da7d3f9daf8",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "hash": "e11320e362fd68319886d1b362445232",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "hash": "d737f658134fb40f09c13dacfc38f88c",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "hash": "68afd4c6a6bab5d70e401a72ed485206",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "hash": "a7992c7a3ed07b241560561cf54261bb",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "hash": "fefdcf5d32170e5c4ef7695be6f782cf",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "hash": "a702556828252056ee5419538aaa5a51",
+   "heading": "How automatic selection works",
+   "relevant": false
+  },
+  {
+   "hash": "def30480d5325e856bb57a68dc0d10d3",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "eba3eed786d44c2ff78c619ac5137bd7",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "a68cd3c4617d0fd2d4eee47a8473d018",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "b2c081896fcae35c4644b1dd90439938",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "ff57111965f204d5e9fd79e84bc8eb23",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "523772d09550aaca97d96edff15819b9",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "f48da37d7b7f185053cb1a48cc4d9f48",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "6a7c3362beaf982e33e31db1c6745697",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "21f86f4f929cca0783de7110008836f6",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "619a365642cf6e7002db7a737f5fd641",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "a6a2ce39d460e579a86e6204245d2c03",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "584c3b0d573f535eb14d80a8d7687591",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "b302b374726e4e89ac72ae9d5b9e37f6",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "0b1cef243431a40e4478120d0885b446",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "hash": "55e660a7635b6fa128698ad272b5c116",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": false
+  },
+  {
+   "excerpt": "If Cloudflare cannot scan any origins, it keeps any saved preference. If it can scan only some orig…",
+   "hash": "1d9e80fcba835afd470481ae995aae83",
+   "heading": "Origins that Cloudflare does not scan",
+   "relevant": true
+  },
+  {
+   "hash": "c57dfaefc2350b4806b21d4501ac06fe",
+   "heading": "Configuration options",
+   "relevant": false
+  },
+  {
+   "excerpt": "To configure automatic key exchange in the dashboard:",
+   "hash": "030c74d17ee94540c970c3c7033cd00a",
+   "heading": "Configuration options",
+   "relevant": true
+  },
+  {
+   "hash": "02c7be8000f2e84c5185f0c3163c8a68",
+   "heading": "Configuration options",
+   "relevant": false
+  },
+  {
+   "hash": "a35d1152da54d112f1ea7080a4eadd08",
+   "heading": "Configuration options",
+   "relevant": false
+  },
+  {
+   "hash": "2267415675f99eb44af5fb6b2d7477c0",
+   "heading": "Configuration options",
+   "relevant": false
+  },
+  {
+   "excerpt": "Under Origin connection & post-quantum encryption , turn Automatic key exchange on or off.",
+   "hash": "60ab2e86c5b93e5079efdabdc7419cf0",
+   "heading": "Configuration options",
+   "relevant": true
+  },
+  {
+   "hash": "dfb70c35b70ec933b397e974e1e97f1e",
+   "heading": "Configuration options",
+   "relevant": false
+  },
+  {
+   "excerpt": "If the switch is unavailable, make sure that your zone uses an eligible encryption mode. You can us…",
+   "hash": "4ba369adfa046a4b54bb04c9020b3af1",
+   "heading": "Configuration options",
+   "relevant": true
+  },
+  {
+   "excerpt": "Automatic key exchange",
+   "hash": "93cd897558b025d21277534a096969ff",
+   "heading": "Automatic key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Automatic key exchange is on by default for new zones. Check the setting for your zone in the dashb…",
+   "hash": "c44ab10eeb5b4ceb7bfda5756dd8100a",
+   "heading": "Automatic key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "The switch controls future scans.",
+   "hash": "4d31aba1b22c6dec4f3fdc0833964fc3",
+   "heading": "Automatic key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Setting Behavior",
+   "hash": "1ac99296b99bd3e5e7f34dc93a8eecda",
+   "heading": "Automatic key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "On Cloudflare periodically scans eligible origins and tests changes to the zone's preferred key sha…",
+   "hash": "da2c8045b56ca96ff323d6701510fda0",
+   "heading": "Automatic key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Off Cloudflare stops scanning and keeps any saved preference.",
+   "hash": "c4fa3b057f6cd8862ad1e87e75fc01a2",
+   "heading": "Automatic key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "If your policy allows classical key exchange, clear Post-quantum hybrid . The origin can still sele…",
+   "hash": "912650322c7181b2a2bc0e33487d1265",
+   "heading": "Automatic key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "To update automatic key exchange , send PATCH /zones/{zone_id}/settings/auto_origin_tls_kex with {\"…",
+   "hash": "2122991245a802f004ff812a247cdcc9",
+   "heading": "Automatic key exchange",
+   "relevant": true
+  },
+  {
+   "hash": "ad821e09efacd79baae5e24904509c8b",
+   "heading": "Compliance requirements",
+   "relevant": false
+  },
+  {
+   "excerpt": "Use these settings to choose which key exchange groups Cloudflare offers on direct TLS connections…",
+   "hash": "bd65fa5d78b00188ea0b56f14fe87ff1",
+   "heading": "Compliance requirements",
+   "relevant": true
+  },
+  {
+   "excerpt": "The table lists what a destination needs to support to meet each requirement. These settings do not…",
+   "hash": "f6e4c88eef7e0dbf2ffdfd5372b3e2ac",
+   "heading": "Compliance requirements",
+   "relevant": true
+  },
+  {
+   "hash": "09f7be4ef839e7fcb8770c4bb9e6f414",
+   "heading": "Compliance requirements",
+   "relevant": false
+  },
+  {
+   "hash": "603be641db562c9fa46454d5e5f1dc99",
+   "heading": "Compliance requirements",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-quantum hybrid [\"pqh\"] TLS 1.3 and a supported hybrid key agreement, such as X25519MLKEM768 .",
+   "hash": "50da4598e9c51f3ec70c9e55c32e06b5",
+   "heading": "Compliance requirements",
+   "relevant": true
+  },
+  {
+   "excerpt": "Federal Information Processing Standards (FIPS) [\"fips\"] An allowed group, such as P-256 , P-384 ,…",
+   "hash": "afa41a3a364ab8ae989e448033a61f66",
+   "heading": "Compliance requirements",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum hybrid and FIPS [\"pqh\", \"fips\"] TLS 1.3 and a hybrid group allowed by both requirement…",
+   "hash": "84d23f40b24d5a3aaa83f796a1e33237",
+   "heading": "Compliance requirements",
+   "relevant": true
+  },
+  {
+   "excerpt": "FIPS applies to key exchange. It sets no minimum TLS version and does not restrict certificate sign…",
+   "hash": "570b93c65669399c8f387cf0faea20fd",
+   "heading": "Compliance requirements",
+   "relevant": true
+  },
+  {
+   "excerpt": "To enforce a requirement on every connection, configure your origin to accept only the allowed TLS…",
+   "hash": "dd0b23c2a70c94ffde372d0446bdf108",
+   "heading": "Compliance requirements",
+   "relevant": true
+  },
+  {
+   "excerpt": "When you change requirements, Cloudflare stops using a saved preference that is no longer allowed.…",
+   "hash": "f47e408b9db36390c515ac3984e32ff7",
+   "heading": "Compliance requirements",
+   "relevant": true
+  },
+  {
+   "hash": "36d762e995734c71cbd41cc5364307b0",
+   "heading": "Compliance requirements",
+   "relevant": false
+  },
+  {
+   "excerpt": "Origin Post-Quantum Encryption API",
+   "hash": "4dffaa4e064cde87265e32a093e8fd14",
+   "heading": "Origin Post-Quantum Encryption API",
+   "relevant": true
+  },
+  {
+   "excerpt": "The Origin Post-Quantum Encryption API is deprecated. Cloudflare uses its value only when your zone…",
+   "hash": "3c10f751a65f1dac528a73dec5df300f",
+   "heading": "Origin Post-Quantum Encryption API",
+   "relevant": true
+  },
+  {
+   "excerpt": "Use Automatic key exchange and Compliance requirements to configure post-quantum key agreement beha…",
+   "hash": "8469afc7e64d9de7a3a7747a945ade71",
+   "heading": "Origin Post-Quantum Encryption API",
+   "relevant": true
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": null,
+ "retrieved_on": "2026-12-27",
+ "url": "https://developers.cloudflare.com/ssl/origin-configuration/automatic-key-exchange/"
+}

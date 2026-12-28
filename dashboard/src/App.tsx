@@ -1,22 +1,28 @@
 import { useEffect, useRef, useState } from 'react'
-import { loadCatalog } from './catalog'
-import { PageTitle } from './components'
+import { loadCatalog, loadNews } from './catalog'
+import { CONTAINER, PageHeader } from './components'
 import { About } from './pages/About'
+import { NewsPage } from './pages/News'
 import { Overview } from './pages/Overview'
 import { ServiceDetail } from './pages/ServiceDetail'
 import { Services } from './pages/Services'
+import { Simulator } from './pages/Simulator'
 import { readFilters, useRoute } from './router'
-import type { Catalog } from './types'
+import type { Catalog, News } from './types'
 
-const SITE = 'Azure PQC Readiness Toolkit'
+const SITE = 'PQC Readiness Toolkit'
 const NAV = [
   { href: '#/', label: 'Overview', match: (path: string) => path === '/' },
   { href: '#/services', label: 'Services', match: (path: string) => path.startsWith('/services') },
+  { href: '#/simulator', label: 'Test a site', match: (path: string) => path === '/simulator' },
+  { href: '#/news', label: 'News', match: (path: string) => path === '/news' },
   { href: '#/about', label: 'About', match: (path: string) => path === '/about' },
 ]
 
 export function App() {
   const [catalog, setCatalog] = useState<Catalog>()
+  // Undefined while loading, null when it failed. The catalog still works without news.
+  const [news, setNews] = useState<News | null>()
   const [error, setError] = useState<string>()
   const [attempt, setAttempt] = useState(0)
   const { path, query } = useRoute()
@@ -28,6 +34,7 @@ export function App() {
     loadCatalog(controller.signal).then(setCatalog, (reason: unknown) => {
       if (!controller.signal.aborted) setError(reason instanceof Error ? reason.message : 'The catalog could not be loaded.')
     })
+    loadNews(controller.signal).then(setNews, () => { if (!controller.signal.aborted) setNews(null) })
     return () => controller.abort()
   }, [attempt])
 
@@ -40,7 +47,7 @@ export function App() {
       window.scrollTo(0, 0)
       heading?.focus({ preventScroll: true })
     }
-  }, [path, catalog])
+  }, [path, catalog, news === undefined])
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -51,39 +58,43 @@ export function App() {
       >
         Skip to content
       </button>
-      <header className="bg-band text-band-ink">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 px-4 py-2 sm:px-6">
-          <a href="#/" className="flex min-h-11 items-center gap-3 font-semibold">
-            <svg viewBox="0 0 28 12" className="h-3 w-7" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><circle cx="5" cy="6" r="3.6" fill="currentColor" /><path d="M9.5 4.5h9M9.5 7.5h9" /><circle cx="23" cy="6" r="3.6" /></svg>
+      <header className="on-band">
+        <div className={`${CONTAINER} flex flex-wrap items-center justify-between gap-x-8 border-b border-line py-3`}>
+          <a href="#/" className="flex min-h-11 items-center gap-3 font-display text-lg font-semibold">
+            <svg viewBox="0 0 28 12" className="h-4 w-9 text-accent" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><circle cx="5" cy="6" r="3.6" fill="currentColor" /><path d="M9.5 4.5h9M9.5 7.5h9" /><circle cx="23" cy="6" r="3.6" /></svg>
             {SITE}
           </a>
-          <nav aria-label="Main" className="-mx-3 flex">
+          <nav aria-label="Main" className="-mx-2 flex sm:-mx-3">
             {NAV.map(({ href, label, match }) => (
-              <a key={href} href={href} aria-current={match(path) ? 'page' : undefined} className="flex min-h-11 items-center px-3 text-band-muted underline-offset-8 hover:text-band-ink aria-[current=page]:text-band-ink aria-[current=page]:underline aria-[current=page]:decoration-2">
+              <a key={href} href={href} aria-current={match(path) ? 'page' : undefined} className="flex min-h-11 items-center px-2 text-sm text-muted decoration-accent underline-offset-8 hover:text-ink aria-[current=page]:text-ink aria-[current=page]:underline aria-[current=page]:decoration-2 sm:px-3 sm:text-base">
                 {label}
               </a>
             ))}
           </nav>
         </div>
       </header>
-      <main ref={main} tabIndex={-1} className="mx-auto w-full max-w-6xl flex-1 px-4 py-10 sm:px-6 sm:py-12">
+      <main ref={main} tabIndex={-1} className="w-full flex-1">
         {path === '/about' ? (
           <About />
+        ) : path === '/simulator' ? (
+          <Simulator />
+        ) : path === '/news' ? (
+          <NewsPage news={news} />
         ) : error ? (
           <div role="alert">
-            <PageTitle>The catalog did not load</PageTitle>
-            <p className="mt-3 max-w-prose text-muted">{error} Check your connection and try again.</p>
-            <button type="button" className="mt-5 min-h-11 cursor-pointer rounded-md bg-band px-5 font-medium text-band-ink" onClick={() => { setError(undefined); setAttempt(attempt + 1) }}>Try again</button>
+            <PageHeader title="The catalog did not load" lead={`${error} Check your connection and try again.`}>
+            <button type="button" className="button button-primary mt-7" onClick={() => { setError(undefined); setAttempt(attempt + 1) }}>Try again</button>
+            </PageHeader>
           </div>
         ) : catalog ? (
-          <Page catalog={catalog} path={path} query={query} />
+          <Page catalog={catalog} news={news} path={path} query={query} />
         ) : (
-          <p role="status">Loading the catalog…</p>
+          <div className="on-band min-h-[60vh]"><p role="status" className={`${CONTAINER} py-14 text-muted`}>Loading the catalog…</p></div>
         )}
       </main>
       <footer className="border-t border-line bg-surface text-sm text-muted">
-        <div className="mx-auto max-w-6xl space-y-1 px-4 py-6 sm:px-6">
-          <p>Independent open-source project. Not affiliated with, endorsed or supported by Microsoft.</p>
+        <div className={`${CONTAINER} grid gap-x-12 gap-y-3 py-10 lg:grid-cols-[1fr_1fr_auto]`}>
+          <p>Independent open-source project. Not affiliated with, endorsed or supported by any provider listed here.</p>
           <p>Tracks public documentation only. It does not show what your resources are configured to do or what a connection negotiated.</p>
           {catalog && <p>Catalog version <span className="font-mono">{catalog.content_hash.slice(0, 12)}</span></p>}
         </div>
@@ -92,17 +103,16 @@ export function App() {
   )
 }
 
-function Page({ catalog, path, query }: { catalog: Catalog; path: string; query: URLSearchParams }) {
-  if (path === '/') return <Overview catalog={catalog} />
+function Page({ catalog, news, path, query }: { catalog: Catalog; news: News | null | undefined; path: string; query: URLSearchParams }) {
+  if (path === '/') return <Overview catalog={catalog} news={news} />
   if (path === '/services') return <Services catalog={catalog} filters={readFilters(query)} />
   const id = path.match(/^\/services\/([a-z0-9-]+)$/)?.[1]
   const record = catalog.services.find((item) => item.service.id === id)
   // The key resets expanded sections when moving between services.
-  if (record) return <ServiceDetail key={id} record={record} />
+  if (record) return <ServiceDetail key={id} record={record} provider={catalog.summary.providers.find((item) => item.id === record.service.provider)?.name ?? record.service.provider} />
   return (
-    <>
-      <PageTitle>Page not found</PageTitle>
-      <p className="mt-3 text-muted">There is no page at this address. <a className="link" href="#/services">Browse all services</a></p>
-    </>
+    <PageHeader title="Page not found" lead="There is no page at this address.">
+      <a className="button button-primary mt-7" href="#/services">Browse all services</a>
+    </PageHeader>
   )
 }

@@ -1,0 +1,150 @@
+schema_version: "2.0"
+
+service:
+  id: aws-kms
+  name: AWS Key Management Service
+  provider: aws
+  category: security
+  resource_types:
+    - AWS::KMS::Key
+  summary: >-
+    All AWS KMS endpoints support hybrid post-quantum TLS. KMS also offers ML-KEM keys for key establishment and ML-DSA
+    keys for signatures, which are separate from the TLS connection.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - kms-pq-tls
+    algorithms:
+      - name: X25519MLKEM768
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: client_to_service
+          detail: API calls to AWS KMS, including FIPS endpoints, in all Regions where KMS is available.
+      not_covered: []
+      not_verified:
+        - connection: service_to_service
+          detail: >-
+            Calls that AWS services make to KMS on your behalf are not described as using hybrid key exchange.
+    requirements:
+      - An HTTP client or AWS SDK that supports hybrid post-quantum TLS.
+    fallback:
+      behavior: classical
+      description: >-
+        The page describes monitoring for calls that did not use a hybrid group, so classical connections are still
+        accepted.
+    limitations:
+      - >-
+        The page gives X25519MLKEM768 as an example of a hybrid group. It does not publish a full list.
+
+  - id: ml-kem-keys
+    name: ML-KEM keys
+    type: key_encapsulation
+    protocol: null
+    protocol_version: null
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: quantum_resistant
+    evidence_status: confirmed
+    evidence_refs:
+      - kms-pq-keys
+    algorithms:
+      - name: ML-KEM-512
+        class: pqc
+      - name: ML-KEM-768
+        class: pqc
+      - name: ML-KEM-1024
+        class: pqc
+    connection_scope:
+      supported: []
+      not_covered:
+        - connection: client_to_service
+          detail: This describes operations on KMS keys, not the network connection to the service.
+      not_verified: []
+    requirements:
+      - A KMS key with an ML-KEM key spec.
+    fallback:
+      behavior: not_applicable
+      description: Nothing is negotiated.
+    limitations:
+      - ML-KEM keys are not available in the China Regions.
+
+  - id: ml-dsa-signatures
+    name: ML-DSA signatures
+    type: digital_signature
+    protocol: null
+    protocol_version: null
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: quantum_resistant
+    evidence_status: confirmed
+    evidence_refs:
+      - kms-pq-keys
+    algorithms:
+      - name: ML-DSA-44
+        class: pqc
+      - name: ML-DSA-65
+        class: pqc
+      - name: ML-DSA-87
+        class: pqc
+    connection_scope:
+      supported: []
+      not_covered:
+        - connection: client_to_service
+          detail: This describes operations on KMS keys, not the network connection to the service.
+      not_verified: []
+    requirements:
+      - A KMS key with an ML-DSA key spec.
+    fallback:
+      behavior: not_applicable
+      description: Nothing is negotiated.
+    limitations:
+      - >-
+        Messages over 4 KB must be processed outside KMS first and signed with the EXTERNAL_MU message type.
+
+configuration:
+  customer_action_required: true
+  configurable: false
+  summary: >-
+    KMS needs no change. Use a client that supports hybrid post-quantum TLS and turn it on if that client requires
+    it.
+  policies: []
+  prerequisites:
+    - A compatible HTTP client or AWS SDK.
+
+evidence:
+  - id: kms-pq-tls
+    type: documentation
+    title: Using hybrid post-quantum TLS with AWS KMS
+    url: https://docs.aws.amazon.com/kms/latest/developerguide/pqtls.html
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: kms-pq-keys
+    type: documentation
+    title: Post-quantum keys in AWS KMS
+    url: https://docs.aws.amazon.com/kms/latest/developerguide/pqkeys.html
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-26"
+  method: AI-assisted review of the cited public AWS documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes:
+  - >-
+    The CloudTrail tlsDetails.keyExchange field shows what each KMS call negotiated. A classical connection to KMS
+    does not become post-quantum because the key is an ML-KEM or ML-DSA key.

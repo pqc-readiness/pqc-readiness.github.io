@@ -1,0 +1,53 @@
+name: Report a problem with a record
+description: A status, connection, algorithm or link in the catalog is wrong or out of date.
+title: "[Correction] "
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Do not post confidential, NDA or private preview information, customer data or secrets.
+  - type: input
+    id: record
+    attributes:
+      label: Record
+      description: The provider and service ID, as in the page address.
+      placeholder: aws/amazon-s3
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official page
+      description: The provider's own public page that supports the correction.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: connection
+    attributes:
+      label: Connection covered
+      description: The connection the page talks about. Write "not stated" if it does not say.
+      placeholder: For example, client to load balancer
+    validations:
+      required: true
+  - type: input
+    id: date_read
+    attributes:
+      label: Date you read the page
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you submit
+      options:
+        - label: Everything here comes from public pages. It includes nothing confidential, under NDA or from a private preview.
+          required: true

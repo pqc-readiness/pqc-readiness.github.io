@@ -1,0 +1,3008 @@
+{
+ "blocks": [
+  {
+   "hash": "1233775a516d28d35e86106e98eaeb1e",
+   "heading": "Key purposes and algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "10f1959eb92025a70288915f4f091856",
+   "heading": "Key purposes and algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "e0dc0e8ae9556df61d0c043a77b9c5da",
+   "heading": "Key purposes and algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "c8443468b534f141587d4fcbec4360de",
+   "heading": "Key purposes and algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "772561be89d59f87ee979c413290002c",
+   "heading": "Key purposes and algorithms",
+   "relevant": false
+  },
+  {
+   "excerpt": "This document lists the protection levels, key purposes, and algorithms that you can use with Cloud…",
+   "hash": "d0409cc1d2b137afe381dfd3c3ab801b",
+   "heading": "Key purposes and algorithms",
+   "relevant": true
+  },
+  {
+   "hash": "49900d308b81d2957bf84340c4cddbbe",
+   "heading": "Key purposes and algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "7373a7e12f2181880ce1b8f46b12a9ed",
+   "heading": "Protection levels",
+   "relevant": false
+  },
+  {
+   "hash": "828bdfdade8564298369101fe67f2a3c",
+   "heading": "Protection levels",
+   "relevant": false
+  },
+  {
+   "hash": "42c1ad42a680a6df785fa09418da3fd4",
+   "heading": "Protection levels",
+   "relevant": false
+  },
+  {
+   "hash": "c004981c4c2d2719eb685315d4dcc577",
+   "heading": "Protection levels",
+   "relevant": false
+  },
+  {
+   "hash": "5ca9a3a34e16e5b62e6ebbc1a0ec5d55",
+   "heading": "Protection levels",
+   "relevant": false
+  },
+  {
+   "hash": "772dfdcd1fe99946fccfd04416902786",
+   "heading": "Protection levels",
+   "relevant": false
+  },
+  {
+   "hash": "abc3381aa440e3d5c908c2266962005d",
+   "heading": "Protection levels",
+   "relevant": false
+  },
+  {
+   "hash": "2149e2be75c76579ee34d111cd50ccb4",
+   "heading": "Protection levels",
+   "relevant": false
+  },
+  {
+   "hash": "1a19b4a066822032d9142f5a363890d3",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "5d8d640036f52d2bd030c8f6b7ae57d9",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "8c10c20d2db60311bc8908589b824230",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "68609db529126451086fa11dfa89e670",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "22eea1f16c7fea6ef7d6de1b7c6954f1",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "e9c896dbfcc05d1692b48e90c58e4350",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "b924a40113041a813a2300f996b06f2b",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "44c412d427916e72f14fe04c60ccc7c1",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "fb6c806347d4fabbb9787f4173ef32f9",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "f158a63cc43aaa835b39728828bc0547",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "aef27270d95eb9bf98d8f63fdb77f4ca",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "893e6b4d9752bbf82406712b14eb76ac",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "8db5e13a563a002b311dfefabb550ca1",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "32c223ac5551d7cf36025d00ff2c5602",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "893e6b4d9752bbf82406712b14eb76ac",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "b607c73d26506cab9ed4b6adc4e11c5e",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "6bcd09f31fa0fa9669002fd9bf43caef",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "893e6b4d9752bbf82406712b14eb76ac",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "e7f743bcec0bc402d3af505c0ff9690b",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "0914ec197cb27cf823aedddf90f76309",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "1ae78ad2b0148f83b437b72ae7c264af",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "815686d35db898b56aa514948f1e4dfe",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "e30fad6d2fdcad3dfefd1a9c09de87c9",
+   "heading": "Key purposes",
+   "relevant": false
+  },
+  {
+   "hash": "cf47410eb69aa285388e066872e3e6ac",
+   "heading": "Symmetric encryption algorithms",
+   "relevant": false
+  },
+  {
+   "excerpt": "The ENCRYPT_DECRYPT key purpose enables symmetric encryption. Standard symmetric encryption algorit…",
+   "hash": "b87a5b2cc498f547a87e5d6124f1e5c7",
+   "heading": "Symmetric encryption algorithms",
+   "relevant": true
+  },
+  {
+   "hash": "0eb76148227df92c139d523ce4b07a50",
+   "heading": "Symmetric encryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "d6a7cd2a7371b1a15d543196979ff74f",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "0e75bcb1e42bdbf46a9e3b6aad3506c8",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Galois Counter Mode (GCM), padded with Cloud…",
+   "hash": "4483bea66b925ed05aada23497000529",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "de2d7b024608cb0a4953732ac9c0e2d0",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Galois Counter Mode (GCM).",
+   "hash": "66b63569ef9a983b023a3d4ca284e82d",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "35390f5453e810b6248028c63e5860ce",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "hash": "0e75bcb1e42bdbf46a9e3b6aad3506c8",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Galois Counter Mode (GCM), padded with Cloud…",
+   "hash": "4483bea66b925ed05aada23497000529",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "hash": "2e6cd7ebeba70c8a4c4741e6bf70b518",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "hash": "0e75bcb1e42bdbf46a9e3b6aad3506c8",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Galois Counter Mode (GCM), padded with Cloud…",
+   "hash": "4483bea66b925ed05aada23497000529",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "hash": "a545429658cf9bd4f370210ffe041190",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "hash": "0e75bcb1e42bdbf46a9e3b6aad3506c8",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Galois Counter Mode (GCM), padded with Cloud…",
+   "hash": "4483bea66b925ed05aada23497000529",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "hash": "3c4623849a49a53911c4a3e48d8cead8",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external",
+   "relevant": true
+  },
+  {
+   "hash": "de2d7b024608cb0a4953732ac9c0e2d0",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Galois Counter Mode (GCM).",
+   "hash": "66b63569ef9a983b023a3d4ca284e82d",
+   "heading": "external",
+   "relevant": true
+  },
+  {
+   "hash": "a768397a97ae5a54110604787742e204",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external-vpc",
+   "relevant": true
+  },
+  {
+   "hash": "de2d7b024608cb0a4953732ac9c0e2d0",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Galois Counter Mode (GCM).",
+   "hash": "66b63569ef9a983b023a3d4ca284e82d",
+   "heading": "external-vpc",
+   "relevant": true
+  },
+  {
+   "hash": "e81157cace7eadc138bc0a710b8764db",
+   "heading": "Raw symmetric encryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "90e48bd9cd971cd9159e3e6abe44452e",
+   "heading": "Raw symmetric encryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "359cb5bbd71982a3f2c5bcaf8a1d5e2f",
+   "heading": "Raw symmetric encryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "35390f5453e810b6248028c63e5860ce",
+   "heading": "Raw symmetric encryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "2e6cd7ebeba70c8a4c4741e6bf70b518",
+   "heading": "Raw symmetric encryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "a545429658cf9bd4f370210ffe041190",
+   "heading": "Raw symmetric encryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "d6a7cd2a7371b1a15d543196979ff74f",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-128-cbc REST: AES_128_CBC Requires expert role: Cloud KMS Expert Raw AES-CBC Key Manager (…",
+   "hash": "59cd47030476271345b01042322cefec",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "128-bit Advanced Encryption Standard (AES-128) keys in Cipher Block Chaining (CBC) mode with no aut…",
+   "hash": "f515d6a85f296268b7f95c4a236d2ec6",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-128-ctr REST: AES_128_CTR Requires expert role: Cloud KMS Expert Raw AES-CTR Key Manager (…",
+   "hash": "1131883ea680adac095e30fc1bc0b9da",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "128-bit Advanced Encryption Standard (AES-128) keys in Counter (CTR) mode with no authentication.",
+   "hash": "7d0bd7316faef1cee1d1f7db5cb51118",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-128-gcm REST: AES_128_GCM Yes",
+   "hash": "e3e6d578118802d333069235ef7d54f4",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "128-bit Advanced Encryption Standard (AES-128) keys in Galois Counter Mode (GCM) with additional au…",
+   "hash": "7fefb52d78f31f53b01674461aa9f754",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-256-cbc REST: AES_256_CBC Requires expert role: Cloud KMS Expert Raw AES-CBC Key Manager (…",
+   "hash": "4d6841ee71b3cb90699f675cfabc85b9",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Cipher Block Chaining (CBC) mode with no aut…",
+   "hash": "1f127b558ec8e4d4f0b05a10848d602c",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-256-ctr REST: AES_256_CTR Requires expert role: Cloud KMS Expert Raw AES-CTR Key Manager (…",
+   "hash": "7056d04efc96664798bdcfa6ae6a3159",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Counter (CTR) mode with no authentication.",
+   "hash": "aa1eb105fcf5f76da8981accb581aa5a",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-256-gcm REST: AES_256_GCM Yes",
+   "hash": "a835ce24ad451f0544504c29103b5aef",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Galois Counter Mode (GCM) with additional au…",
+   "hash": "23c00eba86eac8f59a372be685acc9bf",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "35390f5453e810b6248028c63e5860ce",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-128-cbc REST: AES_128_CBC Requires expert role: Cloud KMS Expert Raw AES-CBC Key Manager (…",
+   "hash": "59cd47030476271345b01042322cefec",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "128-bit Advanced Encryption Standard (AES-128) keys in Cipher Block Chaining (CBC) mode with no aut…",
+   "hash": "f515d6a85f296268b7f95c4a236d2ec6",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-128-ctr REST: AES_128_CTR Requires expert role: Cloud KMS Expert Raw AES-CTR Key Manager (…",
+   "hash": "1131883ea680adac095e30fc1bc0b9da",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "128-bit Advanced Encryption Standard (AES-128) keys in Counter (CTR) mode with no authentication.",
+   "hash": "7d0bd7316faef1cee1d1f7db5cb51118",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-128-gcm REST: AES_128_GCM Yes",
+   "hash": "e3e6d578118802d333069235ef7d54f4",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "128-bit Advanced Encryption Standard (AES-128) keys in Galois Counter Mode (GCM) with additional au…",
+   "hash": "7fefb52d78f31f53b01674461aa9f754",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-256-cbc REST: AES_256_CBC Requires expert role: Cloud KMS Expert Raw AES-CBC Key Manager (…",
+   "hash": "4d6841ee71b3cb90699f675cfabc85b9",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Cipher Block Chaining (CBC) mode with no aut…",
+   "hash": "1f127b558ec8e4d4f0b05a10848d602c",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-256-ctr REST: AES_256_CTR Requires expert role: Cloud KMS Expert Raw AES-CTR Key Manager (…",
+   "hash": "7056d04efc96664798bdcfa6ae6a3159",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Counter (CTR) mode with no authentication.",
+   "hash": "aa1eb105fcf5f76da8981accb581aa5a",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-256-gcm REST: AES_256_GCM Yes",
+   "hash": "a835ce24ad451f0544504c29103b5aef",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Galois Counter Mode (GCM) with additional au…",
+   "hash": "23c00eba86eac8f59a372be685acc9bf",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "hash": "2e6cd7ebeba70c8a4c4741e6bf70b518",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-128-cbc REST: AES_128_CBC Requires expert role: Cloud KMS Expert Raw AES-CBC Key Manager (…",
+   "hash": "59cd47030476271345b01042322cefec",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "128-bit Advanced Encryption Standard (AES-128) keys in Cipher Block Chaining (CBC) mode with no aut…",
+   "hash": "f515d6a85f296268b7f95c4a236d2ec6",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-128-ctr REST: AES_128_CTR Requires expert role: Cloud KMS Expert Raw AES-CTR Key Manager (…",
+   "hash": "1131883ea680adac095e30fc1bc0b9da",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "128-bit Advanced Encryption Standard (AES-128) keys in Counter (CTR) mode with no authentication.",
+   "hash": "7d0bd7316faef1cee1d1f7db5cb51118",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-128-gcm REST: AES_128_GCM Yes",
+   "hash": "e3e6d578118802d333069235ef7d54f4",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "128-bit Advanced Encryption Standard (AES-128) keys in Galois Counter Mode (GCM) with additional au…",
+   "hash": "7fefb52d78f31f53b01674461aa9f754",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-256-cbc REST: AES_256_CBC Requires expert role: Cloud KMS Expert Raw AES-CBC Key Manager (…",
+   "hash": "4d6841ee71b3cb90699f675cfabc85b9",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Cipher Block Chaining (CBC) mode with no aut…",
+   "hash": "1f127b558ec8e4d4f0b05a10848d602c",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-256-ctr REST: AES_256_CTR Requires expert role: Cloud KMS Expert Raw AES-CTR Key Manager (…",
+   "hash": "7056d04efc96664798bdcfa6ae6a3159",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Counter (CTR) mode with no authentication.",
+   "hash": "aa1eb105fcf5f76da8981accb581aa5a",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-256-gcm REST: AES_256_GCM Yes",
+   "hash": "a835ce24ad451f0544504c29103b5aef",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Galois Counter Mode (GCM) with additional au…",
+   "hash": "23c00eba86eac8f59a372be685acc9bf",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "hash": "a545429658cf9bd4f370210ffe041190",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-128-cbc REST: AES_128_CBC Requires expert role: Cloud KMS Expert Raw AES-CBC Key Manager (…",
+   "hash": "59cd47030476271345b01042322cefec",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "128-bit Advanced Encryption Standard (AES-128) keys in Cipher Block Chaining (CBC) mode with no aut…",
+   "hash": "f515d6a85f296268b7f95c4a236d2ec6",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-128-ctr REST: AES_128_CTR Requires expert role: Cloud KMS Expert Raw AES-CTR Key Manager (…",
+   "hash": "1131883ea680adac095e30fc1bc0b9da",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "128-bit Advanced Encryption Standard (AES-128) keys in Counter (CTR) mode with no authentication.",
+   "hash": "7d0bd7316faef1cee1d1f7db5cb51118",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-128-gcm REST: AES_128_GCM Yes",
+   "hash": "e3e6d578118802d333069235ef7d54f4",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "128-bit Advanced Encryption Standard (AES-128) keys in Galois Counter Mode (GCM) with additional au…",
+   "hash": "7fefb52d78f31f53b01674461aa9f754",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-256-cbc REST: AES_256_CBC Requires expert role: Cloud KMS Expert Raw AES-CBC Key Manager (…",
+   "hash": "4d6841ee71b3cb90699f675cfabc85b9",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Cipher Block Chaining (CBC) mode with no aut…",
+   "hash": "1f127b558ec8e4d4f0b05a10848d602c",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-256-ctr REST: AES_256_CTR Requires expert role: Cloud KMS Expert Raw AES-CTR Key Manager (…",
+   "hash": "7056d04efc96664798bdcfa6ae6a3159",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Counter (CTR) mode with no authentication.",
+   "hash": "aa1eb105fcf5f76da8981accb581aa5a",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: aes-256-gcm REST: AES_256_GCM Yes",
+   "hash": "a835ce24ad451f0544504c29103b5aef",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "256-bit Advanced Encryption Standard (AES-256) keys in Galois Counter Mode (GCM) with additional au…",
+   "hash": "23c00eba86eac8f59a372be685acc9bf",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "hash": "3c4623849a49a53911c4a3e48d8cead8",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external",
+   "relevant": true
+  },
+  {
+   "hash": "a768397a97ae5a54110604787742e204",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external-vpc",
+   "relevant": true
+  },
+  {
+   "hash": "13bc1b5fcdc99de36d8bc231a3b27749",
+   "heading": "Asymmetric signing algorithms",
+   "relevant": false
+  },
+  {
+   "excerpt": "The ASYMMETRIC_SIGN key purpose enables asymmetric signing. These algorithms fall into several cate…",
+   "hash": "351a6ff2f6263388f82970d22e1c05c8",
+   "heading": "Asymmetric signing algorithms",
+   "relevant": true
+  },
+  {
+   "excerpt": "Asymmetric signing algorithms that use elliptic curves and RSA are susceptible to attacks by future…",
+   "hash": "e68690ea19a12f4f2991f2da8bbac360",
+   "heading": "Asymmetric signing algorithms",
+   "relevant": true
+  },
+  {
+   "hash": "1c9a4d27b57bb1644e6fb9e04cb51284",
+   "heading": "Elliptic curve signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "33c4bb13f5ab00af59ec8b8a58bf7b08",
+   "heading": "Elliptic curve signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "70ac05a8fd1d34897abf0ac3ea70fe91",
+   "heading": "Elliptic curve signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "caa77784c775dae3ab31c9dfe67b5e98",
+   "heading": "Elliptic curve signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "0eb76148227df92c139d523ce4b07a50",
+   "heading": "Elliptic curve signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "d6a7cd2a7371b1a15d543196979ff74f",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "dcf42bb6e215148012485608f89564a6",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "b13a0514dc927ae0fba10091220f43b3",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "121c94c6dc107b28aa747fec5500b1fd",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "f00c6b4d864923880e64f10fea8f6b38",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "52ba2b1cdada5ee7f3526930150dbb1a",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "47400f484b0badcd250ba23a470efb16",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "SDK: ec-sign-secp256k1-sha256 REST: EC_SIGN_SECP256K1_SHA256 No",
+   "hash": "5a33bf0cb63d0d6fa470342fdeb36656",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "Not recommended ECDSA on the Secp256k1 Curve with a SHA-256 digest",
+   "hash": "e04ac2a6500fa3099e7a9ac048250974",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "35390f5453e810b6248028c63e5860ce",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "hash": "dcf42bb6e215148012485608f89564a6",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "b13a0514dc927ae0fba10091220f43b3",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "121c94c6dc107b28aa747fec5500b1fd",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "f00c6b4d864923880e64f10fea8f6b38",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "52ba2b1cdada5ee7f3526930150dbb1a",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "47400f484b0badcd250ba23a470efb16",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "2e6cd7ebeba70c8a4c4741e6bf70b518",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "hash": "121c94c6dc107b28aa747fec5500b1fd",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "f00c6b4d864923880e64f10fea8f6b38",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "52ba2b1cdada5ee7f3526930150dbb1a",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "47400f484b0badcd250ba23a470efb16",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "excerpt": "SDK: ec-sign-secp256k1-sha256 REST: EC_SIGN_SECP256K1_SHA256 No",
+   "hash": "5a33bf0cb63d0d6fa470342fdeb36656",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "excerpt": "Not recommended ECDSA on the Secp256k1 Curve with a SHA-256 digest",
+   "hash": "e04ac2a6500fa3099e7a9ac048250974",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "hash": "a545429658cf9bd4f370210ffe041190",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "hash": "121c94c6dc107b28aa747fec5500b1fd",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "f00c6b4d864923880e64f10fea8f6b38",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "52ba2b1cdada5ee7f3526930150dbb1a",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "47400f484b0badcd250ba23a470efb16",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "excerpt": "SDK: ec-sign-secp256k1-sha256 REST: EC_SIGN_SECP256K1_SHA256 No",
+   "hash": "5a33bf0cb63d0d6fa470342fdeb36656",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "excerpt": "Not recommended ECDSA on the Secp256k1 Curve with a SHA-256 digest",
+   "hash": "e04ac2a6500fa3099e7a9ac048250974",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "hash": "3c4623849a49a53911c4a3e48d8cead8",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external",
+   "relevant": true
+  },
+  {
+   "hash": "121c94c6dc107b28aa747fec5500b1fd",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "f00c6b4d864923880e64f10fea8f6b38",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "52ba2b1cdada5ee7f3526930150dbb1a",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "47400f484b0badcd250ba23a470efb16",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "a768397a97ae5a54110604787742e204",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external-vpc",
+   "relevant": true
+  },
+  {
+   "hash": "121c94c6dc107b28aa747fec5500b1fd",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "f00c6b4d864923880e64f10fea8f6b38",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "52ba2b1cdada5ee7f3526930150dbb1a",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "47400f484b0badcd250ba23a470efb16",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "d672552da7d785c9e4fa7b1994b93af4",
+   "heading": "RSA signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "1025883593141eb85ae82532f83d1f2e",
+   "heading": "RSA signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "807eeb185cea682d6ec889291952e428",
+   "heading": "RSA signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "0e914cf399e8d8eb012da171e37e82fc",
+   "heading": "RSA signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "b4bdd8d2cdcbcf1921702b723ff4e594",
+   "heading": "RSA signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "86b64c6fa01ac1fa08a97750eb8c8d1f",
+   "heading": "RSA signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "1d7bb86ef9f7bb8a842ed8b876a469a1",
+   "heading": "RSA signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "5977337e9806d6369920b664c7fdb170",
+   "heading": "RSA signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "f8f29456f866fce38c4615c2d4cca788",
+   "heading": "RSA signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "fdf9af272a9ca28f84653440b4db7869",
+   "heading": "RSA signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "0eb76148227df92c139d523ce4b07a50",
+   "heading": "RSA signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "d6a7cd2a7371b1a15d543196979ff74f",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "e55dd36c3c5775e20910a163625767bc",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "f5c9ffaf00d24b003fa0de4c1887d67b",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "2e4e98053ae365798b5856e2d6f7f0e7",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "9ede90697488a514a168554ed31332c1",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "9f1cbda1a5e044dfbdb3e61ca5dab3aa",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "3336077ac6a2d32c509596c5cb9a7127",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "419d4e37b8a4a997d2fdb963b609e1c3",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "5f6b740a61a26517bec4fababd68cf09",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "fd587a2032208c8069b2ca3bf0919e85",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "41f13f4e72c6f0a7b9782607659f94d3",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "ab6b0692546485a3d5dc50de6baee55a",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "0b711dc046d21d2404d4424ecaf5e611",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "c05364035021b2361db43a51c5d26a7e",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "40efd802c87652a4021ab619a0e30511",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "715d1c5834e949258c082a6c768d012c",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "0ca6ac482729ef2cf50584654d8f9666",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "68779c6a6b18a2968682b5a7d9c52d6b",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "8fdcda5bfe5cca4b29e487870c91133c",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "9d0415594062e9563abbc1e4afc04e14",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "72163a92f3c196cfcef30037ab7f4a82",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "0c968fceeaa4aea1219af507f7f4d503",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "74cf69003249861d750fd01c69d895c8",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "35390f5453e810b6248028c63e5860ce",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "hash": "e55dd36c3c5775e20910a163625767bc",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "f5c9ffaf00d24b003fa0de4c1887d67b",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "2e4e98053ae365798b5856e2d6f7f0e7",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "9ede90697488a514a168554ed31332c1",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "9f1cbda1a5e044dfbdb3e61ca5dab3aa",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "3336077ac6a2d32c509596c5cb9a7127",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "419d4e37b8a4a997d2fdb963b609e1c3",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "5f6b740a61a26517bec4fababd68cf09",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "fd587a2032208c8069b2ca3bf0919e85",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "41f13f4e72c6f0a7b9782607659f94d3",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "ab6b0692546485a3d5dc50de6baee55a",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "0b711dc046d21d2404d4424ecaf5e611",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "c05364035021b2361db43a51c5d26a7e",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "40efd802c87652a4021ab619a0e30511",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "715d1c5834e949258c082a6c768d012c",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "0ca6ac482729ef2cf50584654d8f9666",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "68779c6a6b18a2968682b5a7d9c52d6b",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "8fdcda5bfe5cca4b29e487870c91133c",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "9d0415594062e9563abbc1e4afc04e14",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "72163a92f3c196cfcef30037ab7f4a82",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "0c968fceeaa4aea1219af507f7f4d503",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "74cf69003249861d750fd01c69d895c8",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "2e6cd7ebeba70c8a4c4741e6bf70b518",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "hash": "e55dd36c3c5775e20910a163625767bc",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "f5c9ffaf00d24b003fa0de4c1887d67b",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "2e4e98053ae365798b5856e2d6f7f0e7",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "9ede90697488a514a168554ed31332c1",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "9f1cbda1a5e044dfbdb3e61ca5dab3aa",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "3336077ac6a2d32c509596c5cb9a7127",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "419d4e37b8a4a997d2fdb963b609e1c3",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "5f6b740a61a26517bec4fababd68cf09",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "fd587a2032208c8069b2ca3bf0919e85",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "41f13f4e72c6f0a7b9782607659f94d3",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "ab6b0692546485a3d5dc50de6baee55a",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "0b711dc046d21d2404d4424ecaf5e611",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "c05364035021b2361db43a51c5d26a7e",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "40efd802c87652a4021ab619a0e30511",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "715d1c5834e949258c082a6c768d012c",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "0ca6ac482729ef2cf50584654d8f9666",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "68779c6a6b18a2968682b5a7d9c52d6b",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "8fdcda5bfe5cca4b29e487870c91133c",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "9d0415594062e9563abbc1e4afc04e14",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "72163a92f3c196cfcef30037ab7f4a82",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "0c968fceeaa4aea1219af507f7f4d503",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "74cf69003249861d750fd01c69d895c8",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "a545429658cf9bd4f370210ffe041190",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "hash": "e55dd36c3c5775e20910a163625767bc",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "f5c9ffaf00d24b003fa0de4c1887d67b",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "2e4e98053ae365798b5856e2d6f7f0e7",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "9ede90697488a514a168554ed31332c1",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "9f1cbda1a5e044dfbdb3e61ca5dab3aa",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "3336077ac6a2d32c509596c5cb9a7127",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "419d4e37b8a4a997d2fdb963b609e1c3",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "5f6b740a61a26517bec4fababd68cf09",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "fd587a2032208c8069b2ca3bf0919e85",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "41f13f4e72c6f0a7b9782607659f94d3",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "ab6b0692546485a3d5dc50de6baee55a",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "0b711dc046d21d2404d4424ecaf5e611",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "c05364035021b2361db43a51c5d26a7e",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "40efd802c87652a4021ab619a0e30511",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "715d1c5834e949258c082a6c768d012c",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "0ca6ac482729ef2cf50584654d8f9666",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "68779c6a6b18a2968682b5a7d9c52d6b",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "8fdcda5bfe5cca4b29e487870c91133c",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "9d0415594062e9563abbc1e4afc04e14",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "72163a92f3c196cfcef30037ab7f4a82",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "0c968fceeaa4aea1219af507f7f4d503",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "74cf69003249861d750fd01c69d895c8",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "3c4623849a49a53911c4a3e48d8cead8",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external",
+   "relevant": true
+  },
+  {
+   "hash": "e55dd36c3c5775e20910a163625767bc",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "f5c9ffaf00d24b003fa0de4c1887d67b",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "2e4e98053ae365798b5856e2d6f7f0e7",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "9ede90697488a514a168554ed31332c1",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "9f1cbda1a5e044dfbdb3e61ca5dab3aa",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "3336077ac6a2d32c509596c5cb9a7127",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "419d4e37b8a4a997d2fdb963b609e1c3",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "5f6b740a61a26517bec4fababd68cf09",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "fd587a2032208c8069b2ca3bf0919e85",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "41f13f4e72c6f0a7b9782607659f94d3",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "ab6b0692546485a3d5dc50de6baee55a",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "0b711dc046d21d2404d4424ecaf5e611",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "c05364035021b2361db43a51c5d26a7e",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "40efd802c87652a4021ab619a0e30511",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "715d1c5834e949258c082a6c768d012c",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "0ca6ac482729ef2cf50584654d8f9666",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "hash": "a768397a97ae5a54110604787742e204",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external-vpc",
+   "relevant": true
+  },
+  {
+   "hash": "e55dd36c3c5775e20910a163625767bc",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "f5c9ffaf00d24b003fa0de4c1887d67b",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "2e4e98053ae365798b5856e2d6f7f0e7",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "9ede90697488a514a168554ed31332c1",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "9f1cbda1a5e044dfbdb3e61ca5dab3aa",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "3336077ac6a2d32c509596c5cb9a7127",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "419d4e37b8a4a997d2fdb963b609e1c3",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "5f6b740a61a26517bec4fababd68cf09",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "fd587a2032208c8069b2ca3bf0919e85",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "41f13f4e72c6f0a7b9782607659f94d3",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "ab6b0692546485a3d5dc50de6baee55a",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "0b711dc046d21d2404d4424ecaf5e611",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "c05364035021b2361db43a51c5d26a7e",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "40efd802c87652a4021ab619a0e30511",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "715d1c5834e949258c082a6c768d012c",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "0ca6ac482729ef2cf50584654d8f9666",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "c74e55ec82c22eac8179f1d633a0ce40",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "excerpt": "PQC signing algorithms",
+   "hash": "dea348c06df758d69f7cf437f3d17bfe",
+   "heading": "PQC signing algorithms",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum cryptography (PQC) signing algorithm names start with the prefix PQ_SIGN_ . The follow…",
+   "hash": "02cbab6a04f0681739b94b3459b6eaab",
+   "heading": "PQC signing algorithms",
+   "relevant": true
+  },
+  {
+   "excerpt": "For more information about ML-DSA signing options, see ML-DSA signing algorithms .",
+   "hash": "37883a5049f675a559dd0122c9bad0ab",
+   "heading": "PQC signing algorithms",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can use the algorithms in this table with the following protection levels:",
+   "hash": "359cb5bbd71982a3f2c5bcaf8a1d5e2f",
+   "heading": "PQC signing algorithms",
+   "relevant": true
+  },
+  {
+   "excerpt": "software",
+   "hash": "35390f5453e810b6248028c63e5860ce",
+   "heading": "PQC signing algorithms",
+   "relevant": true
+  },
+  {
+   "hash": "d6a7cd2a7371b1a15d543196979ff74f",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-ml-dsa-44 REST: PQ_SIGN_ML_DSA_44 Yes",
+   "hash": "df20b9de50a4aad9418ce6a79e60482f",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "Pure module-lattice-based digital signature algorithm using the ML-DSA-44 parameter set (FIPS 204),…",
+   "hash": "708bdcfcd2d5549b5b7d63620b12a612",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-ml-dsa-44-external-mu REST: PQ_SIGN_ML_DSA_44_EXTERNAL_MU Yes",
+   "hash": "b272ccf3fc588571a62db231c9fc4a5c",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "External-μ module-lattice-based digital signature algorithm using the ML-DSA-44 parameter set (FIPS…",
+   "hash": "7b397b4d2c508b395f2e717b098e1de3",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-ml-dsa-65 REST: PQ_SIGN_ML_DSA_65 Yes",
+   "hash": "197d8720a1651034e918607da3393c4d",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "Pure module-lattice-based digital signature algorithm using the ML-DSA-65 parameter set (FIPS 204),…",
+   "hash": "2a14167fc622717dd238c8c734a6a573",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-ml-dsa-65-external-mu REST: PQ_SIGN_ML_DSA_65_EXTERNAL_MU Yes",
+   "hash": "83254e8acd2f1af79f8cfa8aad49c096",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "External-μ module-lattice-based digital signature algorithm using the ML-DSA-65 parameter set (FIPS…",
+   "hash": "ab45ecf420f416a512560ead7da27b5b",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-ml-dsa-87 REST: PQ_SIGN_ML_DSA_87 Yes",
+   "hash": "c6dd836f5e9c8c335cee1b6f481f20cf",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "Pure module-lattice-based digital signature algorithm using the ML-DSA-87 parameter set (FIPS 204),…",
+   "hash": "ae63f65b293f522d3fb00b1679d157c2",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-ml-dsa-87-external-mu REST: PQ_SIGN_ML_DSA_87_EXTERNAL_MU Yes",
+   "hash": "014086d27d69538f549cd3325c9518e5",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "External-μ module-lattice-based digital signature algorithm using the ML-DSA-87 parameter set (FIPS…",
+   "hash": "e06f02c66989b4d0336c03dde9a2379e",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-slh-dsa-sha2-128s REST: PQ_SIGN_SLH_DSA_SHA2_128S Yes",
+   "hash": "416a9f43671b996cf2954153800275f4",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "f421f8117d077369d8cd569f42798127",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "SDK: pq-sign-hash-slh-dsa-sha2-128s-sha256 REST: PQ_SIGN_HASH_SLH_DSA_SHA2_128S_SHA256 Yes",
+   "hash": "fc6ef6b8e95f3eecf5f58878592cc313",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "7ec6d56ed4eeb4e0124ecab04e56e349",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "35390f5453e810b6248028c63e5860ce",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-ml-dsa-44 REST: PQ_SIGN_ML_DSA_44 Yes",
+   "hash": "df20b9de50a4aad9418ce6a79e60482f",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "Pure module-lattice-based digital signature algorithm using the ML-DSA-44 parameter set (FIPS 204),…",
+   "hash": "708bdcfcd2d5549b5b7d63620b12a612",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-ml-dsa-44-external-mu REST: PQ_SIGN_ML_DSA_44_EXTERNAL_MU Yes",
+   "hash": "b272ccf3fc588571a62db231c9fc4a5c",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "External-μ module-lattice-based digital signature algorithm using the ML-DSA-44 parameter set (FIPS…",
+   "hash": "7b397b4d2c508b395f2e717b098e1de3",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-ml-dsa-65 REST: PQ_SIGN_ML_DSA_65 Yes",
+   "hash": "197d8720a1651034e918607da3393c4d",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "Pure module-lattice-based digital signature algorithm using the ML-DSA-65 parameter set (FIPS 204),…",
+   "hash": "2a14167fc622717dd238c8c734a6a573",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-ml-dsa-65-external-mu REST: PQ_SIGN_ML_DSA_65_EXTERNAL_MU Yes",
+   "hash": "83254e8acd2f1af79f8cfa8aad49c096",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "External-μ module-lattice-based digital signature algorithm using the ML-DSA-65 parameter set (FIPS…",
+   "hash": "ab45ecf420f416a512560ead7da27b5b",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-ml-dsa-87 REST: PQ_SIGN_ML_DSA_87 Yes",
+   "hash": "c6dd836f5e9c8c335cee1b6f481f20cf",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "Pure module-lattice-based digital signature algorithm using the ML-DSA-87 parameter set (FIPS 204),…",
+   "hash": "ae63f65b293f522d3fb00b1679d157c2",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-ml-dsa-87-external-mu REST: PQ_SIGN_ML_DSA_87_EXTERNAL_MU Yes",
+   "hash": "014086d27d69538f549cd3325c9518e5",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "External-μ module-lattice-based digital signature algorithm using the ML-DSA-87 parameter set (FIPS…",
+   "hash": "e06f02c66989b4d0336c03dde9a2379e",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: pq-sign-slh-dsa-sha2-128s REST: PQ_SIGN_SLH_DSA_SHA2_128S Yes",
+   "hash": "416a9f43671b996cf2954153800275f4",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "hash": "f421f8117d077369d8cd569f42798127",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "excerpt": "SDK: pq-sign-hash-slh-dsa-sha2-128s-sha256 REST: PQ_SIGN_HASH_SLH_DSA_SHA2_128S_SHA256 Yes",
+   "hash": "fc6ef6b8e95f3eecf5f58878592cc313",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "hash": "7ec6d56ed4eeb4e0124ecab04e56e349",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "2e6cd7ebeba70c8a4c4741e6bf70b518",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "hash": "a545429658cf9bd4f370210ffe041190",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "hash": "3c4623849a49a53911c4a3e48d8cead8",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external",
+   "relevant": true
+  },
+  {
+   "hash": "a768397a97ae5a54110604787742e204",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external-vpc",
+   "relevant": true
+  },
+  {
+   "hash": "22573c6378512f9badd4179dc29d53b0",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "excerpt": "ML-DSA signing algorithms",
+   "hash": "4a67b3c6bb8461247fd7cc6352eb801f",
+   "heading": "ML-DSA signing algorithms",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cloud KMS supports ML-DSA signing using the PQ_SIGN_ML_DSA_44 , PQ_SIGN_ML_DSA_65 , and PQ_SIGN_ML_…",
+   "hash": "6e6d954538272a9b981589aa0e737169",
+   "heading": "ML-DSA signing algorithms",
+   "relevant": true
+  },
+  {
+   "excerpt": "Input options and payload sizes: ML-DSA keys accept either raw data up to 64 KiB in the data field…",
+   "hash": "d02cf19fc28b8d89e8ac479d0760d70c",
+   "heading": "ML-DSA signing algorithms",
+   "relevant": true
+  },
+  {
+   "excerpt": "Signature and verification compatibility: ML-DSA keys produce standard FIPS 204 ML-DSA signatures w…",
+   "hash": "38f001ab7307607494b02efdc48ca238",
+   "heading": "ML-DSA signing algorithms",
+   "relevant": true
+  },
+  {
+   "excerpt": "Pre-hash ML-DSA (HashML-DSA): Cloud KMS doesn't support pre-hash ML-DSA (HashML-DSA). Computing an…",
+   "hash": "eebd36ee64f392903f3b8d6dc427016a",
+   "heading": "ML-DSA signing algorithms",
+   "relevant": true
+  },
+  {
+   "hash": "488582667b9839963d56bd0a1fce648a",
+   "heading": "Asymmetric decryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "387c5785286a3a3155759fe8f8d022da",
+   "heading": "Asymmetric decryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "cad54212003691fa6b12f08d42d88105",
+   "heading": "Asymmetric decryption algorithms",
+   "relevant": false
+  },
+  {
+   "excerpt": "RSA encryption algorithms are susceptible to quantum computing attacks, including \"store now, decry…",
+   "hash": "74146cd1f6cb53f73b29956d2988af7b",
+   "heading": "Asymmetric decryption algorithms",
+   "relevant": true
+  },
+  {
+   "hash": "655bfab9e16933598c23991fb477876c",
+   "heading": "Asymmetric decryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "359cb5bbd71982a3f2c5bcaf8a1d5e2f",
+   "heading": "Asymmetric decryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "35390f5453e810b6248028c63e5860ce",
+   "heading": "Asymmetric decryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "2e6cd7ebeba70c8a4c4741e6bf70b518",
+   "heading": "Asymmetric decryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "a545429658cf9bd4f370210ffe041190",
+   "heading": "Asymmetric decryption algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "d6a7cd2a7371b1a15d543196979ff74f",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "f2eeabdda3eb37e287ddb164038abf83",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "c5381609a5b364218fc5f4ef83b060d7",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "56efa6785243c400d93d29afd07763db",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "c0b7df9e1cb050d3daf115c546d13bc2",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "90ab86c70a7f9263355a2e13b1fc41ef",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "80797f5d3c854049fef1dd0b05ef93f4",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "ff7640251b5c444d4de1769c0f9baa1d",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "162e29484242d872dff122d4322c2b91",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "878755a361fe19ed8a9a81f2dfab7c06",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "5c9954aeb133780327fe19831c487ef8",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "f8bd81bd3de1bf8da8065c790e4bcd05",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "4f10f9ab8c67cfd0f087702e62e171ea",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "7cb801a07c495247717668e8b9facac9",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "c7d62abaa04f0e12134f3dbdaa9a73d7",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "35390f5453e810b6248028c63e5860ce",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "hash": "f2eeabdda3eb37e287ddb164038abf83",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "c5381609a5b364218fc5f4ef83b060d7",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "56efa6785243c400d93d29afd07763db",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "c0b7df9e1cb050d3daf115c546d13bc2",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "90ab86c70a7f9263355a2e13b1fc41ef",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "80797f5d3c854049fef1dd0b05ef93f4",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "ff7640251b5c444d4de1769c0f9baa1d",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "162e29484242d872dff122d4322c2b91",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "878755a361fe19ed8a9a81f2dfab7c06",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "5c9954aeb133780327fe19831c487ef8",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "f8bd81bd3de1bf8da8065c790e4bcd05",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "4f10f9ab8c67cfd0f087702e62e171ea",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "7cb801a07c495247717668e8b9facac9",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "c7d62abaa04f0e12134f3dbdaa9a73d7",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "2e6cd7ebeba70c8a4c4741e6bf70b518",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "hash": "f2eeabdda3eb37e287ddb164038abf83",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "c5381609a5b364218fc5f4ef83b060d7",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "56efa6785243c400d93d29afd07763db",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "c0b7df9e1cb050d3daf115c546d13bc2",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "90ab86c70a7f9263355a2e13b1fc41ef",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "80797f5d3c854049fef1dd0b05ef93f4",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "ff7640251b5c444d4de1769c0f9baa1d",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "162e29484242d872dff122d4322c2b91",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "878755a361fe19ed8a9a81f2dfab7c06",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "5c9954aeb133780327fe19831c487ef8",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "f8bd81bd3de1bf8da8065c790e4bcd05",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "4f10f9ab8c67cfd0f087702e62e171ea",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "7cb801a07c495247717668e8b9facac9",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "c7d62abaa04f0e12134f3dbdaa9a73d7",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "a545429658cf9bd4f370210ffe041190",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "hash": "f2eeabdda3eb37e287ddb164038abf83",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "c5381609a5b364218fc5f4ef83b060d7",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "56efa6785243c400d93d29afd07763db",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "c0b7df9e1cb050d3daf115c546d13bc2",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "90ab86c70a7f9263355a2e13b1fc41ef",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "80797f5d3c854049fef1dd0b05ef93f4",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "ff7640251b5c444d4de1769c0f9baa1d",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "162e29484242d872dff122d4322c2b91",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "878755a361fe19ed8a9a81f2dfab7c06",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "5c9954aeb133780327fe19831c487ef8",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "f8bd81bd3de1bf8da8065c790e4bcd05",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "4f10f9ab8c67cfd0f087702e62e171ea",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "7cb801a07c495247717668e8b9facac9",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "c7d62abaa04f0e12134f3dbdaa9a73d7",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "3c4623849a49a53911c4a3e48d8cead8",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external",
+   "relevant": true
+  },
+  {
+   "hash": "a768397a97ae5a54110604787742e204",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external-vpc",
+   "relevant": true
+  },
+  {
+   "hash": "8f96a935ac3b9d26a1394eb69546a816",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "436b365368dfe74d04d65e3cc4c31d36",
+   "heading": "Key encapsulation algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "27d419054c8cb14e29ddf52de99bb9b6",
+   "heading": "Key encapsulation algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "ed4843cf6af0407f18b3bdde2e37c588",
+   "heading": "Key encapsulation algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "0eb76148227df92c139d523ce4b07a50",
+   "heading": "Key encapsulation algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "d6a7cd2a7371b1a15d543196979ff74f",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "5a4c2f0c34ead984c66137897c0ae380",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "Recommended X-Wing hybrid KEM combining ML-KEM-768 with X25519",
+   "hash": "7fd0e624758104fc732e1b04f4654c35",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: ml-kem-768 REST: ML_KEM_768 Yes",
+   "hash": "7b7c27866bd5068d9a574d9faaca05a1",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "Module-lattice-based key-encapsulation mechanism with ML-KEM-768 parameter set (FIPS 203)",
+   "hash": "8181ce07b3eaea65556a2fc942e1b56a",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: ml-kem-1024 REST: ML_KEM_1024 Yes",
+   "hash": "0b502d850d996dff3aa55f23fe373fb5",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "excerpt": "Module-lattice-based key-encapsulation mechanism with ML-KEM-1024 parameter set (FIPS 203)",
+   "hash": "dbfeac1d157435afeee88b838664bcc0",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "e66020ffb7d7bb2eefc67829b2378086",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "Not recommended Elliptic curve Diffie-Hellman (ECDH) key encapsulation mechanism on the NIST P-256…",
+   "hash": "9c6f2c65a80b0a3e151b11971258c6b3",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "41bda5fb587800bb30d40d565d10d148",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "Elliptic curve Diffie-Hellman (ECDH) key encapsulation mechanism on the NIST P-384 curve",
+   "hash": "35644eb56d5d02a4f131d82c44364aaf",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "35390f5453e810b6248028c63e5860ce",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "hash": "5a4c2f0c34ead984c66137897c0ae380",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "excerpt": "Recommended X-Wing hybrid KEM combining ML-KEM-768 with X25519",
+   "hash": "7fd0e624758104fc732e1b04f4654c35",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: ml-kem-768 REST: ML_KEM_768 Yes",
+   "hash": "7b7c27866bd5068d9a574d9faaca05a1",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "Module-lattice-based key-encapsulation mechanism with ML-KEM-768 parameter set (FIPS 203)",
+   "hash": "8181ce07b3eaea65556a2fc942e1b56a",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "SDK: ml-kem-1024 REST: ML_KEM_1024 Yes",
+   "hash": "0b502d850d996dff3aa55f23fe373fb5",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "excerpt": "Module-lattice-based key-encapsulation mechanism with ML-KEM-1024 parameter set (FIPS 203)",
+   "hash": "dbfeac1d157435afeee88b838664bcc0",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "hash": "2e6cd7ebeba70c8a4c4741e6bf70b518",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "hash": "e66020ffb7d7bb2eefc67829b2378086",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "excerpt": "Not recommended Elliptic curve Diffie-Hellman (ECDH) key encapsulation mechanism on the NIST P-256…",
+   "hash": "9c6f2c65a80b0a3e151b11971258c6b3",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "hash": "41bda5fb587800bb30d40d565d10d148",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "excerpt": "Elliptic curve Diffie-Hellman (ECDH) key encapsulation mechanism on the NIST P-384 curve",
+   "hash": "35644eb56d5d02a4f131d82c44364aaf",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "hash": "a545429658cf9bd4f370210ffe041190",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "hash": "e66020ffb7d7bb2eefc67829b2378086",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "excerpt": "Not recommended Elliptic curve Diffie-Hellman (ECDH) key encapsulation mechanism on the NIST P-256…",
+   "hash": "9c6f2c65a80b0a3e151b11971258c6b3",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "hash": "41bda5fb587800bb30d40d565d10d148",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "excerpt": "Elliptic curve Diffie-Hellman (ECDH) key encapsulation mechanism on the NIST P-384 curve",
+   "hash": "35644eb56d5d02a4f131d82c44364aaf",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "hash": "3c4623849a49a53911c4a3e48d8cead8",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external",
+   "relevant": true
+  },
+  {
+   "hash": "a768397a97ae5a54110604787742e204",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external-vpc",
+   "relevant": true
+  },
+  {
+   "hash": "ee412f4f82a4b115978bb385bd88653b",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "hash": "1556ed0a68942bd1e51691b6c2ed3d6d",
+   "heading": "MAC signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "c2cb74e31f806beea0d70e242f6948f6",
+   "heading": "MAC signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "376cb682243279bfe7a885bad600bb9d",
+   "heading": "MAC signing algorithms",
+   "relevant": false
+  },
+  {
+   "excerpt": "Most symmetric algorithms are generally considered quantum-safe. However, the HMAC-SHA1 algorithm i…",
+   "hash": "18dbfb51f8f88c014660e76eaaa6f760",
+   "heading": "MAC signing algorithms",
+   "relevant": true
+  },
+  {
+   "hash": "ba13eb4841f81be3e8a065243aaf611b",
+   "heading": "MAC signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "359cb5bbd71982a3f2c5bcaf8a1d5e2f",
+   "heading": "MAC signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "35390f5453e810b6248028c63e5860ce",
+   "heading": "MAC signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "2e6cd7ebeba70c8a4c4741e6bf70b518",
+   "heading": "MAC signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "a545429658cf9bd4f370210ffe041190",
+   "heading": "MAC signing algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "d6a7cd2a7371b1a15d543196979ff74f",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "Any",
+   "relevant": true
+  },
+  {
+   "hash": "142d27c957fe30075d4bcb82a441b68c",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "b28d38e77a738eacd44b80cd652e3dc5",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "350c971db7193bd9b082c38b1d444ed3",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "b9e0ad70351b5f26c137b8f7990a51e7",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "02fabf7f7cad24d013d581513fcf9017",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "de58477d3978093ba61b4cc150be65f1",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "48ce91fd65c64c2a8b8fc25208c5d863",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "a8c358e4d246628dd0fe3055b48fb147",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "b53d2049cef19cafed9ebb0f571ad7d7",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "affe92a56f2d88183915b971d3b2806c",
+   "heading": "Any",
+   "relevant": false
+  },
+  {
+   "hash": "35390f5453e810b6248028c63e5860ce",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "software",
+   "relevant": true
+  },
+  {
+   "hash": "142d27c957fe30075d4bcb82a441b68c",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "b28d38e77a738eacd44b80cd652e3dc5",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "350c971db7193bd9b082c38b1d444ed3",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "b9e0ad70351b5f26c137b8f7990a51e7",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "02fabf7f7cad24d013d581513fcf9017",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "de58477d3978093ba61b4cc150be65f1",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "48ce91fd65c64c2a8b8fc25208c5d863",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "a8c358e4d246628dd0fe3055b48fb147",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "b53d2049cef19cafed9ebb0f571ad7d7",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "affe92a56f2d88183915b971d3b2806c",
+   "heading": "software",
+   "relevant": false
+  },
+  {
+   "hash": "2e6cd7ebeba70c8a4c4741e6bf70b518",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm",
+   "relevant": true
+  },
+  {
+   "hash": "142d27c957fe30075d4bcb82a441b68c",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "b28d38e77a738eacd44b80cd652e3dc5",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "350c971db7193bd9b082c38b1d444ed3",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "b9e0ad70351b5f26c137b8f7990a51e7",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "02fabf7f7cad24d013d581513fcf9017",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "de58477d3978093ba61b4cc150be65f1",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "48ce91fd65c64c2a8b8fc25208c5d863",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "a8c358e4d246628dd0fe3055b48fb147",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "b53d2049cef19cafed9ebb0f571ad7d7",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "affe92a56f2d88183915b971d3b2806c",
+   "heading": "hsm",
+   "relevant": false
+  },
+  {
+   "hash": "a545429658cf9bd4f370210ffe041190",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "hsm-single-tenant",
+   "relevant": true
+  },
+  {
+   "hash": "142d27c957fe30075d4bcb82a441b68c",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "b28d38e77a738eacd44b80cd652e3dc5",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "350c971db7193bd9b082c38b1d444ed3",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "b9e0ad70351b5f26c137b8f7990a51e7",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "02fabf7f7cad24d013d581513fcf9017",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "de58477d3978093ba61b4cc150be65f1",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "48ce91fd65c64c2a8b8fc25208c5d863",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "a8c358e4d246628dd0fe3055b48fb147",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "b53d2049cef19cafed9ebb0f571ad7d7",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "affe92a56f2d88183915b971d3b2806c",
+   "heading": "hsm-single-tenant",
+   "relevant": false
+  },
+  {
+   "hash": "3c4623849a49a53911c4a3e48d8cead8",
+   "heading": "external",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external",
+   "relevant": true
+  },
+  {
+   "hash": "a768397a97ae5a54110604787742e204",
+   "heading": "external-vpc",
+   "relevant": false
+  },
+  {
+   "excerpt": "Algorithm Description Quantum-safe",
+   "hash": "a88cc5f48eaf28aeadb8c5ebe9ac82c5",
+   "heading": "external-vpc",
+   "relevant": true
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": "Thu, 17 Dec 2026 17:03:43 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.cloud.google.com/kms/docs/algorithms"
+}

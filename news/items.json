@@ -1,0 +1,419 @@
+{
+  "format_version": "1.0",
+  "publishers": [
+    {
+      "id": "aws",
+      "name": "AWS"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare"
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud"
+    },
+    {
+      "id": "azure",
+      "name": "Microsoft Azure"
+    },
+    {
+      "id": "standards",
+      "name": "Standards and government"
+    }
+  ],
+  "sources": [
+    {
+      "id": "aws-security-blog",
+      "name": "AWS Security Blog",
+      "publisher": "aws",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "aws-security-blog-latest",
+      "name": "AWS Security Blog (latest posts)",
+      "publisher": "aws",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "aws-whats-new",
+      "name": "AWS What's New",
+      "publisher": "aws",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "azure-updates",
+      "name": "Azure updates",
+      "publisher": "azure",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "microsoft-security-blog",
+      "name": "Microsoft Security Blog",
+      "publisher": "azure",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "publisher": "cloudflare",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "cloudflare-changelog",
+      "name": "Cloudflare changelog",
+      "publisher": "cloudflare",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "google-cloud-blog",
+      "name": "Google Cloud security blog",
+      "publisher": "google-cloud",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "google-security-blog",
+      "name": "Google Security Blog",
+      "publisher": "google-cloud",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "google-safety-blog",
+      "name": "Google safety and security blog",
+      "publisher": "google-cloud",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "nist-news",
+      "name": "NIST",
+      "publisher": "standards",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "ietf-blog",
+      "name": "IETF Blog",
+      "publisher": "standards",
+      "last_checked": "2026-12-27"
+    },
+    {
+      "id": "uk-ncsc",
+      "name": "UK National Cyber Security Centre",
+      "publisher": "standards",
+      "last_checked": "2026-12-27"
+    }
+  ],
+  "items": [
+    {
+      "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+      "published": "2026-12-22",
+      "source": "aws-whats-new"
+    },
+    {
+      "title": "Accelerating the transition to stronger cryptography",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "published": "2026-12-18",
+      "source": "microsoft-security-blog"
+    },
+    {
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "published": "2026-12-18",
+      "source": "microsoft-security-blog"
+    },
+    {
+      "title": "SSL/TLS, GraphQL Analytics API, Analytics - JWT discovery analytics for post-quantum readiness",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-18-jwt-discovery/",
+      "published": "2026-12-18",
+      "source": "cloudflare-changelog"
+    },
+    {
+      "title": "Accelerating PQC migration on AWS",
+      "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
+      "published": "2026-12-17",
+      "source": "aws-security-blog-latest"
+    },
+    {
+      "title": "Cloudflare Tunnel, Cloudflare Tunnel for SASE - Post-quantum ML-DSA-44 certificates available in Cloudflare Tunnel beta",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-17-pq-mldsa-certificates/",
+      "published": "2026-12-17",
+      "source": "cloudflare-changelog"
+    },
+    {
+      "title": "AWS Continuum for penetration testing now includes post-quantum TLS checks",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-pq-tls-checks/",
+      "published": "2026-12-16",
+      "source": "aws-whats-new"
+    },
+    {
+      "title": "Supporting the UK through the migration to post-quantum cryptography",
+      "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+      "published": "2026-12-16",
+      "source": "uk-ncsc"
+    },
+    {
+      "title": "Workers - Detect post-quantum TLS connections in Workers",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-15-tls-client-key-exchange-group/",
+      "published": "2026-12-15",
+      "source": "cloudflare-changelog"
+    },
+    {
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "published": "2026-12-11",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+      "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+      "published": "2026-12-07",
+      "source": "aws-security-blog-latest"
+    },
+    {
+      "title": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
+      "url": "https://azure.microsoft.com/updates?id=582748",
+      "published": "2026-12-07",
+      "source": "azure-updates"
+    },
+    {
+      "title": "Accelerating the adoption of post-quantum cryptography",
+      "url": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
+      "published": "2026-12-03",
+      "source": "aws-security-blog"
+    },
+    {
+      "title": "Cryptographic agility: part of your PQC migration",
+      "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+      "published": "2026-12-03",
+      "source": "uk-ncsc"
+    },
+    {
+      "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+      "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+      "published": "2026-12-03",
+      "source": "google-cloud-blog"
+    },
+    {
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "published": "2026-12-03",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+      "published": "2026-12-03",
+      "source": "google-safety-blog"
+    },
+    {
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "published": "2026-12-02",
+      "source": "uk-ncsc"
+    },
+    {
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "published": "2026-12-01",
+      "source": "uk-ncsc"
+    },
+    {
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "published": "2026-12-01",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Make post-quantum cryptography updates routine with AWS-LC",
+      "url": "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc/",
+      "published": "2026-11-26",
+      "source": "aws-security-blog"
+    },
+    {
+      "title": "Post-Quantum Authentication: Lessons from Prague",
+      "url": "https://www.ietf.org/blog/iab-pq-workshop-impressions/",
+      "published": "2026-11-12",
+      "source": "ietf-blog"
+    },
+    {
+      "title": "The post-quantum future of web privacy",
+      "url": "https://blog.cloudflare.com/vole-mole/",
+      "published": "2026-11-06",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
+      "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography",
+      "published": "2026-10-27",
+      "source": "nist-news"
+    },
+    {
+      "title": "Bringing post-quantum cryptography to geographically fenced key management",
+      "url": "https://blog.cloudflare.com/post-quantum-geo-key-manager/",
+      "published": "2026-10-23",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Post-quantum updates to our TLS guidance",
+      "url": "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
+      "published": "2026-10-15",
+      "source": "uk-ncsc"
+    },
+    {
+      "title": "Support for modern cryptographic algorithms in Workers",
+      "url": "https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support/",
+      "published": "2026-10-01",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Workers - Web Crypto adds ML-KEM and ML-DSA support",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-09-28-webcrypto-modern-algorithms/",
+      "published": "2026-10-01",
+      "source": "cloudflare-changelog"
+    },
+    {
+      "title": "Building a certificate authority for the whole Internet",
+      "url": "https://blog.cloudflare.com/cloudflare-certificate-authority/",
+      "published": "2026-09-29",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Building a post-quantum certificate authority with Merkle Tree Certificates",
+      "url": "https://blog.cloudflare.com/pq-ca-with-mtcs/",
+      "published": "2026-09-29",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Is your domain using post-quantum encryption? Now you can see for yourself",
+      "url": "https://blog.cloudflare.com/post-quantum-visibility/",
+      "published": "2026-09-29",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Preventing quantum downgrade attacks against IPsec",
+      "url": "https://blog.cloudflare.com/ipsec-downgrade-protection/",
+      "published": "2026-09-29",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Using AI to chart a course for our post-quantum migration",
+      "url": "https://blog.cloudflare.com/ai-driven-cryptography-discovery/",
+      "published": "2026-09-29",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "1.1.1.1 now supports post-quantum DNSSEC, all 2,420 bytes of it",
+      "url": "https://blog.cloudflare.com/post-quantum-dnssec-1111/",
+      "published": "2026-09-10",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Automatic Key Exchange: faster, post-quantum secure origin handshakes for 45 billion daily connections (and counting)",
+      "url": "https://blog.cloudflare.com/automatic-key-exchange-for-origins/",
+      "published": "2026-09-08",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Post-Quantum Authentication: Up Next",
+      "url": "https://www.ietf.org/blog/iab-pq-workshop-cfp/",
+      "published": "2026-08-27",
+      "source": "ietf-blog"
+    },
+    {
+      "title": "Logs, Log Explorer - Per-zone post-quantum visibility in Logpush and Log Explorer",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-08-20-pqc-key-exchange-visibility/",
+      "published": "2026-08-20",
+      "source": "cloudflare-changelog"
+    },
+    {
+      "title": "Email security - Post-quantum key exchange for MX deployments",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-08-17-post-quantum-key-exchange-mx/",
+      "published": "2026-08-17",
+      "source": "cloudflare-changelog"
+    },
+    {
+      "title": "Post-quantum authentication to origins is now supported",
+      "url": "https://blog.cloudflare.com/post-quantum-authentication-to-origins/",
+      "published": "2026-07-29",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Why we cannot wait for better post-quantum signature algorithms",
+      "url": "https://blog.cloudflare.com/ml-dsa-will-have-to-do/",
+      "published": "2026-07-09",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "The White House's post-quantum executive order is an important milestone. It’s time to get to work",
+      "url": "https://blog.cloudflare.com/post-quantum-eo-2026/",
+      "published": "2026-06-23",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "SSL/TLS - Post-quantum ML-DSA certificates for Authenticated Origin Pulls and Custom Origin Trust Store",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-06-17-pqc-mldsa-aop-cots/",
+      "published": "2026-06-17",
+      "source": "cloudflare-changelog"
+    },
+    {
+      "title": "Radar - TLS bug detection in the Cloudflare Radar post-quantum checker",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-05-29-radar-pq-tls-bug-detection/",
+      "published": "2026-05-29",
+      "source": "cloudflare-changelog"
+    },
+    {
+      "title": "Cloudflare One, Cloudflare WAN - Post-quantum IPsec interoperability with third-party devices",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-04-30-ipsec-post-quantum-third-party/",
+      "published": "2026-04-30",
+      "source": "cloudflare-changelog"
+    },
+    {
+      "title": "Post-quantum encryption for Cloudflare IPsec is generally available",
+      "url": "https://blog.cloudflare.com/post-quantum-ipsec/",
+      "published": "2026-04-30",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Protecting your secrets from tomorrow’s quantum risks",
+      "url": "https://aws.amazon.com/blogs/security/protecting-your-secrets-from-tomorrows-quantum-risks/",
+      "published": "2026-04-24",
+      "source": "aws-security-blog"
+    },
+    {
+      "title": "Cloudflare targets 2029 for full post-quantum security",
+      "url": "https://blog.cloudflare.com/post-quantum-roadmap/",
+      "published": "2026-04-07",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Security for the Quantum Era: Implementing Post-Quantum Cryptography in Android",
+      "url": "https://security.googleblog.com/2026/03/post-quantum-cryptography-in-android.html",
+      "published": "2026-03-25",
+      "source": "google-security-blog"
+    },
+    {
+      "title": "Bringing more transparency to post-quantum usage, encrypted messaging, and routing security",
+      "url": "https://blog.cloudflare.com/radar-origin-pq-key-transparency-aspa/",
+      "published": "2026-02-27",
+      "source": "cloudflare-blog"
+    },
+    {
+      "title": "Cultivating a robust and efficient quantum-safe HTTPS",
+      "url": "https://security.googleblog.com/2026/02/cultivating-robust-and-efficient.html",
+      "published": "2026-02-27",
+      "source": "google-security-blog"
+    },
+    {
+      "title": "Radar - Post-Quantum Encryption and Key Transparency on Cloudflare Radar",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-02-27-radar-pq-key-transparency/",
+      "published": "2026-02-27",
+      "source": "cloudflare-changelog"
+    },
+    {
+      "title": "Cloudflare One Appliance, Cloudflare One, Cloudflare WAN - Post-quantum encryption support for Cloudflare One Appliance",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-02-11-appliance-post-quantum-encryption/",
+      "published": "2026-02-11",
+      "source": "cloudflare-changelog"
+    }
+  ]
+}

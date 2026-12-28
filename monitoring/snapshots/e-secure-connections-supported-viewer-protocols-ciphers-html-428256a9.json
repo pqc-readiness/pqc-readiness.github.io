@@ -1,0 +1,597 @@
+{
+ "blocks": [
+  {
+   "hash": "45f5530d2f98bd12e43a9e1750f3c6ae",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "56ec30757c25a570b00efb1fc60e5143",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "176922cde8db5a12126a061dacd6569d",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "070962e3090d580db834730e93d6dfce",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "ecbe7eeb0642d1e2e9cbce5fa3bf53ba",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "af8f386f0af50509ba0d3e008cdf0255",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "57689a7c5afec84739f30ed7369fb671",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "excerpt": "SSLv3 TLSv1 TLSv1_2016 TLSv1.1_2016 TLSv1.2_2018 TLSv1.2_2019 TLSv1.2_2021 TLSv1.2_2025 TLSv1.3_2025",
+   "hash": "3c4242503fc970362a7368435948b623",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "hash": "5fbdc0204d3a60c94befe1ae7c61534d",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLSv1.3 ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦",
+   "hash": "6c6eb16909ddbb30af4fc822b29939f8",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLSv1.2 ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦",
+   "hash": "22baf57b420c64f27e0ea427e0e88445",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLSv1.1 ♦ ♦ ♦ ♦",
+   "hash": "82d649af60db9b16d696ca40d08f0719",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "hash": "43273a2be008ab06c10b0f9c07c91254",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "9f1afadd4a30309a2c64ab8146270518",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "excerpt": "Supported TLSv1.3 ciphers",
+   "hash": "b5f1311abe447306c13e0137b5678765",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "hash": "e782da1e2466d25351224b2ffed4408e",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "601a1f08c3aff2f791152df7c8a6266f",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "0c28b43d6f98f34ed06596e6e282dd2b",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "f62767eb4807a7519aa17858f9970388",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256 ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦",
+   "hash": "d1ba0fc9dab99e5e2ba51a6902dffec5",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256 ♦ ♦ ♦ ♦ ♦ ♦",
+   "hash": "64631e73fc52e74d446fe2b00d67409d",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA ♦ ♦ ♦ ♦",
+   "hash": "99c724de3841839eb87d82a2f36f8fe6",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384 ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦",
+   "hash": "c5e75b3d82597ed0b8c051c175b513d4",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "hash": "db1ab160c5c8bbfd2c6c5b8788f8845f",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384 ♦ ♦ ♦ ♦ ♦ ♦",
+   "hash": "9994f79f9fc22fb69a3e20a1ad43d69d",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA ♦ ♦ ♦ ♦",
+   "hash": "7ea1aece73d81813fa626f7496d3c853",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "hash": "f438735841dbefbf617bf2110306c8a4",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256 ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦",
+   "hash": "81cda235d01c1afb7ad85e0c184d32b4",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256 ♦ ♦ ♦ ♦ ♦ ♦",
+   "hash": "9f1debea11202aa7603597147a8a91cc",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA ♦ ♦ ♦ ♦",
+   "hash": "fbe15b5b39bb962bf04ded1fcdf64edc",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384 ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦",
+   "hash": "e0dac37c820eba21d5060b930b037fc2",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "hash": "37523be1f56fe0436e28691efec7d951",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384 ♦ ♦ ♦ ♦ ♦ ♦",
+   "hash": "7bb17306af5bd39c821c4cd5ea8fdd09",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA ♦ ♦ ♦ ♦",
+   "hash": "e38777b4b9f4a2ffa19515e839211e87",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256 ♦ ♦ ♦ ♦ ♦",
+   "hash": "c6cbd7c9333d76cffdd46d427ae50404",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384 ♦ ♦ ♦ ♦ ♦",
+   "hash": "e47de695a0e0edc5101df1d5b8dad4fa",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256 ♦ ♦ ♦ ♦ ♦",
+   "hash": "523badf55ec377ee3379fbf61a42930f",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA ♦ ♦ ♦ ♦",
+   "hash": "c5811eb84a228794f2d853adfbc36954",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA ♦ ♦ ♦ ♦",
+   "hash": "7eab786b7f7d2c304a63f7eaf764acd0",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "hash": "cfa7232bbbed2dab01743e9442c0fab4",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "55ede0b9d346d46e99493dc5ffbae49f",
+   "heading": "Supported protocols and ciphers between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "62246b7c339f9e7a93900524c22009af",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "4088301e7a9ebc06958808cf591c4e74",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "CloudFront supports both classical and quantum-safe key exchanges. For classical key exchanges usin…",
+   "hash": "4372c7fc4d9358638ed7b5da50b9c3a3",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "prime256v1",
+   "hash": "ec970efa473aa2fa98f0383ada1a4034",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519",
+   "hash": "da2508c14e0597af040af12819967a87",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "secp384r1",
+   "hash": "bab1292f46afdcfc9425b529bf108e58",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "For quantum-safe key exchanges, CloudFront supports the following:",
+   "hash": "537791e9814e71d06e5b528003446d76",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519MLKEM768",
+   "hash": "8047f9b1ae63bc2f52f0f5e61e5c4c15",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "SecP256r1MLKEM768",
+   "hash": "b4ae865e13fa0b972fdaf66cedaf0692",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "Quantum-safe key exchanges are only supported with TLS 1.3. TLS 1.2 and earlier versions do not sup…",
+   "hash": "44ffd0742fa56808e744ac612cb97715",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "f9a1d703920eb607393497eed7c74dbf",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-Quantum Cryptography",
+   "hash": "a8d1abe8345472246a0f116e5dc62686",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "07f50c1ed1bb6d545fb32585e195ff9a",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "Hybrid key exchange in TLS 1.3",
+   "hash": "c6d29bae2ff96f1d5831d725291cb3dc",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "5a9e0a8c528d976991b7cdcbefbe6493",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "cc459b67334324db6f39f5a5592e4652",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "Supported TLSv1.3 ciphers",
+   "hash": "b5f1311abe447306c13e0137b5678765",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "4e0518d20d03450c1bcf5c6942d0fec5",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "bb0953096e4993e7bc023fea885872e7",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "25de680ce88b598037bd7a1ae3a226c9",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "f62767eb4807a7519aa17858f9970388",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256 TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+   "hash": "9661f2e4de5f9eccd0773d8b964c5316",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256 TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256",
+   "hash": "e6a60d603cceedd5d5356ec37b220c88",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA",
+   "hash": "6cb59a34df5a8dce859e0c858f6e4c9d",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384 TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+   "hash": "f00b913da2ddc599301b20c3bb3a4059",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "0c47cc6599eb66b0cebe8b2fea807948",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384 TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384",
+   "hash": "81c3be195d48cc4965a16cfab1ed3c22",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA",
+   "hash": "5e7e626841d538e3cdaa135fc655f825",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "f438735841dbefbf617bf2110306c8a4",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256 TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+   "hash": "389b1261f038ae558d222d9157948112",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256 TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256",
+   "hash": "c501015a62f1576cbc9ad55b82eba9dd",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+   "hash": "046c9c9390c1f6a91da985f70b745705",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384 TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+   "hash": "c1514b6482a66196cea2a93257990b8f",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "c9437447cc198b189c0b5dd684703049",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384 TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384",
+   "hash": "cba0e07a31d4cccdf6453cf1d2c4bf78",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+   "hash": "673b2db5d5ed5189939cb1d151cae03c",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256 TLS_RSA_WITH_AES_128_GCM_SHA256",
+   "hash": "1b14a6cfd9839dbf9430416c971cf01d",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384 TLS_RSA_WITH_AES_256_GCM_SHA384",
+   "hash": "87f65e8a88d7564c2cded372102374f2",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256 TLS_RSA_WITH_AES_128_CBC_SHA256",
+   "hash": "12053506a61b7074e8f5513ee39b959a",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA TLS_RSA_WITH_AES_256_CBC_SHA",
+   "hash": "745f02ac2129ac73a3f0ad609493b5dd",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA TLS_RSA_WITH_AES_128_CBC_SHA",
+   "hash": "3e0b53de23cf0df96df3ec27fd84029f",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "356b8e13671b16e34cae4d48fdb589b0",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "a5452061bb4e25983ae2d9cc95801788",
+   "heading": "OpenSSL, s2n, and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "c0fc75392081307bbc8463aa2ab1d445",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "72c65c5fac4f2ee4d67cb8eca0b81452",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "57689a7c5afec84739f30ed7369fb671",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "excerpt": "Signature schemes SSLv3 TLSv1 TLSv1_2016 TLSv1.1_2016 TLSv1.2_2018 TLSv1.2_2019 TLSv1.2_2021 TLSv1.…",
+   "hash": "1213285eb7d77d9c5825784951eb9207",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "hash": "edd0acba356496e41a7ab8d968c28ec6",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "a89f753d49d67c1c954a861d20661b6b",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "342acf0fa21d0cb894e4fdd510cd8b6d",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "21eb7150c20d39790408a32acdb9fc7c",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "08312704abe9b0b664cbcae3254396db",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "c4b9d5894ae5a6d66f7bf0b4c95102c6",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "7923400495cf3204d3d9a98fdb91bd94",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "90f03590ea2769420a9a4bf51c02766e",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "81b1ab1a05cda0d85722d1e6ac1ba91e",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "07043aede13b8d42d0c663cc9473f7d9",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "06a4023b18642c7514a5445f466dea9f",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "14b98d006bece67a28b9775039c0c8bf",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "a68d01789d094183d7f5821e192c7ac9",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "07bfd17ab5d07e6a626f8bec5bed3878",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLS_SIGNATURE_SCHEME_ECDSA_SECP256R1_SHA256 ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦",
+   "hash": "16f688a4f82b45e3a80e9133ff4f6749",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_SIGNATURE_SCHEME_ECDSA_SECP384R1_SHA384 ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦",
+   "hash": "70b17bfe1e60608bd283f540fce3d5e1",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": true
+  },
+  {
+   "hash": "6f59b2db5a4030c86fb593a84c84e5e1",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  },
+  {
+   "hash": "e9301a9faab234a74bb06b2e5454367c",
+   "heading": "Supported signature schemes between viewers and CloudFront",
+   "relevant": false
+  }
+ ],
+ "etag": "\"uFYdFBUsEIxWdUiMr2GF9qEHBcA=-gzip\"",
+ "extractor_version": 1,
+ "last_modified": "Fri, 25 Dec 2026 12:58:56 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/secure-connections-supported-viewer-protocols-ciphers.html"
+}

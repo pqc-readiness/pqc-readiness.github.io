@@ -6,6 +6,7 @@ export type Status =
   | 'phased_rollout'
   | 'planned'
   | 'not_publicly_confirmed'
+  | 'documented_unsupported'
   | 'deprecated'
 
 export type EvidenceStatus =
@@ -58,7 +59,7 @@ export interface Evidence {
 }
 
 export interface ServiceRecord {
-  service: { id: string; name: string; category: string; resource_types: string[]; summary: string }
+  service: { id: string; name: string; provider: string; category: string; resource_types: string[]; summary: string }
   capabilities: Capability[]
   configuration: {
     customer_action_required: boolean | null
@@ -68,7 +69,7 @@ export interface ServiceRecord {
     prerequisites: string[]
   }
   evidence: Evidence[]
-  verification: { evidence_status: EvidenceStatus; last_verified: string | null; method: string }
+  verification: { evidence_status: EvidenceStatus; last_verified: string | null; method: string; reviewed_by: string | null }
   notes: string[]
   derived: {
     hybrid_pqc_capability_id: string
@@ -87,10 +88,25 @@ export interface Catalog {
     public_preview: number
     phased_rollout: number
     not_publicly_confirmed: number
+    documented_unsupported: number
     requires_review: number
     last_verified: string | null
     oldest_verified: string | null
+    providers: Named[]
     categories: string[]
   }
   services: ServiceRecord[]
+}
+
+export interface Named {
+  id: string
+  name: string
+}
+
+// The shape of public/news.json, written by scripts/update_news.py.
+export interface News {
+  format_version: string
+  publishers: Named[]
+  sources: (Named & { publisher: string; last_checked: string | null })[]
+  items: { title: string; url: string; published: string; source: string }[]
 }

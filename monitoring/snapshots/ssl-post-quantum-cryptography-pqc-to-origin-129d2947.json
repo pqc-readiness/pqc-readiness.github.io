@@ -1,0 +1,352 @@
+{
+ "blocks": [
+  {
+   "excerpt": "This page covers post-quantum cryptography on the TLS connection between Cloudflare's edge and your…",
+   "hash": "0fecc7f607731f0790ed0957e108dd1a",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "If you prefer to connect your origin to Cloudflare without managing certificates on a publicly expo…",
+   "hash": "322d486e53d12d5c1ef2e8102054ae69",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key agreement",
+   "hash": "9cc0b441ac3cdbada8a830dbf6007644",
+   "heading": "Post-quantum key agreement",
+   "relevant": true
+  },
+  {
+   "excerpt": "As explained in About PQC , Cloudflare has deployed support for hybrid key agreements, which includ…",
+   "hash": "330fe8c9ba15dc4f02fe8672a871375e",
+   "heading": "Post-quantum key agreement",
+   "relevant": true
+  },
+  {
+   "excerpt": "With X25519, the ClientHello ↗︎ almost always fits within one network packet. However, with the add…",
+   "hash": "cf5ae912ffc0904228e64ae244693d81",
+   "heading": "Post-quantum key agreement",
+   "relevant": true
+  },
+  {
+   "excerpt": "This poses a question of how the origin servers - as well as other middleboxes (routers, load balan…",
+   "hash": "421cc05b8d111794e4509f8d0f94f8cd",
+   "heading": "Post-quantum key agreement",
+   "relevant": true
+  },
+  {
+   "hash": "15c336a72dbca28f3a31a166fe510a66",
+   "heading": "ClientHello from Cloudflare",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cloudflare uses automatic key exchange to test which groups your origins support. Cloudflare choose…",
+   "hash": "b9ea1c7d400d6d1c85d38ce3fb08bda9",
+   "heading": "ClientHello from Cloudflare",
+   "relevant": true
+  },
+  {
+   "hash": "6de22294ca2e8641d0532461bbba9fc5",
+   "heading": "ClientHello from Cloudflare",
+   "relevant": false
+  },
+  {
+   "excerpt": "Before automatic key exchange selects a preference, Enterprise zones with no compliance requirement…",
+   "hash": "86c3490907950178f0664fc4115c6567",
+   "heading": "ClientHello from Cloudflare",
+   "relevant": true
+  },
+  {
+   "hash": "8fb6d5f37e8055ce720bd0b1d56587f8",
+   "heading": "Set up",
+   "relevant": false
+  },
+  {
+   "hash": "fe0bb9120cdb8cb07ce7e39f139035a4",
+   "heading": "Cloudflare zone settings",
+   "relevant": false
+  },
+  {
+   "excerpt": "Automatic key exchange is on by default for new zones. It selects one preferred key share across th…",
+   "hash": "d0b7f6d26832fef937b0cb6c57a275bb",
+   "heading": "Cloudflare zone settings",
+   "relevant": true
+  },
+  {
+   "excerpt": "Select Post-quantum hybrid to have Cloudflare offer only hybrid groups. This setting also applies w…",
+   "hash": "5fc359d7467bb733a232cb95d8413829",
+   "heading": "Cloudflare zone settings",
+   "relevant": true
+  },
+  {
+   "excerpt": "If every connection must use hybrid key exchange, configure your origin to accept only TLS 1.3 and…",
+   "hash": "ecd31c8551df63c60c6ed52b328f5e50",
+   "heading": "Cloudflare zone settings",
+   "relevant": true
+  },
+  {
+   "excerpt": "The Origin Post-Quantum Encryption API is deprecated. Cloudflare uses its value only when your zone…",
+   "hash": "3c10f751a65f1dac528a73dec5df300f",
+   "heading": "Cloudflare zone settings",
+   "relevant": true
+  },
+  {
+   "hash": "41f6d57c53fa7e6993e104200cbebedd",
+   "heading": "Origin server",
+   "relevant": false
+  },
+  {
+   "excerpt": "To test whether your origin supports X25519MLKEM768 , use the bssl tool from BoringSSL ↗︎ .",
+   "hash": "6d44179c3aff5518ec60db2094c2c77b",
+   "heading": "Origin server",
+   "relevant": true
+  },
+  {
+   "hash": "6303a74cc4b8a5ef03c12361ac174bdf",
+   "heading": "Origin server",
+   "relevant": false
+  },
+  {
+   "hash": "a1da379789676fd33cfee6d2064ff8fd",
+   "heading": "Origin server",
+   "relevant": false
+  },
+  {
+   "excerpt": "bssl client -connect 192.0.2.1:443 \\ -server-name origin.example.com \\ -curves X25519MLKEM768",
+   "hash": "921a366059d0e1c611659b1df909ad1a",
+   "heading": "Origin server",
+   "relevant": true
+  },
+  {
+   "excerpt": "Look for ECDHE group: X25519MLKEM768 in the output. This test offers a single group. If the origin…",
+   "hash": "0c8935ed64982cdfd3ce0064c043fc68",
+   "heading": "Origin server",
+   "relevant": true
+  },
+  {
+   "hash": "a3c6e5b6d5264d4d206e158d75034038",
+   "heading": "Origin server",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-quantum signatures",
+   "hash": "2c86e72da6ac341862d3078f961a2f1b",
+   "heading": "Post-quantum signatures",
+   "relevant": true
+  },
+  {
+   "excerpt": "Since mid-2026, Cloudflare supports ML-DSA ↗︎ post-quantum signatures in two origin-facing features:",
+   "hash": "e154d06e039736b7ba6894faa69a2ab4",
+   "heading": "Post-quantum signatures",
+   "relevant": true
+  },
+  {
+   "excerpt": "Authenticated Origin Pulls (AOP) — Cloudflare presents an ML-DSA client certificate during the mTLS…",
+   "hash": "ef18439b6ed8fb70833ab8be56ceaad7",
+   "heading": "Post-quantum signatures",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom Origin Trust Store (COTS) — Cloudflare trusts an ML-DSA certificate authority when validatin…",
+   "hash": "d965111c43f146610b51e5586b1e67c8",
+   "heading": "Post-quantum signatures",
+   "relevant": true
+  },
+  {
+   "excerpt": "Both can be used independently or together. Using them together lets you establish end-to-end post-…",
+   "hash": "18baa30eef9f362d79e853e7fd5b4e47",
+   "heading": "Post-quantum signatures",
+   "relevant": true
+  },
+  {
+   "hash": "10762e1094dbeeaba59c58cec8a91b71",
+   "heading": "Requirements",
+   "relevant": false
+  },
+  {
+   "excerpt": "A TLS library on your origin that supports ML-DSA — for example, OpenSSL ↗︎ 3.5.0 or later. Refer t…",
+   "hash": "0c76609e8a0fd9cbb6cff52def3f2088",
+   "heading": "Requirements",
+   "relevant": true
+  },
+  {
+   "hash": "36b405e0b4b0724fd5bff3e05afb56fa",
+   "heading": "Requirements",
+   "relevant": false
+  },
+  {
+   "excerpt": "An origin server that negotiates TLS 1.3 for ML-DSA signatures.",
+   "hash": "7620f13670622a8bae610df581a9e9df",
+   "heading": "Requirements",
+   "relevant": true
+  },
+  {
+   "excerpt": "Generate an ML-DSA certificate authority and leaf certificate",
+   "hash": "388d26b2e4a1ec17d48bdab082b8568c",
+   "heading": "Generate an ML-DSA certificate authority and leaf certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "These commands create a private certificate authority (CA) and a leaf certificate that it signs. Bo…",
+   "hash": "bdcdad53c8fcf9da116f0db3dcf79c8d",
+   "heading": "Generate an ML-DSA certificate authority and leaf certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "If you configure both features, run the commands in two separate directories. Use aop/ for the clie…",
+   "hash": "a9f1c53987ad7f30fc8e0aba7dd76cf7",
+   "heading": "Generate an ML-DSA certificate authority and leaf certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "# Private ML-DSA-44 CA (30-year validity) openssl genpkey \\ -algorithm mldsa44 \\ -provparam ml-dsa.…",
+   "hash": "90664f0a4283f87d1c246310019dbe58",
+   "heading": "Generate an ML-DSA certificate authority and leaf certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "The -provparam ml-dsa.output_formats=seed-only flag is required so that the private key is written…",
+   "hash": "4d2e0395805776c2d00d035fe6bb1c9c",
+   "heading": "Generate an ML-DSA certificate authority and leaf certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Verify the generated cert:",
+   "hash": "28691ae84cd11ffd2e2edaf2d4c5d603",
+   "heading": "Generate an ML-DSA certificate authority and leaf certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "openssl x509 -in leaf.crt -noout -subject -issuer -dates -ext subjectAltName",
+   "hash": "585413d084d53984b3510781706a8f6a",
+   "heading": "Generate an ML-DSA certificate authority and leaf certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Set up Authenticated Origin Pulls with an ML-DSA client certificate",
+   "hash": "738d4dffde4e494a61bd886ebf0d72a4",
+   "heading": "Set up Authenticated Origin Pulls with an ML-DSA client certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-DSA client certificates are supported with both zone-level and per-hostname AOP. Generate an ML-…",
+   "hash": "a270811ea6beb6dd1c595c4441e153b0",
+   "heading": "Set up Authenticated Origin Pulls with an ML-DSA client certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Install the client CA certificate ( aop/ca.crt in this example) on the origin. The server uses it t…",
+   "hash": "e24be602c6d94f862b6e06dec1a19020",
+   "heading": "Set up Authenticated Origin Pulls with an ML-DSA client certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "ssl_client_certificate /etc/ssl/cloudflare-aop-ca.crt; ssl_verify_client on;",
+   "hash": "b4c0f74d8cf8de78f849bbdbf8b7e4f7",
+   "heading": "Set up Authenticated Origin Pulls with an ML-DSA client certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Refer to the AOP setup guide for origin servers for complete origin-side configuration.",
+   "hash": "11440ac2c7e3f5b380269af787d083f8",
+   "heading": "Set up Authenticated Origin Pulls with an ML-DSA client certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Set up Custom Origin Trust Store with an ML-DSA CA",
+   "hash": "d640cde6c566de5d0b1efa1ba1a9abbf",
+   "heading": "Set up Custom Origin Trust Store with an ML-DSA CA",
+   "relevant": true
+  },
+  {
+   "excerpt": "Upload the server CA certificate ( origin/ca.crt in this example) to your Custom Origin Trust Store…",
+   "hash": "56cdf517896754e9eb4ec46546e629b5",
+   "heading": "Set up Custom Origin Trust Store with an ML-DSA CA",
+   "relevant": true
+  },
+  {
+   "excerpt": "On the origin server side, present the ML-DSA leaf certificate and its private key as the TLS serve…",
+   "hash": "c7b430bd6516ccba004c6008fb9814ef",
+   "heading": "Set up Custom Origin Trust Store with an ML-DSA CA",
+   "relevant": true
+  },
+  {
+   "excerpt": "ssl_certificate /etc/ssl/origin-mldsa.pem; ssl_certificate_key /etc/ssl/origin-mldsa.key; ssl_proto…",
+   "hash": "fc6fd6bb8b47c03c044982795b35d782",
+   "heading": "Set up Custom Origin Trust Store with an ML-DSA CA",
+   "relevant": true
+  },
+  {
+   "hash": "c2016ba40496f0522ce54338d155b45f",
+   "heading": "Verify end-to-end",
+   "relevant": false
+  },
+  {
+   "hash": "5c1df60063e2a87148383c3bf42e01a3",
+   "heading": "Verify end-to-end",
+   "relevant": false
+  },
+  {
+   "hash": "9483f1d39ab8744ea9ed867920990c2f",
+   "heading": "Verify end-to-end",
+   "relevant": false
+  },
+  {
+   "hash": "90eff3900aa27a7ea4e471fd08f2cb3d",
+   "heading": "Verify end-to-end",
+   "relevant": false
+  },
+  {
+   "hash": "78cd59af3070a350a3659a881528dba5",
+   "heading": "Verify end-to-end",
+   "relevant": false
+  },
+  {
+   "excerpt": "openssl s_client \\ -connect 192.0.2.1:443 \\ -servername origin.example.com \\ -verify_hostname origi…",
+   "hash": "8b5c9c3b4b25ea027df03d4fee2a6efe",
+   "heading": "Verify end-to-end",
+   "relevant": true
+  },
+  {
+   "excerpt": "With the example certificates, look for Verification: OK and Signature type: mldsa44 . The -verify_…",
+   "hash": "e461ad5d4b2aef666745e29ae6101ca1",
+   "heading": "Verify end-to-end",
+   "relevant": true
+  },
+  {
+   "hash": "3ce2e0138537030fc55664343c10b816",
+   "heading": "Verify end-to-end",
+   "relevant": false
+  },
+  {
+   "hash": "023cef6900a93639e82d7c607708f62b",
+   "heading": "Avoid downgrades",
+   "relevant": false
+  },
+  {
+   "excerpt": "Presenting an ML-DSA certificate on the authenticating side is not enough on its own. To actually g…",
+   "hash": "c5c3ba2c89b106c8e37796cbcd2c6865",
+   "heading": "Avoid downgrades",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom Origin Trust Store (COTS): Upload only ML-DSA certificate authorities. If you leave classica…",
+   "hash": "84ad5b5464dece48c7863b6b745d4fe3",
+   "heading": "Avoid downgrades",
+   "relevant": true
+  },
+  {
+   "excerpt": "Authenticated Origin Pulls (AOP): Configure your origin server to require the ML-DSA client certifi…",
+   "hash": "104f01bfe1d0781f5e8f88429fb61491",
+   "heading": "Avoid downgrades",
+   "relevant": true
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": null,
+ "retrieved_on": "2026-12-27",
+ "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin/"
+}

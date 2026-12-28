@@ -42,7 +42,7 @@ def issue_title(finding: Finding) -> str:
 def issue_body(finding: Finding) -> str:
     services = "\n".join(f"- `catalog/{service}.yaml`" for service in finding.services)
     return f"""<!-- pqc-monitor source={source_key(finding.url)} fingerprint={finding.fingerprint} -->
-A Microsoft page cited by the catalog has changed. **No service status was modified.** A person needs to review this.
+A page cited by the catalog has changed. **No service status was modified.** A person needs to review this.
 
 **Source:** <{finding.url}>
 
@@ -80,7 +80,7 @@ def sync(findings: list[Finding], gh: Runner = run_gh) -> list[str]:
     changed = [finding for finding in findings if finding.outcome == "changed"]
     if not changed:
         return []
-    gh(["label", "create", LABEL, "--force", "--color", "B45309", "--description", "A cited Microsoft page changed"], None)
+    gh(["label", "create", LABEL, "--force", "--color", "B45309", "--description", "A cited page changed"], None)
     issues = existing_issues(gh)
     actions = []
     for finding in changed:

@@ -1,4 +1,4 @@
-"""Detect meaningful changes in the Microsoft pages that the catalog cites.
+"""Detect meaningful changes in the official pages that the catalog cites.
 
 Each page is compared with an accepted baseline in monitoring/snapshots/. The script never edits
 service records: a person reviews each change, updates the record if needed, and then accepts the
@@ -38,7 +38,7 @@ SNAPSHOT_DIR = ROOT / "monitoring" / "snapshots"
 REPORT_DIR = ROOT / "reports"
 EXTRACTOR_VERSION = 1  # Bump when normalization changes; older baselines are then replaced.
 
-DEFAULT_USER_AGENT = "azure-pqc-readiness-monitor/1.0 (documentation change monitor)"
+DEFAULT_USER_AGENT = "pqc-readiness-monitor/1.0 (documentation change monitor)"
 TIMEOUT = (10, 30)
 MAX_ATTEMPTS = 4
 MAX_WAIT_SECONDS = 60.0
@@ -60,7 +60,7 @@ REMOVED_ELEMENTS = [
 # Whole blocks that carry dates or page furniture rather than content.
 _DATE = r"((jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* \d{1,2},? \d{4}|\d{1,2} [a-z]{3,9} \d{4}|\d{1,4}[/-]\d{1,2}[/-]\d{1,4})"
 NOISE = re.compile(
-    rf"^((last |page )?(updated|modified|reviewed|published|posted)( on)?:?( {_DATE})?|{_DATE}|version \d+(\.\d+)*"
+    rf"^((last |page )?(updated|modified|reviewed|published|posted)( on)?:?( {_DATE})?( utc)?\.?|{_DATE}|version \d+(\.\d+)*"
     r"|\d+ (min|minutes?) (to )?read|feedback|in this article|additional resources|was this page helpful\??|yes|no|share"
     r"|[\d,.]+k? (views?|likes?|comments?|replies)|(views?|likes?|comments?):? [\d,.]+k?)$",
     re.IGNORECASE,
@@ -114,7 +114,7 @@ def collect_sources(records: list[dict[str, Any]]) -> list[Source]:
     titles: dict[str, str] = {}
     for record in records:
         for item in record["evidence"]:
-            services.setdefault(item["url"], set()).add(record["service"]["id"])
+            services.setdefault(item["url"], set()).add(f"{record['service']['provider']}/{record['service']['id']}")
             titles.setdefault(item["url"], item["title"])
     return [Source(url, titles[url], tuple(sorted(services[url]))) for url in sorted(services)]
 
@@ -246,7 +246,8 @@ def shorten(text: str, limit: int = EXCERPT_LENGTH) -> str:
 
 
 def content_root(soup: BeautifulSoup) -> Tag:
-    for selector in ("div.content", "article", "main", "body"):
+    # AWS pages keep their text in #main-col-body and use div.content for small widgets.
+    for selector in ("#main-col-body", "div.content", "article", "main", "body"):
         if candidates := soup.select(selector):
             return max(candidates, key=lambda tag: len(tag.get_text()))
     return soup
@@ -467,7 +468,7 @@ def main(argv: list[str] | None = None) -> int:
     sources = [
         source
         for source in collect_sources(list(loaded.records.values()))
-        if (not args.url or source.url in args.url) and (not args.service or set(args.service) & set(source.services))
+        if (not args.url or source.url in args.url) and (not args.service or set(args.service) & {name.rsplit("/", 1)[-1] for name in source.services})
     ]
     if not sources:
         print("ERROR no catalog source matches the given filters", file=sys.stderr)

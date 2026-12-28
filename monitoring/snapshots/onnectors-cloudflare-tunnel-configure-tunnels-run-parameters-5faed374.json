@@ -1,0 +1,685 @@
+{
+ "blocks": [
+  {
+   "hash": "f86131731c73271ef197ccd7f8198d84",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "0a72e56707211a7999c48e3eeadbec3d",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "caab0c0b0234bd9046b63b14b2f73310",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "b24b15975612c367a16663448698c08f",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "bd42ba993a76a81804abb49ef05dac4a",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "d6e373e5a3151fa51e293ded497f2679",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "f7511834216dda212d15104ef4b9d6ba",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "4fa559772778687e9e6c6a2e154b647c",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "2d492c6a3e47d0ed6f5ab7ea66ff1b20",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "7961a44544cad35439ff6a8eb134efb4",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "b9ee70756a2bcf41e850189145efe815",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "dfd9458e9e97643794d04784e0e55156",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "3922bb7bfc0511797ac8e8e98e9b89de",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "d88a2f801260c4c4946920aff0eab7ff",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "f29137b00d35a0af6a0568c67e83c84d",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "21f7267d72eb27af87ca26fe96e85079",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "6a159535dbd6cb21524b500b7aabaa07",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "67749fe54955ce1a3cbee89a0b154b8d",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "2bdde60d20857b1f5c26896874e4e770",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "1b8f5454680a8ad261ffec2796682a9d",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "8be7b8db641f008f8f3156ae62164556",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "b358d93fc9e3ef2e6f58db10ed1024f0",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "a2bf1c61af199e832c8c12e4e9a36dca",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "15f8382a6d842bf212a30042705a6c44",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "5be5e153679094eec2fe5081a535303a",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "c3af0f8a468dd4ddcc8fb7df03d2e9ed",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "8473ddd6eb7204994989cc8be553f945",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "bdbb388e8d29893beca5a15ea0c2686f",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "99e05e07d20b9032e23074e464f65838",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "e8063c4fb2589b35640910bc95e1aa42",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "1643af2e983000498f02e0dc3dd799d0",
+   "heading": "Add run parameters to tunnel service",
+   "relevant": false
+  },
+  {
+   "hash": "f528212a496dc7a0e9a57c129b561aa4",
+   "heading": "Parameters",
+   "relevant": false
+  },
+  {
+   "hash": "d9e3d892ed5a073812880e2d316e4d05",
+   "heading": "autoupdate-freq",
+   "relevant": false
+  },
+  {
+   "hash": "f0b0bb1da4f12850e54d275ede6b9ab3",
+   "heading": "autoupdate-freq",
+   "relevant": false
+  },
+  {
+   "hash": "08981cb1be37ee19ee2a0479087befc6",
+   "heading": "autoupdate-freq",
+   "relevant": false
+  },
+  {
+   "hash": "d013e1675f3e0096ab27c39530142471",
+   "heading": "autoupdate-freq",
+   "relevant": false
+  },
+  {
+   "hash": "5a891333b3811b4bccbafd1933a74435",
+   "heading": "autoupdate-freq",
+   "relevant": false
+  },
+  {
+   "hash": "b79606fb3afea5bd1609ed40b622142f",
+   "heading": "config",
+   "relevant": false
+  },
+  {
+   "hash": "f0b0bb1da4f12850e54d275ede6b9ab3",
+   "heading": "config",
+   "relevant": false
+  },
+  {
+   "hash": "a0b65fd8dc9a487c6f0241827329adad",
+   "heading": "config",
+   "relevant": false
+  },
+  {
+   "hash": "b3bf9025cbb00f4da51b14684e06de76",
+   "heading": "config",
+   "relevant": false
+  },
+  {
+   "hash": "aea4700662a461d285c7058d87f6d1a5",
+   "heading": "disable-path-normalization",
+   "relevant": false
+  },
+  {
+   "hash": "b065c0cdbb3a887f370456db2a668295",
+   "heading": "disable-path-normalization",
+   "relevant": false
+  },
+  {
+   "hash": "da3241f7ddf0dda1f9c63211bb4ba6d1",
+   "heading": "disable-path-normalization",
+   "relevant": false
+  },
+  {
+   "hash": "00ddc76cf816a1411fc428d2a65b00cc",
+   "heading": "disable-path-normalization",
+   "relevant": false
+  },
+  {
+   "hash": "fdc7923ad5e59d90dc0a192874a6adf9",
+   "heading": "disable-path-normalization",
+   "relevant": false
+  },
+  {
+   "hash": "16038c3dc77f70b863a7a4bc7db64c73",
+   "heading": "disable-path-normalization",
+   "relevant": false
+  },
+  {
+   "hash": "8cea038ec5e683a50c9e26141e10d1d0",
+   "heading": "dns-resolver-addrs",
+   "relevant": false
+  },
+  {
+   "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
+   "heading": "dns-resolver-addrs",
+   "relevant": false
+  },
+  {
+   "hash": "eee0d97a535425add53eb628c35b0c21",
+   "heading": "dns-resolver-addrs",
+   "relevant": false
+  },
+  {
+   "hash": "38701aa6aa5f95f47a0e9786dd250446",
+   "heading": "dns-resolver-addrs",
+   "relevant": false
+  },
+  {
+   "hash": "9e94a54346bf1ddd3446d7a703b0c985",
+   "heading": "dns-resolver-addrs",
+   "relevant": false
+  },
+  {
+   "hash": "337d6a78ab9effbe147ffafd6325f9ac",
+   "heading": "dns-resolver-addrs",
+   "relevant": false
+  },
+  {
+   "hash": "8b134b7504b93471990cd30f3b45868c",
+   "heading": "edge-bind-address",
+   "relevant": false
+  },
+  {
+   "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
+   "heading": "edge-bind-address",
+   "relevant": false
+  },
+  {
+   "hash": "3f977922a1fd6475a06545a15a11ea61",
+   "heading": "edge-bind-address",
+   "relevant": false
+  },
+  {
+   "hash": "455be34d14fba93d0df024362c509085",
+   "heading": "edge-bind-address",
+   "relevant": false
+  },
+  {
+   "hash": "525854cb632c1743e3dce4d5c8f06d51",
+   "heading": "edge-bind-address",
+   "relevant": false
+  },
+  {
+   "hash": "c62ac37ae89df4877512430bb9546087",
+   "heading": "edge-bind-address",
+   "relevant": false
+  },
+  {
+   "hash": "eef74835a4834ef101eb59f2247fcdac",
+   "heading": "edge-ip-version",
+   "relevant": false
+  },
+  {
+   "hash": "b065c0cdbb3a887f370456db2a668295",
+   "heading": "edge-ip-version",
+   "relevant": false
+  },
+  {
+   "hash": "1f33af4f8f3fb2030b8ec7c4545dbc2e",
+   "heading": "edge-ip-version",
+   "relevant": false
+  },
+  {
+   "hash": "2961b158ff55092f84c4f3b5336f55ae",
+   "heading": "edge-ip-version",
+   "relevant": false
+  },
+  {
+   "hash": "fdc5c1944cfd8a32eec44dc193d3f3cb",
+   "heading": "edge-ip-version",
+   "relevant": false
+  },
+  {
+   "hash": "d3ab102c169804446543ae227afb942d",
+   "heading": "grace-period",
+   "relevant": false
+  },
+  {
+   "hash": "b065c0cdbb3a887f370456db2a668295",
+   "heading": "grace-period",
+   "relevant": false
+  },
+  {
+   "hash": "8e4d6cc98897781fee48ce6dc5c1b242",
+   "heading": "grace-period",
+   "relevant": false
+  },
+  {
+   "hash": "cd58086b0c8291beca6d574c4c24d071",
+   "heading": "grace-period",
+   "relevant": false
+  },
+  {
+   "hash": "ebaec6084e7ef945dea28c3489cbca51",
+   "heading": "log-directory",
+   "relevant": false
+  },
+  {
+   "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
+   "heading": "log-directory",
+   "relevant": false
+  },
+  {
+   "hash": "c432ed663f150430424aaa596391dd82",
+   "heading": "log-directory",
+   "relevant": false
+  },
+  {
+   "hash": "87b68ccf84ef56ffda8593dd9bdb9847",
+   "heading": "log-directory",
+   "relevant": false
+  },
+  {
+   "hash": "87c0fe647546b26d457f3ae313222b5d",
+   "heading": "log-directory",
+   "relevant": false
+  },
+  {
+   "hash": "e6cb52da3e196a390977133783f74b51",
+   "heading": "logfile",
+   "relevant": false
+  },
+  {
+   "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
+   "heading": "logfile",
+   "relevant": false
+  },
+  {
+   "hash": "82a31bb84f532f4790736b8418e45a99",
+   "heading": "logfile",
+   "relevant": false
+  },
+  {
+   "hash": "877f5877123896c439b6aedc50b34c8c",
+   "heading": "logfile",
+   "relevant": false
+  },
+  {
+   "hash": "2e3a8c86b2c89ddcc3a522b0ba0eef86",
+   "heading": "loglevel",
+   "relevant": false
+  },
+  {
+   "hash": "b065c0cdbb3a887f370456db2a668295",
+   "heading": "loglevel",
+   "relevant": false
+  },
+  {
+   "hash": "290fff610fcbd0ec564c21bd2b737f53",
+   "heading": "loglevel",
+   "relevant": false
+  },
+  {
+   "hash": "6f75b1c1d1862c864ba33d3113931fdc",
+   "heading": "loglevel",
+   "relevant": false
+  },
+  {
+   "hash": "177a7ea3611fe6b138557deaf4494161",
+   "heading": "metrics",
+   "relevant": false
+  },
+  {
+   "hash": "b065c0cdbb3a887f370456db2a668295",
+   "heading": "metrics",
+   "relevant": false
+  },
+  {
+   "hash": "a0c800b8a6e062f4af97e44c22f22e7d",
+   "heading": "metrics",
+   "relevant": false
+  },
+  {
+   "hash": "7f879ed1942ed366ca4e1e314e2a79d6",
+   "heading": "metrics",
+   "relevant": false
+  },
+  {
+   "hash": "111469c1ae73c1fb303276de9b666519",
+   "heading": "no-autoupdate",
+   "relevant": false
+  },
+  {
+   "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
+   "heading": "no-autoupdate",
+   "relevant": false
+  },
+  {
+   "hash": "0fc8acea4edf3fc55247f7938e5fdeb4",
+   "heading": "no-autoupdate",
+   "relevant": false
+  },
+  {
+   "hash": "de02819b2d3d3a6d02c7447e79fed33e",
+   "heading": "no-autoupdate",
+   "relevant": false
+  },
+  {
+   "hash": "e0ee8bb50685e05fa0f47ed04203ae95",
+   "heading": "output",
+   "relevant": false
+  },
+  {
+   "hash": "bc2da215da4e6c85b765ef653096bd44",
+   "heading": "output",
+   "relevant": false
+  },
+  {
+   "hash": "7d275bfd619f3e299e89d2fe5cb68b8f",
+   "heading": "output",
+   "relevant": false
+  },
+  {
+   "hash": "00115b8f115dd060b3c7ab6d64d4e74b",
+   "heading": "output",
+   "relevant": false
+  },
+  {
+   "hash": "98086e88b0eaab5f5055937c9b70af7e",
+   "heading": "output",
+   "relevant": false
+  },
+  {
+   "hash": "ad374ba66c240b07226e0f39f0264f83",
+   "heading": "origincert",
+   "relevant": false
+  },
+  {
+   "hash": "b065c0cdbb3a887f370456db2a668295",
+   "heading": "origincert",
+   "relevant": false
+  },
+  {
+   "hash": "db9750ee34726e8da7dda6f32c31627d",
+   "heading": "origincert",
+   "relevant": false
+  },
+  {
+   "hash": "70719f35c774538e50e207e51d949fdc",
+   "heading": "origincert",
+   "relevant": false
+  },
+  {
+   "hash": "fb9f56bb6def595dc706f8785f95406e",
+   "heading": "pidfile",
+   "relevant": false
+  },
+  {
+   "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
+   "heading": "pidfile",
+   "relevant": false
+  },
+  {
+   "hash": "18bb4846176437b51e158abd9970ed00",
+   "heading": "pidfile",
+   "relevant": false
+  },
+  {
+   "hash": "43aa13281025030e04ddf6d9439e3c1f",
+   "heading": "pidfile",
+   "relevant": false
+  },
+  {
+   "excerpt": "post-quantum",
+   "hash": "c33472600b32ace662ab6b5e0b9496d6",
+   "heading": "post-quantum",
+   "relevant": true
+  },
+  {
+   "excerpt": "Syntax Environment Variable",
+   "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
+   "heading": "post-quantum",
+   "relevant": true
+  },
+  {
+   "excerpt": "cloudflared tunnel run --post-quantum <UUID or NAME> TUNNEL_POST_QUANTUM",
+   "hash": "34e86a9e1db27ff822ba269bbfd09138",
+   "heading": "post-quantum",
+   "relevant": true
+  },
+  {
+   "excerpt": "By default, all Cloudflare Tunnel connections (over both quic and http2 ) prefer X25519MLKEM768 pos…",
+   "hash": "2b35de3492fbbe54cc7a2dbc4a260562",
+   "heading": "post-quantum",
+   "relevant": true
+  },
+  {
+   "excerpt": "When the flag is active, cloudflared requires post-quantum key agreement without classical fallback…",
+   "hash": "db6d123ffb899e366a32bffba80ed16a",
+   "heading": "post-quantum",
+   "relevant": true
+  },
+  {
+   "excerpt": "Starting in cloudflared version 2026.5.0, post-quantum key agreements are supported over both the q…",
+   "hash": "27f51b5ba2644ac68070c0afe932ee1b",
+   "heading": "post-quantum",
+   "relevant": true
+  },
+  {
+   "hash": "2ea88c7a30351b12a4dcfc06cdce2af6",
+   "heading": "protocol",
+   "relevant": false
+  },
+  {
+   "hash": "b065c0cdbb3a887f370456db2a668295",
+   "heading": "protocol",
+   "relevant": false
+  },
+  {
+   "hash": "34e556644156581fb569fe2d33819349",
+   "heading": "protocol",
+   "relevant": false
+  },
+  {
+   "hash": "1409d5541005e059a618981eaf256d27",
+   "heading": "protocol",
+   "relevant": false
+  },
+  {
+   "hash": "82b16d0cda15fc0e9d9546898d06fcf0",
+   "heading": "protocol",
+   "relevant": false
+  },
+  {
+   "hash": "c697d2981bf416569a16cfbcdec1542b",
+   "heading": "region",
+   "relevant": false
+  },
+  {
+   "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
+   "heading": "region",
+   "relevant": false
+  },
+  {
+   "hash": "fc8e23d57427236d32822f228f1ef6c7",
+   "heading": "region",
+   "relevant": false
+  },
+  {
+   "hash": "7700785ff8a66450a9ba950a405b8746",
+   "heading": "region",
+   "relevant": false
+  },
+  {
+   "hash": "06dbe215067774c0814d311e1e1a580e",
+   "heading": "region",
+   "relevant": false
+  },
+  {
+   "hash": "fcf7f53846d43d24f6d5fd1074cf0aa9",
+   "heading": "retries",
+   "relevant": false
+  },
+  {
+   "hash": "b065c0cdbb3a887f370456db2a668295",
+   "heading": "retries",
+   "relevant": false
+  },
+  {
+   "hash": "4f5911ebdc6939319f792f837975a29b",
+   "heading": "retries",
+   "relevant": false
+  },
+  {
+   "hash": "b6ba59326e0bb3f5e0c984734a6549dd",
+   "heading": "retries",
+   "relevant": false
+  },
+  {
+   "hash": "2a1073a6e67f0e5f09a5957c659503c6",
+   "heading": "tag",
+   "relevant": false
+  },
+  {
+   "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
+   "heading": "tag",
+   "relevant": false
+  },
+  {
+   "hash": "d440772c547afa9cfaa2058db33db214",
+   "heading": "tag",
+   "relevant": false
+  },
+  {
+   "hash": "a91d5550aa3c7052c421390f41d706eb",
+   "heading": "tag",
+   "relevant": false
+  },
+  {
+   "hash": "3c469e9d6c5875d37a43f353d4f88e61",
+   "heading": "token",
+   "relevant": false
+  },
+  {
+   "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
+   "heading": "token",
+   "relevant": false
+  },
+  {
+   "hash": "8fab9260034c1125f23b90a397799937",
+   "heading": "token",
+   "relevant": false
+  },
+  {
+   "hash": "fd23b6ef07402d0c6ed62528c7c49a05",
+   "heading": "token",
+   "relevant": false
+  },
+  {
+   "hash": "7b25e4476cb11d698f5293887a88e882",
+   "heading": "token-file",
+   "relevant": false
+  },
+  {
+   "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
+   "heading": "token-file",
+   "relevant": false
+  },
+  {
+   "hash": "cfc4b0bc57a1fcb50552fa6286827a45",
+   "heading": "token-file",
+   "relevant": false
+  },
+  {
+   "hash": "d2ae7383f4f4c08201fa7e50c4d02b4a",
+   "heading": "token-file",
+   "relevant": false
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": null,
+ "retrieved_on": "2026-12-27",
+ "url": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/configure-tunnels/run-parameters/"
+}

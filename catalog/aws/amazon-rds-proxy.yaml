@@ -1,0 +1,96 @@
+schema_version: "2.0"
+
+service:
+  id: amazon-rds-proxy
+  name: Amazon RDS Proxy
+  provider: aws
+  category: databases
+  resource_types:
+    - AWS::RDS::DBProxy
+  summary: >-
+    AWS documents that RDS Proxy does not currently support hybrid post-quantum key exchange. Clients that also offer
+    classical groups still connect.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: documented_unsupported
+    status_basis: The RDS Proxy page says it currently does not support hybrid post-quantum named groups.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - rds-proxy
+    algorithms: []
+    connection_scope:
+      supported: []
+      not_covered:
+        - connection: client_to_service
+          detail: Connections through RDS Proxy cannot negotiate a post-quantum key exchange.
+      not_verified:
+        - connection: service_to_service
+          detail: The page does not separately describe key exchange between the proxy and the database.
+    requirements: []
+    fallback:
+      behavior: classical
+      description: >-
+        Clients that offer both kinds of group negotiate a classical one. Clients that offer only post-quantum groups
+        cannot connect.
+    limitations:
+      - >-
+        AWS says post-quantum negotiation applies only to direct connections to the database. This record does not
+        assess those connections.
+
+  - id: tls-1-3
+    name: TLS 1.3
+    type: transport_security
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: prerequisite
+    evidence_status: confirmed
+    evidence_refs:
+      - rds-proxy
+    algorithms: []
+    connection_scope:
+      supported:
+        - connection: client_to_service
+          detail: >-
+            Clients can connect to the proxy with TLS 1.3, even if the database supports only an older version.
+      not_covered: []
+      not_verified: []
+    requirements: []
+    fallback:
+      behavior: older_protocol
+      description: The proxy also supports TLS 1.2.
+    limitations:
+      - TLS 1.3 is required for hybrid key exchange but does not provide it.
+
+configuration:
+  customer_action_required: null
+  configurable: null
+  summary: >-
+    There is no hybrid post-quantum option for RDS Proxy. Keep classical groups enabled in clients that connect through
+    it.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: rds-proxy
+    type: documentation
+    title: RDS Proxy concepts and terminology
+    url: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.howitworks.html
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-26"
+  method: AI-assisted review of the cited public AWS documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes: []

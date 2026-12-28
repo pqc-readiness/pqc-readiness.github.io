@@ -1,0 +1,86 @@
+schema_version: "2.0"
+
+service:
+  id: cloudflare-ipsec
+  name: Cloudflare IPsec (Cloudflare WAN)
+  provider: cloudflare
+  category: networking
+  resource_types: []
+  summary: >-
+    IPsec tunnels support hybrid post-quantum key exchange in IKEv2, combining ML-KEM with Diffie-Hellman group 20.
+    Your device must support it.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum IKEv2 key exchange
+    type: key_exchange
+    protocol: IKEv2
+    protocol_version: null
+    status: generally_available
+    status_basis: >-
+      The tunnel page says post-quantum key agreement with third-party devices is generally available.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - cf-ipsec
+      - cf-products
+    algorithms:
+      - name: DH group 20 + ML-KEM-768
+        class: hybrid_pqc
+      - name: DH group 20 + ML-KEM-1024
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: site_to_gateway
+          detail: IPsec tunnels from compatible third-party devices to Cloudflare's network.
+      not_covered: []
+      not_verified: []
+    requirements:
+      - A device that supports RFC 9370 and the ML-KEM draft for IKEv2.
+      - IKEv2 fragmentation enabled on the device.
+    fallback:
+      behavior: classical
+      description: >-
+        The additional exchange happens only if both peers support it. Devices without support can use Diffie-Hellman
+        group 20.
+    limitations:
+      - >-
+        Cloudflare lists downgrade protection as in progress, so an active attacker with a quantum computer might
+        force a classical exchange.
+      - Post-quantum signatures are not yet available.
+      - Choosing NULL encryption removes the protection.
+
+configuration:
+  customer_action_required: true
+  configurable: true
+  summary: >-
+    Configure your device for ML-KEM-768 with Diffie-Hellman group 20, which Cloudflare recommends. Check the tested
+    vendor list first.
+  policies: []
+  prerequisites:
+    - A compatible router or firewall.
+
+evidence:
+  - id: cf-ipsec
+    type: documentation
+    title: GRE and IPsec tunnels
+    url: https://developers.cloudflare.com/cloudflare-wan/reference/gre-ipsec-tunnels/
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: cf-products
+    type: documentation
+    title: PQC in Cloudflare products
+    url: https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-cloudflare-products/
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-26"
+  method: >-
+    AI-assisted review of the cited public Cloudflare documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes:
+  - >-
+    The Cloudflare One Appliance keys its tunnels over TLS 1.3 instead of IKEv2. It is not assessed in this record.

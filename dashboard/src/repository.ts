@@ -1,0 +1,15 @@
+import type { ServiceRecord } from './types'
+
+// The deploy workflow sets VITE_REPO_URL. Without it, links to the repository are hidden.
+export function repositoryUrl(value: unknown = import.meta.env.VITE_REPO_URL): string | null {
+  return typeof value === 'string' && /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+$/.test(value) ? value : null
+}
+
+export function reportUrl(repo: string, { service }: ServiceRecord): string {
+  const query = new URLSearchParams({ template: 'correction.yml', title: `[Correction] ${service.name}`, record: `${service.provider}/${service.id}` })
+  return `${repo}/issues/new?${query}`
+}
+
+export function editUrl(repo: string, { service }: ServiceRecord): string {
+  return `${repo}/edit/main/catalog/${service.provider}/${service.id}.yaml`
+}

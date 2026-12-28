@@ -13,12 +13,12 @@ If the button is missing, open an issue asking for a private contact, without an
 ## In scope
 
 - The dashboard, scripts, workflows and dependencies in this repository
-- Ways to publish a false status without review
+- Ways to publish a false status without review, or a link to an unapproved site on the news page
 
 Only the latest version on `main` is supported.
 
 ## Somewhere else
 
-- **Azure or Microsoft vulnerabilities:** report them to the [Microsoft Security Response Center](https://msrc.microsoft.com/).
+- **Vulnerabilities in a cloud service:** report them to that provider, not here.
 - **Incorrect catalog records:** open a normal issue with a link to the official page.
 - **Confidential information in the catalog:** report it privately, as described above.

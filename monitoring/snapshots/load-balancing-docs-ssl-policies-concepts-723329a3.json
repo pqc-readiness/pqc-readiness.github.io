@@ -1,0 +1,615 @@
+{
+ "blocks": [
+  {
+   "hash": "e4e6dc7b8641d6e800e29e24f2e2c29b",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "excerpt": "In this document, the term SSL refers to both the Secure Sockets Layer (SSL) and Transport Layer Se…",
+   "hash": "6e334aa00f6c9acf48ec9f05d62e204a",
+   "heading": "SSL policies overview",
+   "relevant": true
+  },
+  {
+   "excerpt": "An SSL policy defines the TLS features, such as protocol versions and cipher suites, that are suppo…",
+   "hash": "dc8356366c00abd0101a78f6c0573079",
+   "heading": "SSL policies overview",
+   "relevant": true
+  },
+  {
+   "excerpt": "Each predefined profile of an SSL policy specifies a set of TLS capabilities that the load balancer…",
+   "hash": "aefa29182e24b4671e9e518487ae7ecf",
+   "heading": "SSL policies overview",
+   "relevant": true
+  },
+  {
+   "excerpt": "Feature support by TLS and SSL version Cipher suites for TLS 1.2 and earlier by predefined profile",
+   "hash": "dcb6efdd635d3d9b304bd7cf6cf97a36",
+   "heading": "SSL policies overview",
+   "relevant": true
+  },
+  {
+   "hash": "58be0256fa50b1e20f73d4c40b4f1cfc",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "45bd1284261db1f6a3cc1d604dd7a598",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "6a2a8d75665b0aab12d436e8db3f989c",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "0ca690b0ee6fadada1a5ddd44d5931ac",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "6a18f919b731b5206868e33d9c6d5c62",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "1b6c4a19ea29af21dd6c981913d9635a",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "6cef8a3526cf781d5f2a2a5947946398",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "7182f7e3f26b1ee0685762e015a5c0e1",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "3c8aad669a2e406ba54d788816814dee",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "bb3b88413bb0664cc0020c3f7aff9077",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "2915b8c193cd26788d4a6eb270680581",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "672925269aa696c1ddcf5e8009c8b3c3",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "7cda988f7f2ae034cd4c8c58eb3879bf",
+   "heading": "SSL policies overview",
+   "relevant": false
+  },
+  {
+   "hash": "df3af55785f445d337c7c143a22547c5",
+   "heading": "Creating an SSL policy",
+   "relevant": false
+  },
+  {
+   "hash": "68d555d9bfd01b224dc634bc2041b3cc",
+   "heading": "Creating an SSL policy",
+   "relevant": false
+  },
+  {
+   "hash": "73057334daa5eab3e0e425022d0a5e48",
+   "heading": "Creating an SSL policy",
+   "relevant": false
+  },
+  {
+   "hash": "fd48067831f737831e940583e6240343",
+   "heading": "Creating an SSL policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "post-quantum key exchange setting , which specifies when post-quantum key exchange is enabled on th…",
+   "hash": "5f87bfdfef5b0308be7981a9941eb2d2",
+   "heading": "Creating an SSL policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "When connecting to the load balancer, the clients advertise the TLS protocol versions, cipher suite…",
+   "hash": "3702372ddf764821df07c284c8ef6968",
+   "heading": "Creating an SSL policy",
+   "relevant": true
+  },
+  {
+   "hash": "894c2da3dca8448a00d0cd6038bf6445",
+   "heading": "Predefined profiles",
+   "relevant": false
+  },
+  {
+   "hash": "3cd7f208e28ffdf32f60d9201da8e22d",
+   "heading": "Predefined profiles",
+   "relevant": false
+  },
+  {
+   "hash": "ae643bb0a30352b1e0fe29d04c0f3cbb",
+   "heading": "Predefined profiles",
+   "relevant": false
+  },
+  {
+   "hash": "ae38ec9952336d73ceeef6cf1eab8e3e",
+   "heading": "Predefined profiles",
+   "relevant": false
+  },
+  {
+   "hash": "7e19a1ee6b17bab74ed2377adb5aae83",
+   "heading": "Predefined profiles",
+   "relevant": false
+  },
+  {
+   "hash": "0cd3e8e4158ef44703a6e083bdb8a1b3",
+   "heading": "Predefined profiles",
+   "relevant": false
+  },
+  {
+   "hash": "62c6be58ea97c192eb998b733ede16f1",
+   "heading": "Custom profile",
+   "relevant": false
+  },
+  {
+   "excerpt": "The COMPATIBLE , MODERN , and RESTRICTED profiles differ in the set of cipher suites they support w…",
+   "hash": "8aebdb3362d811722e400eb24c29bc3f",
+   "heading": "Custom profile",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can also create a CUSTOM profile and specify individually the cipher suites that the load balan…",
+   "hash": "dd25716c5675f6dcc69a8a2d8fcea854",
+   "heading": "Custom profile",
+   "relevant": true
+  },
+  {
+   "hash": "977b90af3f8b62b6f6f64682f4a80417",
+   "heading": "Behavior when no SSL policy is specified",
+   "relevant": false
+  },
+  {
+   "hash": "097040a4624dee2faace9bc60a77b490",
+   "heading": "Behavior when no SSL policy is specified",
+   "relevant": false
+  },
+  {
+   "hash": "1e063e517e45d6f74350743fb1438868",
+   "heading": "Behavior when no SSL policy is specified",
+   "relevant": false
+  },
+  {
+   "hash": "ba2430f9ce6b8ea83e2e40a1705bb42d",
+   "heading": "Behavior when no SSL policy is specified",
+   "relevant": false
+  },
+  {
+   "hash": "235ba1bff76fd569c8a15b0b898bd2e6",
+   "heading": "TLS version support",
+   "relevant": false
+  },
+  {
+   "excerpt": "Note that a profile can indirectly restrict the versions of TLS that the load balancer can negotiat…",
+   "hash": "25b7534fec09e7125cea6f79f2d8d665",
+   "heading": "TLS version support",
+   "relevant": true
+  },
+  {
+   "hash": "932870b330a4c64349e15378f9cb7308",
+   "heading": "TLS version support",
+   "relevant": false
+  },
+  {
+   "hash": "1488cb7d0dd80c738e4f72f14194811a",
+   "heading": "TLS version support",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLS 1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS version support",
+   "relevant": true
+  },
+  {
+   "hash": "f6668e056b7ad94a6e168dbd9eb0755d",
+   "heading": "TLS version support",
+   "relevant": false
+  },
+  {
+   "hash": "522c3036292de74e7b056e131d1b8b0c",
+   "heading": "TLS version support",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLS 1.2 and earlier The profile used by the SSL policy controls which cipher suites are used with T…",
+   "hash": "f64d49ababe965eab804493e94c05f8f",
+   "heading": "TLS version support",
+   "relevant": true
+  },
+  {
+   "hash": "94caa78367c1853ee9a9aff0ccea3f9b",
+   "heading": "TLS version support",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cipher suites for TLS 1.2 and earlier",
+   "hash": "9e6820b461656cb62bf6322e811d0acc",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table shows cipher suites for TLS 1.2 and earlier that are included in each predefine…",
+   "hash": "fb2b2f21e106a4a9f84585c5a928653c",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "IANA value Feature COMPATIBLE MODERN RESTRICTED FIPS_202205",
+   "hash": "8874a57299ea530c9150fdec0d727edc",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0xCCA9 TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256 Yes Yes Yes No",
+   "hash": "56d5a1670318a3534bb526338c6caef7",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0xCCA8 TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256 Yes Yes Yes No",
+   "hash": "2257b11364b253c8075c8c8fb2bdb150",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0xC02B TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256 Yes Yes Yes Yes",
+   "hash": "aec5d65030b24ef2f2763455c4012e13",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0xC02F TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256 Yes Yes Yes Yes",
+   "hash": "3fbbe986b1d8eeab2b59bbfe456e37a9",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0xC02C TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384 Yes Yes Yes Yes",
+   "hash": "ed24e9c004068e9e1e9f00642c82b3bc",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0xC030 TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 Yes Yes Yes Yes",
+   "hash": "4bd62c6f4a6945fca1cbd73c5cb729de",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0xC009 TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA Yes Yes No No",
+   "hash": "c42f866791d27d1a9376b439951a0412",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0xC013 TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA Yes Yes No No",
+   "hash": "5e0309b21c199d728a5473b58bf27237",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0xC00A TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA Yes Yes No No",
+   "hash": "13879e4450eab49978c9034169e46a31",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0xC014 TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA Yes Yes No No",
+   "hash": "3d9a4dfa6e0205403f2a760e4247dea6",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0x009C TLS_RSA_WITH_AES_128_GCM_SHA256 Yes No No No",
+   "hash": "cf621e238c01020f030e2427fa5eb74f",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0x009D TLS_RSA_WITH_AES_256_GCM_SHA384 Yes No No No",
+   "hash": "4ff963f904a836c3a73bde62d4d6856b",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0x002F TLS_RSA_WITH_AES_128_CBC_SHA Yes No No No",
+   "hash": "b8d7340768ad16b04635e2e43633e367",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0x0035 TLS_RSA_WITH_AES_256_CBC_SHA Yes No No No",
+   "hash": "ad6b85deed8b14666aa2ebd578570d08",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "0x000A TLS_RSA_WITH_3DES_EDE_CBC_SHA Yes No No No",
+   "hash": "86692c0982542401566902e62e66783c",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "hash": "4968c4a9934e5c83ae5273e1b6d80085",
+   "heading": "FIPS_202205 profile details",
+   "relevant": false
+  },
+  {
+   "excerpt": "The FIPS_202205 profile restricts the load balancer to use a set of TLS capabilities that is intend…",
+   "hash": "7bee4c3bedf7e25a9fe4f6cebf0e85d9",
+   "heading": "FIPS_202205 profile details",
+   "relevant": true
+  },
+  {
+   "excerpt": "If the TLS connection uses TLS 1.2, only the following cipher suites are allowed:",
+   "hash": "9172dc16d8bc32cb744c5e99b7782da1",
+   "heading": "FIPS_202205 profile details",
+   "relevant": true
+  },
+  {
+   "hash": "8a4ea37c88748b5f37f6cea9a9ddef1f",
+   "heading": "FIPS_202205 profile details",
+   "relevant": false
+  },
+  {
+   "hash": "4461ca27d3b957a7468b0e1683e59a4b",
+   "heading": "FIPS_202205 profile details",
+   "relevant": false
+  },
+  {
+   "hash": "9d1763ddbc03e0aee9bc09a1902c2312",
+   "heading": "FIPS_202205 profile details",
+   "relevant": false
+  },
+  {
+   "hash": "667e733bcbfe14133988672e2cbe43c5",
+   "heading": "FIPS_202205 profile details",
+   "relevant": false
+  },
+  {
+   "excerpt": "If the TLS connection uses TLS 1.3, only the following cipher suites are allowed:",
+   "hash": "0c22e3778d004d08294daf13b1485810",
+   "heading": "FIPS_202205 profile details",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "FIPS_202205 profile details",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "FIPS_202205 profile details",
+   "relevant": false
+  },
+  {
+   "excerpt": "For key exchange, only secp256r1 and secp384r1 are allowed. If post-quantum key exchange is enabled…",
+   "hash": "81a7ebb415d461617647a69fcafde3b4",
+   "heading": "FIPS_202205 profile details",
+   "relevant": true
+  },
+  {
+   "hash": "3f86837b0c1fcc3765c9fd5748cb5406",
+   "heading": "FIPS_202205 profile details",
+   "relevant": false
+  },
+  {
+   "hash": "5a73d50ed61ac887c20c7069cba83222",
+   "heading": "FIPS_202205 profile details",
+   "relevant": false
+  },
+  {
+   "excerpt": "With ECDSA certificates, ecdsa_secp256r1_sha256 or ecdsa_secp384r1_sha384 .",
+   "hash": "2df15c0975c33137160fe9142d8515ce",
+   "heading": "FIPS_202205 profile details",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key exchange",
+   "hash": "ef147c210d7772b58e4a7111c4f7e208",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key exchange protects against certain threats to TLS security posed by quantum computi…",
+   "hash": "959df1f3cfe4fd3e2e2c3a9ec93e2ffd",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "The particular form of post-quantum key exchange supported by Google Cloud load balancers is X25519…",
+   "hash": "e90704e454459af80e8aa1111caf726b",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519MLKEM768 key exchange is enabled by default on all load balancers that support SSL policies .",
+   "hash": "8a4684d2aeb18e75e858359dc33ccd8f",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "With post-quantum key exchange, consider the following behavior:",
+   "hash": "35578afc7c33233df27e328c00c8965d",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "When post-quantum key exchange is enabled, the load balancer uses X25519MLKEM768 key exchange when…",
+   "hash": "66f9e29584ccabe29ad20a35f1891a36",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key exchange is supported only for frontend TLS connections, that is, for connections…",
+   "hash": "59e393950c889e81df26f91361c29aed",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key exchange can be enabled with any of the SSL policy profiles, and any minimum TLS v…",
+   "hash": "c90bf81920fd926bb89bbebd95ae566a",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key exchange modes",
+   "hash": "68960d48ec9b8e012f1b1a77964cc46e",
+   "heading": "Post-quantum key exchange modes",
+   "relevant": true
+  },
+  {
+   "excerpt": "The post-quantum key exchange setting lets you specify one of the following:",
+   "hash": "19f936104f813b6ec84c96fa1369893e",
+   "heading": "Post-quantum key exchange modes",
+   "relevant": true
+  },
+  {
+   "excerpt": "ENABLED or DEFAULT . The load balancer uses X25519MLKEM768 key exchange with clients that advertise…",
+   "hash": "f895d746b728f46d77b7da1d38c2ce05",
+   "heading": "Post-quantum key exchange modes",
+   "relevant": true
+  },
+  {
+   "excerpt": "DEFERRED . The load balancer disallows X25519MLKEM768 key exchange until October 2027.",
+   "hash": "c92c1e34850006ca52ff40149132b2be",
+   "heading": "Post-quantum key exchange modes",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following timeline shows the planned rollout of the post-quantum key exchange support for load…",
+   "hash": "f2906f87ba16c9666086afc9ee2438c6",
+   "heading": "Post-quantum key exchange modes",
+   "relevant": true
+  },
+  {
+   "excerpt": "Timeline Post-quantum key exchange status",
+   "hash": "682d8b598f8c3cb0796ac9575d850461",
+   "heading": "Post-quantum key exchange modes",
+   "relevant": true
+  },
+  {
+   "excerpt": "Since October 2026 Enabled by default, disabled when set to DEFERRED",
+   "hash": "3147bfc6ad30ff62815d97e1573060b1",
+   "heading": "Post-quantum key exchange modes",
+   "relevant": true
+  },
+  {
+   "excerpt": "After October 2027 Enabled always",
+   "hash": "f5278301beff8fd4cdc417858cfe6822",
+   "heading": "Post-quantum key exchange modes",
+   "relevant": true
+  },
+  {
+   "excerpt": "For more information about how to create an SSL policy with post-quantum key exchange, see Create S…",
+   "hash": "ffe9179cc28d0c71d700735417fead65",
+   "heading": "Post-quantum key exchange modes",
+   "relevant": true
+  },
+  {
+   "hash": "d4cbd1f4edec05cf74ec045a68cfb01e",
+   "heading": "Cross-project SSL policy referencing",
+   "relevant": false
+  },
+  {
+   "hash": "8aca7aadb63281e0ab0617be683aac4c",
+   "heading": "Cross-project SSL policy referencing",
+   "relevant": false
+  },
+  {
+   "hash": "e2ccbe6df716595a3d241807e9b987fe",
+   "heading": "Cross-project SSL policy referencing",
+   "relevant": false
+  },
+  {
+   "hash": "45bd1284261db1f6a3cc1d604dd7a598",
+   "heading": "Cross-project SSL policy referencing",
+   "relevant": false
+  },
+  {
+   "hash": "0ca690b0ee6fadada1a5ddd44d5931ac",
+   "heading": "Cross-project SSL policy referencing",
+   "relevant": false
+  },
+  {
+   "hash": "6a18f919b731b5206868e33d9c6d5c62",
+   "heading": "Cross-project SSL policy referencing",
+   "relevant": false
+  },
+  {
+   "hash": "50a5a7b069380969ed338aaf203adde8",
+   "heading": "Cross-project SSL policy referencing",
+   "relevant": false
+  },
+  {
+   "hash": "7182f7e3f26b1ee0685762e015a5c0e1",
+   "heading": "Cross-project SSL policy referencing",
+   "relevant": false
+  },
+  {
+   "hash": "3c8aad669a2e406ba54d788816814dee",
+   "heading": "Cross-project SSL policy referencing",
+   "relevant": false
+  },
+  {
+   "hash": "b83239e466b5caf87775ab2c6612f434",
+   "heading": "Cross-project SSL policy referencing",
+   "relevant": false
+  },
+  {
+   "hash": "d457d71a9f4665d3398627751bdd9621",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "1538bf98002a3ca0e5bb6eeb1ad789c8",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "48ec2f01e925f7692432c07d1f905b2b",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "512eb35161d0c0cf18dc4e43cd4c06c6",
+   "heading": "What's next",
+   "relevant": false
+  },
+  {
+   "hash": "8c5e40a66de50a1380651ac885bc339e",
+   "heading": "What's next",
+   "relevant": false
+  },
+  {
+   "hash": "1cf829fc79ec32574dae0bacdc832fe0",
+   "heading": "What's next",
+   "relevant": false
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": "Thu, 17 Dec 2026 11:00:17 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.cloud.google.com/load-balancing/docs/ssl-policies-concepts"
+}

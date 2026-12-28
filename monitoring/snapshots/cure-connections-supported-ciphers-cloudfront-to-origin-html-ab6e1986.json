@@ -1,0 +1,217 @@
+{
+ "blocks": [
+  {
+   "hash": "e2f4459c3738d8e7cf75eb494568b06f",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "154c64e4d861f21f0cd6c1f39d44987c",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "6bde734022cd4fb0521eb62d1a3a1caa",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "excerpt": "For ciphers with elliptic curve key exchange algorithms, CloudFront supports the following elliptic…",
+   "hash": "0b482aefe73adbc3be0d5b3bf8e3011f",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "prime256v1",
+   "hash": "ec970efa473aa2fa98f0383ada1a4034",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "secp384r1",
+   "hash": "bab1292f46afdcfc9425b529bf108e58",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519",
+   "hash": "da2508c14e0597af040af12819967a87",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "hash": "cc459b67334324db6f39f5a5592e4652",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "f62767eb4807a7519aa17858f9970388",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384 TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+   "hash": "f00b913da2ddc599301b20c3bb3a4059",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384 TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384",
+   "hash": "81c3be195d48cc4965a16cfab1ed3c22",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA",
+   "hash": "5e7e626841d538e3cdaa135fc655f825",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256 TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+   "hash": "9661f2e4de5f9eccd0773d8b964c5316",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256 TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256",
+   "hash": "e6a60d603cceedd5d5356ec37b220c88",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA",
+   "hash": "6cb59a34df5a8dce859e0c858f6e4c9d",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "hash": "f438735841dbefbf617bf2110306c8a4",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384 TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+   "hash": "c1514b6482a66196cea2a93257990b8f",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384 TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384",
+   "hash": "cba0e07a31d4cccdf6453cf1d2c4bf78",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+   "hash": "673b2db5d5ed5189939cb1d151cae03c",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256 TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+   "hash": "389b1261f038ae558d222d9157948112",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256 TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256",
+   "hash": "c501015a62f1576cbc9ad55b82eba9dd",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+   "hash": "046c9c9390c1f6a91da985f70b745705",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA TLS_RSA_WITH_AES_256_CBC_SHA",
+   "hash": "745f02ac2129ac73a3f0ad609493b5dd",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA TLS_RSA_WITH_AES_128_CBC_SHA",
+   "hash": "3e0b53de23cf0df96df3ec27fd84029f",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": true
+  },
+  {
+   "hash": "356b8e13671b16e34cae4d48fdb589b0",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "a5452061bb4e25983ae2d9cc95801788",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "cf62980cc4e11e37a9a475f2bca65c56",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "33db30d48dc7341886c5a3bafc352aa1",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "24fba6211c9db718f1de65d3fa8656fe",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "796ac1e1e3b571bc9619e4be9b9312dd",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "21d165fc6e135af8123597a951143558",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "05444052a7c6c5610501e333ad13a01c",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "3503f982317189f0676eebd351f04562",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "45187eb51580fb7796fd43ef43509347",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "5b65037cfa81193b7374a65743d0bf43",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "a3c0d6403b820a40cbe51b4fb44a5980",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "d4b3b9d198194e12cac9490361c5d6f7",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  },
+  {
+   "hash": "5d1c81b3025b39dea8b36d85da715811",
+   "heading": "Supported protocols and ciphers between CloudFront and the origin",
+   "relevant": false
+  }
+ ],
+ "etag": "\"qQNJk1XAMHavW0xe1s3P/sWyQk0=-gzip\"",
+ "extractor_version": 1,
+ "last_modified": "Fri, 25 Dec 2026 12:58:27 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/secure-connections-supported-ciphers-cloudfront-to-origin.html"
+}

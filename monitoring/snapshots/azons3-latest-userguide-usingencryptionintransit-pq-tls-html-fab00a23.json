@@ -1,0 +1,201 @@
+{
+ "blocks": [
+  {
+   "excerpt": "Using hybrid post-quantum TLS with Amazon S3",
+   "hash": "bfda23911a452eb7e1dc84e9b1ac9817",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon S3 supports a hybrid post-quantum key exchange option for the TLS network encryption protoco…",
+   "hash": "937623695bb6d5a05203b2b77605cf25",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "If you’re developing applications that rely on the long-term confidentiality of data passed over a…",
+   "hash": "f3ebb447838e3b2220a8f97d4d951ab4",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Supported endpoint types and AWS Regions",
+   "hash": "d2c54696f5506c592cf96b488bdf023a",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum TLS for Amazon S3 is available in all AWS Regions. For a list of S3 endpoints for each…",
+   "hash": "4f22944fa0633d67ace326ecbfa591ae",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid post-quantum TLS is supported for all S3 endpoints except for Multi-Region Access Points.",
+   "hash": "03e92a4e28c95b9e0a841ed5b9b50c5b",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Using hybrid post-quantum TLS with Amazon S3",
+   "hash": "bfda23911a452eb7e1dc84e9b1ac9817",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "You must configure the client that makes requests to Amazon S3 to support hybrid post-quantum TLS.…",
+   "hash": "8aff671bc354cec8edb488a4216b9670",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Encryption in Transit",
+   "hash": "add3a0da77969f0dc4d12618f32a0bc4",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid post-quantum TLS is only used for encryption in transit. This protects your data while it is…",
+   "hash": "cf9ee3dd9a0d1b6c3e9ffc9272d466a4",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Supported Clients",
+   "hash": "687383bf1d5736a77b1e61d377801c07",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "The use of hybrid post-quantum TLS requires using a client that supports this functionality. AWS SD…",
+   "hash": "88af02b5fea0acdc3115acae5c451a18",
+   "heading": "Using hybrid post-quantum TLS with Amazon S3",
+   "relevant": true
+  },
+  {
+   "excerpt": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "hash": "75ccfe21bb51aebfc0cadaec4fe47a97",
+   "heading": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS CloudTrail records the key exchange used for each request to Amazon S3 in the keyExchange field…",
+   "hash": "fd772e4db58e73b5300d3830d0bb3792",
+   "heading": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "relevant": true
+  },
+  {
+   "excerpt": "The keyExchange field contains one of the following values:",
+   "hash": "39098c74f6e9849a511bd37472ff9597",
+   "heading": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "relevant": true
+  },
+  {
+   "excerpt": "Value Meaning",
+   "hash": "8ae758f6d377d4ff80b845dc801f4baa",
+   "heading": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519MLKEM768 Hybrid post-quantum key exchange (X25519 with ML-KEM-768), TLS 1.3",
+   "hash": "1823b2ba791e0b8f1301c34bc8ecdc4a",
+   "heading": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "relevant": true
+  },
+  {
+   "excerpt": "SecP256r1MLKEM768 Hybrid post-quantum key exchange (P-256 with ML-KEM-768), TLS 1.3",
+   "hash": "2fc4998af935e9d088a71260d6e8cd62",
+   "heading": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "relevant": true
+  },
+  {
+   "excerpt": "x25519 Classical elliptic curve key exchange, TLS 1.3 or TLS 1.2",
+   "hash": "402f244bfcd29288c3d30215efc4850f",
+   "heading": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "relevant": true
+  },
+  {
+   "excerpt": "secp256r1 , secp384r1 Classical elliptic curve key exchange, TLS 1.3 or TLS 1.2",
+   "hash": "90db9736286409e2c5ce9c97525d42b7",
+   "heading": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following example shows the tlsDetails element of a CloudTrail event for a request that used hy…",
+   "hash": "e62e8542adabd38d28ad9349073e2ef6",
+   "heading": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "relevant": true
+  },
+  {
+   "excerpt": "{ \"eventVersion\": \"1.11\", \"eventSource\": \"s3.amazonaws.com\", \"eventName\": \"ListBuckets\", \"awsRegion…",
+   "hash": "c1865f8abdb85de52827595a8e45e829",
+   "heading": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon S3 server access logs record the TLS version and cipher suite for each request, but not the…",
+   "hash": "79ad5dfb9a1c4a0727997cac448e1866",
+   "heading": "Verifying hybrid post-quantum TLS with AWS CloudTrail",
+   "relevant": true
+  },
+  {
+   "excerpt": "Learn more about post-quantum TLS",
+   "hash": "d5ddd14e82796f22bfb2ac2170cfba6a",
+   "heading": "Learn more about post-quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For more information about using hybrid post-quantum TLS, see the following resources.",
+   "hash": "43b91e52a19a09ac5574a1c1c6d56ee0",
+   "heading": "Learn more about post-quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "To learn about post-quantum cryptography at AWS, including links to blog posts and research papers,…",
+   "hash": "457ae8fa3c2b663ea53cd87a4c751931",
+   "heading": "Learn more about post-quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For information about s2n-tls, see Introducing s2n-tls, a New Open Source TLS Implementation and Us…",
+   "hash": "3451c4f62d6ada79ad7b68a20a461abf",
+   "heading": "Learn more about post-quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For information about the AWS Common Runtime HTTP Client, see Configuring the AWS CRT-based HTTP cl…",
+   "hash": "15d799cd02743ba96b6e742ef4fc42ca",
+   "heading": "Learn more about post-quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For information about the post-quantum cryptography project at the National Institute for Standards…",
+   "hash": "a9bb4998df86fc41de7f59ada425c3d2",
+   "heading": "Learn more about post-quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For information about NIST post-quantum cryptography standardization, see NIST's Post-Quantum Crypt…",
+   "hash": "f3a0b04e22472075f4e252c3b0b95de0",
+   "heading": "Learn more about post-quantum TLS",
+   "relevant": true
+  }
+ ],
+ "etag": "\"6LBJQu6WdNVcFMxYSGl/6MoDfck=-gzip\"",
+ "extractor_version": 1,
+ "last_modified": "Fri, 25 Dec 2026 12:58:34 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryptionInTransit.PQ-TLS.html"
+}

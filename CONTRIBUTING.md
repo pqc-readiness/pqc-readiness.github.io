@@ -4,7 +4,7 @@ Corrections and new services are welcome. Accuracy matters more than coverage: a
 
 ## What a catalog change must include
 
-1. **An official public Microsoft page** that supports the claim
+1. **A public page from the provider itself** that supports the claim
 2. **The exact capability**, such as "hybrid key exchange for inbound TLS", not "PQC support"
 3. **The availability status** the page states
 4. **The algorithms** it names
@@ -24,7 +24,20 @@ Corrections and new services are welcome. Accuracy matters more than coverage: a
 
 ## Review
 
-A maintainer reads the cited pages before any catalog change is published. Passing checks are necessary but not enough. No workflow changes a status.
+- Someone other than the author reads the cited pages and approves the change. Passing checks are necessary but not enough.
+- Provider employees are welcome. Say who you work for, and someone from outside that company approves.
+- AI can help draft a record, but a person checks every claim. AI cannot approve one.
+- No workflow changes a status.
+- We do not score or rank providers.
+
+## Good first contributions
+
+Look for issues labeled **good first issue**, or pick one of these:
+
+- Review one record against its pages and add your GitHub username as `reviewed_by`.
+- Re-check a record marked "check due".
+- Fix a link that moved.
+- Check whether a "not publicly confirmed" service now has a page that confirms it.
 
 ## Code changes
 

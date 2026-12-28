@@ -1,0 +1,608 @@
+{
+ "blocks": [
+  {
+   "hash": "c17b0b2f96c64e311794a53ee57c9925",
+   "heading": "RDS Proxy concepts and terminology",
+   "relevant": false
+  },
+  {
+   "hash": "47f1fe22dcbc43f63aac3cae8792dd27",
+   "heading": "RDS Proxy concepts and terminology",
+   "relevant": false
+  },
+  {
+   "hash": "4ab5491fe487e07d386f1b5ff73a72c1",
+   "heading": "RDS Proxy concepts and terminology",
+   "relevant": false
+  },
+  {
+   "hash": "478c999ff2171a4684c92bb12e7cc5b6",
+   "heading": "RDS Proxy concepts and terminology",
+   "relevant": false
+  },
+  {
+   "hash": "c0e6c95d8907e109b4cd79af51c5cb6c",
+   "heading": "RDS Proxy concepts and terminology",
+   "relevant": false
+  },
+  {
+   "hash": "f013aa4b8daf3e2242eafa6c635e1ea3",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "2ef21726dffb83c18c4580361ca37394",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "5648a573eb3cad254e96480bc3f7a69f",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "5d1a93c3e2e3a357b490624f1a7f2644",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "4d05c36518eb501154e18c5b8eac3e97",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "81dc075c3d55230215300137991a25f9",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "2ef21726dffb83c18c4580361ca37394",
+   "heading": "Overview of RDS Proxy concepts",
+   "relevant": false
+  },
+  {
+   "hash": "918bec92ead5693c0d0809da419ff84a",
+   "heading": "Overview of RDS Proxy concepts",
+   "relevant": false
+  },
+  {
+   "hash": "f5ac2736264e874255aeab7d6856f285",
+   "heading": "Overview of RDS Proxy concepts",
+   "relevant": false
+  },
+  {
+   "hash": "c5a96c60f6445377b6dad9d8fd026354",
+   "heading": "Overview of RDS Proxy concepts",
+   "relevant": false
+  },
+  {
+   "hash": "f406e3c99f74dd0892bfca5dad7c2c4f",
+   "heading": "Overview of RDS Proxy concepts",
+   "relevant": false
+  },
+  {
+   "hash": "d4db840a0304c8e669158bfd268b758c",
+   "heading": "Overview of RDS Proxy concepts",
+   "relevant": false
+  },
+  {
+   "hash": "98a5c17a025b0803db2fe45dae4a0091",
+   "heading": "Overview of RDS Proxy concepts",
+   "relevant": false
+  },
+  {
+   "hash": "8f120b8acdb385c9f6495d97116125a0",
+   "heading": "Overview of RDS Proxy concepts",
+   "relevant": false
+  },
+  {
+   "hash": "598497b174114a0bc8190498cc0ff03c",
+   "heading": "Overview of RDS Proxy concepts",
+   "relevant": false
+  },
+  {
+   "hash": "cccf0d6b13656c3912f6e67f5a0277c9",
+   "heading": "Overview of RDS Proxy concepts",
+   "relevant": false
+  },
+  {
+   "hash": "5648a573eb3cad254e96480bc3f7a69f",
+   "heading": "Connection pooling",
+   "relevant": false
+  },
+  {
+   "hash": "ce97ce3a2b6e49508c9c1458d3ee191e",
+   "heading": "Connection pooling",
+   "relevant": false
+  },
+  {
+   "hash": "269d9d8a71723d332c1aec4711658fd5",
+   "heading": "Connection pooling",
+   "relevant": false
+  },
+  {
+   "hash": "5d1a93c3e2e3a357b490624f1a7f2644",
+   "heading": "RDS Proxy security",
+   "relevant": false
+  },
+  {
+   "hash": "93c04938d6caef198b4076c692ff777b",
+   "heading": "RDS Proxy security",
+   "relevant": false
+  },
+  {
+   "excerpt": "RDS Proxy can act as an additional layer of security between client applications and the underlying…",
+   "hash": "608bc55db38b90b0778dc4117e99e11c",
+   "heading": "RDS Proxy security",
+   "relevant": true
+  },
+  {
+   "hash": "a1756c5b581b7739f2390abab8649d1c",
+   "heading": "RDS Proxy security",
+   "relevant": false
+  },
+  {
+   "hash": "8d14563f52695d5f4379f9c0c949907b",
+   "heading": "RDS Proxy security",
+   "relevant": false
+  },
+  {
+   "hash": "414bcbf28415605ab68826caf63b6094",
+   "heading": "RDS Proxy security",
+   "relevant": false
+  },
+  {
+   "hash": "ec076e3f53e93b03a79622d7ee1f08b5",
+   "heading": "RDS Proxy security",
+   "relevant": false
+  },
+  {
+   "hash": "d099fe958bce9d465c12d49f35a8f2d0",
+   "heading": "Using IAM with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "7ed93b720a98be7be371f4b5452c5661",
+   "heading": "Using IAM with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "7947c60aed1838d625b41571839d92b6",
+   "heading": "Using IAM with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "e60c4a75462b31391104fc14f7fb41ec",
+   "heading": "Using IAM with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "d5a008143a344fda988a7fbf1c04d442",
+   "heading": "Using IAM with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "adcfb78e4ebaceff6e661eef446cf90a",
+   "heading": "Using IAM with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "1bf56167849f5f224d543dc2e559bf6f",
+   "heading": "Using IAM with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "3e5b555d1ac0bf6d0d5d911314a8d578",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "2142e3b78ec3d26df5b4355ad5272779",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "845ef21964bb31dcc8416f85cfba66c1",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "3ae1eefd81a1956ccc65c6d94d4d9d39",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "00891cf184330a8c20014990295da2f0",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "035e3f307ab961cb919b38fe2137cf27",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "b9833e6520e1ee702f82769071f048fc",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "6f2b0b7f40dd45e5a9c385288d9e2a9e",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "03eb0d0cd7cb98954c2b7b670d126baf",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "fc0d6433adb230b7f8e6b96497cb1740",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "35af1308cec0b2124464d3fa06971b8e",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "166920176066a52a0048d24e2ed13e48",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "17eb3c0168d0d7b21ede5481150f1723",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "35b3688c20434421f35d9bad5805a659",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "d0a3630555bbec7fc05a98d311c23b00",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "9837f5ff71ded9bde9d5a9f8c3343a7b",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "e8ed2045f9fc1d6f14ab53cceeede59e",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "55d67224dab073b867cc467b6ae2d7df",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "ab14fe475fe9a73701de1517901a837f",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "4865e5fd2ef4b61ccfa6dc3820a76311",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "90d3ee2d5f7457b5215f355c7f84cd90",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "hash": "7741ad2cf8fdc5da79dda8fa12c37334",
+   "heading": "Using TLS/SSL with RDS Proxy",
+   "relevant": false
+  },
+  {
+   "excerpt": "Custom Cipher Suite Support in RDS Proxy",
+   "hash": "51b55eaf5d10a81a700280d7d6fe989c",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS cipher suites are standardized combinations of cryptographic algorithms used to secure client-s…",
+   "hash": "38addd6b71e31a4d215974ac8714d88b",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "RDS/Aurora MySQL and MariaDB",
+   "hash": "765c1f2603d90c28065d55f24ff51614",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom cipher suites can be configured through parameter groups using:",
+   "hash": "e634cdac927e5f398f9bc4fa44cf0d5d",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ssl_cipher – for TLS 1.2 connections",
+   "hash": "53bfe6a3b8c28d4c5891352c7dd056fd",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "tls_ciphersuites – for TLS 1.3 connections",
+   "hash": "5cf0301fd87c80b02eb388e09bdbe249",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "For cipher suites supported by the engines, see Configuring cipher suites for Aurora MySQL .",
+   "hash": "2a280d4a5da03fa26e9c733b7595efe1",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "RDS/Aurora PostgreSQL",
+   "hash": "8beb543f62254002054cd61be5445e4d",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom cipher suites can be configured through parameter groups using:",
+   "hash": "e634cdac927e5f398f9bc4fa44cf0d5d",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ssl_ciphers – for TLS 1.2 connections. In Aurora PostgreSQL 17, this can also include TLS 1.3 ciphe…",
+   "hash": "5b853d899a7a26c428126b24350f575a",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ssl_tls13_ciphers – for TLS 1.3 connections",
+   "hash": "bb97fad0b4f4ffe82d7dd3ecd0b17ca9",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "For cipher suites supported by the engines, see Configuring cipher suites for RDS PostgreSQL and Co…",
+   "hash": "ba079880ea80e57a7a8d2a83af2d5be5",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Behavior with RDS Proxy",
+   "hash": "20a11f4bd77e7fadd25813b7161c89c6",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "When using RDS Proxy, cipher suite settings configured on the database apply to connections between…",
+   "hash": "c7753be890595cf55a3d7033f6f28ba0",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "RDS Proxy also enforces the same allowlisted cipher suites for connections between your application…",
+   "hash": "eab21936b910c803ead9430835d8dd63",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "RDS Proxy supports only a specific subset of cipher suites for TLS connections. Even if the databas…",
+   "hash": "6609c9645c3395b08fac5f916b69f404",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cipher suites supported by RDS Proxy",
+   "hash": "e37ef76a2064b61083da3c1f7ef35789",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "# TLS Version Cipher in OpenSSL Format Cipher in IANA Format",
+   "hash": "aae96972037c2f9637ce1d5eaef07cd5",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "1 TLS 1.0, TLS 1.1, TLS 1.2 ECDHE-RSA-AES256-SHA TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+   "hash": "1cf9911dfc5f9080c940f761be374894",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "2 TLS 1.0, TLS 1.1, TLS 1.2 AES256-SHA TLS_RSA_WITH_AES_256_CBC_SHA",
+   "hash": "e921ec80ebd59f97d74fc3210b6a48f3",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "3 TLS 1.0, TLS 1.1, TLS 1.2 ECDHE-RSA-AES128-SHA TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+   "hash": "b08eb6d33196bc5023e0df99fe830ae3",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "4 TLS 1.0, TLS 1.1, TLS 1.2 AES128-SHA TLS_RSA_WITH_AES_128_CBC_SHA",
+   "hash": "b0e2a44ba6c9722d9e736049e2826f62",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "5 TLS 1.2 ECDHE-RSA-AES256-GCM-SHA384 TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+   "hash": "d7839cd7d89b9fb1150ddaa761ef97c0",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "6 TLS 1.2 ECDHE-RSA-AES128-GCM-SHA256 TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+   "hash": "2793b00835c592391d12ae9dbcb7a832",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "7 TLS 1.2 AES128-GCM-SHA256 TLS_RSA_WITH_AES_128_GCM_SHA256",
+   "hash": "f22911c840a2703406ae474000e00054",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "8 TLS 1.3 TLS_AES_256_GCM_SHA384 TLS_AES_256_GCM_SHA384",
+   "hash": "62e67f672b7cc89d33fd883b1b35d19f",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "9 TLS 1.3 TLS_AES_128_GCM_SHA256 TLS_AES_128_GCM_SHA256",
+   "hash": "1abe01467604d9bc82d5acf864bab2b2",
+   "heading": "Custom Cipher Suite Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid Post-quantum Cryptography (ML-KEM) Support in RDS Proxy",
+   "hash": "23303789988094ce808992d2df3002f3",
+   "heading": "Hybrid Post-quantum Cryptography (ML-KEM) Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.3 supports hybrid post-quantum key exchange through named groups. These named groups combine…",
+   "hash": "34ffbb110ce58ef51a271e3a7f19f7f7",
+   "heading": "Hybrid Post-quantum Cryptography (ML-KEM) Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "RDS Proxy currently does not support hybrid post-quantum named groups. As a result, post-quantum ke…",
+   "hash": "83f8beeb398bb7a2d99da0b6981848e8",
+   "heading": "Hybrid Post-quantum Cryptography (ML-KEM) Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "When you connect through RDS Proxy:",
+   "hash": "b0c7775d70053de1665af768bd948642",
+   "heading": "Hybrid Post-quantum Cryptography (ML-KEM) Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Clients that offer both post-quantum and classical key-exchange groups negotiate a classical group…",
+   "hash": "f15fbd02d9dff4fbd5eb192d060f9db4",
+   "heading": "Hybrid Post-quantum Cryptography (ML-KEM) Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "excerpt": "Clients configured to offer only post-quantum key-exchange groups (with no classical fallback) cann…",
+   "hash": "d28df61cc5aa29c63338b31e3ba06e92",
+   "heading": "Hybrid Post-quantum Cryptography (ML-KEM) Support in RDS Proxy",
+   "relevant": true
+  },
+  {
+   "hash": "4d05c36518eb501154e18c5b8eac3e97",
+   "heading": "Failover",
+   "relevant": false
+  },
+  {
+   "hash": "68286b5e3fa952e71e475b1262b56aee",
+   "heading": "Failover",
+   "relevant": false
+  },
+  {
+   "hash": "1abeb9299fc1993228e28c3012c600bc",
+   "heading": "Failover",
+   "relevant": false
+  },
+  {
+   "hash": "c4ee5cdd8a7f628bc91e1183e30a2e1c",
+   "heading": "Failover",
+   "relevant": false
+  },
+  {
+   "hash": "dc355c709a5af5213e05a0491b964276",
+   "heading": "Failover",
+   "relevant": false
+  },
+  {
+   "hash": "696efed6baffbe84208c83de597f79c3",
+   "heading": "Failover",
+   "relevant": false
+  },
+  {
+   "hash": "3b9cb08a7ef0f9199502e26598b065cd",
+   "heading": "Failover",
+   "relevant": false
+  },
+  {
+   "hash": "a440190348231cb5dc9e2ea3f5afd22d",
+   "heading": "Failover",
+   "relevant": false
+  },
+  {
+   "hash": "6932a1fbcf950ccf3d22bc6202d128ff",
+   "heading": "Failover",
+   "relevant": false
+  },
+  {
+   "hash": "7683a540ec4bb0cfa672da4766a260f6",
+   "heading": "Failover",
+   "relevant": false
+  },
+  {
+   "hash": "fb1375134badf33a1d88de647b05507c",
+   "heading": "Failover",
+   "relevant": false
+  },
+  {
+   "hash": "f4540de2431eee286f0e9b721c144126",
+   "heading": "Failover",
+   "relevant": false
+  },
+  {
+   "hash": "81dc075c3d55230215300137991a25f9",
+   "heading": "Transactions",
+   "relevant": false
+  },
+  {
+   "hash": "ada8e7f6bb432c5e5d84481892c147f2",
+   "heading": "Transactions",
+   "relevant": false
+  },
+  {
+   "hash": "1ba88cc022d37f154b10335915cf1dd6",
+   "heading": "Transactions",
+   "relevant": false
+  },
+  {
+   "hash": "4ae722bd6eab3d9d53212f6390f6ab11",
+   "heading": "Transactions",
+   "relevant": false
+  },
+  {
+   "hash": "85fa34c30117e7499053618efb746b9f",
+   "heading": "Transactions",
+   "relevant": false
+  },
+  {
+   "hash": "dcd74608ce602356a3ddcb6492c5d454",
+   "heading": "Transactions",
+   "relevant": false
+  },
+  {
+   "hash": "a8116db1542ef9109cbd6539959590f6",
+   "heading": "Transactions",
+   "relevant": false
+  }
+ ],
+ "etag": "\"zXZkyKsizcj7LaE12c/UdWvcg6k=-gzip\"",
+ "extractor_version": 1,
+ "last_modified": "Sat, 26 Dec 2026 09:27:33 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.howitworks.html"
+}

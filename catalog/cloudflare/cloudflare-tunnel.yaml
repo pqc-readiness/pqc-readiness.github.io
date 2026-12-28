@@ -1,0 +1,107 @@
+schema_version: "2.0"
+
+service:
+  id: cloudflare-tunnel
+  name: Cloudflare Tunnel
+  provider: cloudflare
+  category: networking
+  resource_types: []
+  summary: >-
+    Tunnel connections from cloudflared to Cloudflare prefer hybrid post-quantum key exchange by default. A flag makes
+    it mandatory.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - cf-products
+      - cf-tunnel-parameters
+    algorithms:
+      - name: X25519MLKEM768
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: connector_to_edge
+          detail: Connections from cloudflared to Cloudflare's network.
+      not_covered:
+        - connection: connector_to_origin
+          detail: The connection from cloudflared to your application is separate from the tunnel.
+      not_verified: []
+    requirements:
+      - >-
+        cloudflared 2026.5.0 or later for the http2 protocol. Earlier versions support it only over quic.
+    fallback:
+      behavior: classical
+      description: >-
+        By default the tunnel falls back to classical key exchange if a connection problem occurs. The --post-quantum
+        flag turns fallback off.
+    limitations:
+      - Visitors reach Cloudflare over a separate connection.
+
+  - id: tunnel-ml-dsa
+    name: ML-DSA-44 certificate authentication
+    type: digital_signature
+    protocol: TLS
+    protocol_version: "1.3"
+    status: public_preview
+    status_basis: Cloudflare labels this beta, which this project records as public preview.
+    pqc_relevance: quantum_resistant
+    evidence_status: confirmed
+    evidence_refs:
+      - cf-products
+      - cf-tunnel-parameters
+    algorithms:
+      - name: ML-DSA-44
+        class: pqc
+    connection_scope:
+      supported:
+        - connection: connector_to_edge
+          detail: Authenticates Cloudflare's tunnel endpoints.
+      not_covered: []
+      not_verified: []
+    requirements:
+      - cloudflared 2026.12.2 or later.
+      - The --post-quantum flag.
+    fallback:
+      behavior: none
+      description: The flag requires post-quantum key agreement and ML-DSA authentication.
+    limitations: []
+
+configuration:
+  customer_action_required: false
+  configurable: true
+  summary: No action is needed. Run cloudflared with --post-quantum to require hybrid key exchange.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: cf-products
+    type: documentation
+    title: PQC in Cloudflare products
+    url: https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-cloudflare-products/
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: cf-tunnel-parameters
+    type: documentation
+    title: Tunnel run parameters
+    url: >-
+      https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/configure-tunnels/run-parameters/
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-26"
+  method: >-
+    AI-assisted review of the cited public Cloudflare documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes: []

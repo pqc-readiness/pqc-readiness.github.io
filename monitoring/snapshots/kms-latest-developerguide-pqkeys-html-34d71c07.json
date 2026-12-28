@@ -1,0 +1,171 @@
+{
+ "blocks": [
+  {
+   "excerpt": "Post-quantum keys in AWS KMS",
+   "hash": "0b1592d31df18a91eaec41099f2d9030",
+   "heading": "Post-quantum keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Most of the public-key cryptography in use today, such as RSA and elliptic curve cryptography (ECC)…",
+   "hash": "1f6c5616f2e1a0496861b201e5b3604f",
+   "heading": "Post-quantum keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Although no such quantum computer exists today, an adversary could record protected data and attack…",
+   "hash": "00e9002bc6b2b1d44d5a8810e3e550ed",
+   "heading": "Post-quantum keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum cryptography, also called quantum-resistant cryptography, uses algorithms that are des…",
+   "hash": "050f5e409ca422eb6ab78418264d89d9",
+   "heading": "Post-quantum keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-DSA keys in AWS KMS – Choose these keys when you need post-quantum digital signatures.",
+   "hash": "63d2b9ae9f651f2e77d03aef178c3f9b",
+   "heading": "Post-quantum keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-KEM keys in AWS KMS – Choose these keys when you need post-quantum key establishment.",
+   "hash": "4d2ad71c9faa6b67b4072895a454b06c",
+   "heading": "Post-quantum keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum KMS keys protect the data and signatures that you use them for. To also protect the co…",
+   "hash": "e9cc8814de9142dcfb7caf6c51c4a5c1",
+   "heading": "Post-quantum keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-DSA keys in AWS KMS",
+   "hash": "3ee045919579dffe47042afe4a1b48c5",
+   "heading": "ML-DSA keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS KMS supports Module-Lattice Digital Signature Algorithm (ML-DSA) for post-quantum cryptographic…",
+   "hash": "5146fce72216b240f0e75f492ec8fb0e",
+   "heading": "ML-DSA keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS KMS supports asymmetric key signatures for messages up to 4 KB using the RAW message type. For…",
+   "hash": "89f0fffadabe55d253890fc0e8e39c41",
+   "heading": "ML-DSA keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For more information about using ML-DSA and the EXTERNAL_MU message type, see ML-DSA key specs .",
+   "hash": "e87652e3bd6757f76fd50ef8b396e1fc",
+   "heading": "ML-DSA keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For an example of using ML-DSA and the EXTERNAL_MU message type, see Offline verification with ML-D…",
+   "hash": "6b4c43ecfb2223b1a135a524baa3c410",
+   "heading": "ML-DSA keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-KEM keys in AWS KMS",
+   "hash": "a7b607bee06da059cda56b17d7bb102d",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS KMS supports the Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM) for post-quantum key…",
+   "hash": "4e95a91ab838ef263b25f359d0ef2634",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-KEM keys are not available in the China Regions.",
+   "hash": "fecf2bf3eedda8645b49c0301a6449b7",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following workflow shows how two parties, Alice and Bob, establish a shared secret over an inse…",
+   "hash": "e280c1e55ed2262621aa34297b20c405",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Alice calls CreateKey to create an asymmetric KMS key with a KeyUsage value of ENCAPSULATE_DECAPSUL…",
+   "hash": "bb2a1ee3475eaf10e801c5c39bba6c63",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Alice sends her public key to Bob over an insecure channel. Alternatively, Alice can authorize Bob…",
+   "hash": "a196b9c10b233c28c07655f6078bad30",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS strongly recommends verifying that the public key you receive came from the expected party befo…",
+   "hash": "f3b4150f6e2f27c0fccd704c802c5633",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Bob calls Encapsulate with Alice's public key. AWS KMS generates a random 32-byte shared secret and…",
+   "hash": "feda275c998b7b79965e76dd92b81010",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Alice calls Decapsulate with her KMS key and the encapsulated shared secret she received from Bob.…",
+   "hash": "f4bf6a370cb0b7881de197437a1c38d4",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "A key agreement mechanism such as Elliptic Curve Diffie-Hellman (ECDH) derives a shared secret from…",
+   "hash": "5a71a30f669e1e4ba47b48dfab14520b",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-Quantum Hybrid Public Key Encryption (PQ-HPKE), as described in the PQ-HPKE draft on the IETF…",
+   "hash": "3def2e75a5164aa01a1907b4a297d753",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For more information about the ML-KEM key specs, see ML-KEM key specs .",
+   "hash": "0ce5e4df4f7a42ee0bc76f1b777a1496",
+   "heading": "ML-KEM keys in AWS KMS",
+   "relevant": true
+  }
+ ],
+ "etag": "\"TdzBceXUEj/KgAH4i1t5Wq+53YA=-gzip\"",
+ "extractor_version": 1,
+ "last_modified": "Fri, 25 Dec 2026 12:59:23 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.aws.amazon.com/kms/latest/developerguide/pqkeys.html"
+}

@@ -1,0 +1,491 @@
+{
+ "blocks": [
+  {
+   "excerpt": "Cloudflare is targeting 2027 ↗︎ to be fully post-quantum secure across its entire product suite.",
+   "hash": "7bab10ffe31bf7f93ee2d17c3951644e",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "This page shows the status of the migration. Each section below groups Cloudflare products by the u…",
+   "hash": "bed4874db190372deb454d8564f00104",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Each section captures the classes of post-quantum algorithms deployed in the secure communication c…",
+   "hash": "ababd9027238a126214df40aad8538f4",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "A Cloudflare-side ✅ entry only delivers end-to-end post-quantum protection when the party on the ot…",
+   "hash": "488a4e1291cb2f2e73b8c308f790d008",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "For an end-to-end walkthrough of how Cloudflare One on-ramps and off-ramps fit together, refer to P…",
+   "hash": "7271c28898da35bff0cfb8bba0fe8b2d",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "8801d59a61cd17ecdec751f67e109667",
+   "heading": "Visitor to Cloudflare",
+   "relevant": false
+  },
+  {
+   "excerpt": "Inbound TLS 1.3 (including QUIC) from end-user clients to Cloudflare's edge.",
+   "hash": "f3f58660e0138c9f409c3735174972e7",
+   "heading": "Visitor to Cloudflare",
+   "relevant": true
+  },
+  {
+   "hash": "aacd249dadec9022562537f02f1e6753",
+   "heading": "Visitor to Cloudflare",
+   "relevant": false
+  },
+  {
+   "excerpt": "Key agreement ✅ X25519MLKEM768",
+   "hash": "6c1c2e5b1c612474e07e24c98e9c64bb",
+   "heading": "Visitor to Cloudflare",
+   "relevant": true
+  },
+  {
+   "hash": "5c1513bb6587e0e411b1e624d1c83bad",
+   "heading": "Visitor to Cloudflare",
+   "relevant": false
+  },
+  {
+   "excerpt": "Reference: PQC for all websites and APIs ↗︎ .",
+   "hash": "dc7f4aba182fd0ba8ad50ffd8da27bc2",
+   "heading": "Visitor to Cloudflare",
+   "relevant": true
+  },
+  {
+   "hash": "f4a195f00cc0f8d0ad8c25f2b2b9b0b2",
+   "heading": "Visitor to Cloudflare",
+   "relevant": false
+  },
+  {
+   "hash": "12a8e1e200ec3778b73168cee53cc45a",
+   "heading": "Visitor to Cloudflare",
+   "relevant": false
+  },
+  {
+   "hash": "29230fdacea7058aac20579369bc3d7b",
+   "heading": "Visitor to Cloudflare",
+   "relevant": false
+  },
+  {
+   "hash": "2fc0933e94f24106f04659525d4bfa6d",
+   "heading": "Visitor to Cloudflare",
+   "relevant": false
+  },
+  {
+   "hash": "344fac16c8fba8391cf892aa5a38af71",
+   "heading": "Visitor to Cloudflare",
+   "relevant": false
+  },
+  {
+   "excerpt": "Customers can measure per-zone post-quantum key agreement adoption on their inbound traffic using t…",
+   "hash": "9f2c04e19db7c1d6a8effa5882da7876",
+   "heading": "Visitor to Cloudflare",
+   "relevant": true
+  },
+  {
+   "hash": "803afcfd9239a60586989bf62b8f8846",
+   "heading": "Visitor to Cloudflare",
+   "relevant": false
+  },
+  {
+   "hash": "c0dd03b470d8e71f2a0dbea0143b6318",
+   "heading": "Cloudflare internal network",
+   "relevant": false
+  },
+  {
+   "hash": "9d619a993b59856cefacfc858a4e954f",
+   "heading": "Cloudflare internal network",
+   "relevant": false
+  },
+  {
+   "hash": "aacd249dadec9022562537f02f1e6753",
+   "heading": "Cloudflare internal network",
+   "relevant": false
+  },
+  {
+   "excerpt": "Key agreement 🚧 X25519MLKEM768",
+   "hash": "e3ec542c1663d9fe5348a49ebc02579c",
+   "heading": "Cloudflare internal network",
+   "relevant": true
+  },
+  {
+   "hash": "0d8b6502aeb2b4f74bc9098d170e0cf2",
+   "heading": "Cloudflare internal network",
+   "relevant": false
+  },
+  {
+   "excerpt": "Reference: PQC generally available ↗︎ , Roadmap ↗︎ .",
+   "hash": "576d37881a654ed735089250d5ddc995",
+   "heading": "Cloudflare internal network",
+   "relevant": true
+  },
+  {
+   "excerpt": "Most internal connections have been migrated to X25519MLKEM768. A long tail of services is still in…",
+   "hash": "31a0e3d9b0832f6de30c44c0910b00f3",
+   "heading": "Cloudflare internal network",
+   "relevant": true
+  },
+  {
+   "hash": "ae847f1c509df97fd1c2566edfef0175",
+   "heading": "Cloudflare to origin",
+   "relevant": false
+  },
+  {
+   "excerpt": "Outbound TLS 1.3 connections from Cloudflare's edge to customer origin servers.",
+   "hash": "c099c54467c699e5cf463f5df981ee68",
+   "heading": "Cloudflare to origin",
+   "relevant": true
+  },
+  {
+   "hash": "aacd249dadec9022562537f02f1e6753",
+   "heading": "Cloudflare to origin",
+   "relevant": false
+  },
+  {
+   "excerpt": "Key agreement ✅ X25519MLKEM768",
+   "hash": "6c1c2e5b1c612474e07e24c98e9c64bb",
+   "heading": "Cloudflare to origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "Signatures ✅ ML-DSA via Authenticated Origin Pulls and Custom Origin Trust Store",
+   "hash": "94ec23cbf95dfe099a9132a7f5652237",
+   "heading": "Cloudflare to origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "Reference: PQC to your origin .",
+   "hash": "ab3a568e386a5f90fd074576f77ca358",
+   "heading": "Cloudflare to origin",
+   "relevant": true
+  },
+  {
+   "excerpt": "Products covered: any Cloudflare-proxied zone's origin pull, and the egress leg of Cloudflare Gatew…",
+   "hash": "86d93112c77856a07b8fb5a3af69df03",
+   "heading": "Cloudflare to origin",
+   "relevant": true
+  },
+  {
+   "hash": "095414f43cee446558994984b2b0bdef",
+   "heading": "Cloudflare Tunnel",
+   "relevant": false
+  },
+  {
+   "excerpt": "Outbound TLS 1.3 tunnel from cloudflared on a customer origin to Cloudflare's global network.",
+   "hash": "6b648ab4c2a7d3f1f281dcc3129550f0",
+   "heading": "Cloudflare Tunnel",
+   "relevant": true
+  },
+  {
+   "hash": "aacd249dadec9022562537f02f1e6753",
+   "heading": "Cloudflare Tunnel",
+   "relevant": false
+  },
+  {
+   "excerpt": "Key agreement ✅ X25519MLKEM768",
+   "hash": "6c1c2e5b1c612474e07e24c98e9c64bb",
+   "heading": "Cloudflare Tunnel",
+   "relevant": true
+  },
+  {
+   "excerpt": "Signatures Beta — ML-DSA-44 with cloudflared 2026.12.2 ↗︎ or later and --pq",
+   "hash": "1bd396982b8cdb640f3d144cbd002f99",
+   "heading": "Cloudflare Tunnel",
+   "relevant": true
+  },
+  {
+   "excerpt": "Reference: PQ Cloudflare Tunnel ↗︎ , Cloudflare Tunnel post-quantum authentication , and PQC and Cl…",
+   "hash": "816ddb4d2c241d1a950a8bf9f3ce0b56",
+   "heading": "Cloudflare Tunnel",
+   "relevant": true
+  },
+  {
+   "hash": "4df14d584ebd182ed4feccf8ca95c614",
+   "heading": "Cloudflare Tunnel",
+   "relevant": false
+  },
+  {
+   "hash": "d15f2763e4640e7a68259d063b99d0ee",
+   "heading": "Cloudflare One",
+   "relevant": false
+  },
+  {
+   "excerpt": "The sections below cover the connections and services that make up Cloudflare One . For an end-to-e…",
+   "hash": "56438ca77340bee7da257a455ddebedd",
+   "heading": "Cloudflare One",
+   "relevant": true
+  },
+  {
+   "hash": "4aaaffd1a35ddda9474073eed99fe5b6",
+   "heading": "Cloudflare One Client",
+   "relevant": false
+  },
+  {
+   "excerpt": "MASQUE tunnel (TLS 1.3) from an end-user device to Cloudflare's global network, established by the…",
+   "hash": "82cb8846b710fb9dbd5ba1f87ad2ed72",
+   "heading": "Cloudflare One Client",
+   "relevant": true
+  },
+  {
+   "hash": "aacd249dadec9022562537f02f1e6753",
+   "heading": "Cloudflare One Client",
+   "relevant": false
+  },
+  {
+   "excerpt": "Key agreement ✅ X25519MLKEM768 (Windows, macOS, and Linux version 2026.10 or later)",
+   "hash": "34b1c6ea78d0ea02a41fc5b72b21065d",
+   "heading": "Cloudflare One Client",
+   "relevant": true
+  },
+  {
+   "hash": "0d8b6502aeb2b4f74bc9098d170e0cf2",
+   "heading": "Cloudflare One Client",
+   "relevant": false
+  },
+  {
+   "excerpt": "Windows, macOS, and Linux versions earlier than 2026.10 use P256Kyber768Draft00. The iOS, Android,…",
+   "hash": "0a307c201ffdff7ebad0a338e834b834",
+   "heading": "Cloudflare One Client",
+   "relevant": true
+  },
+  {
+   "excerpt": "Reference: PQC and Cloudflare One: Cloudflare One Client .",
+   "hash": "b0bf059925971b30a8d5a3e7ef49eab4",
+   "heading": "Cloudflare One Client",
+   "relevant": true
+  },
+  {
+   "excerpt": "This connection also serves as a post-quantum on-ramp for traffic that traverses Cloudflare Gateway…",
+   "hash": "1ad963194816b55aad599f9c8b1b61e8",
+   "heading": "Cloudflare One Client",
+   "relevant": true
+  },
+  {
+   "hash": "b045686344101aacc44e9c73bdbd82e8",
+   "heading": "Cloudflare Mesh",
+   "relevant": false
+  },
+  {
+   "hash": "cce9e905334c373dfb2284b0ffe5908c",
+   "heading": "Cloudflare Mesh",
+   "relevant": false
+  },
+  {
+   "excerpt": "Mesh inherits its post-quantum protection from the Cloudflare One Client connection, which is used…",
+   "hash": "8f649b256ecf7bdf1f50a71580cdfbcb",
+   "heading": "Cloudflare Mesh",
+   "relevant": true
+  },
+  {
+   "hash": "ccdaf3c594a92be124d503da0655e4b4",
+   "heading": "Cloudflare Gateway",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cloudflare Gateway is a Secure Web Gateway that runs on Cloudflare's edge and filters HTTPS traffic…",
+   "hash": "d23cb381ba45123ca34dde3585755f0f",
+   "heading": "Cloudflare Gateway",
+   "relevant": true
+  },
+  {
+   "hash": "0e098beb1ff8afda4247f62b052c0f8a",
+   "heading": "Cloudflare Gateway",
+   "relevant": false
+  },
+  {
+   "hash": "4a9e138eb41bc74cab5dc1a7a81b374e",
+   "heading": "Cloudflare Gateway",
+   "relevant": false
+  },
+  {
+   "hash": "44015de9268cb75d65a8a0fa3e20662a",
+   "heading": "Cloudflare Gateway",
+   "relevant": false
+  },
+  {
+   "excerpt": "Reference: PQC and Cloudflare One: Secure Web Gateway .",
+   "hash": "1ea998a14149e1e01eaf116905aebf10",
+   "heading": "Cloudflare Gateway",
+   "relevant": true
+  },
+  {
+   "hash": "b1c99ee5c369868de6a8dbe5db5353fe",
+   "heading": "Access for Infrastructure SSH",
+   "relevant": false
+  },
+  {
+   "hash": "0553f6691ecc86647acdc3fd57962527",
+   "heading": "Access for Infrastructure SSH",
+   "relevant": false
+  },
+  {
+   "hash": "aacd249dadec9022562537f02f1e6753",
+   "heading": "Access for Infrastructure SSH",
+   "relevant": false
+  },
+  {
+   "excerpt": "Key agreement ✅ mlkem768x25519-sha256",
+   "hash": "7fc409833ad21894edd3b6c692377e45",
+   "heading": "Access for Infrastructure SSH",
+   "relevant": true
+  },
+  {
+   "hash": "505885a526a8291c36ed951598ec38b4",
+   "heading": "Access for Infrastructure SSH",
+   "relevant": false
+  },
+  {
+   "hash": "7afc2452f07d44c4f7d10d8ef3550f1d",
+   "heading": "Access for Infrastructure SSH",
+   "relevant": false
+  },
+  {
+   "excerpt": "The proxy defaults to post-quantum encryption across both ingress and egress SSH connections.",
+   "hash": "a1cbc1f171f57afa4b3a3a660d77ef39",
+   "heading": "Access for Infrastructure SSH",
+   "relevant": true
+  },
+  {
+   "hash": "f724676625043a35612bc7d3a1acf57a",
+   "heading": "Cloudflare IPsec",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKEv2 key exchange for IPsec tunnels between third-party branch connectors and Cloudflare's global…",
+   "hash": "037d83b350de4a61eea3aef322651ffb",
+   "heading": "Cloudflare IPsec",
+   "relevant": true
+  },
+  {
+   "hash": "aacd249dadec9022562537f02f1e6753",
+   "heading": "Cloudflare IPsec",
+   "relevant": false
+  },
+  {
+   "excerpt": "Key agreement ✅ ML-KEM-768/1024 + DH Group 20 (P-384) in IKEv2",
+   "hash": "e3e56122aa85fe57162a6e9d9ca8fcc8",
+   "heading": "Cloudflare IPsec",
+   "relevant": true
+  },
+  {
+   "hash": "556f55557b305af139f263719110c5b0",
+   "heading": "Cloudflare IPsec",
+   "relevant": false
+  },
+  {
+   "hash": "0d8b6502aeb2b4f74bc9098d170e0cf2",
+   "heading": "Cloudflare IPsec",
+   "relevant": false
+  },
+  {
+   "excerpt": "Reference: PQC SASE ↗︎ , GRE and IPsec tunnels , draft-ietf-ipsecme-ikev2-mlkem ↗︎ , draft-ietf-ips…",
+   "hash": "69ff957d9018f914ca835865f0a12858",
+   "heading": "Cloudflare IPsec",
+   "relevant": true
+  },
+  {
+   "excerpt": "The IPsec ESP dataplane can alternatively be keyed using the Cloudflare One Appliance control plane…",
+   "hash": "62e07fd800a60708577d3547bc8370b4",
+   "heading": "Cloudflare IPsec",
+   "relevant": true
+  },
+  {
+   "hash": "74a08f788282b02b82ed1186c79381a0",
+   "heading": "Cloudflare One Appliance",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLS 1.3 control-plane connection used by the Cloudflare One Appliance (formerly Magic WAN Connector…",
+   "hash": "08e9138142e217677a8aad5189d89020",
+   "heading": "Cloudflare One Appliance",
+   "relevant": true
+  },
+  {
+   "hash": "aacd249dadec9022562537f02f1e6753",
+   "heading": "Cloudflare One Appliance",
+   "relevant": false
+  },
+  {
+   "excerpt": "Key agreement ✅ X25519MLKEM768",
+   "hash": "6c1c2e5b1c612474e07e24c98e9c64bb",
+   "heading": "Cloudflare One Appliance",
+   "relevant": true
+  },
+  {
+   "hash": "0d8b6502aeb2b4f74bc9098d170e0cf2",
+   "heading": "Cloudflare One Appliance",
+   "relevant": false
+  },
+  {
+   "excerpt": "Reference: PQC SASE ↗︎ , Cloudflare One Appliance , PQC and Cloudflare One .",
+   "hash": "9780e9d8b6faaa1cfdd2f7c5599f7bda",
+   "heading": "Cloudflare One Appliance",
+   "relevant": true
+  },
+  {
+   "hash": "2c47c4bc52ee7a5b036b144639a6df6d",
+   "heading": "Cloudflare Email Security",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-quantum protection applies to inbound and outbound TLS 1.3 SMTP connections between Cloudflare…",
+   "hash": "afa8c6ce0af896a8445d1542808d3976",
+   "heading": "Cloudflare Email Security",
+   "relevant": true
+  },
+  {
+   "hash": "aacd249dadec9022562537f02f1e6753",
+   "heading": "Cloudflare Email Security",
+   "relevant": false
+  },
+  {
+   "excerpt": "Key agreement ✅ X25519MLKEM768",
+   "hash": "6c1c2e5b1c612474e07e24c98e9c64bb",
+   "heading": "Cloudflare Email Security",
+   "relevant": true
+  },
+  {
+   "hash": "0d8b6502aeb2b4f74bc9098d170e0cf2",
+   "heading": "Cloudflare Email Security",
+   "relevant": false
+  },
+  {
+   "hash": "ff8d3a50c40f6df2c330145a2e39761e",
+   "heading": "Cloudflare Email Security",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-quantum key agreement is negotiated automatically when the remote SMTP peer advertises support…",
+   "hash": "38ed29563261b90c301e11c7e16f8fda",
+   "heading": "Cloudflare Email Security",
+   "relevant": true
+  },
+  {
+   "hash": "b7a348d567c7fb4e7c08a53d59e35f4a",
+   "heading": "Contributing",
+   "relevant": false
+  },
+  {
+   "hash": "5051dfafabf13fbd9ec341866c691b6b",
+   "heading": "Contributing",
+   "relevant": false
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": null,
+ "retrieved_on": "2026-12-27",
+ "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-cloudflare-products/"
+}

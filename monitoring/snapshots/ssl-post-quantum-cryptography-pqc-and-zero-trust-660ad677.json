@@ -1,0 +1,302 @@
+{
+ "blocks": [
+  {
+   "hash": "c14f65653925a2c2b2d0bc751fd9f1e2",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Organizations can obtain end-to-end post-quantum encryption of their private network traffic by sen…",
+   "hash": "a211fc7aff74db073f3d7f731bc0114b",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum encryption is offered in all major Cloudflare One network configurations, including th…",
+   "hash": "e7b38b0c671bce955647d00a60e67e9a",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "bdf443ae615942148a6c0f9fbd75ca9c",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "776a5df45bf94035b76b9408f4e7e87e",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "e6a3e11528bbc40ed656f62616a277b0",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "964f747c312076f7071feccffebb5d9a",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "962f10c3eaea1c40c0c279c979ee90da",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1d4b1361f30bd6ccafafee11019abfa3",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "For traffic that egresses to the public Internet, Cloudflare Gateway also provides post-quantum enc…",
+   "hash": "b05749657e5a1095d051db9877a6b6f5",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "These on-ramps and off-ramps all use hybrid post-quantum key agreement .",
+   "hash": "27173be5aa44db7277243a4d690f5623",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "The sample configurations below illustrate how Cloudflare One's post-quantum on-ramps and off-ramps…",
+   "hash": "cec2a9a6f642997c32320af8c3f50fee",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "cddae65192aa4c5ea63cd00555a0561b",
+   "heading": "Browser to self-hosted application",
+   "relevant": false
+  },
+  {
+   "hash": "42468a5b7707f73676fc37f17dfd52c8",
+   "heading": "Browser to self-hosted application",
+   "relevant": false
+  },
+  {
+   "excerpt": "Even if the application itself has not yet migrated to post-quantum cryptography, traffic to it wil…",
+   "hash": "596f6b7b05d18894422494964cb23c58",
+   "heading": "Browser to self-hosted application",
+   "relevant": true
+  },
+  {
+   "hash": "cdb4ee2aea69cc6a83331bbe96dc2caa",
+   "heading": "Browser to self-hosted application",
+   "relevant": false
+  },
+  {
+   "hash": "26e0e5777cc0dcb9dfab20f9b7617990",
+   "heading": "Browser to self-hosted application",
+   "relevant": false
+  },
+  {
+   "hash": "17bd1a9da9ae911387cbbcaa109e6d92",
+   "heading": "Browser to self-hosted application",
+   "relevant": false
+  },
+  {
+   "excerpt": "As long as the end user uses a modern web browser that supports post-quantum key agreement , the co…",
+   "hash": "1c62dd5b918592bfe783169e3b537dd2",
+   "heading": "Browser to self-hosted application",
+   "relevant": true
+  },
+  {
+   "hash": "b03c9438fc153e68e385bcb02c9fe9dd",
+   "heading": "Browser to self-hosted application",
+   "relevant": false
+  },
+  {
+   "excerpt": "If the user and origin server are geographically distant, then the user's traffic will enter Cloudf…",
+   "hash": "f50e9e65be55b71d23b2ac4687a3c79e",
+   "heading": "Browser to self-hosted application",
+   "relevant": true
+  },
+  {
+   "hash": "39e447bc88017e27d6d5c6dc4d64986f",
+   "heading": "Browser to self-hosted application",
+   "relevant": false
+  },
+  {
+   "excerpt": "Customers establish a Cloudflare Tunnel from their data center or public cloud — where their corpor…",
+   "hash": "d3eda6827899d7d020d70539b38bd132",
+   "heading": "Browser to self-hosted application",
+   "relevant": true
+  },
+  {
+   "excerpt": "This configuration provides end-to-end post-quantum protection for browser access to corporate HTTP…",
+   "hash": "46fd2f8cd7d1a74ce98a2100a9cf76f1",
+   "heading": "Browser to self-hosted application",
+   "relevant": true
+  },
+  {
+   "hash": "4aaaffd1a35ddda9474073eed99fe5b6",
+   "heading": "Cloudflare One Client",
+   "relevant": false
+  },
+  {
+   "hash": "adbdf26a2ee65016fdfcd18a9d1a4670",
+   "heading": "Cloudflare One Client",
+   "relevant": false
+  },
+  {
+   "hash": "8546ce846b04a8ecd70082368478c778",
+   "heading": "Cloudflare One Client",
+   "relevant": false
+  },
+  {
+   "hash": "3a5974e9ddb395bafc66c78765b8395f",
+   "heading": "Cloudflare One Client",
+   "relevant": false
+  },
+  {
+   "excerpt": "The Cloudflare One Client uses the MASQUE protocol to connect from the device to Cloudflare's globa…",
+   "hash": "7f023b85e84eb261a555fcec500fceb0",
+   "heading": "Cloudflare One Client",
+   "relevant": true
+  },
+  {
+   "hash": "b03c9438fc153e68e385bcb02c9fe9dd",
+   "heading": "Cloudflare One Client",
+   "relevant": false
+  },
+  {
+   "excerpt": "The traffic then travels across Cloudflare's global network over TLS 1.3 with hybrid ML-KEM.",
+   "hash": "0b8e13896127038023de49811e7bd7a5",
+   "heading": "Cloudflare One Client",
+   "relevant": true
+  },
+  {
+   "hash": "39e447bc88017e27d6d5c6dc4d64986f",
+   "heading": "Cloudflare One Client",
+   "relevant": false
+  },
+  {
+   "excerpt": "All Cloudflare Tunnel connections use post-quantum key agreement by default, with ML-DSA-44 certifi…",
+   "hash": "a46d12ac065841738ff12df656dcb65b",
+   "heading": "Cloudflare One Client",
+   "relevant": true
+  },
+  {
+   "excerpt": "With this network configuration, traffic is encapsulated in tunnels protected with post-quantum enc…",
+   "hash": "c09a565f10ce5f65533d7afe236f3052",
+   "heading": "Cloudflare One Client",
+   "relevant": true
+  },
+  {
+   "hash": "f724676625043a35612bc7d3a1acf57a",
+   "heading": "Cloudflare IPsec",
+   "relevant": false
+  },
+  {
+   "excerpt": "The following is a sample network configuration that uses the Cloudflare One Client on-ramp to conn…",
+   "hash": "fcb0bc7e90069271f867b309dbf4a6b8",
+   "heading": "Cloudflare IPsec",
+   "relevant": true
+  },
+  {
+   "hash": "3a5974e9ddb395bafc66c78765b8395f",
+   "heading": "Cloudflare IPsec",
+   "relevant": false
+  },
+  {
+   "hash": "23b85d1d23ea77505f71dd7a3e6bf9e9",
+   "heading": "Cloudflare IPsec",
+   "relevant": false
+  },
+  {
+   "hash": "b03c9438fc153e68e385bcb02c9fe9dd",
+   "heading": "Cloudflare IPsec",
+   "relevant": false
+  },
+  {
+   "excerpt": "The traffic then travels across Cloudflare's global network over TLS 1.3 with hybrid ML-KEM.",
+   "hash": "0b8e13896127038023de49811e7bd7a5",
+   "heading": "Cloudflare IPsec",
+   "relevant": true
+  },
+  {
+   "hash": "d902db7302b1f855dda23622df43f4eb",
+   "heading": "Cloudflare IPsec",
+   "relevant": false
+  },
+  {
+   "excerpt": "Traffic leaves the Cloudflare network over a post-quantum Cloudflare IPsec link that is terminated…",
+   "hash": "b5cccbdbc9efbf618b71ecb3792cdfcf",
+   "heading": "Cloudflare IPsec",
+   "relevant": true
+  },
+  {
+   "hash": "562427cd4bc52c23ba31125a2b5ffbd9",
+   "heading": "Cloudflare IPsec with third-party devices",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cloudflare IPsec also supports post-quantum key agreement with compatible third-party network devic…",
+   "hash": "f93cb161927ae721eee847c7207b5003",
+   "heading": "Cloudflare IPsec with third-party devices",
+   "relevant": true
+  },
+  {
+   "excerpt": "The hybrid key agreement is negotiated using ML-KEM as an additional Key Exchange to classical Diff…",
+   "hash": "e7c44c5d07da65ed3ab139436f2badd1",
+   "heading": "Cloudflare IPsec with third-party devices",
+   "relevant": true
+  },
+  {
+   "hash": "cce1986eac539851d132f59e3c4dec34",
+   "heading": "Cloudflare IPsec with third-party devices",
+   "relevant": false
+  },
+  {
+   "hash": "dc205353bcc1638699a93ee17b99633e",
+   "heading": "Secure Web Gateway",
+   "relevant": false
+  },
+  {
+   "hash": "5a8981a7f47219fb6f6dea5b832e1729",
+   "heading": "Secure Web Gateway",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cloudflare Gateway supports post-quantum cryptography for HTTPS traffic . As long as the third-part…",
+   "hash": "8dde99367aba13a6fc369ccaedac46f8",
+   "heading": "Secure Web Gateway",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cloudflare Gateway's HTTPS filtering feature involves two post-quantum connections, as follows:",
+   "hash": "155a951eac8b366d8c3f36f46d682452",
+   "heading": "Secure Web Gateway",
+   "relevant": true
+  },
+  {
+   "hash": "5cad98564c2646fa87693ea66206fa2f",
+   "heading": "Secure Web Gateway",
+   "relevant": false
+  },
+  {
+   "excerpt": "The client reaches Gateway through one of the post-quantum on-ramps: the Cloudflare One Client or a…",
+   "hash": "ff12377b1e6ba88567c5b4e6a2a67dcc",
+   "heading": "Secure Web Gateway",
+   "relevant": true
+  },
+  {
+   "hash": "61adf7c78a6578710ccffac62f6c1566",
+   "heading": "Secure Web Gateway",
+   "relevant": false
+  },
+  {
+   "excerpt": "A TLS connection is initiated from a data center in Cloudflare's network to the origin server, whic…",
+   "hash": "d93672bcd1b2635c74d5e079115319ff",
+   "heading": "Secure Web Gateway",
+   "relevant": true
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": null,
+ "retrieved_on": "2026-12-27",
+ "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-and-zero-trust/"
+}

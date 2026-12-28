@@ -2,15 +2,18 @@ import type { ReactNode } from 'react'
 import { STATUS_HELP, STATUS_LABELS, humanize, type BadgeKind } from './catalog'
 import type { Capability } from './types'
 
+export const CONTAINER = 'mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8'
+
 const BADGE_STYLES: Record<BadgeKind, string> = {
-  generally_available: 'bg-ok-soft text-ok border-ok',
-  public_preview: 'bg-violet-soft text-violet border-violet',
-  phased_rollout: 'bg-info-soft text-info border-info',
-  planned: 'bg-sunken text-ink border-control',
-  // Neutral and dashed on purpose: an open question, not a failure.
-  not_publicly_confirmed: 'bg-surface text-muted border-control border-dashed',
-  deprecated: 'bg-sunken text-muted border-control',
-  requires_review: 'bg-warn-soft text-warn border-warn',
+  generally_available: 'bg-ok-soft text-ok',
+  public_preview: 'bg-violet-soft text-violet',
+  phased_rollout: 'bg-info-soft text-info',
+  planned: 'bg-sunken text-ink',
+  // Neutral on purpose: an open question, not a failure.
+  not_publicly_confirmed: 'bg-sunken text-muted',
+  documented_unsupported: 'bg-ink text-page',
+  deprecated: 'bg-sunken text-muted',
+  requires_review: 'bg-warn-soft text-warn',
 }
 
 const BADGE_ICONS: Record<BadgeKind, string> = {
@@ -19,6 +22,7 @@ const BADGE_ICONS: Record<BadgeKind, string> = {
   phased_rollout: 'M3 12h2.5V9H3zM7 12h2.5V6H7zM11 12h2.5V3H11z',
   planned: 'M3 8h10M9.5 4.5L13 8l-3.5 3.5',
   not_publicly_confirmed: 'M5.5 6a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.7-.9 1.4M8 12.4v.1',
+  documented_unsupported: 'M4.5 4.5l7 7M11.5 4.5l-7 7',
   deprecated: 'M4 8h8',
   requires_review: 'M8 3.5v5.5M8 12v.1',
 }
@@ -33,51 +37,61 @@ function Icon({ path, className = '' }: { path: string; className?: string }) {
 
 export function Badge({ kind }: { kind: BadgeKind }) {
   return (
-    <span title={STATUS_HELP[kind]} className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded border px-2 py-0.5 text-sm font-medium ${BADGE_STYLES[kind]}`}>
-      <Icon path={BADGE_ICONS[kind]} />
+    <span title={STATUS_HELP[kind]} className="inline-flex items-center gap-2 font-medium">
+      <span className={`grid size-6 shrink-0 place-items-center rounded-full ${BADGE_STYLES[kind]}`}><Icon path={BADGE_ICONS[kind]} /></span>
       {STATUS_LABELS[kind]}
     </span>
   )
 }
 
-const SCOPE = [
-  { key: 'supported', label: 'Covered', icon: 'M3 8.5l3.2 3L13 4.5', style: 'bg-ok-soft text-ok' },
-  { key: 'not_covered', label: 'Not covered', icon: 'M4 8h8', style: 'bg-sunken text-ink' },
-  { key: 'not_verified', label: 'Not verified', icon: BADGE_ICONS.not_publicly_confirmed, style: 'bg-surface text-muted ring-1 ring-inset ring-control' },
-] as const
+export type ScopeState = keyof Capability['connection_scope']
+export const SCOPE: { key: ScopeState; label: string; help: string }[] = [
+  { key: 'supported', label: 'Covered', help: 'Documented as using hybrid PQC' },
+  { key: 'not_covered', label: 'Not covered', help: 'Documented without it, or outside its scope' },
+  { key: 'not_verified', label: 'Not verified', help: 'Public pages do not settle it' },
+]
+export const scopeRows = (capability: Capability) =>
+  SCOPE.flatMap(({ key, label }) => capability.connection_scope[key].map((item) => ({ ...item, state: key, label })))
+
+/** "client_to_edge" as "Client to edge". */
+export const hopName = (connection: string) => humanize(connection)
+
+export function Strand({ state, className = 'w-14' }: { state: ScopeState | 'failed'; className?: string }) {
+  return <span aria-hidden="true" className={`strand strand-${state} ${className}`} />
+}
+
+/** The two ends of one connection, joined by a line that shows its state. */
+export function Hop({ connection, state, label, showLabel }: { connection: string; state: ScopeState; label: string; showLabel?: boolean }) {
+  const [from = '', to] = connection.split('_to_')
+  return (
+    <span className={`grid items-center gap-x-2.5 leading-snug ${showLabel ? 'grid-cols-[6.5rem_auto_1fr] lg:grid-cols-[6.5rem_auto_1fr_7rem]' : 'grid-cols-[6.5rem_auto_1fr]'}`}>
+      <span aria-hidden="true" className="text-right">{to ? humanize(from) : 'Inside'}</span>
+      <Strand state={state} />
+      <span aria-hidden="true">{humanize(to ?? from)}</span>
+      {showLabel && <span aria-hidden="true" className={`max-lg:hidden ${state === 'supported' ? 'font-medium text-ok' : 'text-muted'}`}>{label}</span>}
+      <span className="sr-only">{hopName(connection)}: {label}</span>
+    </span>
+  )
+}
+
+export function Hops({ capability, labels }: { capability: Capability; labels?: boolean }) {
+  return <div className="space-y-2">{scopeRows(capability).map(({ connection, state, label }) => <Hop key={connection} connection={connection} state={state} label={label} showLabel={labels} />)}</div>
+}
 
 /** One row per connection. Each hop is stated separately because each one negotiates separately. */
 export function ConnectionScope({ capability }: { capability: Capability }) {
   return (
     <ul className="divide-y divide-line border-y border-line">
-      {SCOPE.flatMap(({ key, label, icon, style }) =>
-        capability.connection_scope[key].map(({ connection, detail }) => (
-          <li key={connection} className="grid gap-x-5 gap-y-1.5 py-3 sm:grid-cols-[8.5rem_1fr]">
-            <span className={`inline-flex h-7 w-fit items-center gap-1.5 rounded px-2 text-sm font-medium ${style}`}>
-              <Icon path={icon} />
-              {label}
-            </span>
-            <div>
-              <Hop connection={connection} />
-              <p className="mt-0.5 text-muted">{detail}</p>
-            </div>
-          </li>
-        )),
-      )}
+      {scopeRows(capability).map(({ connection, detail, state, label }) => (
+        <li key={connection} className="grid gap-x-8 gap-y-2 py-4 lg:grid-cols-[19rem_1fr]">
+          <Hop connection={connection} state={state} label={label} />
+          <div>
+            <p className={`font-semibold ${state === 'supported' ? 'text-ok' : ''}`}>{label}</p>
+            <p className="mt-0.5 max-w-prose text-muted">{detail}</p>
+          </div>
+        </li>
+      ))}
     </ul>
-  )
-}
-
-/** "client_to_edge" as "Client → Edge", read aloud as "Client to Edge". */
-export function Hop({ connection }: { connection: string }) {
-  const [from = '', to = ''] = connection.split('_to_')
-  return (
-    <span className="font-medium">
-      {humanize(from)}
-      <span aria-hidden="true" className="px-1.5 text-muted">→</span>
-      <span className="sr-only"> to </span>
-      {humanize(to)}
-    </span>
   )
 }
 
@@ -104,10 +118,44 @@ export function ExternalLink({ href, children }: { href: string; children: React
   )
 }
 
-export function PageTitle({ children }: { children: ReactNode }) {
+export function PageTitle({ children, large }: { children: ReactNode; large?: boolean }) {
   return (
-    <h1 tabIndex={-1} className="text-3xl font-semibold tracking-tight sm:text-4xl">
+    <h1 tabIndex={-1} className={`font-semibold tracking-tight ${large ? 'max-w-[23ch] text-[clamp(2.375rem,5.6vw,4.5rem)] leading-[1.03]' : 'text-[clamp(2rem,4.5vw,3.5rem)] leading-[1.06]'}`}>
       {children}
     </h1>
+  )
+}
+
+/** The dark opening of every page. */
+export function PageHeader({ title, lead, before, children }: { title: ReactNode; lead?: ReactNode; before?: ReactNode; children?: ReactNode }) {
+  return (
+    <div className="on-band">
+      <div className={`${CONTAINER} pt-10 pb-12 sm:pt-14 sm:pb-16`}>
+        {before}
+        <PageTitle>{title}</PageTitle>
+        {lead && <p className="mt-5 max-w-[62ch] text-lg text-muted">{lead}</p>}
+        {children}
+      </div>
+    </div>
+  )
+}
+
+export function SectionTitle({ id, children }: { id?: string; children: ReactNode }) {
+  return <h2 id={id} tabIndex={id ? -1 : undefined} className="scroll-mt-6 text-[clamp(1.5rem,2.6vw,2.125rem)] leading-tight font-semibold tracking-tight">{children}</h2>
+}
+
+/** Detail that waits until someone asks for it. The title says what is inside. */
+export function Fold({ title, hint, open, children }: { title: string; hint?: ReactNode; open?: boolean; children: ReactNode }) {
+  return (
+    <details className="group border-b border-line" open={open}>
+      <summary className="grid min-h-16 cursor-pointer list-none grid-cols-[1rem_1fr] items-center gap-x-4 py-4 hover:bg-sunken [&::-webkit-details-marker]:hidden">
+        <svg viewBox="0 0 16 16" className="size-4 text-muted transition-transform group-open:rotate-90 motion-reduce:transition-none" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M6 3l5 5-5 5" /></svg>
+        <span className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-0.5">
+          <h3 className="text-lg font-semibold tracking-tight">{title}</h3>
+          {hint && <span className="text-muted">{hint}</span>}
+        </span>
+      </summary>
+      <div className="pt-2 pb-8 sm:pl-8">{children}</div>
+    </details>
   )
 }

@@ -39,8 +39,8 @@ def test_records_and_evidence_are_preserved():
 
 
 def test_summary_is_computed_from_records(record):
-    preview, phased, unconfirmed = (copy.deepcopy(record) for _ in range(3))
-    for index, item in enumerate((preview, phased, unconfirmed)):
+    preview, phased, unconfirmed, unsupported = (copy.deepcopy(record) for _ in range(4))
+    for index, item in enumerate((preview, phased, unconfirmed, unsupported)):
         item["service"]["id"] = f"service-{index}"
         item["verification"]["last_verified"] = f"2026-01-0{index + 1}"
     preview["capabilities"][0]["status"] = "public_preview"
@@ -49,16 +49,19 @@ def test_summary_is_computed_from_records(record):
         status="not_publicly_confirmed", evidence_status="insufficient_for_confirmation", algorithms=[]
     )
     unconfirmed["capabilities"][1]["evidence_status"] = "conflicting_evidence"
-    summary = build.build_catalog([record, preview, phased, unconfirmed])["summary"]
+    unsupported["capabilities"][0].update(status="documented_unsupported", algorithms=[])
+    summary = build.build_catalog([record, preview, phased, unconfirmed, unsupported])["summary"]
     assert summary == {
-        "total_services": 4,
+        "total_services": 5,
         "confirmed_hybrid_pqc": 3,
         "public_preview": 1,
         "phased_rollout": 1,
         "not_publicly_confirmed": 1,
+        "documented_unsupported": 1,
         "requires_review": 1,
         "last_verified": "2026-01-10",
         "oldest_verified": "2026-01-01",
+        "providers": [{"id": "azure", "name": "Microsoft Azure"}],
         "categories": ["networking"],
     }
 
@@ -69,6 +72,14 @@ def test_build_fails_on_invalid_catalog_and_writes_nothing(tmp_path, record, che
     output = tmp_path / "out.json"
     assert build.main(["--catalog", str(tmp_path), "--output", str(output)]) == 1
     assert not output.exists()
+
+
+def test_news_is_published_next_to_the_catalog(tmp_path):
+    output = tmp_path / "catalog.json"
+    assert build.main(["--output", str(output)]) == 0
+    published = json.loads((tmp_path / "news.json").read_text(encoding="utf-8"))
+    assert published == json.loads(build.ITEMS_PATH.read_text(encoding="utf-8"))
+    assert build.main(["--output", str(output), "--news", str(tmp_path / "missing.json")]) == 1
 
 
 def test_output_is_valid_utf8_json(tmp_path):

@@ -1,19 +1,24 @@
 # Architecture
 
-The toolkit is a set of files, four scripts and a static site. There is no server, database or sign-in.
+The toolkit is a set of files, five scripts and a static site. There is no server, database or sign-in.
 
 ## Components
 
 | Part | Purpose |
 |---|---|
-| `catalog/*.yaml` | The source of truth. One file per service. |
+| `catalog/<provider>/*.yaml` | The source of truth. One file per service, in its provider's folder. |
 | `schema/service.schema.json` | Allowed fields and values |
 | `scripts/catalog_lib.py` | Loading, validation rules and derived statuses, shared by the scripts |
 | `scripts/validate_catalog.py` | Prints each problem with its file and field. Exits 1 if there are any. |
-| `scripts/build_catalog.py` | Validates, then writes `dashboard/public/catalog.json` |
+| `scripts/build_catalog.py` | Validates, then writes `catalog.json` and `news.json` to `dashboard/public/` |
 | `scripts/check_documentation.py` | Compares source pages with their accepted baselines |
 | `scripts/report_changes.py` | Opens or updates one GitHub issue per changed page |
+| `scripts/update_news.py` | Collects headlines from the feeds in `news/sources.yaml` |
 | `monitoring/snapshots/` | Accepted baselines |
+| `scripts/serve.py` | Serves the built site locally, with the endpoint test |
+| `scripts/Test-PqcEndpoint.ps1` | Tests an endpoint with Windows PowerShell only |
+| `scripts/record_handshakes.py` | Records local OpenSSL handshakes for the simulator |
+| `news/` | Feed list and the latest collected headlines |
 | `dashboard/` | React, TypeScript and Tailwind CSS site |
 
 ## Data flow
@@ -22,7 +27,7 @@ The toolkit is a set of files, four scripts and a static site. There is no serve
 2. The **Validate** workflow checks it, and a maintainer reads the cited pages.
 3. On merge, the **Deploy** workflow builds the JSON and the site.
 
-Statuses and counts are derived in Python, once. The dashboard displays them and never decides them, so there is one place to review the rules.
+Statuses and counts are derived in Python, once. The dashboard displays them and never decides them, so there is one place to review the rules. The one exception is "check due", which depends on today's date: the browser shows it when `last_verified` is more than 90 days old.
 
 The JSON is the same for the same input. It carries a content hash rather than a build time, and the hash appears in the site footer.
 
@@ -38,9 +43,43 @@ Each run fetches every page cited in the catalog and splits its main content int
 
 Requests have timeouts, limited retries with increasing delays, support for `Retry-After` and one second between requests to the same site. Set `MONITOR_USER_AGENT` to change how the monitor identifies itself.
 
+## News
+
+News is separate from the catalog. No news code reads or changes a record.
+
+- `update_news.py` reads RSS and Atom feeds from the providers, NIST, the IETF and the UK NCSC. It keeps items whose headline, or summary for some feeds, contains a post-quantum term.
+- Only the headline, link, date and source are stored. Items are kept for a year, up to 100.
+- Links must use HTTPS and point to the source's own site. Headlines are stored as plain text.
+- A feed that fails keeps its earlier items and its earlier check date.
+- The daily **Deploy** run also reads the `news.json` already on the site, so older headlines stay after they leave a feed. Nothing is committed. If that file exists but cannot be read, the run stops and the current site stays up.
+
+## Handshake simulator
+
+The "Test a site" page teaches how the groups offered by a client and supported by a server decide the outcome. It is separate from the catalog and is not evidence about any service.
+
+- `record_handshakes.py` runs an OpenSSL client and server against each other on `127.0.0.1` for every combination on the page. It writes the results to `dashboard/src/handshakes.json`, which is committed.
+- The page replays those results. It contains no logic that predicts an outcome, and it makes no connections.
+- It also builds the matching `openssl s_client` command for the user to run. Only a valid host name and port can enter the command, and the host name leaves the page only when the user starts a test.
+
+### Endpoint test
+
+Browsers do not let a page choose TLS groups, read the negotiated one or open a raw connection. `scripts/serve.py` fills that gap on the user's computer. It serves the built site and adds `GET /api/status`, `POST /api/relay` and `POST /api/test`.
+
+- Each test makes four TLS 1.3 attempts: one for each hybrid group and one with classical groups as a baseline.
+- The main test is JavaScript, in `dashboard/src/tlsProbe.ts`. It builds each ClientHello and reads the answer. `/api/relay` only carries the bytes: one ClientHello out, one TLS record back.
+- `/api/test` runs OpenSSL, which completes the handshakes, or PowerShell.
+- Only OpenSSL gets as far as the certificate. The page calls a connection fully post-quantum only when the key exchange is hybrid and the handshake signature and every certificate signature below the root are post-quantum. An unknown algorithm is reported as "could not tell". Trust and validity are not checked.
+- PowerShell cannot read the negotiated group, because [Windows does not report it](https://learn.microsoft.com/security/saf/foundations/tls-1-3#developer-guidance). Like the JavaScript test, the script sends its own ClientHello with one group and no key share, so the server must name its choice in a HelloRetryRequest. The handshake stops there, so the page says "selects", not "works".
+- "No hybrid PQC" needs a working baseline and a clear refusal of every hybrid group. Anything less is reported as "could not tell".
+- The server listens on `127.0.0.1` only. It checks the `Host` and `Origin` headers and a custom header, so other websites cannot use it to reach a private network.
+- It accepts only a valid host name and port, and passes them to a tool without a shell. The relay sends nothing but a well-formed ClientHello.
+- Results are not stored, logged or added to the catalog.
+
+The published site has no server. A hosted version would let strangers send traffic from it, so it would need authentication, rate limits and blocked private addresses.
+
 ## Security
 
-- Source URLs must be on a short list of official Microsoft locations, and so must every redirect.
+- Source URLs must be on a short list of official locations for that provider. Redirects must also stay on an official location.
 - Downloaded pages are size-limited and parsed as text. Nothing in them is executed.
 - Page text is escaped before it goes into a report or issue.
 - The site has a content security policy and loads nothing from other origins.
@@ -53,7 +92,7 @@ Future modules should read `catalog.json` instead of parsing YAML or the dashboa
 
 - `format_version`: a new major version means a breaking change
 - service, capability, policy and evidence `id` values
-- `service.resource_types`: Azure resource types, for matching deployed resources
+- `service.provider` and `service.resource_types`: the provider's own resource type names, for matching deployed resources
 - `connection_scope` names: for matching a test result to a claim
 
 Results from a scanner or a TLS test are **configured** and **verified** facts about one environment. They must be stored separately and never written into this public catalog.

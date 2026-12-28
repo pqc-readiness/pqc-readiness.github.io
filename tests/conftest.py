@@ -37,12 +37,14 @@ def record():
 
 @pytest.fixture
 def check(tmp_path, schema):
-    """Write records to a temporary catalog and return the validation messages."""
+    """Write records to the azure folder of a temporary catalog and return the validation messages."""
 
     def run(*records, names=None):
         names = names or [f"{r['service']['id']}.yaml" for r in records]
+        folder = tmp_path / "azure"
+        folder.mkdir(exist_ok=True)
         for name, item in zip(names, records, strict=True):
-            (tmp_path / name).write_text(yaml.safe_dump(item, sort_keys=False), encoding="utf-8")
-        return [str(issue) for issue in lib.load_and_validate(tmp_path, schema, TODAY).issues]
+            (folder / name).write_text(yaml.safe_dump(item, sort_keys=False), encoding="utf-8")
+        return [str(issue).removeprefix("azure/") for issue in lib.load_and_validate(tmp_path, schema, TODAY).issues]
 
     return run

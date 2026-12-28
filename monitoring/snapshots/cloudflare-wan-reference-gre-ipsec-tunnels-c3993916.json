@@ -1,0 +1,609 @@
+{
+ "blocks": [
+  {
+   "hash": "1b77f6c37245c7df646a58cbd54fe016",
+   "heading": "Tunnels and encapsulation",
+   "relevant": false
+  },
+  {
+   "hash": "bbd6e1d0133ddccffd5b354fce77a4c6",
+   "heading": "Tunnels and encapsulation",
+   "relevant": false
+  },
+  {
+   "hash": "066c2b306fc79a62c8f02a237a314f89",
+   "heading": "Tunnels and encapsulation",
+   "relevant": false
+  },
+  {
+   "hash": "c0c8e70d36a03e0a732deccaf0ce8bca",
+   "heading": "Tunnels and encapsulation",
+   "relevant": false
+  },
+  {
+   "hash": "329b320ec62ab5b9be64787898c1cf99",
+   "heading": "Tunnels and encapsulation",
+   "relevant": false
+  },
+  {
+   "hash": "dd450036a2f8807dedab578c0f94ad52",
+   "heading": "Tunnels and encapsulation",
+   "relevant": false
+  },
+  {
+   "hash": "be3da01919990e4cfaeabc84a4611ba7",
+   "heading": "Tunnels and encapsulation",
+   "relevant": false
+  },
+  {
+   "hash": "11c3776af93c97bdcda2ff7e52ea2822",
+   "heading": "Anycast",
+   "relevant": false
+  },
+  {
+   "hash": "63cee8273fa855086fa4f62618b2dce1",
+   "heading": "Anycast",
+   "relevant": false
+  },
+  {
+   "hash": "d952bd832b7bbeaf18927d5f67195619",
+   "heading": "Anycast",
+   "relevant": false
+  },
+  {
+   "excerpt": "For IPsec tunnels, the customer's router negotiates the creation of an IPsec tunnel with Cloudflare…",
+   "hash": "ce27c71c3a50e897fb46803a3aaf680a",
+   "heading": "Anycast",
+   "relevant": true
+  },
+  {
+   "hash": "3efba61ad2bbe24a3017b1ccb67306d0",
+   "heading": "Anycast",
+   "relevant": false
+  },
+  {
+   "hash": "21184c13efcaded2b6468af04b64cf2e",
+   "heading": "Anycast",
+   "relevant": false
+  },
+  {
+   "hash": "333d8edf05abfe78df755ea9ebdb2c33",
+   "heading": "IPsec tunnels",
+   "relevant": false
+  },
+  {
+   "hash": "4fbee0615ff96348e36dd861e739fa95",
+   "heading": "IPsec tunnels",
+   "relevant": false
+  },
+  {
+   "hash": "6d2c1768b94704c8464aa422e0ad7850",
+   "heading": "IPsec tunnels",
+   "relevant": false
+  },
+  {
+   "excerpt": "How IKEv2 establishes an IPsec tunnel",
+   "hash": "541f0e6bc0f40b475879c05ed684595a",
+   "heading": "How IKEv2 establishes an IPsec tunnel",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cloudflare WAN uses the following stages to establish an IPsec tunnel:",
+   "hash": "9ec8e025be06d8bf431521b5b72e7f6c",
+   "heading": "How IKEv2 establishes an IPsec tunnel",
+   "relevant": true
+  },
+  {
+   "excerpt": "Initial Exchange ( IKE_SA_INIT ): IKE peers negotiate parameters for the IKE Security Association (…",
+   "hash": "8e92d56edf69de653fe8c2c5e07eb662",
+   "heading": "How IKEv2 establishes an IPsec tunnel",
+   "relevant": true
+  },
+  {
+   "excerpt": "Intermediate Exchange ( IKE_INTERMEDIATE ): If both peers support RFC 9370, they perform an additio…",
+   "hash": "cab593cbde97e0c1aaac084edb3d8c88",
+   "heading": "How IKEv2 establishes an IPsec tunnel",
+   "relevant": true
+  },
+  {
+   "excerpt": "Auth Exchange ( IKE_AUTH ): Using the keys established from both the IKE_SA_INIT and the IKE_INTERM…",
+   "hash": "d0ca041e0cd55ceb3a4f0e83b27bb7c9",
+   "heading": "How IKEv2 establishes an IPsec tunnel",
+   "relevant": true
+  },
+  {
+   "excerpt": "Rekeying : Periodically, or through manual intervention, IKE SAs can be rekeyed to generate new SAs…",
+   "hash": "dded77b43aa7d96714ba1daebf31747b",
+   "heading": "How IKEv2 establishes an IPsec tunnel",
+   "relevant": true
+  },
+  {
+   "excerpt": "In summary, IKEv2 creates an IKE SA that uses certain cryptographic transforms. It then uses that I…",
+   "hash": "cc64a956581fc6f8a200a5e5b3537a83",
+   "heading": "How IKEv2 establishes an IPsec tunnel",
+   "relevant": true
+  },
+  {
+   "hash": "fc6af3737cd5d2e6794718890ff0dbf1",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "5e5c50614f2c6bfc51cc608c89a2692e",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKE SA (also known as Phase 1)",
+   "hash": "ab7df7742cd2ffd4fdbeca5dd056764f",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "excerpt": "Documentation sometimes refers to IKE SA as Phase 1 as per IKEv1 language.",
+   "hash": "f04ff21f388bd59da68ef0eca8d2af36",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "hash": "bf86075ceab2af34c4bf04695936f652",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "21c441bcec88d319d6dcac0eb6710224",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "a83d442733cfaf9fedc2a91e3d208885",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "c29c0027aedbd18b4bc77da4e90ac4e3",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "e708a97909afe58d51c7df8ba2e4aaa1",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "excerpt": "Key Exchange Method (formerly Diffie-Hellman group): Cloudflare supports the following key exchange…",
+   "hash": "d95fa3fe0842d0b0f2f58417b22d647a",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum hybrid (recommended) : ML-KEM-768 as an additional Key Exchange to DH Group 20 (per RF…",
+   "hash": "a70b1a82fac359f6adf66fcf0b4e670f",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum hybrid: ML-KEM-1024 as an additional Key Exchange to DH Group 20 (per RFC 9370 and dra…",
+   "hash": "c4efb0b914218e012e5c2712c8cd5f8d",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "excerpt": "Classical DH group 20 (384-bit random ECP group)",
+   "hash": "5cbce4c692b5b1e3d3c79af5eafc8c99",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "excerpt": "Classical DH group 14 (2048-bit MODP group)",
+   "hash": "3dbe19a37d0bb96740ed6abeb7296f97",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "excerpt": "Classical DH group 5 (1536-bit MODP group)",
+   "hash": "dde175d71e2c5c5fafb984556fff228a",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "hash": "27ec3c26ce2dd05094656386aa5d75af",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "3f13f1828a25ef25c7a64293756086ff",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "e708a97909afe58d51c7df8ba2e4aaa1",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "a5e7a998b34ca8d0b9bef404e6854508",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "6ceb788179423a612ff033b06adcd32d",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "fedd767deed60fe2eadcec74cbde0019",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "918271f29f14122e9a50fdfad19a16f8",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "4d058218640f96885b8a0e21fe92857a",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "21c441bcec88d319d6dcac0eb6710224",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "5c5294b040e9c96082c335727022daa0",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "ae1ca69c1563a653b6f4df1ceee2ad14",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "e708a97909afe58d51c7df8ba2e4aaa1",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "5756e6c781c0e5edf659583469fd3709",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "25fea37708ec2c99b4ef3ef38dfa5b1d",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "excerpt": "Documentation sometimes refers to this as Phase 2 Diffie-Hellman Group. Do not confuse this with PR…",
+   "hash": "d0eecdebb7d8fc6ae931023503ccc7d9",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "excerpt": "DH group 20 (384-bit random ECP group)",
+   "hash": "5faba05c0d20adf22c96f9ad3d774168",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "excerpt": "DH group 14 (2048-bit MODP group)",
+   "hash": "954a4dc140d1c774f2f6a88fdd7e6b76",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "excerpt": "DH group 5 (1536-bit MODP group)",
+   "hash": "08a98d875c1ac8c5a46bb85357fcb9c8",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "hash": "4540d4f5c566427668b47be803a53c04",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "excerpt": "The IKE version must be IKEv2.",
+   "hash": "036f1ffb5996020d4bfef7dc04d9a156",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "excerpt": "The IKE authentication method must be Pre-Shared Key (PSK).",
+   "hash": "75fb09e7734b0ec73b19a49c277753f2",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "hash": "af8923cb1f06525725ae9592f122dafc",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "3d25a728cc71c769a03dbddceed86a52",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "excerpt": "If your tunnels need replay protection, enable Dead Peer Detection (DPD) in your router and select…",
+   "hash": "2dcf274b6af7d2cf4a345de9a5522338",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "excerpt": "Multiple Key Exchange ( RFC 9370 ↗︎ ) : To use post-quantum security, your router must support the…",
+   "hash": "7bf3323be4e1c908ad5be58cbda28fbe",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "hash": "9b1bbf54dffaf589043060f2b8a804da",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "fd7cbb4b6a879f1480530a27d77db6dc",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "excerpt": "NULL encryption for IPsec (not recommended): Do not use this option unless necessary because it red…",
+   "hash": "592c7d4dc04585c2e3d1359981a9ec58",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "hash": "b50c7f3ce716881968fd4a9a17ff74b9",
+   "heading": "Tested third-party vendor interoperability",
+   "relevant": false
+  },
+  {
+   "excerpt": "The following third-party vendors have been tested and validated to interoperate with Cloudflare IP…",
+   "hash": "447298d157dac6ed71e5b78696305f4c",
+   "heading": "Tested third-party vendor interoperability",
+   "relevant": true
+  },
+  {
+   "excerpt": "Vendor Product / Version ML-KEM variant DH group Notes",
+   "hash": "cef28e0d15fb0cf5c5a68664fea339d9",
+   "heading": "Tested third-party vendor interoperability",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cisco Cisco 8000 Series Secure Routers with IOS XR Release 26.1.1 ML-KEM-1024 Group 20 Requires RFC…",
+   "hash": "493a48ece75cd6a07272fc7bd84c15a9",
+   "heading": "Tested third-party vendor interoperability",
+   "relevant": true
+  },
+  {
+   "excerpt": "Fortinet FortiOS 7.6.6+ ML-KEM-768 Group 20 Requires RFC 9370 and draft-ietf-ipsecme-ikev2-mlkem su…",
+   "hash": "7846899bae45bb2136b2ff9a35796304",
+   "heading": "Tested third-party vendor interoperability",
+   "relevant": true
+  },
+  {
+   "excerpt": "Fortinet FortiOS 7.6.6+ ML-KEM-1024 Group 20 Requires RFC 9370 and draft-ietf-ipsecme-ikev2-mlkem s…",
+   "hash": "a5af0c083186c1f7255cffe43946503e",
+   "heading": "Tested third-party vendor interoperability",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cloudflare continues to test and validate additional third-party devices. If you have successfully…",
+   "hash": "ba9afc0a69f6f51b1d5283cfaacf8706",
+   "heading": "Tested third-party vendor interoperability",
+   "relevant": true
+  },
+  {
+   "excerpt": "Supported IKE ID formats",
+   "hash": "dcb7593665ba0b4601324e3172122ecc",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cloudflare WAN supports the following IKE ID types for IPsec:",
+   "hash": "c4598b58ef85bdb38c14a1411323b877",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Request for Comments (RFC) name ID_RFC822_ADDR",
+   "hash": "79d9fb29672c6db3bdf548e10c950d3d",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Format : ipsec@<TUNNEL_ID>.<ACCOUNT_ID>.ipsec.cloudflare.com",
+   "hash": "47f813ad357bdf2ec478d433ef448169",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Example : ipsec@f5407d8db1a542b196c59f6d04ba8bd1.123456789.ipsec.cloudflare.com",
+   "hash": "4ebf75c8107cefabf82ac1238e01f606",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "RFC name ID_FQDN",
+   "hash": "1290057c77b1bf13cfe1cae94e07f5d4",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Format : <TUNNEL_ID>.<ACCOUNT_ID>.ipsec.cloudflare.com",
+   "hash": "1ce7e95c52d3eb03c2efc0f524f7c584",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Example : f5407d8db1a542b196c59f6d04ba8bd1.123456789.ipsec.cloudflare.com",
+   "hash": "18990e398276cc76715be3855c922ea0",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "RFC name ID_KEY_ID",
+   "hash": "9cff69591f48d0f004abaa79e4be35e9",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Format : <ACCOUNT_ID>_<TUNNEL_ID>",
+   "hash": "3ed50503dade6ae85c48cd241d654be5",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Example : 123456789_f5407d8db1a542b196c59f6d04ba8bd1",
+   "hash": "802dfa2e29365b82afcd7de1d0db37ca",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Additionally, Cloudflare supports the IKE ID type of ID_IPV4_ADDR if the following two conditions a…",
+   "hash": "db60066d1515d5a437a2df9dd251e92a",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "You set the IPsec tunnel's customer_endpoint value.",
+   "hash": "e168461311c78b31e1374b702e0147a4",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "The combination of cloudflare_endpoint and customer_endpoint is unique among the customer's IPsec t…",
+   "hash": "7fc56a2b52eb551efb52fd5915d65588",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "hash": "35902b38ad49c411e75c0ccba3a7a758",
+   "heading": "Route-based vs. policy-based VPNs",
+   "relevant": false
+  },
+  {
+   "hash": "a6691322fdeac2ccaa837564277e7940",
+   "heading": "Route-based vs. policy-based VPNs",
+   "relevant": false
+  },
+  {
+   "hash": "58be0bb74715abd2fc94f33d857bcfc6",
+   "heading": "Route-based vs. policy-based VPNs",
+   "relevant": false
+  },
+  {
+   "hash": "ee443e18ea84073428ad2005612d4f6e",
+   "heading": "Route-based vs. policy-based VPNs",
+   "relevant": false
+  },
+  {
+   "hash": "05477435ccbe3f5a6f475dcc8db4b2ca",
+   "heading": "Route-based vs. policy-based VPNs",
+   "relevant": false
+  },
+  {
+   "hash": "7937bdf3f35d8e6eb7838474cb7281a8",
+   "heading": "Route-based vs. policy-based VPNs",
+   "relevant": false
+  },
+  {
+   "hash": "f64303eced611cd38789ba254645d76d",
+   "heading": "Improved downgrade protection (beta)",
+   "relevant": false
+  },
+  {
+   "excerpt": "IKEv2's original authentication design has each endpoint sign only its own outbound messages, not t…",
+   "hash": "ccb16a90352e43477958570d7f1ec86c",
+   "heading": "Improved downgrade protection (beta)",
+   "relevant": true
+  },
+  {
+   "excerpt": "To address this, Cloudflare supports the IKE_SA_INIT_FULL_TRANSCRIPT_AUTH ↗︎ IKEv2 extension. When…",
+   "hash": "75c40b032cdf69b436f0579829cad71d",
+   "heading": "Improved downgrade protection (beta)",
+   "relevant": true
+  },
+  {
+   "hash": "cf9689684bf52d6419b243eb549f2f9e",
+   "heading": "Improved downgrade protection (beta)",
+   "relevant": false
+  },
+  {
+   "excerpt": "When the feature flag is enabled, Cloudflare (acting as IKE responder) unconditionally includes an…",
+   "hash": "52b572129b0fbd3e90f98f96d5713f09",
+   "heading": "Improved downgrade protection (beta)",
+   "relevant": true
+  },
+  {
+   "hash": "a28868e58950f1c7abd2e1fd894d2234",
+   "heading": "Improved downgrade protection (beta)",
+   "relevant": false
+  },
+  {
+   "excerpt": "If the initiator does not support the extension, the handshake proceeds with standard IKEv2 authent…",
+   "hash": "76471cdcc09629bdbb0e1a01a99dfcf1",
+   "heading": "Improved downgrade protection (beta)",
+   "relevant": true
+  },
+  {
+   "hash": "0f813e9f6ad48e7d32b58fb16828057b",
+   "heading": "Improved downgrade protection (beta)",
+   "relevant": false
+  },
+  {
+   "excerpt": "Your IKEv2 initiator must support the IKE_SA_INIT_FULL_TRANSCRIPT_AUTH notification as defined in d…",
+   "hash": "aa5b755f2b0629f4f75703be87ff6f39",
+   "heading": "Improved downgrade protection (beta)",
+   "relevant": true
+  },
+  {
+   "hash": "680d12f9f23423586f4c573e26060892",
+   "heading": "Troubleshooting",
+   "relevant": false
+  },
+  {
+   "hash": "daeac1fbe5e289642434a34e00861141",
+   "heading": "Troubleshooting",
+   "relevant": false
+  },
+  {
+   "hash": "0e010ec478960cd3286ac95d4e9b69ee",
+   "heading": "Troubleshooting",
+   "relevant": false
+  },
+  {
+   "hash": "52fbeac4a6ed1df44b582c41d2347313",
+   "heading": "Troubleshooting",
+   "relevant": false
+  },
+  {
+   "hash": "680d12f9f23423586f4c573e26060892",
+   "heading": "Troubleshooting",
+   "relevant": false
+  },
+  {
+   "hash": "daeac1fbe5e289642434a34e00861141",
+   "heading": "Troubleshooting",
+   "relevant": false
+  },
+  {
+   "hash": "0e010ec478960cd3286ac95d4e9b69ee",
+   "heading": "Troubleshooting",
+   "relevant": false
+  },
+  {
+   "hash": "52fbeac4a6ed1df44b582c41d2347313",
+   "heading": "Troubleshooting",
+   "relevant": false
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": null,
+ "retrieved_on": "2026-12-27",
+ "url": "https://developers.cloudflare.com/cloudflare-wan/reference/gre-ipsec-tunnels/"
+}

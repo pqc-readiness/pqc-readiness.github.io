@@ -1,4 +1,4 @@
-"""Generate the static JSON catalog that the dashboard reads.
+"""Generate the static JSON files that the dashboard reads: catalog.json and news.json.
 
 The output depends only on the records. It holds a content hash instead of a build time, so
 the same input always produces the same bytes.
@@ -14,10 +14,12 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-from catalog_lib import CATALOG_DIR, ROOT, has_confirmed_hybrid_pqc, hybrid_capability, load_and_validate, requires_review
+from catalog_lib import CATALOG_DIR, PROVIDERS, ROOT, has_confirmed_hybrid_pqc, hybrid_capability, load_and_validate, requires_review
+from update_news import ITEMS_PATH, NewsError, load_news
+from update_news import render as render_news
 
 DEFAULT_OUTPUT = ROOT / "dashboard" / "public" / "catalog.json"
-FORMAT_VERSION = "1.0"
+FORMAT_VERSION = "2.0"
 
 
 def build_service(record: dict[str, Any]) -> dict[str, Any]:
@@ -38,6 +40,7 @@ def build_service(record: dict[str, Any]) -> dict[str, Any]:
 
 def build_summary(services: list[dict[str, Any]]) -> dict[str, Any]:
     statuses = Counter(service["derived"]["hybrid_pqc_status"] for service in services)
+    used = {service["service"]["provider"] for service in services}
     dates = sorted(d for service in services if (d := service["verification"]["last_verified"]))
     return {
         "total_services": len(services),
@@ -45,9 +48,11 @@ def build_summary(services: list[dict[str, Any]]) -> dict[str, Any]:
         "public_preview": statuses["public_preview"],
         "phased_rollout": statuses["phased_rollout"],
         "not_publicly_confirmed": statuses["not_publicly_confirmed"],
+        "documented_unsupported": statuses["documented_unsupported"],
         "requires_review": sum(service["derived"]["requires_review"] for service in services),
         "last_verified": dates[-1] if dates else None,
         "oldest_verified": dates[0] if dates else None,
+        "providers": [{"id": key, "name": name} for key, name in sorted(PROVIDERS.items(), key=lambda p: p[1]) if key in used],
         "categories": sorted({service["service"]["category"] for service in services}),
     }
 
@@ -71,6 +76,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--catalog", type=Path, default=CATALOG_DIR, help="directory of YAML records")
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT, help="JSON file to write")
+    parser.add_argument("--news", type=Path, default=ITEMS_PATH, help="news file to publish next to the catalog")
     args = parser.parse_args(argv)
 
     result = load_and_validate(args.catalog)
@@ -84,6 +90,14 @@ def main(argv: list[str] | None = None) -> int:
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_bytes(render(catalog))
     print(f"Wrote {args.output} ({catalog['summary']['total_services']} services, {catalog['content_hash'][:12]}).")
+    try:
+        news = load_news(args.news.read_bytes())
+    except (OSError, NewsError) as exc:
+        print(f"ERROR {args.news}: {exc}", file=sys.stderr)
+        return 1
+    news_output = args.output.with_name("news.json")
+    news_output.write_bytes(render_news(news))
+    print(f"Wrote {news_output} ({len(news['items'])} news items).")
     return 0
 
 

@@ -23,5 +23,7 @@ export default defineConfig({
   // Relative paths let the same build work at any GitHub Pages address.
   base: './',
   plugins: [react(), tailwindcss(), contentSecurityPolicy],
+  // The Simulator page shows the PowerShell script, which lives outside this folder.
+  server: { fs: { allow: ['..'] } },
   test: { environment: 'jsdom', include: ['src/**/*.test.{ts,tsx}'] },
 })

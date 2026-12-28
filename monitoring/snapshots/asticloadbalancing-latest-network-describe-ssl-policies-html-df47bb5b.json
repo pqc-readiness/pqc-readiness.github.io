@@ -1,0 +1,7380 @@
+{
+ "blocks": [
+  {
+   "hash": "d6bc1db3a273145baddac937ca318e74",
+   "heading": "Security policies for your Network Load Balancer",
+   "relevant": false
+  },
+  {
+   "hash": "4e6c360989c7c9a39ab34390a90df18b",
+   "heading": "Security policies for your Network Load Balancer",
+   "relevant": false
+  },
+  {
+   "hash": "b4639ee715fa3e15946090248aeaadad",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "hash": "fd1776ed6c635ec9279ecc0546979a8c",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "excerpt": "Console – The default security policy is ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09 .",
+   "hash": "30560f2a0059bff52a505e0d54164e40",
+   "heading": "Considerations",
+   "relevant": true
+  },
+  {
+   "hash": "852a177c0ca0a4548dd61dbb1c88b268",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "excerpt": "Security policies with PQ in their names offer hybrid post-quantum key exchange. For compatibility,…",
+   "hash": "252c73f660d30b13f9db06349e9d0aaa",
+   "heading": "Considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS recommends implementing the new post-quantum TLS (PQ-TLS) based security policy ELBSecurityPoli…",
+   "hash": "3dae2d6f347908989e0324c56bc15404",
+   "heading": "Considerations",
+   "relevant": true
+  },
+  {
+   "hash": "ee114010cd11727aac2a35fc080bfbcd",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "hash": "84c0c0be4ff8ff9a31526ce09b28a883",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "excerpt": "To view the TLS protocol version (log field position 5) and key exchange (log field position 13) fo…",
+   "hash": "dfb39b77bb390299676556c6c5002da1",
+   "heading": "Considerations",
+   "relevant": true
+  },
+  {
+   "hash": "916cb1bd4e4abdc8daa4c616b2ad1b50",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "excerpt": "Policies that support only TLS 1.3 support Forward Secrecy (FS). Policies that support TLS 1.3 and…",
+   "hash": "c6fe6f2b2d30b59a1e58518ef09275c2",
+   "heading": "Considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "Network Load Balancers support the Extended Master Secret (EMS) extension for TLS 1.2.",
+   "hash": "c88aa016412dfc708177e1bdf95f6ac4",
+   "heading": "Considerations",
+   "relevant": true
+  },
+  {
+   "hash": "e374d21af79ccf053a477bf99756a20e",
+   "heading": "Backend Connections",
+   "relevant": false
+  },
+  {
+   "hash": "8538cb75fa27189c0ebbde135c48e03b",
+   "heading": "Backend Connections",
+   "relevant": false
+  },
+  {
+   "hash": "612300b768cbc95807269a68befe1600",
+   "heading": "Backend Connections",
+   "relevant": false
+  },
+  {
+   "excerpt": "FIPS post-quantum TLS policy - Backend connections use ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "09ea533a8785d7342546db763cfec99d",
+   "heading": "Backend Connections",
+   "relevant": true
+  },
+  {
+   "hash": "bef9fbf58531964bb471aa369e211af2",
+   "heading": "Backend Connections",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-quantum TLS policy - Backend connections use ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "b3040ca85050fc8f31af62a8f82526dc",
+   "heading": "Backend Connections",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.3 policy - Backend connections use ELBSecurityPolicy-TLS13-1-0-2021-06",
+   "hash": "1250fa3e4418a5b1f4f00bda5ad6d79b",
+   "heading": "Backend Connections",
+   "relevant": true
+  },
+  {
+   "hash": "40012475b3c030aa3091677da120666f",
+   "heading": "Backend Connections",
+   "relevant": false
+  },
+  {
+   "hash": "c547eebb64cbe89bd73786a8f12bb733",
+   "heading": "Backend Connections",
+   "relevant": false
+  },
+  {
+   "hash": "aaad3e579c9998ac2d89eda54dfb4129",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "819b58535232a4923b43c5f879426f0d",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "84d9f4966c8d22be25aa00d24f47f863",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "2f3be85431dcddcd7a24169de6c63a4b",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "de83919d682f8af5d98e9e02bf99f501",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "8f1ccbebbeb302453c06af843eea98e2",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "84d9f4966c8d22be25aa00d24f47f863",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "2f3be85431dcddcd7a24169de6c63a4b",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "de83919d682f8af5d98e9e02bf99f501",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "7e6dabe313162370edf6eb1157e140e4",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "84d9f4966c8d22be25aa00d24f47f863",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "2f3be85431dcddcd7a24169de6c63a4b",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "de83919d682f8af5d98e9e02bf99f501",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "065070947697dab0437fbb814e22e6d8",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "84d9f4966c8d22be25aa00d24f47f863",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "2f3be85431dcddcd7a24169de6c63a4b",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "de83919d682f8af5d98e9e02bf99f501",
+   "heading": "Security policies",
+   "relevant": false
+  },
+  {
+   "hash": "819b58535232a4923b43c5f879426f0d",
+   "heading": "TLS security policies",
+   "relevant": false
+  },
+  {
+   "hash": "9747759ab43f0fab04d04e288aef2e7c",
+   "heading": "TLS security policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "Policies that support only TLS 1.3 support Forward Secrecy (FS). Policies that support TLS 1.3 and…",
+   "hash": "c6fe6f2b2d30b59a1e58518ef09275c2",
+   "heading": "TLS security policies",
+   "relevant": true
+  },
+  {
+   "hash": "d1b2a59fbea7e20077af9f91b27e95e8",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "84d9f4966c8d22be25aa00d24f47f863",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "2f3be85431dcddcd7a24169de6c63a4b",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "de83919d682f8af5d98e9e02bf99f501",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "84d9f4966c8d22be25aa00d24f47f863",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "c33195280c6eb96e83d88d1f5ae8ebfa",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "Security policies TLS 1.3 TLS 1.2 TLS 1.1 TLS 1.0",
+   "hash": "8d6743dcee1881ee0085c1a127ef6229",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3e1e3a4f9648aae43611bb0edeb62d0f",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-3-PQ-2025-09 Yes No No No",
+   "hash": "d988aab64bc5a01627bc06b3fb05e3ee",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "5018c0c2e40638683826e9a0386039f4",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09 Yes Yes No No",
+   "hash": "df7dd6ceead4503fc8feccb995d063dc",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "100a27f56a1a455d70dee907b3c222a9",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09 Yes Yes No No",
+   "hash": "1edf79eaadaf9e59a164e5590f966451",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "8d836228f9ceb7b7994b337242ead815",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09 Yes Yes No No",
+   "hash": "cd1c04e64bf1481ac6d2362e84704fc9",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "e50b7e6c29333b60958fc43e4b789e0e",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09 Yes Yes No No",
+   "hash": "9663b19d378c7ec96b78b5a4623ad6d9",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "d847d8a981c450b7dcd6e6f02b77fde7",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "339f096da3aaf91c431f0ffd7036b16b",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09 Yes Yes Yes Yes",
+   "hash": "25f917b16a3ee7822b0670f77147a274",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "ddcd401f2d543c594fcbcf3ccf25aceb",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "9ffb15c6312daa1fa74d498d6b10ffc5",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "968f196b81c09f3077517cb950e71234",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "02d5606ff2b7f3786be361165dcd71e3",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "22af1383554bf9439f7fd546c35e179d",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "2f3be85431dcddcd7a24169de6c63a4b",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "b24c29aa661a63530bf5de110e21fc4a",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "766f5c7eb49b49726b38882b3a7c37c4",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "5c217da198a065bf25622085075016cc",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-3-PQ-2025-09",
+   "hash": "e11cd476dcf0e3be8327b68ae50f91a0",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "e11ddf3569325635eef2f6bc0ff1c619",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09",
+   "hash": "64dc72332102dd86162ecc9a525576e5",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "dcf864bf72453071726b3bdda4337fc2",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09",
+   "hash": "3beef658ac9037d03bcf0c9b6163434d",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "388ca5ec58b391264ca95fde7a124637",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "de83919d682f8af5d98e9e02bf99f501",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f18c7a70a4fd3094f73d29ce7b669a8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cipher name Security policies Cipher suite",
+   "hash": "75babcc508dab18ce8e7308616391873",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "79fc7869dee606711745b3cf38e561e5",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e0f5a98325efaa74a690e7c395258c07",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "5c217da198a065bf25622085075016cc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-3-PQ-2025-09",
+   "hash": "e11cd476dcf0e3be8327b68ae50f91a0",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "e11ddf3569325635eef2f6bc0ff1c619",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09",
+   "hash": "64dc72332102dd86162ecc9a525576e5",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "dcf864bf72453071726b3bdda4337fc2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09",
+   "hash": "3beef658ac9037d03bcf0c9b6163434d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "0f2cb44170f42cc966535f392a10dcd4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "56c129497d8d85298d070b9491c39c26",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "5395db8e876e11dbbf0f8866b36f85ce",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "5c217da198a065bf25622085075016cc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-3-PQ-2025-09",
+   "hash": "e11cd476dcf0e3be8327b68ae50f91a0",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "e11ddf3569325635eef2f6bc0ff1c619",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09",
+   "hash": "64dc72332102dd86162ecc9a525576e5",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "dcf864bf72453071726b3bdda4337fc2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09",
+   "hash": "3beef658ac9037d03bcf0c9b6163434d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "ee47968ec53bbe68eaf52703d6cab88d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "828553a5b65b2ad2e29b9c6fcd01f547",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1c6c9f531ae40674503384f8a7fd7dd3",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "5c217da198a065bf25622085075016cc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-3-PQ-2025-09",
+   "hash": "e11cd476dcf0e3be8327b68ae50f91a0",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "e11ddf3569325635eef2f6bc0ff1c619",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09",
+   "hash": "64dc72332102dd86162ecc9a525576e5",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "dcf864bf72453071726b3bdda4337fc2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09",
+   "hash": "3beef658ac9037d03bcf0c9b6163434d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "58070c528ac8e387bfc110298bf41797",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "e13c2007a5885933274d6c47a94e5d44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "850701594c00d5de61175303c1d01d0d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e11ddf3569325635eef2f6bc0ff1c619",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09",
+   "hash": "64dc72332102dd86162ecc9a525576e5",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "dcf864bf72453071726b3bdda4337fc2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09",
+   "hash": "3beef658ac9037d03bcf0c9b6163434d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "648b5c445417f5b8040bf083d2137039",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "a7340eeb36cd643fec0027b15f75b703",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f81b741465a2b99fb6e4c365b2e213a3",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e11ddf3569325635eef2f6bc0ff1c619",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09",
+   "hash": "64dc72332102dd86162ecc9a525576e5",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "dcf864bf72453071726b3bdda4337fc2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09",
+   "hash": "3beef658ac9037d03bcf0c9b6163434d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f06271c2b0222b06f386f2e5de8715b3",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES128-SHA256",
+   "hash": "5badc1a6a2d17b6e1c7e2709b74d6ff3",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "45b53286045b03df7fb1a8376ddec00e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e11ddf3569325635eef2f6bc0ff1c619",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09",
+   "hash": "64dc72332102dd86162ecc9a525576e5",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "ab2a8af7ddc547dfea88e4c4241e3587",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES128-SHA256",
+   "hash": "acebc200deaef5b6914c078b5559b036",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "5c3f06a8577634974427fb8b7cb99a55",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e11ddf3569325635eef2f6bc0ff1c619",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09",
+   "hash": "64dc72332102dd86162ecc9a525576e5",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "4c056712b492a838c91686938cad606f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES128-SHA",
+   "hash": "05ea9438a4100a4fc62cf5d6dad0a176",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "54da0aeb9782e626d8bffb31bcffc8a0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e9cf9c90c59ac6dc2dce804074d03711",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES128-SHA",
+   "hash": "4075739b09c5bc64c9e8418c11869628",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "e126af8b9818ff9a2a2a2e62830e6f5c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "5761f4ffd59f3052f08d1e2d951102df",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "27e59dd966603bc8d48a05e6656b9dbd",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "66edd6abc076b536564085359445e7d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e11ddf3569325635eef2f6bc0ff1c619",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09",
+   "hash": "64dc72332102dd86162ecc9a525576e5",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "dcf864bf72453071726b3bdda4337fc2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09",
+   "hash": "3beef658ac9037d03bcf0c9b6163434d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "653ffb6f323e88a50731767f05570c56",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "b8fb5d90a3a5469c972538cf8a64dc2f",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "86dfc3c6eaced95ee949038832c7c28a",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e11ddf3569325635eef2f6bc0ff1c619",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09",
+   "hash": "64dc72332102dd86162ecc9a525576e5",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "dcf864bf72453071726b3bdda4337fc2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09",
+   "hash": "3beef658ac9037d03bcf0c9b6163434d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "a17193ba21fd3eb78453bd049fb624b2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES256-SHA384",
+   "hash": "f57892610f57edddf2ac786e1a842b8e",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "5a4d01888911c64c1b0e381ae08197e0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e11ddf3569325635eef2f6bc0ff1c619",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09",
+   "hash": "64dc72332102dd86162ecc9a525576e5",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8f668c3452f5175efe1c9217ccc413e5",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES256-SHA384",
+   "hash": "4a663bc242efdd0ca014db7ff942e11a",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "86d492ebfa297a6ae5c733107880dc0a",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e11ddf3569325635eef2f6bc0ff1c619",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-PQ-2025-09",
+   "hash": "64dc72332102dd86162ecc9a525576e5",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1a4d165ab67c049b1e0b919a549fac57",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES256-SHA",
+   "hash": "d48d45347a6822148ab1e5b11ce51b84",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "0fd11a9cdbe43359d255006c76bb081d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "ff461c3c16c284222e7dc3a423bccffb",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES256-SHA",
+   "hash": "c360a3e75735e2d4de62247f02033b5e",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "ccc52f5058a994cd3c246195efde8edc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "04a77ebe5bc91d2e3b39d21dd85be953",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES128-GCM-SHA256",
+   "hash": "a0973ace8ff597c6b467e5632f1e9d5c",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fcaabcf484ddbc3af9b1b11be9017c42",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "bdfc9d00e1ef00b4a787af3ff76e5b81",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES128-SHA256",
+   "hash": "353f498393e49a9901f5ff57288ce4be",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "9ba6ff767d0f4e94d7a0bd040a8162de",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f3a0cf50cea6b3df2dfeb52bd18559ad",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES128-SHA",
+   "hash": "2a47cc41ea0c75e8ad91c98d56f3943f",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "a80fa240db359a6071a6637266d2d40c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "38636d685374771224f4f6d6b0306f69",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES256-GCM-SHA384",
+   "hash": "afcfd7cf1ba17c8eb62c38e4ac3b339c",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "323e4606a5b38e814c34bef53eacf5da",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "0d4cf546316728934bc7e03656d6d096",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES256-SHA256",
+   "hash": "48c1f97547d77a3fe981eafc83e83338",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "31bc4505991c8182811b598ef8132e45",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "847523affae3d2702275d9a99f9c3969",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-PQ-2025-09",
+   "hash": "f70c7f0ebdd2e77a2958e5f222c5926d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e140f9bb85ebd5b5474fb7077e45a2f4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "da0568a25209c76552026c3b87ac374a",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES256-SHA",
+   "hash": "f1adaf3fc96432dcf9c7f5e75ee083c8",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "097e44ad90469753e4ca8b0f71142762",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1efa13ed930094e8a94846f4e2ff7a3f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-PQ-2025-09",
+   "hash": "11612bbad26ab27c72fcad89b3ae1d33",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bd9d5079446def4f686e1c6023ab9c5d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b0b38362aad566adc2b8029bd61e1124",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-PQ-2025-09",
+   "hash": "d6c5bfc48d13f96bd17dae0fcbe49dc4",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "daed42f79ea45382fde2e6f76780ad99",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1272105ddbddceeb6ba4d652386f62f7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "b522867d54fd58f29ca5508d9ad240d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "9f14025af0065b30e47e23ebb3b491d3",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8f1ccbebbeb302453c06af843eea98e2",
+   "heading": "FIPS security policies",
+   "relevant": false
+  },
+  {
+   "hash": "5235ae8bca8f96ea09270055cf5fc5da",
+   "heading": "FIPS security policies",
+   "relevant": false
+  },
+  {
+   "hash": "46a76992f1eac9573e5f7469bf43b889",
+   "heading": "FIPS security policies",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "FIPS security policies",
+   "relevant": false
+  },
+  {
+   "hash": "ef6ea92e810cc04fcf27bee82cefdda8",
+   "heading": "FIPS security policies",
+   "relevant": false
+  },
+  {
+   "hash": "d1b2a59fbea7e20077af9f91b27e95e8",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "84d9f4966c8d22be25aa00d24f47f863",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "2f3be85431dcddcd7a24169de6c63a4b",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "de83919d682f8af5d98e9e02bf99f501",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "84d9f4966c8d22be25aa00d24f47f863",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "1d0285a470ba062db571e4302ecea662",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "Security policies TLS 1.3 TLS 1.2 TLS 1.1 TLS 1.0",
+   "hash": "8d6743dcee1881ee0085c1a127ef6229",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "d6f2c6e8a92d352d74c9cde41b4b6002",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-3-FIPS-PQ-2025-09 Yes No No No",
+   "hash": "fbc9dbe6eb65b93fb8f7ce8e73a2ce8e",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "522a3d20c69bb51db055e51ca756e3d3",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-FIPS-PQ-2025-09 Yes Yes No No",
+   "hash": "aaa3d3a7e32c3f40a3e5bce49f98a3b2",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "eebe24f58d936e2b70c9e066b4da9ca8",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09 Yes Yes No No",
+   "hash": "9459ae6331105e7edf801989dafd88d0",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "d131ca24fd2aa3d5c2cb554f3a27e194",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09 Yes Yes No No",
+   "hash": "70dab90bd4815411bdd90d1e43feca1c",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "b6f0c6515485158491a070c951aec6cf",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09 Yes Yes No No",
+   "hash": "3a4de337fe3a8deb2a2cf069cdb7825e",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "4fd95ef33b56a52cbce043244cf25379",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09 Yes Yes No No",
+   "hash": "b1d6a24c420b2100a771308bed2ba993",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "298e2fd6dc92ab84c682f41c02a50109",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "fed4c62c7ee3d487c7c16c5311fe5c0c",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09 Yes Yes Yes Yes",
+   "hash": "79184ccb6591d719c60d40cfce79901a",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "2f3be85431dcddcd7a24169de6c63a4b",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "d53a0bbcc604ea3047b670141121db2a",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "766f5c7eb49b49726b38882b3a7c37c4",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "5459e3514699ffadba40043edbd2b879",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-3-FIPS-PQ-2025-09",
+   "hash": "61632dfb7b980b997ee24f072b8f230d",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "f7380f7b3de2762b57fbf151bb1e02cd",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-FIPS-PQ-2025-09",
+   "hash": "97c0a84e8b75d5e8c196df2952021a20",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "8bf348f917b203bb45e19a6b35911467",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09",
+   "hash": "6c3215dbcc4d095384fb2bf4fb863758",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "de83919d682f8af5d98e9e02bf99f501",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "173470defd6072fba18290e28a777eb2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cipher name Security policies Cipher suite",
+   "hash": "75babcc508dab18ce8e7308616391873",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "79fc7869dee606711745b3cf38e561e5",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e0f5a98325efaa74a690e7c395258c07",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "5459e3514699ffadba40043edbd2b879",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-3-FIPS-PQ-2025-09",
+   "hash": "61632dfb7b980b997ee24f072b8f230d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "8bf348f917b203bb45e19a6b35911467",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09",
+   "hash": "6c3215dbcc4d095384fb2bf4fb863758",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f7380f7b3de2762b57fbf151bb1e02cd",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-FIPS-PQ-2025-09",
+   "hash": "97c0a84e8b75d5e8c196df2952021a20",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "0f2cb44170f42cc966535f392a10dcd4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "56c129497d8d85298d070b9491c39c26",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "5395db8e876e11dbbf0f8866b36f85ce",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "5459e3514699ffadba40043edbd2b879",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-3-FIPS-PQ-2025-09",
+   "hash": "61632dfb7b980b997ee24f072b8f230d",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "8bf348f917b203bb45e19a6b35911467",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09",
+   "hash": "6c3215dbcc4d095384fb2bf4fb863758",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f7380f7b3de2762b57fbf151bb1e02cd",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-FIPS-PQ-2025-09",
+   "hash": "97c0a84e8b75d5e8c196df2952021a20",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "ee47968ec53bbe68eaf52703d6cab88d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "e13c2007a5885933274d6c47a94e5d44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "850701594c00d5de61175303c1d01d0d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8bf348f917b203bb45e19a6b35911467",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09",
+   "hash": "6c3215dbcc4d095384fb2bf4fb863758",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f7380f7b3de2762b57fbf151bb1e02cd",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-FIPS-PQ-2025-09",
+   "hash": "97c0a84e8b75d5e8c196df2952021a20",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "648b5c445417f5b8040bf083d2137039",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "a7340eeb36cd643fec0027b15f75b703",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f81b741465a2b99fb6e4c365b2e213a3",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8bf348f917b203bb45e19a6b35911467",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09",
+   "hash": "6c3215dbcc4d095384fb2bf4fb863758",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f7380f7b3de2762b57fbf151bb1e02cd",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-FIPS-PQ-2025-09",
+   "hash": "97c0a84e8b75d5e8c196df2952021a20",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f06271c2b0222b06f386f2e5de8715b3",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES128-SHA256",
+   "hash": "5badc1a6a2d17b6e1c7e2709b74d6ff3",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "45b53286045b03df7fb1a8376ddec00e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f7380f7b3de2762b57fbf151bb1e02cd",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "ab2a8af7ddc547dfea88e4c4241e3587",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES128-SHA256",
+   "hash": "acebc200deaef5b6914c078b5559b036",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "5c3f06a8577634974427fb8b7cb99a55",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f7380f7b3de2762b57fbf151bb1e02cd",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-FIPS-PQ-2025-09",
+   "hash": "97c0a84e8b75d5e8c196df2952021a20",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "4c056712b492a838c91686938cad606f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES128-SHA",
+   "hash": "05ea9438a4100a4fc62cf5d6dad0a176",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "54da0aeb9782e626d8bffb31bcffc8a0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "e9cf9c90c59ac6dc2dce804074d03711",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES128-SHA",
+   "hash": "4075739b09c5bc64c9e8418c11869628",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "e126af8b9818ff9a2a2a2e62830e6f5c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "5761f4ffd59f3052f08d1e2d951102df",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "27e59dd966603bc8d48a05e6656b9dbd",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "66edd6abc076b536564085359445e7d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8bf348f917b203bb45e19a6b35911467",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09",
+   "hash": "6c3215dbcc4d095384fb2bf4fb863758",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f7380f7b3de2762b57fbf151bb1e02cd",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-FIPS-PQ-2025-09",
+   "hash": "97c0a84e8b75d5e8c196df2952021a20",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "653ffb6f323e88a50731767f05570c56",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "b8fb5d90a3a5469c972538cf8a64dc2f",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "86dfc3c6eaced95ee949038832c7c28a",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8bf348f917b203bb45e19a6b35911467",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09",
+   "hash": "6c3215dbcc4d095384fb2bf4fb863758",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f7380f7b3de2762b57fbf151bb1e02cd",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-FIPS-PQ-2025-09",
+   "hash": "97c0a84e8b75d5e8c196df2952021a20",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "a17193ba21fd3eb78453bd049fb624b2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES256-SHA384",
+   "hash": "f57892610f57edddf2ac786e1a842b8e",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "5a4d01888911c64c1b0e381ae08197e0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f7380f7b3de2762b57fbf151bb1e02cd",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-FIPS-PQ-2025-09",
+   "hash": "97c0a84e8b75d5e8c196df2952021a20",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "8f668c3452f5175efe1c9217ccc413e5",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES256-SHA384",
+   "hash": "4a663bc242efdd0ca014db7ff942e11a",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "86d492ebfa297a6ae5c733107880dc0a",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f7380f7b3de2762b57fbf151bb1e02cd",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-FIPS-PQ-2025-09",
+   "hash": "97c0a84e8b75d5e8c196df2952021a20",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1a4d165ab67c049b1e0b919a549fac57",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES256-SHA",
+   "hash": "d48d45347a6822148ab1e5b11ce51b84",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "0fd11a9cdbe43359d255006c76bb081d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "ff461c3c16c284222e7dc3a423bccffb",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES256-SHA",
+   "hash": "c360a3e75735e2d4de62247f02033b5e",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "ccc52f5058a994cd3c246195efde8edc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "fd23ccc5c093e2201804b4a665ef9671",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "04a77ebe5bc91d2e3b39d21dd85be953",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES128-GCM-SHA256",
+   "hash": "a0973ace8ff597c6b467e5632f1e9d5c",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fcaabcf484ddbc3af9b1b11be9017c42",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext0-FIPS-PQ-2025-09",
+   "hash": "1dd8c05a6bf5d68203d6ed8fb2b084c9",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "bdfc9d00e1ef00b4a787af3ff76e5b81",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES128-SHA256",
+   "hash": "353f498393e49a9901f5ff57288ce4be",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "9ba6ff767d0f4e94d7a0bd040a8162de",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f3a0cf50cea6b3df2dfeb52bd18559ad",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES128-SHA",
+   "hash": "2a47cc41ea0c75e8ad91c98d56f3943f",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "a80fa240db359a6071a6637266d2d40c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "38636d685374771224f4f6d6b0306f69",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES256-GCM-SHA384",
+   "hash": "afcfd7cf1ba17c8eb62c38e4ac3b339c",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "323e4606a5b38e814c34bef53eacf5da",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "0d4cf546316728934bc7e03656d6d096",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES256-SHA256",
+   "hash": "48c1f97547d77a3fe981eafc83e83338",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "31bc4505991c8182811b598ef8132e45",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f72a0635df2cd792503240b242932c8d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext1-FIPS-PQ-2025-09",
+   "hash": "6601a2a9c78ecbb47cf0fe3489b72eaa",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "da0568a25209c76552026c3b87ac374a",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES256-SHA",
+   "hash": "f1adaf3fc96432dcf9c7f5e75ee083c8",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "097e44ad90469753e4ca8b0f71142762",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8299aab865f3de114f684765e5b14e6d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-2-Ext2-FIPS-PQ-2025-09",
+   "hash": "b32b7b357d186e0d042efb9b2418c67b",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "1bf7954fe757144a260b925d480b686f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f82692936afab873dd1575af6e19f9d7",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "ELBSecurityPolicy-TLS13-1-0-FIPS-PQ-2025-09",
+   "hash": "a5494adc3409960732c125bdeeddeb44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "9f14025af0065b30e47e23ebb3b491d3",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "7e6dabe313162370edf6eb1157e140e4",
+   "heading": "RFC 9151 (CNSA 1.0) security policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "Network Load Balancer supports security policies that help you comply with RFC 9151, which defines…",
+   "hash": "534880004a94c111ea5b6a53ff7a2cb4",
+   "heading": "RFC 9151 (CNSA 1.0) security policies",
+   "relevant": true
+  },
+  {
+   "hash": "4beccda842f2f871f22594d9c1caef17",
+   "heading": "RFC 9151 (CNSA 1.0) security policies",
+   "relevant": false
+  },
+  {
+   "hash": "ab9b0b896aaba8a4e1ceaf972b3dc38c",
+   "heading": "RFC 9151 (CNSA 1.0) security policies",
+   "relevant": false
+  },
+  {
+   "hash": "2ff43a8196f0b92f932676ae7769b4b8",
+   "heading": "RFC 9151 (CNSA 1.0) security policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "AWS recommends starting with the interop policy ELBSecurityPolicy-TLS13-1-2-RFC9151-INTEROP4-FIPS-2…",
+   "hash": "2162b00e7a16bc813277cc6f0716343e",
+   "heading": "RFC 9151 (CNSA 1.0) security policies",
+   "relevant": true
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "RFC 9151 (CNSA 1.0) security policies",
+   "relevant": false
+  },
+  {
+   "hash": "118cb04c535faff861aafa317c18a52e",
+   "heading": "RFC 9151 (CNSA 1.0) security policies",
+   "relevant": false
+  },
+  {
+   "hash": "e0c164827d4686aa7bf883d4c8dcdcef",
+   "heading": "RFC 9151 (CNSA 1.0) security policies",
+   "relevant": false
+  },
+  {
+   "hash": "0b6532e1be3b0e3b8453377d658a9f1e",
+   "heading": "RFC 9151 (CNSA 1.0) security policies",
+   "relevant": false
+  },
+  {
+   "hash": "04f284961eeb0f8735be2d151871bcdd",
+   "heading": "RFC 9151 (CNSA 1.0) security policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "If your backend targets only support TLS 1.0 or TLS 1.1, connections will fail. You must update the…",
+   "hash": "3f7d8405a7800c7c857fe2695edd16a6",
+   "heading": "RFC 9151 (CNSA 1.0) security policies",
+   "relevant": true
+  },
+  {
+   "hash": "d1b2a59fbea7e20077af9f91b27e95e8",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "84d9f4966c8d22be25aa00d24f47f863",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "2f3be85431dcddcd7a24169de6c63a4b",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "de83919d682f8af5d98e9e02bf99f501",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "84d9f4966c8d22be25aa00d24f47f863",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "fc16eb0176f66355390e04de1445a131",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "Security policies TLS 1.3 TLS 1.2 TLS 1.1 TLS 1.0",
+   "hash": "8d6743dcee1881ee0085c1a127ef6229",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "8999c6ab2e546ba575a00a46b2a89ae8",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "105201cc0632262f568161cd75c079c3",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "3082de5673d54ea41ccf44494fb01d2a",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "ae359a414e2dfafaa8789415b2329317",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "a4aaf48b1d10f75b34b6484fb28f095c",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "d50b6591affb7444da708c796fdb9216",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "2b5e22695bcd95887c82ac2818ff0fe5",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "2f3be85431dcddcd7a24169de6c63a4b",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "09bf0ed5caa4ade412a179d2ef8dd381",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "766f5c7eb49b49726b38882b3a7c37c4",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "a72692dc655453b978009cca38c6bb0e",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "3b48c0d12e22b64680787ce0b83b0c11",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "9764ea5ee73fdf7079212c285c26e8bb",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "7d60d13cdccdba77920e9b365ac725a2",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "abd6f23483cab19ce0b60aa1515b1b21",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "de83919d682f8af5d98e9e02bf99f501",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "2f1cb29fdd9cb4565be1d326ddbbc7ff",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cipher name Security policies Cipher suite",
+   "hash": "75babcc508dab18ce8e7308616391873",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "56c129497d8d85298d070b9491c39c26",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "5395db8e876e11dbbf0f8866b36f85ce",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "a72692dc655453b978009cca38c6bb0e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "3b48c0d12e22b64680787ce0b83b0c11",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "9764ea5ee73fdf7079212c285c26e8bb",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "7d60d13cdccdba77920e9b365ac725a2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "abd6f23483cab19ce0b60aa1515b1b21",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "ee47968ec53bbe68eaf52703d6cab88d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "79fc7869dee606711745b3cf38e561e5",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e0f5a98325efaa74a690e7c395258c07",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "7d60d13cdccdba77920e9b365ac725a2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "abd6f23483cab19ce0b60aa1515b1b21",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "0f2cb44170f42cc966535f392a10dcd4",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "27e59dd966603bc8d48a05e6656b9dbd",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "66edd6abc076b536564085359445e7d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "3b48c0d12e22b64680787ce0b83b0c11",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "9764ea5ee73fdf7079212c285c26e8bb",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "7d60d13cdccdba77920e9b365ac725a2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "abd6f23483cab19ce0b60aa1515b1b21",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "653ffb6f323e88a50731767f05570c56",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "b8fb5d90a3a5469c972538cf8a64dc2f",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "86dfc3c6eaced95ee949038832c7c28a",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "3b48c0d12e22b64680787ce0b83b0c11",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "9764ea5ee73fdf7079212c285c26e8bb",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "7d60d13cdccdba77920e9b365ac725a2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "abd6f23483cab19ce0b60aa1515b1b21",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "a17193ba21fd3eb78453bd049fb624b2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES256-GCM-SHA384",
+   "hash": "afcfd7cf1ba17c8eb62c38e4ac3b339c",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "323e4606a5b38e814c34bef53eacf5da",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "9764ea5ee73fdf7079212c285c26e8bb",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "0d4cf546316728934bc7e03656d6d096",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "e13c2007a5885933274d6c47a94e5d44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "850701594c00d5de61175303c1d01d0d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "7d60d13cdccdba77920e9b365ac725a2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "abd6f23483cab19ce0b60aa1515b1b21",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "648b5c445417f5b8040bf083d2137039",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "a7340eeb36cd643fec0027b15f75b703",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f81b741465a2b99fb6e4c365b2e213a3",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "7d60d13cdccdba77920e9b365ac725a2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "abd6f23483cab19ce0b60aa1515b1b21",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f06271c2b0222b06f386f2e5de8715b3",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES256-SHA384",
+   "hash": "f57892610f57edddf2ac786e1a842b8e",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "5a4d01888911c64c1b0e381ae08197e0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "abd6f23483cab19ce0b60aa1515b1b21",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8f668c3452f5175efe1c9217ccc413e5",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES256-SHA384",
+   "hash": "4a663bc242efdd0ca014db7ff942e11a",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "86d492ebfa297a6ae5c733107880dc0a",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "abd6f23483cab19ce0b60aa1515b1b21",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1a4d165ab67c049b1e0b919a549fac57",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES128-SHA256",
+   "hash": "5badc1a6a2d17b6e1c7e2709b74d6ff3",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "45b53286045b03df7fb1a8376ddec00e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "abd6f23483cab19ce0b60aa1515b1b21",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "ab2a8af7ddc547dfea88e4c4241e3587",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES128-SHA256",
+   "hash": "acebc200deaef5b6914c078b5559b036",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "5c3f06a8577634974427fb8b7cb99a55",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "abd6f23483cab19ce0b60aa1515b1b21",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "4c056712b492a838c91686938cad606f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES256-SHA",
+   "hash": "d48d45347a6822148ab1e5b11ce51b84",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "0fd11a9cdbe43359d255006c76bb081d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "ff461c3c16c284222e7dc3a423bccffb",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES256-SHA",
+   "hash": "c360a3e75735e2d4de62247f02033b5e",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "ccc52f5058a994cd3c246195efde8edc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "04a77ebe5bc91d2e3b39d21dd85be953",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES128-SHA",
+   "hash": "05ea9438a4100a4fc62cf5d6dad0a176",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "54da0aeb9782e626d8bffb31bcffc8a0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e9cf9c90c59ac6dc2dce804074d03711",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES128-SHA",
+   "hash": "4075739b09c5bc64c9e8418c11869628",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "e126af8b9818ff9a2a2a2e62830e6f5c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "26ea3f13050c3eecd10e518472c9485e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "5761f4ffd59f3052f08d1e2d951102df",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES256-SHA256",
+   "hash": "48c1f97547d77a3fe981eafc83e83338",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "31bc4505991c8182811b598ef8132e45",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "da0568a25209c76552026c3b87ac374a",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES256-SHA",
+   "hash": "f1adaf3fc96432dcf9c7f5e75ee083c8",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "097e44ad90469753e4ca8b0f71142762",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "9f14025af0065b30e47e23ebb3b491d3",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES128-GCM-SHA256",
+   "hash": "a0973ace8ff597c6b467e5632f1e9d5c",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "fcaabcf484ddbc3af9b1b11be9017c42",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "bdfc9d00e1ef00b4a787af3ff76e5b81",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES128-SHA256",
+   "hash": "353f498393e49a9901f5ff57288ce4be",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "9ba6ff767d0f4e94d7a0bd040a8162de",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f3a0cf50cea6b3df2dfeb52bd18559ad",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – AES128-SHA",
+   "hash": "2a47cc41ea0c75e8ad91c98d56f3943f",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "a80fa240db359a6071a6637266d2d40c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "51a4f1679abb511e836fb51b51818999",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "38636d685374771224f4f6d6b0306f69",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "065070947697dab0437fbb814e22e6d8",
+   "heading": "FS supported security policies",
+   "relevant": false
+  },
+  {
+   "hash": "f6ee0bc8eee4142d4d584398f5ca07a0",
+   "heading": "FS supported security policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "The policies in this section support FS, and \"FS\" is included in their names. However, these are no…",
+   "hash": "2d7d3e19f097e26ba96cbc5952bd5adb",
+   "heading": "FS supported security policies",
+   "relevant": true
+  },
+  {
+   "hash": "d1b2a59fbea7e20077af9f91b27e95e8",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "84d9f4966c8d22be25aa00d24f47f863",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "2f3be85431dcddcd7a24169de6c63a4b",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "de83919d682f8af5d98e9e02bf99f501",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "84d9f4966c8d22be25aa00d24f47f863",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "ccdd8de75db1ad0d18b4ecc69c4207da",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "Security policies TLS 1.3 TLS 1.2 TLS 1.1 TLS 1.0",
+   "hash": "8d6743dcee1881ee0085c1a127ef6229",
+   "heading": "Protocols by policy",
+   "relevant": true
+  },
+  {
+   "hash": "83e0dd88904b5980b08c9f50de828aa8",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "94f5a86f4eb8bcb6b4284a2f81b7ed8b",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "8995d5c7fe7b19ad17868acc82f7427a",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "54db7c514490f65d3a8149ce45c6ed1f",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "46e02b754cea405ea8fb316e7bd4512e",
+   "heading": "Protocols by policy",
+   "relevant": false
+  },
+  {
+   "hash": "2f3be85431dcddcd7a24169de6c63a4b",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "63e3a53a07565170d71afb514e51cfeb",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "766f5c7eb49b49726b38882b3a7c37c4",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "hash": "04ce01cc115fed4a35cf2495dcfcbd1b",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "be29caf8e7ffb27ec19a09db473578dc",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Ciphers by policy",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "Ciphers by policy",
+   "relevant": true
+  },
+  {
+   "hash": "de83919d682f8af5d98e9e02bf99f501",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "03f95edfef9e9045ddffbcb6475d5fd5",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cipher name Security policies Cipher suite",
+   "hash": "75babcc508dab18ce8e7308616391873",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "e13c2007a5885933274d6c47a94e5d44",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "850701594c00d5de61175303c1d01d0d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "04ce01cc115fed4a35cf2495dcfcbd1b",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "be29caf8e7ffb27ec19a09db473578dc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "648b5c445417f5b8040bf083d2137039",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "a7340eeb36cd643fec0027b15f75b703",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "f81b741465a2b99fb6e4c365b2e213a3",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "04ce01cc115fed4a35cf2495dcfcbd1b",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "be29caf8e7ffb27ec19a09db473578dc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "f06271c2b0222b06f386f2e5de8715b3",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES128-SHA256",
+   "hash": "5badc1a6a2d17b6e1c7e2709b74d6ff3",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "45b53286045b03df7fb1a8376ddec00e",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "be29caf8e7ffb27ec19a09db473578dc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "ab2a8af7ddc547dfea88e4c4241e3587",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES128-SHA256",
+   "hash": "acebc200deaef5b6914c078b5559b036",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "5c3f06a8577634974427fb8b7cb99a55",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "be29caf8e7ffb27ec19a09db473578dc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "4c056712b492a838c91686938cad606f",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES128-SHA",
+   "hash": "05ea9438a4100a4fc62cf5d6dad0a176",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "54da0aeb9782e626d8bffb31bcffc8a0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "e9cf9c90c59ac6dc2dce804074d03711",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES128-SHA",
+   "hash": "4075739b09c5bc64c9e8418c11869628",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "e126af8b9818ff9a2a2a2e62830e6f5c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "5761f4ffd59f3052f08d1e2d951102df",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "27e59dd966603bc8d48a05e6656b9dbd",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "66edd6abc076b536564085359445e7d0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "04ce01cc115fed4a35cf2495dcfcbd1b",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "be29caf8e7ffb27ec19a09db473578dc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "653ffb6f323e88a50731767f05570c56",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "b8fb5d90a3a5469c972538cf8a64dc2f",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "86dfc3c6eaced95ee949038832c7c28a",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "04ce01cc115fed4a35cf2495dcfcbd1b",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "be29caf8e7ffb27ec19a09db473578dc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "a17193ba21fd3eb78453bd049fb624b2",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES256-SHA384",
+   "hash": "f57892610f57edddf2ac786e1a842b8e",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "5a4d01888911c64c1b0e381ae08197e0",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "be29caf8e7ffb27ec19a09db473578dc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "8f668c3452f5175efe1c9217ccc413e5",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES256-SHA384",
+   "hash": "4a663bc242efdd0ca014db7ff942e11a",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "86d492ebfa297a6ae5c733107880dc0a",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "be29caf8e7ffb27ec19a09db473578dc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "1a4d165ab67c049b1e0b919a549fac57",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-ECDSA-AES256-SHA",
+   "hash": "d48d45347a6822148ab1e5b11ce51b84",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "0fd11a9cdbe43359d255006c76bb081d",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "ff461c3c16c284222e7dc3a423bccffb",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "excerpt": "OpenSSL – ECDHE-RSA-AES256-SHA",
+   "hash": "c360a3e75735e2d4de62247f02033b5e",
+   "heading": "Policies by cipher",
+   "relevant": true
+  },
+  {
+   "hash": "ccc52f5058a994cd3c246195efde8edc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "c1e8a20a309be53309363ff01c04991c",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "dcd5de823622e9e7a1b4207145558ecc",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "baf897979d47c46c1576ee7330587f36",
+   "heading": "Policies by cipher",
+   "relevant": false
+  },
+  {
+   "hash": "04a77ebe5bc91d2e3b39d21dd85be953",
+   "heading": "Policies by cipher",
+   "relevant": false
+  }
+ ],
+ "etag": "\"Onr7VTNJUtrigtap/3IDWK4Nfxo=-gzip\"",
+ "extractor_version": 1,
+ "last_modified": "Fri, 25 Dec 2026 13:03:26 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/network/describe-ssl-policies.html"
+}

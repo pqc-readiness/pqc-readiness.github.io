@@ -1,0 +1,965 @@
+{
+ "blocks": [
+  {
+   "hash": "b05d48ade27f3004390f0981c15e683a",
+   "heading": "Target groups for your Application Load Balancers",
+   "relevant": false
+  },
+  {
+   "hash": "c0d41661b2de69e26f35b4a4281f630e",
+   "heading": "Target groups for your Application Load Balancers",
+   "relevant": false
+  },
+  {
+   "hash": "0b8965f53351a8849d6a4f44e75569ae",
+   "heading": "Target groups for your Application Load Balancers",
+   "relevant": false
+  },
+  {
+   "hash": "8503b137efaa09e9851c1ac53743da4d",
+   "heading": "Target groups for your Application Load Balancers",
+   "relevant": false
+  },
+  {
+   "hash": "d1b2a59fbea7e20077af9f91b27e95e8",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "eec43d9d13dc3f8172ffd268c4d53dbc",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "3fc281db1c1613b816c7f226c25e31af",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "a6847003d628944d64a2e81cd9dd406d",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "8f3784b8d8b81d112487b4289ae2b521",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "70c90d6f832dc6c3e52bb8b3b25d3baa",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "c29269de9e5d3c338fa4f434a09a2d14",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "37aa0f51599cca91e827ba8c2630761f",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "fcf34d73b857973e023124c9bee594b4",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "460e50bab981d3c9d2b353188a0c9929",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "0b1a84e03ed276feb1d42857e8c0d4b9",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "04b98c30786c7b867aeb7ea9d574b27c",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "33931ae5d3003cc552f0c8aeb471006f",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "0562ada04e5161b87f2f0a310e07e0bd",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "bb345753b759e799baf62d4260cf7d07",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "9b8d7d819f7d859269d8ac7827377807",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "eec43d9d13dc3f8172ffd268c4d53dbc",
+   "heading": "Routing configuration",
+   "relevant": false
+  },
+  {
+   "hash": "552ec992a02c4540c32bb61bebbc5477",
+   "heading": "Routing configuration",
+   "relevant": false
+  },
+  {
+   "hash": "9101b41119d9295b2e0a88b8cd4fc532",
+   "heading": "Routing configuration",
+   "relevant": false
+  },
+  {
+   "hash": "2c1d59bad273f672367a6597ad3ffe88",
+   "heading": "Routing configuration",
+   "relevant": false
+  },
+  {
+   "hash": "4d2312fd6db8e6f5d7255263f77d362c",
+   "heading": "Routing configuration",
+   "relevant": false
+  },
+  {
+   "excerpt": "When a target group is configured with the HTTPS protocol or uses HTTPS health checks, if any HTTPS…",
+   "hash": "1e41f9922cd987f628a99e9558defb59",
+   "heading": "Routing configuration",
+   "relevant": true
+  },
+  {
+   "hash": "3fc281db1c1613b816c7f226c25e31af",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "088e3e0b9528c81a49dd0a9aea4f7c72",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "ffdbfd309b583c43877120283342b083",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "5e8c03a94c7835b87dd82c690f9f85c0",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "462c76eb59caf5bc3dce695c99aab5bc",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "bb9af5d1915da1fbc132ced081325efc",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "9158c423f4c991b2f52624b04ee0af98",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "554e79e652b29f3a01dcf98e494b9928",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "7fb17584bf77d348939d9a6a47a1f020",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "347ed36065e9e227233bfe466b207263",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "afa322de5ea593dc92fc87aaf268dbd6",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "7da3d7ff17be9a46c9699ae9ce6922dc",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "35f90bcf8cb53d602035a3774de65f8b",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "4747856900b31b03a030f321fc9328ba",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "415a5352bfab3007a33c5c865b87291e",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "64260b33d3b1a129c00757d84138a40c",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "3d13e3dd704950f2753684ff4348c779",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "63379bc70695c895c046a776782df3b4",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "19a4736ec840ff39303014d8e7667dd3",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "46d0d1eac6941b050dbdf0081d7a1588",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "1c9928ff481ebbc2ad00a02d72fe8bfb",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "2533dcb1c95cd2df2c20c00debbd9bf9",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "d057bc3356914173f1b90f8bef94223e",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "cb5b8f3f8579f667b88466c85161af6e",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "a871ecf268df86efc027c50667d107a5",
+   "heading": "Target type",
+   "relevant": false
+  },
+  {
+   "hash": "a6847003d628944d64a2e81cd9dd406d",
+   "heading": "IP address type",
+   "relevant": false
+  },
+  {
+   "hash": "0cf6fefa77ceba31967bfddbec3e96c4",
+   "heading": "IP address type",
+   "relevant": false
+  },
+  {
+   "hash": "86d24a07c6b1d83a8ae342d0a5fad6a6",
+   "heading": "IP address type",
+   "relevant": false
+  },
+  {
+   "hash": "246867d060a0e5274ec9a57918f1bb61",
+   "heading": "IP address type",
+   "relevant": false
+  },
+  {
+   "hash": "c454fd4280c968ec0d03d980ebb9f4db",
+   "heading": "IP address type",
+   "relevant": false
+  },
+  {
+   "hash": "91a6203972c7de0a57e7fadb9d971f9b",
+   "heading": "IP address type",
+   "relevant": false
+  },
+  {
+   "hash": "d67e36d2023d83f2dd9aa3b20dd840ea",
+   "heading": "IP address type",
+   "relevant": false
+  },
+  {
+   "hash": "b4639ee715fa3e15946090248aeaadad",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "hash": "3fee64abe0ab59ad3a271d1835576062",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "hash": "1b2d7a5c20d3de1a98e3c57ce65ab5d2",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "hash": "561ef548e734b6686b5aaa1f0f9fdc63",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "hash": "8f3784b8d8b81d112487b4289ae2b521",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "64aa4d72c7ec8c247eed5a086429f57c",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "a3e8e11bf69e32e1aeaeb980c0839bf8",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "e5b169a002c4d30292cb0dac05ffa527",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "a130699a1eaf36bc52c79abb76b5c289",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "1ff55f9715b2ebb012d0917c3ccd1218",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "9cb51bb932a08e0752fb951bbe0c7e2b",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "49b23452c09639d2860f21c974053866",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "3faa2953b40a1da9352383b9f3e860fa",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "85e3fe70c7b8281b2c5a134f753e3afe",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "d7d12cb8fc43efec8721e185192ff5f1",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "0a8ce41300f60d1920e8972544ca91cd",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "58870221f89a8414e8060dd761e12c85",
+   "heading": "Protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "e27a537b1b895d651bc06b390301831f",
+   "heading": "Considerations for the gRPC protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "6fc9ad9f9617090c6228e7b03923852a",
+   "heading": "Considerations for the gRPC protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "563f31d9ed14df56f3fe00c808772861",
+   "heading": "Considerations for the gRPC protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "b667ac4d0beabea738f7288db20caf73",
+   "heading": "Considerations for the gRPC protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "198e48811f14f83b3190f58296e01330",
+   "heading": "Considerations for the gRPC protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "5708aeae8e48b9b13da7698096bc1bad",
+   "heading": "Considerations for the gRPC protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "3bb22060904ffd6be2ac8de772f8adb2",
+   "heading": "Considerations for the gRPC protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "2bce947b616807811c275f1319732a10",
+   "heading": "Considerations for the gRPC protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "fd116477a1d059af45a0e30b7d59805f",
+   "heading": "Considerations for the gRPC protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "e4c252b0170826e5a1630ce340bfbe11",
+   "heading": "Considerations for the HTTP/2 protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "6fc9ad9f9617090c6228e7b03923852a",
+   "heading": "Considerations for the HTTP/2 protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "563f31d9ed14df56f3fe00c808772861",
+   "heading": "Considerations for the HTTP/2 protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "b667ac4d0beabea738f7288db20caf73",
+   "heading": "Considerations for the HTTP/2 protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "5abec80e9a4ae4922ed97a84a2a2c2ec",
+   "heading": "Considerations for the HTTP/2 protocol version",
+   "relevant": false
+  },
+  {
+   "hash": "70c90d6f832dc6c3e52bb8b3b25d3baa",
+   "heading": "Registered targets",
+   "relevant": false
+  },
+  {
+   "hash": "6e130a7f9cd5e18f3cd2afb9db46b96b",
+   "heading": "Registered targets",
+   "relevant": false
+  },
+  {
+   "hash": "0fca471d5ab8ac4c820814585a889667",
+   "heading": "Registered targets",
+   "relevant": false
+  },
+  {
+   "hash": "145364779712e7b06c6fee4967064632",
+   "heading": "Registered targets",
+   "relevant": false
+  },
+  {
+   "hash": "79c602f19f4793645c7c9bbfae6bfe56",
+   "heading": "Registered targets",
+   "relevant": false
+  },
+  {
+   "hash": "8a46fd6fc3d79d419361a7043d0365b6",
+   "heading": "Limits",
+   "relevant": false
+  },
+  {
+   "hash": "ab0bb722bf0534b70732af96e3307f28",
+   "heading": "Limits",
+   "relevant": false
+  },
+  {
+   "hash": "ae24af19846813c87bfdc899aeca5c7d",
+   "heading": "Limits",
+   "relevant": false
+  },
+  {
+   "hash": "c29269de9e5d3c338fa4f434a09a2d14",
+   "heading": "Target Optimizer",
+   "relevant": false
+  },
+  {
+   "hash": "195e2322a7be7626cd307e47abce0c51",
+   "heading": "Target Optimizer",
+   "relevant": false
+  },
+  {
+   "hash": "37aa0f51599cca91e827ba8c2630761f",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "cbfdee30ceb74d685a9d35623e9bfdda",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "407a155a4637e39dd0ffb51f867262f3",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "218a9fc7f7e57414bd8a1551383bef6c",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "e3519cacce2ff3065a2d8100b011babf",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "9b1e4b57d23c92c894c3bcb030995f48",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "1cff52dfd79ff18334e515db4e03b669",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "11b08cfa0150177646dcdd6c3058366f",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "93c2a77f8b548af371b998ca81e29e8d",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "325ff71dc458de15f24ecc679fc0cb49",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "dc4655dea0d955c4f36b3af3502721e5",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "f6784ee418522db8c1a15112496aca9c",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "4275b729dee361e78ecb90fc0775be0d",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "385098fbabc62b36baedb0690398267e",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "1cfaa37093bae21310de2263b72024c9",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "a5e713f9faa90f831710bf3c99c81d4a",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "91d4a31264d5996dbc31078df27ca1e1",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "c02e13ca352e439b76fddfb4a86fdf32",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "c60f8e1aa8d8a8e7122b19fd36315f97",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "f125555f4c9eea5ae3e7d7829898ad9a",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "fba078cd3b2ddac20d484c4d868cc65d",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "54ae1172574c3ca5fb81e5044e48ff9d",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "d850645c53e155c652fb29394f7113d6",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "c4a769c68e57445fdc7edc9c56512a42",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "c8c187b34d5d85956d1e57dfcbdd0583",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "c7d993a74aa46a70fddf78e364cba4e3",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "3d345ee3cebb2fd58fe5e47676dc098d",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "695bf3f5bb5e943aa9677c8dbe949256",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "ed935411156a9d143c4c0ef302eca1c6",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "2496d42a647d00f1bc9adf7fb5644a0a",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "d055c3d8d1b21b8160fdaee943af6024",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "9b877f0c5814a01c6bd3113b197da72f",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "ed80ab8bcc00913b3bc9d4535f27baf7",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "b9fbd794bb1965dd428e7a0625c60891",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "7868ab83316e68a2658c59fdd79e2e82",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "bd34deba958610d3a130bd5c76309801",
+   "heading": "Target group attributes",
+   "relevant": false
+  },
+  {
+   "hash": "fcf34d73b857973e023124c9bee594b4",
+   "heading": "Target group health",
+   "relevant": false
+  },
+  {
+   "hash": "59bef1b7afe3abb1c50b898d5391215d",
+   "heading": "Target group health",
+   "relevant": false
+  },
+  {
+   "hash": "d1b2a59fbea7e20077af9f91b27e95e8",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "7d756a09abd791de81b161a844cc1232",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "0e5ad2f9efe4cc780dabc7a0ad97ab4b",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "14a2326b6bb54f4045dad6bee6f667f6",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "50d858e0985ecc7f60418aaf0cc5ab58",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "e1b7b09a4535d9ff2a9232a0448f1ce4",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "hash": "7d756a09abd791de81b161a844cc1232",
+   "heading": "Unhealthy state actions",
+   "relevant": false
+  },
+  {
+   "hash": "3943fc8725c19c96e0115af6f545bc81",
+   "heading": "Unhealthy state actions",
+   "relevant": false
+  },
+  {
+   "hash": "b295dcf8db34d4cba392b45112467a81",
+   "heading": "Unhealthy state actions",
+   "relevant": false
+  },
+  {
+   "hash": "09383d394563f9181f397c619fa94f96",
+   "heading": "Unhealthy state actions",
+   "relevant": false
+  },
+  {
+   "hash": "0e5ad2f9efe4cc780dabc7a0ad97ab4b",
+   "heading": "Requirements and considerations",
+   "relevant": false
+  },
+  {
+   "hash": "e6ec6f3620187ad073d6dc52ec79fea5",
+   "heading": "Requirements and considerations",
+   "relevant": false
+  },
+  {
+   "hash": "6977b2ae8e1029f6e29df2a1d6f55d59",
+   "heading": "Requirements and considerations",
+   "relevant": false
+  },
+  {
+   "hash": "b8f848bb31f5001138410c3dab6f7d88",
+   "heading": "Requirements and considerations",
+   "relevant": false
+  },
+  {
+   "hash": "d7fae3c269fedbaa9a1ac869ab1c4349",
+   "heading": "Requirements and considerations",
+   "relevant": false
+  },
+  {
+   "hash": "db6f1478d18c1152bf88b64a9aabfee0",
+   "heading": "Requirements and considerations",
+   "relevant": false
+  },
+  {
+   "hash": "c121e451f10a6de5152fff624b6844b0",
+   "heading": "Requirements and considerations",
+   "relevant": false
+  },
+  {
+   "hash": "c2ada3653ce100f1b0613ca415dd9a8e",
+   "heading": "Requirements and considerations",
+   "relevant": false
+  },
+  {
+   "hash": "4487da40f1fde753d93dde4e476a17ab",
+   "heading": "Requirements and considerations",
+   "relevant": false
+  },
+  {
+   "hash": "ba7ddc929f6e663526c88f619a7ecc4c",
+   "heading": "Requirements and considerations",
+   "relevant": false
+  },
+  {
+   "hash": "8ce2f0ce9414a18b8fb8cd6992a28d27",
+   "heading": "Requirements and considerations",
+   "relevant": false
+  },
+  {
+   "hash": "773a7dcfb60e7b368833590b3da3bdda",
+   "heading": "Requirements and considerations",
+   "relevant": false
+  },
+  {
+   "hash": "14a2326b6bb54f4045dad6bee6f667f6",
+   "heading": "Monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "c56064b352cafc00fc640d43a4cf762a",
+   "heading": "Monitoring",
+   "relevant": false
+  },
+  {
+   "hash": "50d858e0985ecc7f60418aaf0cc5ab58",
+   "heading": "Example",
+   "relevant": false
+  },
+  {
+   "hash": "2c23c2a61d5e7ff6756796de4cddacdc",
+   "heading": "Example",
+   "relevant": false
+  },
+  {
+   "hash": "ee26f4137f88e2408f3f2e85b7d75359",
+   "heading": "Scenario",
+   "relevant": false
+  },
+  {
+   "hash": "e4935208b85a7727200110fc05183367",
+   "heading": "Scenario",
+   "relevant": false
+  },
+  {
+   "hash": "00de83e7cec82188cb01527d40d68360",
+   "heading": "Scenario",
+   "relevant": false
+  },
+  {
+   "hash": "69ecbf72edca292503979848ff8b89fa",
+   "heading": "Scenario",
+   "relevant": false
+  },
+  {
+   "hash": "6a34da0328646b79bb9d0fb86ffcdab4",
+   "heading": "Scenario",
+   "relevant": false
+  },
+  {
+   "hash": "d3450dd357056db4b976f850c7040911",
+   "heading": "Scenario",
+   "relevant": false
+  },
+  {
+   "hash": "a9037f5a59de156d0b6cc1b54e650fe7",
+   "heading": "Scenario",
+   "relevant": false
+  },
+  {
+   "hash": "09e930eeb136865814368c85f265e49c",
+   "heading": "If cross-zone load balancing is off",
+   "relevant": false
+  },
+  {
+   "hash": "ee8effd81971ed2930fece34380e354c",
+   "heading": "If cross-zone load balancing is off",
+   "relevant": false
+  },
+  {
+   "hash": "4e63fdf7ed2de1c696e779f420a6b1d8",
+   "heading": "If cross-zone load balancing is off",
+   "relevant": false
+  },
+  {
+   "hash": "01ee867668e01ed56e8c96bfdb118b9a",
+   "heading": "If cross-zone load balancing is off",
+   "relevant": false
+  },
+  {
+   "hash": "d64f61b93cbb95cfec0acc3917af6fbc",
+   "heading": "If cross-zone load balancing is off",
+   "relevant": false
+  },
+  {
+   "hash": "6399297fd9b7764537d347f73089b616",
+   "heading": "If cross-zone load balancing is off",
+   "relevant": false
+  },
+  {
+   "hash": "1cf89cf20d1d774f03c92332f1f9dfb4",
+   "heading": "If cross-zone load balancing is on",
+   "relevant": false
+  },
+  {
+   "hash": "393b347df92b0ddcf0cf7d9ac59dc56d",
+   "heading": "If cross-zone load balancing is on",
+   "relevant": false
+  },
+  {
+   "hash": "db49274dfb2fdc5ce14e56de80988cb1",
+   "heading": "If cross-zone load balancing is on",
+   "relevant": false
+  },
+  {
+   "hash": "5d62571ff8301b8e6189f3e34e312de5",
+   "heading": "If cross-zone load balancing is on",
+   "relevant": false
+  },
+  {
+   "hash": "e1b7b09a4535d9ff2a9232a0448f1ce4",
+   "heading": "Using Route 53 DNS failover for your load balancer",
+   "relevant": false
+  },
+  {
+   "hash": "aed3cc8f66981392599391151b0dac8c",
+   "heading": "Using Route 53 DNS failover for your load balancer",
+   "relevant": false
+  },
+  {
+   "hash": "803c5807bad959c60aebf35af3b3b2d6",
+   "heading": "Using Route 53 DNS failover for your load balancer",
+   "relevant": false
+  },
+  {
+   "hash": "977d5cb433b704fa95f98209fac30831",
+   "heading": "How evaluate target health works",
+   "relevant": false
+  },
+  {
+   "hash": "465f4cc557fff8fd1dee468056ddb0fe",
+   "heading": "How evaluate target health works",
+   "relevant": false
+  },
+  {
+   "hash": "761c15fefda58c5a7f0c88d03da83e9d",
+   "heading": "How evaluate target health works",
+   "relevant": false
+  },
+  {
+   "hash": "5033eed7bcdd0d39f47bac0fa848f477",
+   "heading": "How evaluate target health works",
+   "relevant": false
+  },
+  {
+   "hash": "f41893f7d7bb1474936121f9b2d1302f",
+   "heading": "How evaluate target health works",
+   "relevant": false
+  },
+  {
+   "hash": "6a213aed96488d4f4cfbcd5905a6890c",
+   "heading": "How evaluate target health works",
+   "relevant": false
+  }
+ ],
+ "etag": "\"1hhXlLlzfFk0jvhaCqM9RqYXHcE=-gzip\"",
+ "extractor_version": 1,
+ "last_modified": "Fri, 25 Dec 2026 12:58:24 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-target-groups.html"
+}

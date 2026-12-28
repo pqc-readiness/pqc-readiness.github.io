@@ -1,0 +1,466 @@
+{
+  "openssl_version": "OpenSSL 3.5.5",
+  "handshakes": [
+    {
+      "server": "hybrid_and_classical",
+      "groups": "X25519MLKEM768",
+      "tls13_only": true,
+      "protocol": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "output": [
+        "Negotiated TLS1.3 group: X25519MLKEM768",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "hybrid_and_classical",
+      "groups": "X25519MLKEM768",
+      "tls13_only": false,
+      "protocol": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "output": [
+        "Negotiated TLS1.3 group: X25519MLKEM768",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "hybrid_and_classical",
+      "groups": "SecP256r1MLKEM768",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "hybrid_and_classical",
+      "groups": "SecP256r1MLKEM768",
+      "tls13_only": false,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "hybrid_and_classical",
+      "groups": "SecP384r1MLKEM1024",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "hybrid_and_classical",
+      "groups": "SecP384r1MLKEM1024",
+      "tls13_only": false,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "hybrid_and_classical",
+      "groups": "X25519MLKEM768:X25519",
+      "tls13_only": true,
+      "protocol": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "output": [
+        "Negotiated TLS1.3 group: X25519MLKEM768",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "hybrid_and_classical",
+      "groups": "X25519MLKEM768:X25519",
+      "tls13_only": false,
+      "protocol": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "output": [
+        "Negotiated TLS1.3 group: X25519MLKEM768",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "hybrid_and_classical",
+      "groups": "X25519",
+      "tls13_only": true,
+      "protocol": "TLSv1.3",
+      "group": "X25519",
+      "output": [
+        "Peer Temp Key: X25519, 253 bits",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "hybrid_and_classical",
+      "groups": "X25519",
+      "tls13_only": false,
+      "protocol": "TLSv1.3",
+      "group": "X25519",
+      "output": [
+        "Peer Temp Key: X25519, 253 bits",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "classical_only",
+      "groups": "X25519MLKEM768",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "classical_only",
+      "groups": "X25519MLKEM768",
+      "tls13_only": false,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "classical_only",
+      "groups": "SecP256r1MLKEM768",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "classical_only",
+      "groups": "SecP256r1MLKEM768",
+      "tls13_only": false,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "classical_only",
+      "groups": "SecP384r1MLKEM1024",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "classical_only",
+      "groups": "SecP384r1MLKEM1024",
+      "tls13_only": false,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "classical_only",
+      "groups": "X25519MLKEM768:X25519",
+      "tls13_only": true,
+      "protocol": "TLSv1.3",
+      "group": "X25519",
+      "output": [
+        "Peer Temp Key: X25519, 253 bits",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "classical_only",
+      "groups": "X25519MLKEM768:X25519",
+      "tls13_only": false,
+      "protocol": "TLSv1.3",
+      "group": "X25519",
+      "output": [
+        "Peer Temp Key: X25519, 253 bits",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "classical_only",
+      "groups": "X25519",
+      "tls13_only": true,
+      "protocol": "TLSv1.3",
+      "group": "X25519",
+      "output": [
+        "Peer Temp Key: X25519, 253 bits",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "classical_only",
+      "groups": "X25519",
+      "tls13_only": false,
+      "protocol": "TLSv1.3",
+      "group": "X25519",
+      "output": [
+        "Peer Temp Key: X25519, 253 bits",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "hybrid_only",
+      "groups": "X25519MLKEM768",
+      "tls13_only": true,
+      "protocol": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "output": [
+        "Negotiated TLS1.3 group: X25519MLKEM768",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "hybrid_only",
+      "groups": "X25519MLKEM768",
+      "tls13_only": false,
+      "protocol": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "output": [
+        "Negotiated TLS1.3 group: X25519MLKEM768",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "hybrid_only",
+      "groups": "SecP256r1MLKEM768",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "hybrid_only",
+      "groups": "SecP256r1MLKEM768",
+      "tls13_only": false,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "hybrid_only",
+      "groups": "SecP384r1MLKEM1024",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "hybrid_only",
+      "groups": "SecP384r1MLKEM1024",
+      "tls13_only": false,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "hybrid_only",
+      "groups": "X25519MLKEM768:X25519",
+      "tls13_only": true,
+      "protocol": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "output": [
+        "Negotiated TLS1.3 group: X25519MLKEM768",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "hybrid_only",
+      "groups": "X25519MLKEM768:X25519",
+      "tls13_only": false,
+      "protocol": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "output": [
+        "Negotiated TLS1.3 group: X25519MLKEM768",
+        "New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    {
+      "server": "hybrid_only",
+      "groups": "X25519",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "hybrid_only",
+      "groups": "X25519",
+      "tls13_only": false,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "tls12_only",
+      "groups": "X25519MLKEM768",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A00042E:SSL routines:ssl3_read_bytes:tlsv1 alert protocol version",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "tls12_only",
+      "groups": "X25519MLKEM768",
+      "tls13_only": false,
+      "protocol": "TLSv1.2",
+      "group": "DH",
+      "output": [
+        "Peer Temp Key: DH, 2048 bits",
+        "New, TLSv1.2, Cipher is DHE-RSA-AES256-GCM-SHA384"
+      ]
+    },
+    {
+      "server": "tls12_only",
+      "groups": "SecP256r1MLKEM768",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A00042E:SSL routines:ssl3_read_bytes:tlsv1 alert protocol version",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "tls12_only",
+      "groups": "SecP256r1MLKEM768",
+      "tls13_only": false,
+      "protocol": "TLSv1.2",
+      "group": "DH",
+      "output": [
+        "Peer Temp Key: DH, 2048 bits",
+        "New, TLSv1.2, Cipher is DHE-RSA-AES256-GCM-SHA384"
+      ]
+    },
+    {
+      "server": "tls12_only",
+      "groups": "SecP384r1MLKEM1024",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A00042E:SSL routines:ssl3_read_bytes:tlsv1 alert protocol version",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "tls12_only",
+      "groups": "SecP384r1MLKEM1024",
+      "tls13_only": false,
+      "protocol": "TLSv1.2",
+      "group": "DH",
+      "output": [
+        "Peer Temp Key: DH, 2048 bits",
+        "New, TLSv1.2, Cipher is DHE-RSA-AES256-GCM-SHA384"
+      ]
+    },
+    {
+      "server": "tls12_only",
+      "groups": "X25519MLKEM768:X25519",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A00042E:SSL routines:ssl3_read_bytes:tlsv1 alert protocol version",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "tls12_only",
+      "groups": "X25519MLKEM768:X25519",
+      "tls13_only": false,
+      "protocol": "TLSv1.2",
+      "group": "X25519",
+      "output": [
+        "Peer Temp Key: X25519, 253 bits",
+        "New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+      ]
+    },
+    {
+      "server": "tls12_only",
+      "groups": "X25519",
+      "tls13_only": true,
+      "protocol": null,
+      "group": null,
+      "output": [
+        "error:0A00042E:SSL routines:ssl3_read_bytes:tlsv1 alert protocol version",
+        "Negotiated TLS1.3 group: <NULL>",
+        "New, (NONE), Cipher is (NONE)"
+      ]
+    },
+    {
+      "server": "tls12_only",
+      "groups": "X25519",
+      "tls13_only": false,
+      "protocol": "TLSv1.2",
+      "group": "X25519",
+      "output": [
+        "Peer Temp Key: X25519, 253 bits",
+        "New, TLSv1.2, Cipher is ECDHE-RSA-AES256-GCM-SHA384"
+      ]
+    }
+  ]
+}

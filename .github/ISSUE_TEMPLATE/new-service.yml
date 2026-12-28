@@ -1,0 +1,65 @@
+name: Suggest a service
+description: Ask for a service to be added, or offer to write its record.
+title: "[New service] "
+labels: [new-service]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Do not post confidential, NDA or private preview information, customer data or secrets.
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Provider
+      options: [AWS, Cloudflare, Google Cloud, Microsoft Azure, Another provider]
+    validations:
+      required: true
+  - type: input
+    id: service
+    attributes:
+      label: Service
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: What does the page say about post-quantum cryptography?
+      description: Name the exact algorithms and any requirements. "The page does not mention it" is a useful answer too.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official page
+      description: The provider's own public page about TLS, IPsec or encryption for this service.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: connection
+    attributes:
+      label: Connection covered
+      description: Which connection the page describes. Write "not stated" if it does not say.
+      placeholder: For example, client to load balancer
+    validations:
+      required: true
+  - type: input
+    id: date_read
+    attributes:
+      label: Date you read the page
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I would like to write this record.
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you submit
+      options:
+        - label: Everything here comes from public pages. It includes nothing confidential, under NDA or from a private preview.
+          required: true

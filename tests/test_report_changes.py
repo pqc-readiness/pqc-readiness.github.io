@@ -8,7 +8,7 @@ from check_documentation import Finding
 
 def finding(fingerprint="a" * 16, outcome="changed", url="https://learn.microsoft.com/en-us/x"):
     entry = [{"heading": "H", "excerpt": "Uses ML-KEM."}]
-    return Finding(url, "Page", ["azure-example"], outcome, fingerprint=fingerprint, added=entry, added_total=1)
+    return Finding(url, "Page", ["azure/azure-example"], outcome, fingerprint=fingerprint, added=entry, added_total=1)
 
 
 class FakeGitHub:
@@ -58,7 +58,7 @@ def test_failures_and_unchanged_pages_create_nothing():
 
 def test_body_names_service_source_and_diff():
     body = rc.issue_body(finding())
-    for text in ("catalog/azure-example.yaml", "https://learn.microsoft.com/en-us/x", "+ [H] Uses ML-KEM.", "No service status was modified"):
+    for text in ("catalog/azure/azure-example.yaml", "https://learn.microsoft.com/en-us/x", "+ [H] Uses ML-KEM.", "No service status was modified"):
         assert text in body
 
 

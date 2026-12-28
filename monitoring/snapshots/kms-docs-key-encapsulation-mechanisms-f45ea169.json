@@ -1,0 +1,196 @@
+{
+ "blocks": [
+  {
+   "hash": "a5508e0db8cbffd6bc0a7e4e03bc0111",
+   "heading": "Key encapsulation mechanisms",
+   "relevant": false
+  },
+  {
+   "hash": "e574b4e1d37e1cd685dcff12aa20e0a6",
+   "heading": "Key encapsulation mechanisms",
+   "relevant": false
+  },
+  {
+   "hash": "1269db02fb45949b1e15c3c6a398debc",
+   "heading": "Key encapsulation mechanisms",
+   "relevant": false
+  },
+  {
+   "hash": "9a198a5d3c297c9bbe6aeeaedc82de51",
+   "heading": "Key encapsulation mechanisms",
+   "relevant": false
+  },
+  {
+   "hash": "638765c0c2042201b735aabcbebf65f2",
+   "heading": "Key encapsulation mechanisms",
+   "relevant": false
+  },
+  {
+   "excerpt": "Key encapsulation mechanisms are a fundamental building block for key exchange protocols and Hybrid…",
+   "hash": "fbce32300b8d15ac68ccfff3371c4c8b",
+   "heading": "Key encapsulation mechanisms",
+   "relevant": true
+  },
+  {
+   "hash": "79f86cffa17c5de53c593c90656098f6",
+   "heading": "Encapsulation and decapsulation workflow",
+   "relevant": false
+  },
+  {
+   "hash": "ef5e18dd4d609058afd025d73e9ec3ad",
+   "heading": "Encapsulation and decapsulation workflow",
+   "relevant": false
+  },
+  {
+   "hash": "02fce03738d0c0af47b7f98ca40b8993",
+   "heading": "Encapsulation and decapsulation workflow",
+   "relevant": false
+  },
+  {
+   "hash": "17af358e015948dc0839e046b26b8218",
+   "heading": "Encapsulation and decapsulation workflow",
+   "relevant": false
+  },
+  {
+   "hash": "d5424a28a6bbde38870824dd7c303402",
+   "heading": "Encapsulation and decapsulation workflow",
+   "relevant": false
+  },
+  {
+   "hash": "80246bbf31513761f3275d2a91bcae73",
+   "heading": "Encapsulation and decapsulation workflow",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-quantum key encapsulation mechanisms (PQ-KEM)",
+   "hash": "87ee79c950abc7346eafd57f2ed5b244",
+   "heading": "Post-quantum key encapsulation mechanisms (PQ-KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Quantum computers have the potential to decrypt material encrypted by classical encryption algorith…",
+   "hash": "445d97b9c6cb11e10a8749bbf3dcd7b0",
+   "heading": "Post-quantum key encapsulation mechanisms (PQ-KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cloud Key Management Service supports ML-KEM-768 and ML-KEM-1024, which were standardized by NIST i…",
+   "hash": "d9ee04b794b8161eae65922ed0bbcaf8",
+   "heading": "Post-quantum key encapsulation mechanisms (PQ-KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Algorithm Public key Ciphertext Shared Secret",
+   "hash": "67857b1a8efd655fad8b99ada4a78268",
+   "heading": "Post-quantum key encapsulation mechanisms (PQ-KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML_KEM_768 1184 1088 32",
+   "hash": "35f0376373cc4767fb8f7a866c76bdd5",
+   "heading": "Post-quantum key encapsulation mechanisms (PQ-KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML_KEM_1024 1568 1568 32",
+   "hash": "a3d081524bfc79f8c7f547f0bcde1d07",
+   "heading": "Post-quantum key encapsulation mechanisms (PQ-KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "KEM_XWING 1216 1120 32",
+   "hash": "18f727156343ba298b1eb4211ee437ae",
+   "heading": "Post-quantum key encapsulation mechanisms (PQ-KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Elliptic curve Diffie-Hellman key encapsulation mechanisms (ECDH KEM)",
+   "hash": "df241c2a85aaed482f3eb76020002ad8",
+   "heading": "Elliptic curve Diffie-Hellman key encapsulation mechanisms (ECDH KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cloud KMS supports hardware-backed elliptic curve Diffie-Hellman (ECDH) algorithms. Because these E…",
+   "hash": "f07bf311c3c5b38390214b3f0a3c709e",
+   "heading": "Elliptic curve Diffie-Hellman key encapsulation mechanisms (ECDH KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "To encapsulate a shared secret using an ECDH KEM public key, the sender generates an ephemeral elli…",
+   "hash": "efbfe32f1001716ffe2ae6aa06b86192",
+   "heading": "Elliptic curve Diffie-Hellman key encapsulation mechanisms (ECDH KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Unlike PQ-KEMs, ECDH KEMs are classical algorithms and aren't resistant to quantum computing attack…",
+   "hash": "c47aa5cf2d893a4057ac57f2e2b71a3a",
+   "heading": "Elliptic curve Diffie-Hellman key encapsulation mechanisms (ECDH KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "These algorithms have the following size values (in bytes):",
+   "hash": "d09f2568be919539007a39c5f52c573a",
+   "heading": "Elliptic curve Diffie-Hellman key encapsulation mechanisms (ECDH KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Algorithm Public key (DER) Ciphertext (DER) Shared secret",
+   "hash": "a5bd40372016103450b8cd71b100c5b9",
+   "heading": "Elliptic curve Diffie-Hellman key encapsulation mechanisms (ECDH KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "KEM_ECDH_P256 91 91 32",
+   "hash": "073d8caa6a7fdead766b9b585fe516f5",
+   "heading": "Elliptic curve Diffie-Hellman key encapsulation mechanisms (ECDH KEM)",
+   "relevant": true
+  },
+  {
+   "excerpt": "KEM_ECDH_P384 120 120 48",
+   "hash": "c70c4db8908aa09d1aa83783a8c63ffb",
+   "heading": "Elliptic curve Diffie-Hellman key encapsulation mechanisms (ECDH KEM)",
+   "relevant": true
+  },
+  {
+   "hash": "abaa15124641d2323200e4259198cf78",
+   "heading": "Cloud KMS KEMs capabilities",
+   "relevant": false
+  },
+  {
+   "hash": "7db963d32fbc5c4a0447c33bb91ab91f",
+   "heading": "Cloud KMS KEMs capabilities",
+   "relevant": false
+  },
+  {
+   "hash": "d019263749636bfd0cd303eaa96ad4b6",
+   "heading": "Cloud KMS KEMs capabilities",
+   "relevant": false
+  },
+  {
+   "hash": "2d72315410416ef2efc25a9d25533986",
+   "heading": "Cloud KMS KEMs capabilities",
+   "relevant": false
+  },
+  {
+   "hash": "7affba297921c331f7d1ad27025b053f",
+   "heading": "Cloud KMS KEMs capabilities",
+   "relevant": false
+  },
+  {
+   "excerpt": "Importing a KEM key using quantum-safe key import.",
+   "hash": "3211fdc41c81a6975a265fb5eb5dd1d5",
+   "heading": "Cloud KMS KEMs capabilities",
+   "relevant": true
+  },
+  {
+   "hash": "1fa9b8bb341c408cabd331ac77376c04",
+   "heading": "Cloud KMS KEMs capabilities",
+   "relevant": false
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": "Thu, 17 Dec 2026 17:03:43 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.cloud.google.com/kms/docs/key-encapsulation-mechanisms"
+}

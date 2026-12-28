@@ -1,13 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://azure-pqc-readiness.invalid/schema/service.schema.json",
-  "title": "Azure PQC service record",
-  "description": "One Azure service and its DOCUMENTED cryptographic capabilities. Rules that JSON Schema cannot express live in scripts/catalog_lib.py.",
+  "$id": "https://pqc-readiness.invalid/schema/service.schema.json",
+  "title": "PQC service record",
+  "description": "One cloud service and its DOCUMENTED cryptographic capabilities. Rules that JSON Schema cannot express live in scripts/catalog_lib.py.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "service", "capabilities", "configuration", "evidence", "verification", "notes"],
   "properties": {
-    "schema_version": { "const": "1.0" },
+    "schema_version": { "const": "2.0" },
     "service": {
       "type": "object",
       "additionalProperties": false,
@@ -15,16 +15,15 @@
       "properties": {
         "id": { "$ref": "#/$defs/slug" },
         "name": { "$ref": "#/$defs/text" },
-        "provider": { "const": "Microsoft Azure" },
+        "provider": { "enum": ["azure", "aws", "google-cloud", "cloudflare"] },
         "category": {
           "enum": ["networking", "compute", "containers", "storage", "databases", "security"]
         },
         "resource_types": {
-          "description": "Azure Resource Manager types. The join key for a future readiness scanner.",
+          "description": "The provider's own resource type names, or an empty list if none fits. The join key for a future readiness scanner.",
           "type": "array",
-          "minItems": 1,
           "uniqueItems": true,
-          "items": { "type": "string", "pattern": "^Microsoft\\.[A-Za-z]+(/[A-Za-z]+)+$" }
+          "items": { "$ref": "#/$defs/text" }
         },
         "summary": { "$ref": "#/$defs/text" }
       }
@@ -56,11 +55,16 @@
       "description": "Verification of the service's hybrid PQC key exchange record.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["evidence_status", "last_verified", "method"],
+      "required": ["evidence_status", "last_verified", "method", "reviewed_by"],
       "properties": {
         "evidence_status": { "$ref": "#/$defs/evidenceStatus" },
         "last_verified": { "$ref": "#/$defs/nullableDate" },
-        "method": { "$ref": "#/$defs/text" }
+        "method": { "$ref": "#/$defs/text" },
+        "reviewed_by": {
+          "description": "GitHub username of the person who last checked the record, with their agreement. Null until a person has.",
+          "type": ["string", "null"],
+          "pattern": "^[A-Za-z0-9](-?[A-Za-z0-9])*$"
+        }
       }
     },
     "notes": { "$ref": "#/$defs/textList" }
@@ -89,7 +93,7 @@
         "id": { "$ref": "#/$defs/slug" },
         "name": { "$ref": "#/$defs/text" },
         "type": {
-          "enum": ["key_exchange", "digital_signature", "transport_security", "symmetric_encryption", "key_wrapping", "certificate_management"]
+          "enum": ["key_exchange", "digital_signature", "transport_security", "symmetric_encryption", "key_wrapping", "key_encapsulation", "certificate_management"]
         },
         "protocol": { "type": ["string", "null"], "minLength": 1 },
         "protocol_version": {
@@ -99,10 +103,10 @@
         },
         "status": {
           "description": "private_preview is a known value, but validation rejects it in this public catalog.",
-          "enum": ["generally_available", "public_preview", "private_preview", "phased_rollout", "planned", "not_publicly_confirmed", "deprecated"]
+          "enum": ["generally_available", "public_preview", "private_preview", "phased_rollout", "planned", "not_publicly_confirmed", "documented_unsupported", "deprecated"]
         },
         "status_basis": {
-          "description": "Why this status was chosen, especially where Microsoft does not use the same label.",
+          "description": "Why this status was chosen, especially where the provider does not use the same label.",
           "$ref": "#/$defs/text"
         },
         "pqc_relevance": {
@@ -159,7 +163,8 @@
         "properties": {
           "connection": {
             "enum": [
-              "client_to_edge", "edge_to_origin",
+              "client_to_edge", "edge_to_origin", "connector_to_edge", "connector_to_origin", "provider_network",
+              "client_to_load_balancer", "load_balancer_to_backend",
               "client_to_service", "service_to_service",
               "client_to_gateway", "gateway_to_backend", "site_to_gateway", "gateway_to_gateway",
               "client_to_frontend", "frontend_to_worker",
@@ -194,7 +199,7 @@
       "required": ["id", "type", "title", "url", "published_date", "last_checked"],
       "properties": {
         "id": { "$ref": "#/$defs/slug" },
-        "type": { "enum": ["microsoft_learn", "azure_announcement", "microsoft_blog"] },
+        "type": { "enum": ["documentation", "announcement", "blog"] },
         "title": { "$ref": "#/$defs/text" },
         "url": { "type": "string", "format": "uri", "pattern": "^https://" },
         "published_date": { "$ref": "#/$defs/nullableDate" },

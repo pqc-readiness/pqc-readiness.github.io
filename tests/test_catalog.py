@@ -16,7 +16,7 @@ def has(errors, text):
 
 
 def test_duplicate_service_ids(record, check):
-    has(check(record, copy.deepcopy(record), names=["valid-service.yaml", "zz.yaml"]), "already used by valid-service.yaml")
+    has(check(record, copy.deepcopy(record), names=["valid-service.yaml", "zz.yaml"]), "already used by azure/valid-service.yaml")
 
 
 def test_duplicate_capability_ids(record, check):
@@ -77,7 +77,7 @@ def test_private_preview_is_rejected(record, check):
 @pytest.mark.parametrize("text", ["Microsoft Confidential", "internal only", "Shared under NDA", "in private preview"])
 def test_confidential_markers_are_found_even_in_comments(tmp_path, schema, record, check, text):
     check(record)
-    path = tmp_path / "valid-service.yaml"
+    path = tmp_path / "azure" / "valid-service.yaml"
     path.write_text(path.read_text(encoding="utf-8") + f"# {text}\n", encoding="utf-8")
     has([str(i) for i in lib.load_and_validate(tmp_path, schema).issues], "possible confidential")
 
@@ -152,6 +152,69 @@ def test_review_flag(record):
     assert not lib.requires_review(cap)
 
 
+# --- Several providers ---
+
+
+def test_a_provider_cannot_be_supported_by_another_providers_page(record, check):
+    record["evidence"][0]["url"] = "https://docs.aws.amazon.com/kms/latest/developerguide/pqtls.html"
+    has(check(record), "belongs to AWS, so it cannot support a claim about Microsoft Azure")
+
+
+@pytest.mark.parametrize(
+    ("provider", "url", "evidence_type"),
+    [
+        ("aws", "https://docs.aws.amazon.com/x", "documentation"),
+        ("google-cloud", "https://docs.cloud.google.com/x", "documentation"),
+        ("google-cloud", "https://cloud.google.com/blog/x", "blog"),
+        ("cloudflare", "https://developers.cloudflare.com/x", "documentation"),
+        ("cloudflare", "https://developers.cloudflare.com/changelog/post/x", "announcement"),
+    ],
+)
+def test_official_sources_of_each_provider(provider, url, evidence_type):
+    assert lib.official_source_problem(url, provider, evidence_type) is None
+    assert lib.official_source_problem(url, "azure", evidence_type)
+
+
+@pytest.mark.parametrize("url", ["https://repost.aws/x", "https://community.cloudflare.com/x", "https://medium.com/google-cloud/x", "https://aws.amazon.com/partners/x"])
+def test_community_and_marketing_pages_are_not_evidence(url):
+    assert "not an approved official" in lib.official_source_problem(url)
+
+
+def test_record_must_be_in_its_providers_folder(record, check):
+    record["service"].update(provider="aws", resource_types=[])
+    has(check(record), "the file must be in catalog/aws/")
+
+
+def test_resource_types_follow_the_providers_naming(record, check):
+    record["service"]["resource_types"] = ["AWS::S3::Bucket"]
+    has(check(record), "is not a Microsoft Azure resource type name")
+
+
+def test_documented_unsupported_needs_confirmed_evidence_and_no_scope(record, check):
+    cap = record["capabilities"][0]
+    cap["status"] = "documented_unsupported"
+    errors = check(record)
+    has(errors, "must be empty when status is documented_unsupported")
+    cap["evidence_status"] = "insufficient_for_confirmation"
+    has(check(record), "needs a page that explicitly says so")
+    assert not lib.has_confirmed_hybrid_pqc(record)
+
+
+def test_ikev2_hybrids_name_both_exchanges(record, check):
+    algorithms = record["capabilities"][0]["algorithms"]
+    algorithms[:] = [{"name": "DH group 20 + ML-KEM-768", "class": "hybrid_pqc"}]
+    assert not any("does not fit class" in error for error in check(record))
+    algorithms[:] = [{"name": "ML-KEM-768", "class": "pqc"}]
+    has(check(record), "must name a hybrid algorithm")
+
+
+def test_reviewer_must_look_like_a_username(record, check):
+    record["verification"]["reviewed_by"] = "octocat"
+    assert check(record) == []
+    record["verification"]["reviewed_by"] = "Jane Doe <jane@example.com>"
+    has(check(record), "verification.reviewed_by")
+
+
 # --- Command ---
 
 
@@ -203,3 +266,24 @@ def test_storage_tls_1_3_is_not_treated_as_pqc(published):
 def test_key_vault_aes_256_is_not_counted_as_hybrid(published):
     assert any(c["pqc_relevance"] == "quantum_resistant" for c in published["azure-key-vault"]["capabilities"])
     assert not lib.has_confirmed_hybrid_pqc(published["azure-key-vault"])
+
+
+def test_every_provider_has_records(published):
+    assert {r["service"]["provider"] for r in published.values()} == set(lib.PROVIDERS)
+
+
+def test_rds_proxy_is_not_counted_as_support(published):
+    assert lib.hybrid_capability(published["amazon-rds-proxy"])["status"] == "documented_unsupported"
+    assert not lib.has_confirmed_hybrid_pqc(published["amazon-rds-proxy"])
+
+
+def test_kms_key_types_do_not_confirm_the_connection(published):
+    kms = published["google-cloud-kms"]
+    assert any(c["type"] == "key_encapsulation" and c["evidence_status"] == "confirmed" for c in kms["capabilities"])
+    assert not lib.has_confirmed_hybrid_pqc(kms)
+
+
+@pytest.mark.parametrize("service", ["aws-elastic-load-balancing", "amazon-cloudfront", "google-cloud-load-balancing"])
+def test_backend_connections_are_not_claimed(published, service):
+    supported = {c["connection"] for c in lib.hybrid_capability(published[service])["connection_scope"]["supported"]}
+    assert not supported & {"load_balancer_to_backend", "edge_to_origin"}

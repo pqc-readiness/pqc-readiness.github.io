@@ -1,0 +1,227 @@
+{
+ "blocks": [
+  {
+   "excerpt": "Post-quantum TLS",
+   "hash": "32ceb0d9051c460ac3a47698703c17a1",
+   "heading": "Post-quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Advances in quantum computing threaten the cryptographic mechanisms long used by TLS. Google believ…",
+   "hash": "39dd360eba81adf5df966dcc48952e45",
+   "heading": "Post-quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "To mitigate this risk, Google Cloud load balancers support post-quantum key exchange capabilities,…",
+   "hash": "13a6be7b2cb89fb2e3dd25454907dd5c",
+   "heading": "Post-quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "To learn more, see Post-quantum cryptography in Google Cloud .",
+   "hash": "497950a7ed9f62d55b0ee0419a70f182",
+   "heading": "Post-quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "How quantum computing threatens TLS security",
+   "hash": "a7257054229e0619fd21bbbe03528570",
+   "heading": "How quantum computing threatens TLS security",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cryptographically-relevant quantum computers will be able to enable attacks against two critical co…",
+   "hash": "8745449a45b492fb2a4146c3055f658c",
+   "heading": "How quantum computing threatens TLS security",
+   "relevant": true
+  },
+  {
+   "excerpt": "Attacks against key exchange",
+   "hash": "5b2b7a78499fe8306e3e354fe7208420",
+   "heading": "Attacks against key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cryptographically-relevant quantum computers will be able to break the key exchange algorithms used…",
+   "hash": "6cc9186776bb54672927e053c531659d",
+   "heading": "Attacks against key exchange",
+   "relevant": true
+  },
+  {
+   "hash": "eaa06219bf0ab1670916470fffd1cf7a",
+   "heading": "Attacks against authentication",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cryptographically-relevant quantum computers will be able to break the keys used in TLS certificate…",
+   "hash": "949632da27a4efa810fe061fd64f6de4",
+   "heading": "Attacks against authentication",
+   "relevant": true
+  },
+  {
+   "hash": "07d7c1dc254195d84c0bd05440aed1c0",
+   "heading": "Symmetric ciphers are not threatened",
+   "relevant": false
+  },
+  {
+   "excerpt": "The symmetric cryptographic ciphers, such as AES-128 , AES-256 , and ChaCha20 , used to encrypt TLS…",
+   "hash": "1b029012c05613079e80fdd59d65b0e9",
+   "heading": "Symmetric ciphers are not threatened",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key exchange",
+   "hash": "ef147c210d7772b58e4a7111c4f7e208",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key exchange is enabled by default for connections between clients and load balancers…",
+   "hash": "e5f65bb4ebb988b2d43932852bfb9a21",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key exchange is supported only for frontend TLS connections, that is, for connections…",
+   "hash": "59e393950c889e81df26f91361c29aed",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key exchange can be enabled for the following load balancers:",
+   "hash": "8ba2daf12b219751556f6b70d7c95163",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Global external Application Load Balancers",
+   "hash": "2cdedc986d6922c2cdf2e3fa779c686f",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Classic Application Load Balancers",
+   "hash": "96df49b72a1e6d09cea059be524939ef",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Regional external Application Load Balancers",
+   "hash": "991efaba276ae3075f7bc2942a19de15",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cross-region internal Application Load Balancers",
+   "hash": "dbf675f42027f4fd63d1b6aad5d2e36f",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Regional internal Application Load Balancers",
+   "hash": "77f08a161ef8bf5b77fda78787c3c2e6",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Global external proxy Network Load Balancers",
+   "hash": "650cfbefd82e2fea7c8d07b572bb2bdc",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Classic proxy Network Load Balancers",
+   "hash": "9cea13ac60335b6b89b815a4f0164df9",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519MLKEM768 is the particular form of post-quantum key exchange supported in Google Cloud load b…",
+   "hash": "1e55a0cf01f84015d3a15a58f664dcb0",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "When post-quantum key exchange is enabled, the load balancer uses it when a connecting client adver…",
+   "hash": "206b36ba44f45399f973bbad02f70e9d",
+   "heading": "Post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Defer post-quantum key exchange",
+   "hash": "6724eed961feeb615c0f5c86d5f64fa9",
+   "heading": "Defer post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "We recommend that you keep post-quantum key exchange enabled, as it provides immediate protection a…",
+   "hash": "75d92137c31c08eeea898ec0fe1226a9",
+   "heading": "Defer post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can defer post-quantum key exchange on your load balancer by setting the post-quantum-key-excha…",
+   "hash": "98948775c080fbcbb06ed869bfa22d1a",
+   "heading": "Defer post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "To learn more about how to create SSL policies with the post-quantum key exchange setting, see Crea…",
+   "hash": "743b133fc28164b1b1d0c48ae044ae50",
+   "heading": "Defer post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key exchange rollout",
+   "hash": "909a3d4d8be1a1f43048d952d589ba56",
+   "heading": "Post-quantum key exchange rollout",
+   "relevant": true
+  },
+  {
+   "excerpt": "Because the security protection offered by post-quantum key exchange is important, it has been enab…",
+   "hash": "9561ccfe05705807a912cdfea5ac6e70",
+   "heading": "Post-quantum key exchange rollout",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following timeline shows the planned rollout of post-quantum key exchange support for load bala…",
+   "hash": "19940a2c01efeff4723de94e8c4def35",
+   "heading": "Post-quantum key exchange rollout",
+   "relevant": true
+  },
+  {
+   "excerpt": "Timeline Post-quantum key exchange status",
+   "hash": "682d8b598f8c3cb0796ac9575d850461",
+   "heading": "Post-quantum key exchange rollout",
+   "relevant": true
+  },
+  {
+   "excerpt": "Since October 2026 Enabled by default, disabled when set to DEFERRED",
+   "hash": "3147bfc6ad30ff62815d97e1573060b1",
+   "heading": "Post-quantum key exchange rollout",
+   "relevant": true
+  },
+  {
+   "excerpt": "After October 2027 Enabled always",
+   "hash": "f5278301beff8fd4cdc417858cfe6822",
+   "heading": "Post-quantum key exchange rollout",
+   "relevant": true
+  },
+  {
+   "hash": "512eb35161d0c0cf18dc4e43cd4c06c6",
+   "heading": "What's next",
+   "relevant": false
+  },
+  {
+   "hash": "2192d1aaedf2b2e4458efbc45fe3cd26",
+   "heading": "What's next",
+   "relevant": false
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": "Mon, 14 Dec 2026 19:14:08 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.cloud.google.com/load-balancing/docs/post-quantum-tls"
+}

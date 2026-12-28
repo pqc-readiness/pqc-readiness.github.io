@@ -28,22 +28,41 @@ CLAIMED_STATUSES = {"generally_available", "public_preview", "phased_rollout", "
 # Statuses under which customers can use the capability today, at least in part.
 AVAILABLE_STATUSES = {"generally_available", "public_preview", "phased_rollout"}
 
-# (host, path prefix) -> evidence types that may use it. Anything else is not official evidence.
-OFFICIAL_SOURCES: dict[tuple[str, str], set[str]] = {
-    ("learn.microsoft.com", "/"): {"microsoft_learn"},
-    ("azure.microsoft.com", "/"): {"azure_announcement", "microsoft_blog"},
-    ("techcommunity.microsoft.com", "/blog/"): {"microsoft_blog"},
-    ("devblogs.microsoft.com", "/"): {"microsoft_blog"},
-    ("www.microsoft.com", "/"): {"microsoft_blog", "azure_announcement"},
+PROVIDERS = {"azure": "Microsoft Azure", "aws": "AWS", "google-cloud": "Google Cloud", "cloudflare": "Cloudflare"}
+
+# (provider, host, path prefix) -> evidence types that may use it. Anything else is not official evidence.
+OFFICIAL_SOURCES: dict[tuple[str, str, str], set[str]] = {
+    ("azure", "learn.microsoft.com", "/"): {"documentation"},
+    ("azure", "azure.microsoft.com", "/"): {"announcement", "blog"},
+    ("azure", "techcommunity.microsoft.com", "/blog/"): {"blog"},
+    ("azure", "devblogs.microsoft.com", "/"): {"blog"},
+    ("azure", "www.microsoft.com", "/"): {"announcement", "blog"},
     # The App Service product team's blog. Other azure.github.io sites are not assumed official.
-    ("azure.github.io", "/AppService/"): {"microsoft_blog"},
+    ("azure", "azure.github.io", "/AppService/"): {"blog"},
+    ("aws", "docs.aws.amazon.com", "/"): {"documentation"},
+    ("aws", "aws.amazon.com", "/about-aws/whats-new/"): {"announcement"},
+    ("aws", "aws.amazon.com", "/blogs/"): {"blog"},
+    ("aws", "aws.amazon.com", "/security/"): {"documentation"},
+    ("google-cloud", "docs.cloud.google.com", "/"): {"documentation"},
+    ("google-cloud", "cloud.google.com", "/blog/"): {"blog"},
+    ("google-cloud", "cloud.google.com", "/"): {"documentation"},
+    ("cloudflare", "developers.cloudflare.com", "/changelog/"): {"announcement"},
+    ("cloudflare", "developers.cloudflare.com", "/"): {"documentation"},
+    ("cloudflare", "blog.cloudflare.com", "/"): {"blog"},
 }
+RESOURCE_TYPES = {
+    "azure": re.compile(r"Microsoft\.[A-Za-z]+(/[A-Za-z]+)+"),
+    "aws": re.compile(r"AWS::[A-Za-z0-9]+::[A-Za-z0-9]+"),
+    "google-cloud": re.compile(r"[a-z]+\.googleapis\.com/[A-Za-z]+"),
+}
+# Joined names such as X25519MLKEM768, IKEv2 pairs such as "DH + ML-KEM-768", and X-Wing.
+HYBRID_NAME = re.compile(r"\w+ML-?KEM|\+\s*ML-?KEM|X-?Wing", re.IGNORECASE)
 # Microsoft Q&A is community content even though it is hosted on Microsoft Learn.
 QA_PATH = re.compile(r"^/([a-z]{2}-[a-z]{2}/)?answers(/|$)", re.IGNORECASE)
 
 # A backstop for obvious mistakes. It does not replace human review.
 CONFIDENTIAL_MARKERS = re.compile(
-    r"microsoft\s+confidential|internal\s+(use\s+)?only|under\s+(an?\s+)?NDA\b|do\s+not\s+(share|distribute)"
+    r"(microsoft|amazon|aws|google|cloudflare|company)\s+confidential|internal\s+(use\s+)?only|under\s+(an?\s+)?NDA\b|do\s+not\s+(share|distribute)"
     r"|not\s+for\s+(public|external)\s+(release|distribution)|private[\s_]preview"
     r"|\.corp\.microsoft\.com|microsoft\.sharepoint\.com|\bmsft\s*internal\b",
     re.IGNORECASE,
@@ -127,7 +146,7 @@ def parse_iso_date(value: Any) -> date | None:
         return None
 
 
-def official_source_problem(url: str, evidence_type: str | None = None) -> str | None:
+def official_source_problem(url: str, provider: str | None = None, evidence_type: str | None = None) -> str | None:
     """Explain why a URL is not acceptable evidence, or return None if it is."""
     try:
         parts = urlsplit(url)
@@ -143,12 +162,14 @@ def official_source_problem(url: str, evidence_type: str | None = None) -> str |
     host = parts.hostname.lower()
     if host == "learn.microsoft.com" and QA_PATH.match(parts.path):
         return "is Microsoft Q&A community content, which cannot be used as evidence"
-    for (allowed_host, prefix), types in OFFICIAL_SOURCES.items():
+    for (owner, allowed_host, prefix), types in OFFICIAL_SOURCES.items():
         if host == allowed_host and parts.path.startswith(prefix):
+            if provider is not None and provider != owner:
+                return f"belongs to {PROVIDERS[owner]}, so it cannot support a claim about {PROVIDERS[provider]}"
             if evidence_type is not None and evidence_type not in types:
                 return f"does not match evidence type '{evidence_type}' (expected {' or '.join(sorted(types))})"
             return None
-    return "is not an approved official Microsoft source"
+    return "is not an approved official source"
 
 
 def _walk_text(value: Any, path: str = "") -> Iterator[tuple[str, str]]:
@@ -190,12 +211,18 @@ def rule_issues(name: str, record: dict[str, Any], today: date | None = None) ->
         if text.strip().lower() in PLACEHOLDERS:
             add(where, f"'{text}' is a placeholder; use null or remove the entry when a value is not known")
 
+    provider = record["service"]["provider"]
+    for index, resource_type in enumerate(record["service"]["resource_types"]):
+        pattern = RESOURCE_TYPES.get(provider)
+        if pattern and not pattern.fullmatch(resource_type):
+            add(f"service.resource_types[{index}]", f"'{resource_type}' is not a {PROVIDERS[provider]} resource type name")
+
     evidence = {item["id"]: item for item in record["evidence"]}
     for duplicate in _duplicates([item["id"] for item in record["evidence"]]):
         add("evidence", f"duplicate evidence id '{duplicate}'")
     for index, item in enumerate(record["evidence"]):
         where = f"evidence[{index}]"
-        if problem := official_source_problem(item["url"], item["type"]):
+        if problem := official_source_problem(item["url"], record["service"]["provider"], item["type"]):
             add(f"{where}.url", f"{item['url']} {problem}")
         published, checked = parse_iso_date(item["published_date"]), parse_iso_date(item["last_checked"])
         for key, value in (("published_date", published), ("last_checked", checked)):
@@ -228,13 +255,15 @@ def rule_issues(name: str, record: dict[str, Any], today: date | None = None) ->
             add(f"{where}.status", "private-preview information must not be published in this catalog")
         if status in CLAIMED_STATUSES and cap["evidence_status"] == "insufficient_for_confirmation":
             add(f"{where}.status", f"'{status}' needs evidence; use not_publicly_confirmed")
-        if status == "not_publicly_confirmed":
-            if cap["evidence_status"] == "confirmed":
-                add(f"{where}.evidence_status", "cannot be 'confirmed' when status is not_publicly_confirmed")
+        if status == "not_publicly_confirmed" and cap["evidence_status"] == "confirmed":
+            add(f"{where}.evidence_status", "cannot be 'confirmed' when status is not_publicly_confirmed")
+        if status == "documented_unsupported" and cap["evidence_status"] != "confirmed":
+            add(f"{where}.status", "needs a page that explicitly says so; otherwise use not_publicly_confirmed")
+        if status in {"not_publicly_confirmed", "documented_unsupported"}:
             if scope["supported"]:
-                add(f"{where}.connection_scope.supported", "must be empty when status is not_publicly_confirmed")
+                add(f"{where}.connection_scope.supported", f"must be empty when status is {status}")
             if cap["algorithms"]:
-                add(f"{where}.algorithms", "must be empty when status is not_publicly_confirmed")
+                add(f"{where}.algorithms", f"must be empty when status is {status}")
 
         listed = [entry["connection"] for group in scope.values() for entry in group]
         if not listed:
@@ -244,7 +273,7 @@ def rule_issues(name: str, record: dict[str, Any], today: date | None = None) ->
 
         classes = {algorithm["class"] for algorithm in cap["algorithms"]}
         for algorithm in cap["algorithms"]:
-            is_hybrid_name = bool(re.search(r"\w+ML-?KEM", algorithm["name"], re.IGNORECASE))
+            is_hybrid_name = bool(HYBRID_NAME.search(algorithm["name"]))
             if is_hybrid_name != (algorithm["class"] == "hybrid_pqc"):
                 add(f"{where}.algorithms", f"'{algorithm['name']}' does not fit class '{algorithm['class']}'")
         if cap["pqc_relevance"] == "hybrid_pqc":
@@ -252,7 +281,7 @@ def rule_issues(name: str, record: dict[str, Any], today: date | None = None) ->
                 add(f"{where}.type", "must be key_exchange when pqc_relevance is hybrid_pqc")
             if status in CLAIMED_STATUSES and "hybrid_pqc" not in classes:
                 add(f"{where}.algorithms", "a claimed hybrid PQC capability must name a hybrid algorithm")
-        elif "hybrid_pqc" in classes:
+        elif "hybrid_pqc" in classes and cap["type"] != "key_encapsulation":
             add(f"{where}.pqc_relevance", "must be hybrid_pqc when a hybrid algorithm is listed")
 
     for unused in sorted(set(evidence) - used_refs):
@@ -292,35 +321,38 @@ def load_and_validate(
     """Load every record and collect all problems instead of stopping at the first one."""
     schema = schema or load_schema()
     result = LoadedCatalog()
-    paths = sorted(p for p in catalog_dir.glob("*") if p.suffix in {".yaml", ".yml"}) if catalog_dir.is_dir() else []
+    paths = sorted(p for p in catalog_dir.rglob("*") if p.suffix in {".yaml", ".yml"}) if catalog_dir.is_dir() else []
     if not paths:
         result.issues.append(Issue(str(catalog_dir), "(directory)", "no YAML records found"))
 
     owners: dict[str, str] = {}
     for path in paths:
+        name = path.relative_to(catalog_dir).as_posix()
         try:
             text = path.read_text(encoding="utf-8")
             record = parse_record(text)
         except (CatalogError, UnicodeDecodeError) as exc:
-            result.issues.append(Issue(path.name, "(file)", str(exc)))
+            result.issues.append(Issue(name, "(file)", str(exc)))
             continue
         # The raw text is scanned so that YAML comments are covered too.
         for number, line in enumerate(text.splitlines(), start=1):
             if match := CONFIDENTIAL_MARKERS.search(line):
                 result.issues.append(
-                    Issue(path.name, f"line {number}", f"possible confidential or private-preview text: '{match.group(0)}'")
+                    Issue(name, f"line {number}", f"possible confidential or private-preview text: '{match.group(0)}'")
                 )
-        problems = schema_issues(path.name, record, schema)
+        problems = schema_issues(name, record, schema)
         if not problems:
-            problems = rule_issues(path.name, record, today)
+            problems = rule_issues(name, record, today)
             service_id = record["service"]["id"]
             if service_id in owners:
-                problems.append(Issue(path.name, "service.id", f"'{service_id}' is already used by {owners[service_id]}"))
-            owners.setdefault(service_id, path.name)
+                problems.append(Issue(name, "service.id", f"'{service_id}' is already used by {owners[service_id]}"))
+            owners.setdefault(service_id, name)
             if service_id != path.stem:
-                problems.append(Issue(path.name, "service.id", f"'{service_id}' must match the file name"))
+                problems.append(Issue(name, "service.id", f"'{service_id}' must match the file name"))
+            if path.parent != catalog_dir / record["service"]["provider"]:
+                problems.append(Issue(name, "service.provider", f"the file must be in catalog/{record['service']['provider']}/"))
         result.issues.extend(problems)
-        result.records[path.name] = record
+        result.records[name] = record
     result.issues.sort()
     return result
 

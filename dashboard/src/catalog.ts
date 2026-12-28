@@ -1,4 +1,4 @@
-import type { Capability, Catalog, ServiceRecord, Status } from './types'
+import type { Capability, Catalog, News, ServiceRecord, Status } from './types'
 
 export type BadgeKind = Status | 'requires_review'
 
@@ -8,6 +8,7 @@ export const STATUS_LABELS: Record<BadgeKind, string> = {
   phased_rollout: 'Phased Rollout',
   planned: 'Planned',
   not_publicly_confirmed: 'Not Publicly Confirmed',
+  documented_unsupported: 'Documented as Unsupported',
   deprecated: 'Deprecated',
   requires_review: 'Requires Review',
 }
@@ -17,7 +18,8 @@ export const STATUS_HELP: Record<BadgeKind, string> = {
   public_preview: 'Documented as a public preview.',
   phased_rollout: 'Documented as rolling out. Your region or connection may not have it yet.',
   planned: 'Publicly announced, not yet available.',
-  not_publicly_confirmed: 'No public Microsoft documentation confirms it. This does not mean unsupported.',
+  not_publicly_confirmed: "The provider's public documentation does not confirm it. This does not mean unsupported.",
+  documented_unsupported: "The provider's documentation says it is not currently supported.",
   deprecated: 'Documented as deprecated.',
   requires_review: 'The public sources conflict or are incomplete for at least one capability.',
 }
@@ -28,6 +30,7 @@ export const TYPE_LABELS: Record<string, string> = {
   transport_security: 'Transport security',
   symmetric_encryption: 'Symmetric encryption',
   key_wrapping: 'Key wrapping',
+  key_encapsulation: 'Key encapsulation',
   certificate_management: 'Certificate management',
 }
 
@@ -52,15 +55,24 @@ export function hybridCapability(record: ServiceRecord): Capability {
   return found
 }
 
+export const REVIEW_DAYS = 90
+
+/** True when nobody has re-checked the record for 90 days. This is the one value that depends on today's date. */
+export function isCheckDue(record: ServiceRecord, now = Date.now()): boolean {
+  const { last_verified } = record.verification
+  return !last_verified || now - Date.parse(`${last_verified}T00:00:00Z`) > REVIEW_DAYS * 86_400_000
+}
+
 export interface Filters {
   search: string
+  provider: string
   category: string
   status: string
   type: string
   sort: string
 }
 
-export const NO_FILTERS: Filters = { search: '', category: '', status: '', type: '', sort: 'name' }
+export const NO_FILTERS: Filters = { search: '', provider: '', category: '', status: '', type: '', sort: 'name' }
 
 export function filterServices(services: ServiceRecord[], filters: Filters): ServiceRecord[] {
   const words = filters.search.toLowerCase().split(/\s+/).filter(Boolean)
@@ -70,6 +82,7 @@ export function filterServices(services: ServiceRecord[], filters: Filters): Ser
       const name = service.name.toLowerCase()
       return (
         words.every((word) => name.includes(word)) &&
+        (!filters.provider || service.provider === filters.provider) &&
         (!filters.category || service.category === filters.category) &&
         (!filters.type || capabilities.some((cap) => cap.type === filters.type)) &&
         (!filters.status ||
@@ -95,8 +108,16 @@ export async function loadCatalog(signal?: AbortSignal): Promise<Catalog> {
   const response = await fetch(`${import.meta.env.BASE_URL}catalog.json`, { signal })
   if (!response.ok) throw new Error(`The catalog could not be loaded (HTTP ${response.status}).`)
   const catalog = (await response.json()) as Catalog
-  if (catalog.format_version?.split('.')[0] !== '1') {
+  if (catalog.format_version?.split('.')[0] !== '2') {
     throw new Error('This dashboard does not support the catalog format it received.')
   }
   return catalog
+}
+
+export async function loadNews(signal?: AbortSignal): Promise<News> {
+  const response = await fetch(`${import.meta.env.BASE_URL}news.json`, { signal })
+  if (!response.ok) throw new Error(`The news could not be loaded (HTTP ${response.status}).`)
+  const news = (await response.json()) as News
+  if (news.format_version?.split('.')[0] !== '1') throw new Error('This dashboard does not support the news format it received.')
+  return news
 }

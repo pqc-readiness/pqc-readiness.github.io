@@ -1,0 +1,78 @@
+schema_version: "2.0"
+
+service:
+  id: cloudflare-one-client
+  name: Cloudflare One Client
+  provider: cloudflare
+  category: security
+  resource_types: []
+  summary: >-
+    The device client, formerly WARP, uses hybrid ML-KEM key exchange on Windows, macOS and Linux from version 2026.10.
+    Mobile and ChromeOS clients use an older draft hybrid.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - cf-products
+      - cf-zero-trust
+    algorithms:
+      - name: X25519MLKEM768
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: client_to_edge
+          detail: The MASQUE tunnel from Windows, macOS and Linux devices to Cloudflare's network.
+      not_covered: []
+      not_verified:
+        - connection: edge_to_origin
+          detail: Traffic that leaves Cloudflare depends on the off-ramp and the destination.
+    requirements:
+      - Client version 2026.10 or later on Windows, macOS or Linux.
+    fallback:
+      behavior: not_documented
+      description: The reviewed pages do not describe fallback for this tunnel.
+    limitations:
+      - >-
+        iOS, Android and ChromeOS clients, and older desktop versions, use P256Kyber768Draft00. That is a pre-standard
+        hybrid, not ML-KEM.
+      - Post-quantum signatures are not yet available for this connection.
+
+configuration:
+  customer_action_required: true
+  configurable: false
+  summary: >-
+    Update desktop clients to version 2026.10 or later. No separate post-quantum setting is described.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: cf-products
+    type: documentation
+    title: PQC in Cloudflare products
+    url: https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-cloudflare-products/
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: cf-zero-trust
+    type: documentation
+    title: Post-quantum cryptography in Cloudflare One
+    url: https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-and-zero-trust/
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-26"
+  method: >-
+    AI-assisted review of the cited public Cloudflare documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes: []

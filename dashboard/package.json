@@ -1,5 +1,5 @@
 {
-  "name": "azure-pqc-readiness-dashboard",
+  "name": "pqc-readiness-dashboard",
   "private": true,
   "version": "0.1.0",
   "license": "MIT",
@@ -16,6 +16,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource-variable/archivo": "^6.0.0",
     "@fontsource/ibm-plex-mono": "^6.0.0",
     "@fontsource/ibm-plex-sans": "^6.0.0",
     "react": "^19.3.1",

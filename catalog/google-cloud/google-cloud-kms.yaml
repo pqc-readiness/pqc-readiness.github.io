@@ -1,0 +1,154 @@
+schema_version: "2.0"
+
+service:
+  id: google-cloud-kms
+  name: Cloud Key Management Service
+  provider: google-cloud
+  category: security
+  resource_types:
+    - cloudkms.googleapis.com/KeyRing
+    - cloudkms.googleapis.com/CryptoKey
+  summary: >-
+    Cloud KMS offers ML-KEM and X-Wing keys for key encapsulation, and ML-DSA and SLH-DSA keys for signatures. Hybrid
+    key exchange on the connection to the API is not confirmed by its own documentation.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: not_publicly_confirmed
+    status_basis: >-
+      A Google client library page says Google Cloud services support X25519MLKEM768, but it does not name this service.
+      No page reviewed for this service confirms it, so this record does not claim it.
+    pqc_relevance: hybrid_pqc
+    evidence_status: partially_confirmed
+    evidence_refs:
+      - swift-pqc
+    algorithms: []
+    connection_scope:
+      supported: []
+      not_covered: []
+      not_verified:
+        - connection: client_to_service
+          detail: >-
+            Only a general statement about Google Cloud services was found. Test the endpoint you use.
+    requirements: []
+    fallback:
+      behavior: not_documented
+      description: >-
+        The client library page says connections fall back to classical groups when a server does not support the
+        hybrid one. The service's own pages do not describe this.
+    limitations:
+      - >-
+        This does not mean the service lacks support. It means no page about this service confirms it.
+
+  - id: pq-key-encapsulation
+    name: Post-quantum key encapsulation
+    type: key_encapsulation
+    protocol: null
+    protocol_version: null
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: quantum_resistant
+    evidence_status: confirmed
+    evidence_refs:
+      - kms-kem
+      - kms-algorithms
+    algorithms:
+      - name: X-Wing
+        class: hybrid_pqc
+      - name: ML-KEM-768
+        class: pqc
+      - name: ML-KEM-1024
+        class: pqc
+    connection_scope:
+      supported: []
+      not_covered:
+        - connection: client_to_service
+          detail: This describes operations on Cloud KMS keys, not the network connection to the service.
+      not_verified: []
+    requirements:
+      - A key with the key encapsulation purpose and a post-quantum algorithm.
+    fallback:
+      behavior: not_applicable
+      description: Nothing is negotiated.
+    limitations:
+      - The post-quantum algorithms are listed for the software protection level only.
+      - >-
+        X-Wing combines ML-KEM-768 with X25519, but it is a key operation here, not a TLS key exchange.
+
+  - id: pq-signatures
+    name: Post-quantum digital signatures
+    type: digital_signature
+    protocol: null
+    protocol_version: null
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: quantum_resistant
+    evidence_status: confirmed
+    evidence_refs:
+      - kms-algorithms
+    algorithms:
+      - name: ML-DSA-44
+        class: pqc
+      - name: ML-DSA-65
+        class: pqc
+      - name: ML-DSA-87
+        class: pqc
+      - name: SLH-DSA-SHA2-128s
+        class: pqc
+    connection_scope:
+      supported: []
+      not_covered:
+        - connection: client_to_service
+          detail: This describes operations on Cloud KMS keys, not the network connection to the service.
+      not_verified: []
+    requirements:
+      - A key with the asymmetric signing purpose and a post-quantum algorithm.
+    fallback:
+      behavior: not_applicable
+      description: Nothing is negotiated.
+    limitations:
+      - >-
+        Algorithm support varies by protection level. Check the algorithm page before you choose a key.
+
+configuration:
+  customer_action_required: null
+  configurable: null
+  summary: >-
+    Hybrid key exchange is not confirmed by this service's own documentation, so no setting is described.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: swift-pqc
+    type: documentation
+    title: Post-quantum cryptography (PQC) support (Swift client libraries)
+    url: https://docs.cloud.google.com/swift/post-quantum-cryptography
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: kms-kem
+    type: documentation
+    title: Key encapsulation mechanisms
+    url: https://docs.cloud.google.com/kms/docs/key-encapsulation-mechanisms
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: kms-algorithms
+    type: documentation
+    title: Key purposes and algorithms
+    url: https://docs.cloud.google.com/kms/docs/algorithms
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: partially_confirmed
+  last_verified: "2026-12-26"
+  method: >-
+    AI-assisted review of the cited public Google Cloud documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes: []

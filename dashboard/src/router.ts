@@ -24,7 +24,7 @@ export function servicesHref(filters: Partial<Filters> = {}): string {
 
 export function readFilters(query: URLSearchParams): Filters {
   const read = (key: keyof Filters) => query.get(key) ?? NO_FILTERS[key]
-  return { search: read('search'), category: read('category'), status: read('status'), type: read('type'), sort: read('sort') }
+  return { search: read('search'), provider: read('provider'), category: read('category'), status: read('status'), type: read('type'), sort: read('sort') }
 }
 
 /** Update filters without adding a history entry for every keystroke. */

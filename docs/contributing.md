@@ -4,8 +4,8 @@ Read the [contribution rules](../CONTRIBUTING.md) first. For setup, see [Run it 
 
 ## Add a service
 
-1. **Find the sources.** Start with the service's TLS or encryption page on Microsoft Learn. Check whether the page names hybrid groups such as X25519MLKEM768, and for which connection.
-2. **Copy the closest record.** Use `catalog/azure-front-door.yaml` for confirmed support and `catalog/azure-storage.yaml` for unconfirmed support. Name the file after the service ID.
+1. **Find the sources.** Start with the service's TLS or encryption page in the provider's documentation. Check whether the page names hybrid groups such as X25519MLKEM768, and for which connection.
+2. **Copy the closest record.** Use `catalog/azure/azure-front-door.yaml` for confirmed support, `catalog/azure/azure-storage.yaml` for unconfirmed support, and `catalog/aws/aws-site-to-site-vpn.yaml` for IPsec. Put the file in the provider's folder and name it after the service ID.
 3. **List every connection.** Put each one under `supported`, `not_covered` or `not_verified`. Use `not_covered` only when a page excludes it.
 4. **Record what you read.** Add each page to `evidence` with the date you read it.
 5. **Validate and preview:**
@@ -26,6 +26,22 @@ Read the [contribution rules](../CONTRIBUTING.md) first. For setup, see [Run it 
 
 If a connection type is missing, add it to the `connection` list in the schema and explain why in the pull request.
 
+## Review a record
+
+1. Open every page in the record's `evidence` and compare it with the claims.
+2. Correct the record if needed.
+3. Update `last_checked` on each page and `last_verified` to the day you read them.
+4. Set `reviewed_by` to your GitHub username. Your name then appears on the public site, so this is optional.
+
+The site marks a record "check due" 90 days after `last_verified`.
+
+## Add a provider
+
+1. Add its ID and name to `PROVIDERS` and its official sites to `OFFICIAL_SOURCES` in `scripts/catalog_lib.py`. Add a resource type pattern if it has one.
+2. Add the ID to `provider` in the schema.
+3. Create `catalog/<provider>/` with at least one record, and add at least one feed to `news/sources.yaml`.
+4. Name at least one reviewer in `CODEOWNERS`.
+
 ## Handle a documentation change issue
 
 1. Read the page itself. The issue shows only short excerpts.
@@ -44,7 +60,31 @@ Accepting a page saves whatever it says at that moment, so read it right before 
 ## Review checklist
 
 - [ ] I opened every cited page, and it says what the record claims.
-- [ ] The status matches Microsoft's wording, or `status_basis` explains the difference.
+- [ ] The status matches the provider's wording, or `status_basis` explains the difference.
 - [ ] No connection is marked covered by assumption.
 - [ ] Limits and fallback behavior are stated.
 - [ ] Nothing comes from a confidential or nonpublic source.
+
+## Reviewers
+
+Each provider folder should have at least one person who reads that provider's documentation and reviews its records. Usernames go in [CODEOWNERS](../.github/CODEOWNERS).
+
+| Folder | Reviewer |
+|---|---|
+| `catalog/aws/` | None yet |
+| `catalog/azure/` | None yet |
+| `catalog/cloudflare/` | None yet |
+| `catalog/google-cloud/` | None yet |
+
+A folder without a reviewer is unmaintained. Its records stay online with their dates, but nobody has promised to update them.
+
+## Maintainer setup
+
+Do this once on GitHub:
+
+1. Replace the placeholders in `CODEOWNERS` and update the table above.
+2. Protect `main`: require a pull request, one approval, a code owner review and the **Validate** check. When there are enough reviewers, ask for two approvals on status changes.
+3. Create the labels `correction`, `new-service`, `documentation-report` and `good first issue`. GitHub ignores a form's label if it does not exist. The monitor creates `documentation-change` itself. Keep that one for the monitor.
+4. Turn on private vulnerability reporting.
+
+Use **good first issue** for small tasks with a clear end, such as re-checking one record or fixing one link.

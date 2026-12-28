@@ -1,0 +1,83 @@
+schema_version: "2.0"
+
+service:
+  id: amazon-cloudfront
+  name: Amazon CloudFront
+  provider: aws
+  category: networking
+  resource_types:
+    - AWS::CloudFront::Distribution
+  summary: >-
+    CloudFront supports hybrid post-quantum key exchange for TLS 1.3 connections from viewers. The connection from
+    CloudFront to the origin is separate, and its documentation lists only classical curves.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - viewer-ciphers
+      - origin-ciphers
+    algorithms:
+      - name: X25519MLKEM768
+        class: hybrid_pqc
+      - name: SecP256r1MLKEM768
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: client_to_edge
+          detail: Viewer connections that use TLS 1.3 and a supported hybrid group.
+      not_covered: []
+      not_verified:
+        - connection: edge_to_origin
+          detail: >-
+            The origin page lists three classical curves (prime256v1, secp384r1 and X25519) and does not mention post-quantum
+            groups.
+    requirements:
+      - A viewer that supports TLS 1.3 and one of the hybrid groups.
+    fallback:
+      behavior: classical
+      description: CloudFront also supports classical key exchange with prime256v1, X25519 and secp384r1.
+    limitations:
+      - TLS 1.2 and earlier versions do not support these groups.
+      - The page does not say whether the groups can be switched off or required.
+
+configuration:
+  customer_action_required: false
+  configurable: false
+  summary: >-
+    The reviewed page describes no setting for these groups. Viewers that use TLS 1.3 and offer a supported group
+    can negotiate them.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: viewer-ciphers
+    type: documentation
+    title: Supported protocols and ciphers between viewers and CloudFront
+    url: >-
+      https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/secure-connections-supported-viewer-protocols-ciphers.html
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: origin-ciphers
+    type: documentation
+    title: Supported protocols and ciphers between CloudFront and the origin
+    url: >-
+      https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/secure-connections-supported-ciphers-cloudfront-to-origin.html
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-26"
+  method: AI-assisted review of the cited public AWS documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes: []

@@ -1,9 +1,9 @@
-schema_version: "1.0"
+schema_version: "2.0"
 
 service:
   id: azure-aks
   name: Azure Kubernetes Service (AKS)
-  provider: Microsoft Azure
+  provider: azure
   category: containers
   resource_types:
     - Microsoft.ContainerService/managedClusters
@@ -127,25 +127,25 @@ configuration:
 
 evidence:
   - id: aks-faq
-    type: microsoft_learn
+    type: documentation
     title: AKS frequently asked questions
     url: https://learn.microsoft.com/en-us/azure/aks/faq
     published_date: null
     last_checked: "2026-12-26"
   - id: aks-baseline
-    type: microsoft_learn
+    type: documentation
     title: Baseline architecture for an Azure Kubernetes Service (AKS) cluster
     url: https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks/baseline-aks
     published_date: null
     last_checked: "2026-12-26"
   - id: aks-wireguard
-    type: microsoft_learn
+    type: documentation
     title: In transit encryption with WireGuard
     url: https://learn.microsoft.com/en-us/azure/aks/container-network-security-wireguard-encryption-concepts
     published_date: null
     last_checked: "2026-12-26"
   - id: saf-tls-1-3
-    type: microsoft_learn
+    type: documentation
     title: Implement TLS 1.3 with hybrid post-quantum key exchange
     url: https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3
     published_date: null
@@ -155,6 +155,7 @@ verification:
   evidence_status: insufficient_for_confirmation
   last_verified: "2026-12-26"
   method: AI-assisted review of the cited public Microsoft documentation. Maintainer review pending.
+  reviewed_by: null
 
 notes:
   - >-

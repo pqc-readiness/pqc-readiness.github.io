@@ -1,0 +1,150 @@
+schema_version: "2.0"
+
+service:
+  id: cloudflare-proxy
+  name: Cloudflare proxy (CDN)
+  provider: cloudflare
+  category: networking
+  resource_types: []
+  summary: >-
+    Cloudflare supports hybrid post-quantum key exchange from visitors to its edge and from its edge to your origin.
+    Each connection is negotiated separately, and the origin must support it too.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - cf-products
+      - cf-origin
+      - cf-key-exchange
+    algorithms:
+      - name: X25519MLKEM768
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: client_to_edge
+          detail: TLS 1.3 connections, including QUIC, to any proxied hostname.
+        - connection: edge_to_origin
+          detail: >-
+            TLS 1.3 connections to origins that support the hybrid group. What Cloudflare offers first depends on
+            the plan and on automatic key exchange.
+      not_covered: []
+      not_verified:
+        - connection: provider_network
+          detail: >-
+            Cloudflare says most internal connections have moved to X25519MLKEM768, but the migration is still in
+            progress.
+    requirements:
+      - TLS 1.3 and X25519MLKEM768 support on the visitor side.
+      - TLS 1.3 and X25519MLKEM768 support on the origin, for the origin connection.
+    fallback:
+      behavior: classical
+      description: >-
+        Peers without hybrid support use classical groups, unless you require hybrid groups for origin connections.
+    limitations:
+      - >-
+        A supported entry protects a connection only when the other side supports the same algorithm.
+      - >-
+        Until automatic key exchange picks a preference, Enterprise zones with no compliance requirement do not offer
+        the hybrid group to origins.
+
+  - id: origin-ml-dsa
+    name: ML-DSA certificates for origin connections
+    type: digital_signature
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: quantum_resistant
+    evidence_status: confirmed
+    evidence_refs:
+      - cf-products
+      - cf-origin
+    algorithms:
+      - name: ML-DSA
+        class: pqc
+    connection_scope:
+      supported:
+        - connection: edge_to_origin
+          detail: Through Authenticated Origin Pulls and Custom Origin Trust Store.
+      not_covered:
+        - connection: client_to_edge
+          detail: Cloudflare lists post-quantum signatures for visitor connections as planned.
+      not_verified: []
+    requirements:
+      - An origin TLS library with ML-DSA support.
+    fallback:
+      behavior: not_applicable
+      description: You choose the certificates.
+    limitations:
+      - This protects authentication, not the confidentiality of recorded traffic.
+
+configuration:
+  customer_action_required: false
+  configurable: true
+  summary: >-
+    No action is needed for visitors. For origins, automatic key exchange picks a group your origin supports. The
+    Post-quantum hybrid setting offers only hybrid groups and can cause error 525 with classical origins.
+  policies:
+    - id: automatic
+      name: Automatic key exchange
+      description: >-
+        Cloudflare tests which groups your origins support and prefers the hybrid group. On by default for new zones.
+        Applies to origin connections.
+      is_default: true
+      hybrid_groups:
+        - X25519MLKEM768
+      classical_groups:
+        - X25519
+        - P-256
+        - P-384
+        - P-521
+      group_selection: fixed
+    - id: hybrid-only
+      name: Post-quantum hybrid
+      description: Cloudflare offers only hybrid groups to origins.
+      is_default: false
+      hybrid_groups:
+        - X25519MLKEM768
+      classical_groups: []
+      group_selection: fixed
+  prerequisites: []
+
+evidence:
+  - id: cf-products
+    type: documentation
+    title: PQC in Cloudflare products
+    url: https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-cloudflare-products/
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: cf-origin
+    type: documentation
+    title: Post-quantum between Cloudflare and origin servers
+    url: https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin/
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: cf-key-exchange
+    type: documentation
+    title: Automatic key exchange to origins
+    url: https://developers.cloudflare.com/ssl/origin-configuration/automatic-key-exchange/
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-26"
+  method: >-
+    AI-assisted review of the cited public Cloudflare documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes:
+  - The ClientTLSKeyExchangeGroup log field shows which group visitors negotiated.

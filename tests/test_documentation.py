@@ -10,7 +10,7 @@ import check_documentation as docs
 from catalog_lib import CATALOG_DIR
 
 URL = "https://learn.microsoft.com/en-us/azure/example"
-SOURCE = docs.Source(URL, "Example page", ("azure-example",))
+SOURCE = docs.Source(URL, "Example page", ("azure/azure-example",))
 FILLER = "This page describes how the example service works in enough detail to be compared. " * 4
 
 PAGE = """<html><head><title>x</title><script>var a={n};</script></head><body>
@@ -102,7 +102,7 @@ def test_reordered_sections_are_unchanged(baseline):
 def test_meaningful_change_is_reported_with_a_diff(baseline):
     finding = run(baseline, FakeResponse(body=page(claim="Hybrid key exchange uses X25519MLKEM768.")))
     assert finding.outcome == "changed"
-    assert finding.services == ["azure-example"]
+    assert finding.services == ["azure/azure-example"]
     assert finding.added == [{"heading": "Key exchange", "excerpt": "Hybrid key exchange uses X25519MLKEM768."}]
     assert finding.removed == [{"heading": "Key exchange", "excerpt": "Hybrid key exchange is not mentioned."}]
     report = docs.render_report([finding])
@@ -143,7 +143,7 @@ def test_conditional_request_and_304(baseline):
     headers = f.test_session.calls[0][1]["headers"]
     assert headers["If-None-Match"] == '"v1"'
     assert headers["If-Modified-Since"] == "Fri, 02 Jan 2026 00:00:00 GMT"
-    assert "azure-pqc-readiness-monitor" in headers["User-Agent"]
+    assert "pqc-readiness-monitor" in headers["User-Agent"]
     assert f.test_session.calls[0][1]["timeout"] == docs.TIMEOUT
 
 
@@ -225,7 +225,7 @@ def test_page_text_cannot_break_out_of_the_report(baseline):
 
 def test_command_never_modifies_catalog_records(tmp_path, monkeypatch):
     def digest():
-        return {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in CATALOG_DIR.iterdir()}
+        return {p: hashlib.sha256(p.read_bytes()).hexdigest() for p in CATALOG_DIR.rglob("*.yaml")}
 
     before = digest()
     replies = fetcher(FakeResponse(body=page(claim="Now supports ML-KEM.")))
@@ -249,5 +249,10 @@ def test_command_fails_only_when_nothing_could_be_checked(tmp_path, monkeypatch)
 
 
 def test_shared_source_lists_every_service():
-    records = [{"service": {"id": i}, "evidence": [{"url": URL, "title": "t"}]} for i in ("b", "a")]
-    assert docs.collect_sources(records) == [docs.Source(URL, "t", ("a", "b"))]
+    records = [{"service": {"id": i, "provider": "aws"}, "evidence": [{"url": URL, "title": "t"}]} for i in ("b", "a")]
+    assert docs.collect_sources(records) == [docs.Source(URL, "t", ("aws/a", "aws/b"))]
+
+
+def test_aws_pages_are_read_from_their_own_container():
+    html = "<body><div class='content'>Widget</div><div id='main-col-body'><h1>TLS</h1><p>Supports X25519MLKEM768.</p></div></body>"
+    assert [b["text"] for b in docs.extract_blocks(html)] == ["TLS", "Supports X25519MLKEM768."]

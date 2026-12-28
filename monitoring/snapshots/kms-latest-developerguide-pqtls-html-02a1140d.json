@@ -1,0 +1,281 @@
+{
+ "blocks": [
+  {
+   "excerpt": "Using hybrid post-quantum TLS with AWS KMS",
+   "hash": "360bd7dce55fedb3c87da3fc9203aeaf",
+   "heading": "Using hybrid post-quantum TLS with AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "The data that you send to AWS Key Management Service (AWS KMS) is protected in transit by the encry…",
+   "hash": "870727737d1ca731921a38d0a511439f",
+   "heading": "Using hybrid post-quantum TLS with AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "In August 2024, NIST finalized its first post-quantum cryptography standards. These include Module-…",
+   "hash": "7ac0e7926870c73eac78b2959fd9f148",
+   "heading": "Using hybrid post-quantum TLS with AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "If your applications rely on the long-term confidentiality of data passed over a TLS connection, yo…",
+   "hash": "7dc88046de4e8017f6840f6d675ca111",
+   "heading": "Using hybrid post-quantum TLS with AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Using hybrid post-quantum TLS with AWS KMS",
+   "hash": "360bd7dce55fedb3c87da3fc9203aeaf",
+   "heading": "Using hybrid post-quantum TLS with AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can use hybrid post-quantum TLS for all your API calls to AWS KMS. When setting up your HTTP cl…",
+   "hash": "050ca283a1481d7b5337e870d19a9ab5",
+   "heading": "Using hybrid post-quantum TLS with AWS KMS",
+   "relevant": true
+  },
+  {
+   "hash": "515868ca3603c505c4d418a760c8ca9b",
+   "heading": "AWS KMS Endpoints",
+   "relevant": false
+  },
+  {
+   "excerpt": "AWS KMS supports hybrid post-quantum TLS in all AWS Regions where it is available, on all endpoints…",
+   "hash": "b147235459c1f6888f14829ea1a4459a",
+   "heading": "AWS KMS Endpoints",
+   "relevant": true
+  },
+  {
+   "hash": "574c33fc59d91271893a8f8dd28475dc",
+   "heading": "Supported Systems",
+   "relevant": false
+  },
+  {
+   "excerpt": "Many AWS SDKs support hybrid post-quantum TLS, as described in Enabling hybrid post-quantum TLS in…",
+   "hash": "788c1751e7246a249e4c670e01940675",
+   "heading": "Supported Systems",
+   "relevant": true
+  },
+  {
+   "excerpt": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "hash": "656535dcfc8a08d414ad9151d1eb30df",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can confirm that a specific AWS KMS API call used hybrid post-quantum TLS by inspecting its Clo…",
+   "hash": "a71ead7faa0d44f42f4276f5c91fdea5",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "The tlsDetails field is not present in the log entry when an AWS service calls AWS KMS on your beha…",
+   "hash": "e4350559c00bcd19f7dd370ae8de9c71",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "To be alerted when a client calls AWS KMS without hybrid post-quantum TLS, create a CloudWatch metr…",
+   "hash": "0192bb5344128297b7a188d56c00dc3b",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "To create the metric filter and alarm, complete the following steps.",
+   "hash": "91acc04aa9e7a988d2794c767e334186",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Send your CloudTrail events to Amazon CloudWatch Logs. For instructions, see Sending events to Clou…",
+   "hash": "99f6a40984295d9f66ba4cd80bea9e2b",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Create a CloudWatch metric filter that parses CloudTrail logs. For instructions on creating this me…",
+   "hash": "b150060cb304ca708bec54ff056fefeb",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Field Value",
+   "hash": "5a88377027261665df3253070a8c14ef",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Filter pattern",
+   "hash": "1fc65253b413d1eb14005bfb224e81d1",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "{ ($.eventSource = \"kms.amazonaws.com\") && ($.userIdentity.invokedBy NOT EXISTS) && (($.tlsDetails.…",
+   "hash": "c49a0066b9182c02ae2bfa00ab5bef8e",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Metric value 1",
+   "hash": "76071ac74eeb04be8e3529c46adab80f",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Create a CloudWatch alarm based on the metric filter that you created in Step 2.",
+   "hash": "c62935a6621adc2041623d6faf5d6afe",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For instructions on creating this alarm, see Alarming on logs in the Amazon CloudWatch User Guide.…",
+   "hash": "30b53980b7996242eec510f531b783d3",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Field Value",
+   "hash": "5a88377027261665df3253070a8c14ef",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Metric filter",
+   "hash": "a1525c532c3e5fab22cdf7550b38c6d2",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "The name of the metric filter that you created in Step 2.",
+   "hash": "b854d39f975ab907768529650b92a4a1",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Threshold type Static",
+   "hash": "e6f6e8d0c06224cd43d4e17c37b6e3a6",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Conditions Whenever metric-name is Greater/Equal than 1",
+   "hash": "dae22a2ac5cc21cb17032950e89d3772",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Data points to alarm 1 out of 1",
+   "hash": "67ed4005b08968c90fc01a4f33f105fa",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Missing data treatment Treat missing data as good (not breaching threshold)",
+   "hash": "142c6feef189329010e3379ef50fcea7",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "This alarm helps you find clients that call AWS KMS without hybrid post-quantum TLS. However, it do…",
+   "hash": "48f5fd65fead7e505835d927d9c6540e",
+   "heading": "Verifying and Monitoring Hybrid Post-Quantum TLS",
+   "relevant": true
+  },
+  {
+   "hash": "4a1898716ef67796fcc80c7426c4f876",
+   "heading": "Performance",
+   "relevant": false
+  },
+  {
+   "excerpt": "Hybrid key exchange slightly increases the size and processing time of some TLS handshake messages,…",
+   "hash": "f9b9995bbbf31b2ecde87e9bbaddfe66",
+   "heading": "Performance",
+   "relevant": true
+  },
+  {
+   "excerpt": "Depending on the network path your request takes, legacy intermediate hosts, proxies, or firewalls…",
+   "hash": "4c5d66a0636f0da86df1f2f611044903",
+   "heading": "Performance",
+   "relevant": true
+  },
+  {
+   "hash": "add3a0da77969f0dc4d12618f32a0bc4",
+   "heading": "Encryption in Transit",
+   "relevant": false
+  },
+  {
+   "excerpt": "The hybrid cipher suites are used only for encryption in transit. They protect your data while it i…",
+   "hash": "94a7933629c372f06287b635975e9420",
+   "heading": "Encryption in Transit",
+   "relevant": true
+  },
+  {
+   "excerpt": "Instead, when AWS KMS encrypts your data under KMS keys, it uses symmetric cryptography with 256-bi…",
+   "hash": "28d5796192f4c40c2b3fce9948bdd38b",
+   "heading": "Encryption in Transit",
+   "relevant": true
+  },
+  {
+   "excerpt": "Learn more about post-quantum TLS in AWS KMS",
+   "hash": "4a47c6507c85929a0a30ad7e3865bcf4",
+   "heading": "Learn more about post-quantum TLS in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For more information about using hybrid post-quantum TLS in AWS KMS, see the following resources.",
+   "hash": "f062ce41b700e16e220070a07d94db36",
+   "heading": "Learn more about post-quantum TLS in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "To learn about post-quantum cryptography at AWS, including links to blog posts and research papers,…",
+   "hash": "35097b455069349f63985d156a114311",
+   "heading": "Learn more about post-quantum TLS in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS KMS uses s2n-tls, the open source TLS implementation from AWS, for the server side of its hybri…",
+   "hash": "5f8ea65460028992b1d334bcf4391fd6",
+   "heading": "Learn more about post-quantum TLS in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For information about the AWS Common Runtime HTTP Client, see Configuring the AWS CRT-based HTTP cl…",
+   "hash": "15d799cd02743ba96b6e742ef4fc42ca",
+   "heading": "Learn more about post-quantum TLS in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For information about the post-quantum cryptography project at the National Institute for Standards…",
+   "hash": "a9bb4998df86fc41de7f59ada425c3d2",
+   "heading": "Learn more about post-quantum TLS in AWS KMS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For information about NIST post-quantum cryptography standardization, see Post-Quantum Cryptography…",
+   "hash": "0fab7018be805eaa88cce2af4083e2c8",
+   "heading": "Learn more about post-quantum TLS in AWS KMS",
+   "relevant": true
+  }
+ ],
+ "etag": "\"hTyBdMJDNTSFqOkBDoJKREsaReA=-gzip\"",
+ "extractor_version": 1,
+ "last_modified": "Fri, 25 Dec 2026 12:59:40 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.aws.amazon.com/kms/latest/developerguide/pqtls.html"
+}

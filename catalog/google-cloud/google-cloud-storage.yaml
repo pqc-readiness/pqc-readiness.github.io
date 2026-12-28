@@ -1,0 +1,76 @@
+schema_version: "2.0"
+
+service:
+  id: google-cloud-storage
+  name: Cloud Storage
+  provider: google-cloud
+  category: storage
+  resource_types:
+    - storage.googleapis.com/Bucket
+  summary: >-
+    No Cloud Storage page that we reviewed confirms hybrid post-quantum key exchange. Google makes a general statement
+    that its cloud services support it.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: not_publicly_confirmed
+    status_basis: >-
+      A Google client library page says Google Cloud services support X25519MLKEM768, but it does not name this service.
+      No page reviewed for this service confirms it, so this record does not claim it.
+    pqc_relevance: hybrid_pqc
+    evidence_status: partially_confirmed
+    evidence_refs:
+      - swift-pqc
+      - storage-encryption
+    algorithms: []
+    connection_scope:
+      supported: []
+      not_covered: []
+      not_verified:
+        - connection: client_to_service
+          detail: >-
+            Only a general statement about Google Cloud services was found. Test the endpoint you use.
+    requirements: []
+    fallback:
+      behavior: not_documented
+      description: >-
+        The client library page says connections fall back to classical groups when a server does not support the
+        hybrid one. The service's own pages do not describe this.
+    limitations:
+      - >-
+        This does not mean the service lacks support. It means no page about this service confirms it.
+
+configuration:
+  customer_action_required: null
+  configurable: null
+  summary: >-
+    Hybrid key exchange is not confirmed by this service's own documentation, so no setting is described.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: swift-pqc
+    type: documentation
+    title: Post-quantum cryptography (PQC) support (Swift client libraries)
+    url: https://docs.cloud.google.com/swift/post-quantum-cryptography
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: storage-encryption
+    type: documentation
+    title: Data encryption options
+    url: https://docs.cloud.google.com/storage/docs/encryption
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: partially_confirmed
+  last_verified: "2026-12-26"
+  method: >-
+    AI-assisted review of the cited public Google Cloud documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes: []

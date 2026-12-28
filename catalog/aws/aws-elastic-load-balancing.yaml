@@ -1,0 +1,162 @@
+schema_version: "2.0"
+
+service:
+  id: aws-elastic-load-balancing
+  name: Elastic Load Balancing
+  provider: aws
+  category: networking
+  resource_types:
+    - AWS::ElasticLoadBalancingV2::LoadBalancer
+    - AWS::ElasticLoadBalancingV2::Listener
+  summary: >-
+    HTTPS listeners on Application Load Balancers and TLS listeners on Network Load Balancers offer hybrid post-quantum
+    key exchange when the listener uses a security policy with PQ in its name. The default policy includes it only
+    for listeners created in the console.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - alb-policies
+      - nlb-policies
+      - alb-target-groups
+    algorithms:
+      - name: X25519MLKEM768
+        class: hybrid_pqc
+      - name: SecP256r1MLKEM768
+        class: hybrid_pqc
+      - name: SecP384r1MLKEM1024
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: client_to_load_balancer
+          detail: >-
+            Covered when the listener uses a security policy with PQ in its name and the client connects with TLS
+            1.3.
+      not_covered: []
+      not_verified:
+        - connection: load_balancer_to_backend
+          detail: >-
+            AWS pages disagree. The security policy pages say targets get a PQ policy when a listener uses one. The
+            Application Load Balancer target group page still names a classical TLS 1.3 policy.
+    requirements:
+      - A listener security policy with PQ in its name.
+      - A client that supports TLS 1.3 and one of the hybrid groups.
+    fallback:
+      behavior: classical
+      description: >-
+        PQ policies also support classical groups. A client that connects with TLS 1.2 uses a classical group.
+    limitations:
+      - >-
+        Listeners created with the AWS CLI, CloudFormation or the CDK default to ELBSecurityPolicy-2016-08, which
+        has no hybrid groups.
+      - >-
+        The policy for connections to targets cannot be chosen directly. It follows from the listener policy.
+      - >-
+        Two CNSA 2.0 interoperability policies offer ML-KEM-1024 on its own. That is post-quantum but not hybrid,
+        so it is not listed as a hybrid group here.
+
+configuration:
+  customer_action_required: true
+  configurable: true
+  summary: >-
+    Choose a listener security policy with PQ in its name, unless the listener was created in the console with the
+    default policy. AWS recommends moving to a PQ policy.
+  policies:
+    - id: res-pq-2025-09
+      name: ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09
+      description: Default for listeners created in the console. Supports TLS 1.3 and TLS 1.2.
+      is_default: true
+      hybrid_groups:
+        - X25519MLKEM768
+        - SecP256r1MLKEM768
+        - SecP384r1MLKEM1024
+      classical_groups:
+        - x25519
+        - secp256r1
+        - secp384r1
+        - secp521r1
+      group_selection: fixed
+    - id: res-fips-pq-2025-09
+      name: ELBSecurityPolicy-TLS13-1-2-Res-FIPS-PQ-2025-09
+      description: The FIPS version of the policy above.
+      is_default: false
+      hybrid_groups:
+        - X25519MLKEM768
+        - SecP256r1MLKEM768
+        - SecP384r1MLKEM1024
+      classical_groups:
+        - secp256r1
+        - secp384r1
+        - secp521r1
+      group_selection: fixed
+    - id: tls13-only-pq-2025-09
+      name: ELBSecurityPolicy-TLS13-1-3-PQ-2025-09
+      description: TLS 1.3 only. Classical groups remain available.
+      is_default: false
+      hybrid_groups:
+        - X25519MLKEM768
+        - SecP256r1MLKEM768
+        - SecP384r1MLKEM1024
+      classical_groups:
+        - x25519
+        - secp256r1
+        - secp384r1
+        - secp521r1
+      group_selection: fixed
+    - id: classic-2016-08
+      name: ELBSecurityPolicy-2016-08
+      description: >-
+        Default for listeners created any other way, such as the AWS CLI, CloudFormation or the CDK. No hybrid groups.
+      is_default: true
+      hybrid_groups: []
+      classical_groups:
+        - secp256r1
+        - secp384r1
+        - secp521r1
+      group_selection: fixed
+  prerequisites:
+    - An HTTPS listener (Application Load Balancer) or TLS listener (Network Load Balancer).
+
+evidence:
+  - id: alb-policies
+    type: documentation
+    title: Security policies for your Application Load Balancer
+    url: >-
+      https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: nlb-policies
+    type: documentation
+    title: Security policies for your Network Load Balancer
+    url: >-
+      https://docs.aws.amazon.com/elasticloadbalancing/latest/network/describe-ssl-policies.html
+    published_date: null
+    last_checked: "2026-12-26"
+  - id: alb-target-groups
+    type: documentation
+    title: Target groups for your Application Load Balancers
+    url: >-
+      https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-target-groups.html
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-26"
+  method: AI-assisted review of the cited public AWS documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes:
+  - >-
+    Connection logs record the TLS version and key exchange for each Application Load Balancer request, so you can
+    check what clients really negotiate.
+  - Classic Load Balancer and Gateway Load Balancer are not assessed in this record.

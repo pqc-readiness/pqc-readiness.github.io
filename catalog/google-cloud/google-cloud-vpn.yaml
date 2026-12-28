@@ -1,0 +1,64 @@
+schema_version: "2.0"
+
+service:
+  id: google-cloud-vpn
+  name: Cloud VPN
+  provider: google-cloud
+  category: networking
+  resource_types:
+    - compute.googleapis.com/VpnGateway
+    - compute.googleapis.com/VpnTunnel
+  summary: >-
+    The supported IKE cipher list contains only classical Diffie-Hellman groups. Post-quantum key exchange is not
+    publicly confirmed.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum IKEv2 key exchange
+    type: key_exchange
+    protocol: IKEv2
+    protocol_version: null
+    status: not_publicly_confirmed
+    status_basis: >-
+      The supported IKE cipher page lists only classical Diffie-Hellman groups and does not mention ML-KEM.
+    pqc_relevance: hybrid_pqc
+    evidence_status: insufficient_for_confirmation
+    evidence_refs:
+      - vpn-ike-ciphers
+    algorithms: []
+    connection_scope:
+      supported: []
+      not_covered: []
+      not_verified:
+        - connection: site_to_gateway
+          detail: No reviewed page describes post-quantum key exchange for VPN tunnels.
+    requirements: []
+    fallback:
+      behavior: not_documented
+      description: No hybrid key exchange is documented.
+    limitations: []
+
+configuration:
+  customer_action_required: null
+  configurable: null
+  summary: No hybrid post-quantum setting is publicly documented for Cloud VPN.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: vpn-ike-ciphers
+    type: documentation
+    title: Supported IKE ciphers
+    url: >-
+      https://docs.cloud.google.com/network-connectivity/docs/vpn/concepts/supported-ike-ciphers
+    published_date: null
+    last_checked: "2026-12-26"
+
+verification:
+  evidence_status: insufficient_for_confirmation
+  last_verified: "2026-12-26"
+  method: >-
+    AI-assisted review of the cited public Google Cloud documentation. Maintainer review pending.
+  reviewed_by: null
+
+notes: []

@@ -1,0 +1,444 @@
+{
+ "blocks": [
+  {
+   "hash": "bcfecd6be87f9be30f0860f61ceab56e",
+   "heading": "Authorize with SSL/TLS certificates",
+   "relevant": false
+  },
+  {
+   "hash": "ac17692ea5f20b411fe66cd3d8717272",
+   "heading": "Authorize with SSL/TLS certificates",
+   "relevant": false
+  },
+  {
+   "hash": "0853fd95e323012da8f733608cb2b9e0",
+   "heading": "Authorize with SSL/TLS certificates",
+   "relevant": false
+  },
+  {
+   "hash": "cbe5cfdf7c2118a9c3d78ef1d684f3af",
+   "heading": "Authorize with SSL/TLS certificates",
+   "relevant": false
+  },
+  {
+   "hash": "a478b4566be5cb007a5d8ae532c7eeac",
+   "heading": "Authorize with SSL/TLS certificates",
+   "relevant": false
+  },
+  {
+   "hash": "cbe5cfdf7c2118a9c3d78ef1d684f3af",
+   "heading": "Authorize with SSL/TLS certificates",
+   "relevant": false
+  },
+  {
+   "hash": "0b1124b3ce262d92e0d1e60e583bab1a",
+   "heading": "Authorize with SSL/TLS certificates",
+   "relevant": false
+  },
+  {
+   "hash": "bd445c462b7eebbc242e27f08c7d981e",
+   "heading": "Overview",
+   "relevant": false
+  },
+  {
+   "hash": "9b822bbd7bc17a8eaa3b41d4863b0561",
+   "heading": "Overview",
+   "relevant": false
+  },
+  {
+   "hash": "93586d700b21c6f6a0744425e2f8445c",
+   "heading": "Server certificates",
+   "relevant": false
+  },
+  {
+   "hash": "993824e2bd88d0197343bd3b8032aa27",
+   "heading": "Server certificates",
+   "relevant": false
+  },
+  {
+   "hash": "d79e246d459a77e11e2133186adf784f",
+   "heading": "Client certificates",
+   "relevant": false
+  },
+  {
+   "hash": "30a2fb37391480b6fcf9970c29bd210a",
+   "heading": "Client certificates",
+   "relevant": false
+  },
+  {
+   "hash": "abfb4d3493056b9412b2b14822b395c3",
+   "heading": "Connect using SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "a295f00eb0e264904b9a0483f7a686f7",
+   "heading": "Connect using SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "bba9e9d723dfa0f81e413d60f4788317",
+   "heading": "Connect using SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "3bea6900e4635e4ab4f602df9a842443",
+   "heading": "Connect using SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "2f2637494144241d6f7e867dc781c45c",
+   "heading": "Connect using SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "9fbf8987cbd7da976f0496194d40dd5f",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "5d48c4e44f5b262cf824673fcce2959b",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "4e221ee1d1097ae763a372819f169fa4",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "581d89a0479940eb8081fa485da4c82e",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "12e9ef7b60ece3560346d6e1ea2511d2",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "1b9803ffcfcaa2abc658d68e9028cd5c",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "03b5e9adcf4843b9ca6d931199442ec1",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "47b813c73fd8902c01f3b54a4b258a6e",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "f6985bce11b3bc2d0834a6e73a85aa63",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "692c243b4aeab512719334fa0af65d30",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "493e664484fbc68845107742377a127f",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "871e001f09e56b73eb79a420458f91f9",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "c13e649ce70b04b0a27030308c9d2d1c",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "c5813b02f30c8f310ab21bac0af73810",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "904a66f47c91be0d98d5c0ecf1de1734",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "2b5e0c9d230c018426d8e33e39573144",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "30f971b1612262aeb8239888ad0d2ad9",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "519362a8bd5e7c2394dc3ab00930e58e",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "68cfb4097438b4b3f6ca4c66e21aa154",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "65b564626ccbaa9538c2160f4e36f1ce",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "ac4b2dd489ff7c8cc4d419adf260d604",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "42191bb710802ab96d8fed28787020a8",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "83c3d55cd398b4d4cce41ab9346383e2",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "ac4b2dd489ff7c8cc4d419adf260d604",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "42191bb710802ab96d8fed28787020a8",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "83c3d55cd398b4d4cce41ab9346383e2",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "7d79cd9125f002c6e293d138bdb00c59",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "05a44b53ee69addd6e2ce897724bdfd4",
+   "heading": "Certificate authority (CA) hierarchies",
+   "relevant": false
+  },
+  {
+   "hash": "9280c73895bb512a6939c9a00f043b1c",
+   "heading": "Per-instance CA hosted by Cloud SQL",
+   "relevant": false
+  },
+  {
+   "hash": "3b2287c3f96ea2a2fa32ca260bbb9e82",
+   "heading": "Per-instance CA hosted by Cloud SQL",
+   "relevant": false
+  },
+  {
+   "hash": "f306341c37650cd8b1c984da052b631e",
+   "heading": "Per-instance CA hosted by Cloud SQL",
+   "relevant": false
+  },
+  {
+   "hash": "a16efbe83e5678392d44e794f75eaf60",
+   "heading": "Per-instance CA hosted by Cloud SQL",
+   "relevant": false
+  },
+  {
+   "hash": "e08f5a5805429d2427e6508ee36ed35d",
+   "heading": "Per-instance CA hosted by Cloud SQL",
+   "relevant": false
+  },
+  {
+   "hash": "4207e366ac8ead1f3954e0535366e024",
+   "heading": "Shared CAs hosted by CA Service",
+   "relevant": false
+  },
+  {
+   "hash": "8c37a790a697bf73b1e16743d4a4513f",
+   "heading": "Shared CAs hosted by CA Service",
+   "relevant": false
+  },
+  {
+   "hash": "37af6a05687c7c4b3477c76535ea85ab",
+   "heading": "Shared CAs hosted by CA Service",
+   "relevant": false
+  },
+  {
+   "hash": "8ffb4b23779d0726afa09ed06c4f8ce6",
+   "heading": "Shared CAs hosted by CA Service",
+   "relevant": false
+  },
+  {
+   "hash": "2d1f0d2d570e060b3c5d6f7dc869eaad",
+   "heading": "Customer-managed CAs",
+   "relevant": false
+  },
+  {
+   "hash": "14019d80f74966e2e9c97be9cbf36173",
+   "heading": "Customer-managed CAs",
+   "relevant": false
+  },
+  {
+   "hash": "e4cd3383183025b0325df4472455cab9",
+   "heading": "Customer-managed CAs",
+   "relevant": false
+  },
+  {
+   "hash": "58c96646f08647c2cbcd8fdc768412f1",
+   "heading": "Customer-managed CAs",
+   "relevant": false
+  },
+  {
+   "hash": "6f8e423927fab097acba344910569f8a",
+   "heading": "Customer-managed CAs",
+   "relevant": false
+  },
+  {
+   "hash": "b2c0cfcb41a13fc021637bbb5a0e5be7",
+   "heading": "How server certificate rotation works",
+   "relevant": false
+  },
+  {
+   "hash": "c57b88261088487b3d2dcf5c1600dfa6",
+   "heading": "How server certificate rotation works",
+   "relevant": false
+  },
+  {
+   "hash": "18c6ddcbe5ae8ea7ca41521ebbd960ea",
+   "heading": "How server certificate rotation works",
+   "relevant": false
+  },
+  {
+   "hash": "1f3aa348328357045bf1445faed56414",
+   "heading": "How server certificate rotation works",
+   "relevant": false
+  },
+  {
+   "hash": "6f875fc779805e7643b21588c02dece6",
+   "heading": "How server certificate rotation works",
+   "relevant": false
+  },
+  {
+   "hash": "6e6ab7346806b01e35bbbfe2c6d0fc55",
+   "heading": "How server certificate rotation works",
+   "relevant": false
+  },
+  {
+   "hash": "db104740b0d37bb4eeb411dd03863b56",
+   "heading": "How server certificate rotation works",
+   "relevant": false
+  },
+  {
+   "hash": "0cfb02f84a6ed2e4e880cdca17dc7c5b",
+   "heading": "SSL certificate expiration",
+   "relevant": false
+  },
+  {
+   "hash": "4044c3f0c68c1267e57b071b187eb2a4",
+   "heading": "SSL certificate expiration",
+   "relevant": false
+  },
+  {
+   "hash": "9acd66c6c48e670d09772d2b8c8db1dc",
+   "heading": "SSL certificate expiration",
+   "relevant": false
+  },
+  {
+   "hash": "f0d97c9a21932f3efef2c3b0899850ca",
+   "heading": "SSL certificate expiration",
+   "relevant": false
+  },
+  {
+   "hash": "fd87eb5063f0dde9d0ac451f12f23342",
+   "heading": "SSL certificate expiration",
+   "relevant": false
+  },
+  {
+   "hash": "50a0b128da148881e778c826bf36fd0b",
+   "heading": "SSL certificate expiration",
+   "relevant": false
+  },
+  {
+   "hash": "49dceb30ad1da68d468d66f76bbead3b",
+   "heading": "SSL certificate expiration",
+   "relevant": false
+  },
+  {
+   "hash": "d457d71a9f4665d3398627751bdd9621",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "9a00b628c5856f478f482b7ea38f5973",
+   "heading": "Limitations",
+   "relevant": false
+  },
+  {
+   "hash": "cb08df1ca84ab8b9c7ddd56b08e2255d",
+   "heading": "Service connection limitations",
+   "relevant": false
+  },
+  {
+   "hash": "83fa6620948b46186fe683b9b97aac85",
+   "heading": "Service connection limitations",
+   "relevant": false
+  },
+  {
+   "hash": "ac4b2dd489ff7c8cc4d419adf260d604",
+   "heading": "Service connection limitations",
+   "relevant": false
+  },
+  {
+   "hash": "42191bb710802ab96d8fed28787020a8",
+   "heading": "Service connection limitations",
+   "relevant": false
+  },
+  {
+   "hash": "83c3d55cd398b4d4cce41ab9346383e2",
+   "heading": "Service connection limitations",
+   "relevant": false
+  },
+  {
+   "hash": "512eb35161d0c0cf18dc4e43cd4c06c6",
+   "heading": "What's next",
+   "relevant": false
+  },
+  {
+   "hash": "288a223ac7c708470b3472a06e7ca2cd",
+   "heading": "What's next",
+   "relevant": false
+  },
+  {
+   "hash": "f40ed4fe4341d425ec7eace90ddb01dc",
+   "heading": "What's next",
+   "relevant": false
+  },
+  {
+   "hash": "5e98474342202639ddd61c4dd39d56c9",
+   "heading": "What's next",
+   "relevant": false
+  },
+  {
+   "hash": "48ed66783beb66909acad4add90c0220",
+   "heading": "What's next",
+   "relevant": false
+  },
+  {
+   "hash": "620ae2be6011053068bde80dec7ee77a",
+   "heading": "What's next",
+   "relevant": false
+  }
+ ],
+ "etag": null,
+ "extractor_version": 1,
+ "last_modified": "Tue, 22 Dec 2026 22:13:38 GMT",
+ "retrieved_on": "2026-12-27",
+ "url": "https://docs.cloud.google.com/sql/docs/postgres/authorize-ssl"
+}
