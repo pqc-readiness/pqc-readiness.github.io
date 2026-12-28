@@ -38,10 +38,17 @@ describe('overview', () => {
     expect(screen.getByRole('link', { name: `Browse ${catalog.services.length} services` })).toBeTruthy()
     expect(screen.getByRole('link', { name: new RegExp(`^${available} ?Generally Available`) })).toBeTruthy()
     expect(screen.getByRole('link', { name: new RegExp(`^${unconfirmed} ?Not Publicly Confirmed.*does not mean unsupported`) })).toBeTruthy()
-    // The drawing states the same totals as the records.
-    const scopes = catalog.services.map((s) => hybridCapability(s).connection_scope)
-    const total = (key: 'supported' | 'not_covered' | 'not_verified') => scopes.reduce((sum, scope) => sum + scope[key].length, 0)
-    expect(screen.getByRole('img').getAttribute('aria-label')).toContain(`${total('supported')} covered, ${total('not_covered')} not covered, ${total('not_verified')} not verified`)
+    // Each provider row states the same totals as its records and opens its services.
+    const summary = within(screen.getByRole('region', { name: 'Connections by provider' }))
+    expect(summary.getAllByRole('link')).toHaveLength(catalog.summary.providers.length)
+    for (const { id, name } of catalog.summary.providers) {
+      const scopes = catalog.services.filter((s) => s.service.provider === id).map((s) => hybridCapability(s).connection_scope)
+      const total = (key: 'supported' | 'not_covered' | 'not_verified') => scopes.reduce((sum, scope) => sum + scope[key].length, 0)
+      const [covered, not, unverified] = [total('supported'), total('not_covered'), total('not_verified')]
+      const row = summary.getByRole('link', { name: new RegExp(`^${name}`) })
+      expect(row.textContent).toBe(`${name}${scopes.length} services${covered} covered of ${covered + not + unverified} connections, ${not} not covered, ${unverified} not verified`)
+      expect(row.getAttribute('href')).toBe(`#/services?provider=${id}`)
+    }
     // One table per provider with a header row, and one row per service.
     expect(screen.getAllByRole('row')).toHaveLength(catalog.summary.providers.length + catalog.services.length)
   })

@@ -1,6 +1,5 @@
-import { useState } from 'react'
 import { STATUS_HELP, formatDate, hybridCapability, type BadgeKind } from '../catalog'
-import { Badge, CONTAINER, Fold, Hops, PageTitle, SCOPE, SectionTitle, Strand, hopName, scopeRows } from '../components'
+import { Badge, CONTAINER, Fold, Hops, PageTitle, SCOPE, SectionTitle, scopeRows } from '../components'
 import { servicesHref } from '../router'
 import { NewsList } from './News'
 import type { Catalog, News, ServiceRecord } from '../types'
@@ -40,7 +39,7 @@ export function Overview({ catalog, news }: { catalog: Catalog; news: News | nul
               <a className="button" href="#/simulator">Test a site</a>
             </div>
           </div>
-          <Loom providers={providers} />
+          <ProviderSummary providers={providers} />
         </div>
       </div>
 
@@ -116,46 +115,48 @@ function StatusRow({ kind, count, note }: { kind: BadgeKind; count: number; note
   )
 }
 
-/** Every connection in the catalog as one upright line. The table below holds the same facts as text. */
-function Loom({ providers }: { providers: { id: string; name: string; records: ServiceRecord[] }[] }) {
-  const [active, setActive] = useState<string>()
-  const groups = providers.map((provider) => ({
-    ...provider,
-    threads: provider.records.flatMap((record) => scopeRows(hybridCapability(record)).map((row) => ({ ...row, record }))),
-  }))
-  const all = groups.flatMap(({ threads }) => threads)
-  const count = (state: string) => all.filter((thread) => thread.state === state).length
+/** One row per provider. Bars share one scale, so a segment's length is a number of connections, never a score. */
+function ProviderSummary({ providers }: { providers: { id: string; name: string; records: ServiceRecord[] }[] }) {
+  const rows = providers.map((provider) => {
+    const states = provider.records.flatMap((record) => scopeRows(hybridCapability(record)).map(({ state }) => state))
+    const counts = SCOPE.map(({ key, label }) => ({ key, label: label.toLowerCase(), count: states.filter((state) => state === key).length }))
+    return { ...provider, counts, total: states.length }
+  })
+  const longest = Math.max(...rows.map(({ total }) => total))
 
   return (
-    <figure className="mt-12 sm:mt-14">
-      <div role="img" aria-label={`${all.length} connections: ${SCOPE.map(({ key, label }) => `${count(key)} ${label.toLowerCase()}`).join(', ')}. The section below lists each one.`} className="flex flex-col gap-3 lg:flex-row lg:gap-10" onPointerLeave={() => setActive(undefined)}>
-        {groups.map(({ id, name, threads }) => (
-          <div key={id} className="min-w-0 max-lg:grid max-lg:grid-cols-[6.5rem_1fr] max-lg:items-center max-lg:gap-x-3 lg:basis-0" style={{ flexGrow: threads.length }}>
-            <div className="flex h-11 max-lg:order-2 lg:h-36">
-              {threads.map(({ record, connection, state, label }, index) => (
-                <div
-                  key={record.service.id + connection}
-                  className="max-w-6 flex-1 cursor-pointer opacity-100 hover:brightness-150 lg:max-w-none"
-                  onPointerEnter={() => setActive(`${record.service.name}, ${hopName(connection).toLowerCase()}: ${label.toLowerCase()}`)}
-                  onClick={() => { window.location.hash = `#/services/${record.service.id}` }}
-                >
-                  <span className={`thread thread-${state}`} style={{ animationDelay: `${index * 18}ms` }} />
-                </div>
-              ))}
-            </div>
-            <p className="text-sm font-medium lg:mt-3 lg:border-t lg:border-line lg:pt-2.5">{name}</p>
-          </div>
+    <section aria-labelledby="providers" className="mt-12 sm:mt-14">
+      <h2 id="providers" className="font-semibold">Connections by provider</h2>
+      <ul className="mt-4 divide-y divide-line border-y border-line">
+        {rows.map(({ id, name, records, counts, total }) => (
+          <li key={id}>
+            <a href={servicesHref({ provider: id })} className="group grid grid-cols-[1fr_auto_auto] items-center gap-x-4 gap-y-3 py-4 hover:bg-surface sm:grid-cols-[11rem_1fr_9rem_auto] sm:gap-x-6">
+              <span>
+                <span className="font-semibold group-hover:underline">{name}</span>
+                <span className="block text-sm text-muted">{records.length} services</span>
+              </span>
+              <span aria-hidden="true" className="flex gap-0.5 max-sm:order-last max-sm:col-span-3">
+                {counts.filter(({ count }) => count > 0).map(({ key, count }) => (
+                  <span key={key} className={`share share-${key}`} style={{ width: `${(count / longest) * 100}%` }} />
+                ))}
+              </span>
+              <span className="text-right">
+                <strong className="font-semibold text-accent">{counts[0]!.count} covered</strong> <span className="text-muted">of {total}</span>
+                <span className="sr-only"> connections, {counts.slice(1).map(({ label, count }) => `${count} ${label}`).join(', ')}</span>
+              </span>
+              <svg aria-hidden="true" viewBox="0 0 16 16" className="size-4 text-accent" fill="none" stroke="currentColor" strokeWidth="2"><path d="m6 3 5 5-5 5" /></svg>
+            </a>
+          </li>
         ))}
-      </div>
-      <figcaption className="mt-8 flex flex-wrap items-start gap-x-12 gap-y-4">
+      </ul>
+      <ul aria-label="Key" className="mt-5 flex flex-wrap gap-x-10 gap-y-2 text-sm">
         {SCOPE.map(({ key, label, help }) => (
-          <span key={key} className="grid grid-cols-[auto_1fr] items-center gap-x-3">
-            <span className="px-2.5"><Strand state={key} className="w-9" /></span>
-            <span><strong className="font-semibold">{count(key)} {label.toLowerCase()}</strong><span className="block text-sm text-muted">{help}</span></span>
-          </span>
+          <li key={key} className="flex items-baseline gap-x-2.5">
+            <span aria-hidden="true" className={`share share-${key} w-5 shrink-0`} />
+            <span><strong className="font-semibold">{label}</strong> <span className="text-muted">{help}</span></span>
+          </li>
         ))}
-        <span aria-hidden="true" className="min-h-6 basis-full text-sm text-accent max-lg:hidden">{active ?? `Each line is one of ${all.length} connections. Point at one to see it.`}</span>
-      </figcaption>
-    </figure>
+      </ul>
+    </section>
   )
 }

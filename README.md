@@ -4,7 +4,7 @@ An evidence-based catalog of which cloud connections have publicly documented po
 
 > This is an independent open-source project. It is not affiliated with, endorsed, certified or supported by any provider listed here.
 
-![Overview page with service counts and hybrid PQC coverage for each connection](docs/images/overview.jpg)
+![Overview page with the number of covered, not covered and not verified connections for each provider](docs/images/overview.jpg)
 
 ## Why it exists
 

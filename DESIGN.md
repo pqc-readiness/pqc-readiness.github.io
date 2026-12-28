@@ -15,6 +15,8 @@ How the dashboard looks and why, plus a tracker of design work. Update both when
 
 Never use these lines as decoration. Never draw a double line without documented evidence or a recorded handshake. Every line also has a text equivalent.
 
+Counts of connections use bar segments in the same three states: solid accent, solid gray and dashed outline. Bars share one scale and show plain counts, never percentages, because "not verified" is not a failing score.
+
 ## Foundations
 
 Values live in [`styles.css`](dashboard/src/styles.css). Use the names, not raw colors.
@@ -23,7 +25,7 @@ Values live in [`styles.css`](dashboard/src/styles.css). Use the names, not raw 
 - **Type:** Archivo, slightly widened, for headings. IBM Plex Sans for text. IBM Plex Mono only for algorithm names and commands.
 - **Layout:** content is up to 80rem wide and left aligned, with the heading beside the content on large screens. Rules and space separate items. Avoid grids of identical cards.
 - **Shape:** 4px corners on controls, no shadows.
-- **Motion:** the lines on the overview draw once. Nothing else moves on its own, and reduced motion turns it off.
+- **Motion:** nothing moves on its own.
 - **Words:** sentence case, plain verbs, no marketing claims. Official status names keep their capitals.
 
 ## Quality floor
@@ -38,7 +40,7 @@ Values live in [`styles.css`](dashboard/src/styles.css). Use the names, not raw 
 
 ### Done, December 2026
 
-- [x] Replaced the stat boxes with a drawing of every connection in the catalog
+- [x] Replaced the stat boxes with a drawing of every connection, then the drawing with a provider summary, because unnamed lines were hard to read and to use as links
 - [x] Gave every page a strong opening and a display typeface
 - [x] Turned the coverage table and service cards into connection diagrams with text labels
 - [x] Folded the filters away on phones, so results start on the first screen
