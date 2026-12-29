@@ -103,6 +103,12 @@ sources:
     url: https://www.oracle.com/corporate/press/rss/rss-pr.xml # the Oracle blog feeds refuse automated requests
     match: title
     hosts: [www.oracle.com]
+  - id: palo-alto-networks-blog
+    name: Palo Alto Networks Blog
+    publisher: palo-alto-networks
+    url: https://www.paloaltonetworks.com/blog/feed/
+    match: title
+    hosts: [www.paloaltonetworks.com]
   - id: nist-news
     name: NIST
     publisher: standards

@@ -34,6 +34,10 @@
       "name": "Oracle Cloud"
     },
     {
+      "id": "palo-alto-networks",
+      "name": "Palo Alto Networks"
+    },
+    {
       "id": "standards",
       "name": "Standards and government"
     }
@@ -136,6 +140,12 @@
       "last_checked": "2026-12-29"
     },
     {
+      "id": "palo-alto-networks-blog",
+      "name": "Palo Alto Networks Blog",
+      "publisher": "palo-alto-networks",
+      "last_checked": "2026-12-29"
+    },
+    {
       "id": "nist-news",
       "name": "NIST",
       "publisher": "standards",
@@ -208,6 +218,12 @@
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-pq-tls-checks/",
       "published": "2026-12-16",
       "source": "aws-whats-new"
+    },
+    {
+      "title": "Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography",
+      "url": "https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/",
+      "published": "2026-12-16",
+      "source": "palo-alto-networks-blog"
     },
     {
       "title": "Supporting the UK through the migration to post-quantum cryptography",

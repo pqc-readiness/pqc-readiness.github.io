@@ -95,6 +95,13 @@ def _lists(old: list[str], new: list[str]) -> dict[str, list[str]]:
     return {"added": [item for item in new if item not in old], "removed": [item for item in old if item not in new]}
 
 
+def _requirements(cap: dict[str, Any]) -> list[str]:
+    """The conditions for using a capability. A new minimum version or platform matters as much as a reworded requirement."""
+    applies = cap.get("applies_to", {})
+    versions = [f"{item['product']} {item['version']} or later" for item in applies.get("minimum_versions", [])]
+    return [*versions, *(f"Platform: {name}" for name in applies.get("platforms", [])), *cap.get("requirements", [])]
+
+
 def capability_events(old: dict[str, Any], new: dict[str, Any]) -> list[Event]:
     events: list[Event] = []
     for field in ("status", "evidence_status"):
@@ -104,9 +111,10 @@ def capability_events(old: dict[str, Any], new: dict[str, Any]) -> list[Event]:
     for connection in [*after, *(key for key in before if key not in after)]:
         if before.get(connection) != after.get(connection):
             events.append({"kind": "connection", "connection": connection, "from": before.get(connection), "to": after.get(connection)})
-    for kind, field in (("requirements", "requirements"), ("limitations", "limitations")):
-        if any((change := _lists(old.get(field, []), new.get(field, []))).values()):
-            events.append({"kind": kind, **change})
+    if any((change := _lists(_requirements(old), _requirements(new))).values()):
+        events.append({"kind": "requirements", **change})
+    if any((change := _lists(old.get("limitations", []), new.get("limitations", []))).values()):
+        events.append({"kind": "limitations", **change})
     names = [[item["name"] for item in cap["algorithms"]] for cap in (old, new)]
     if any((change := _lists(*names)).values()):
         events.append({"kind": "algorithms", **change})

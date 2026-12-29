@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { EVIDENCE_LABELS, TYPE_LABELS, formatDate, humanize, hybridCapability, isCheckDue } from '../catalog'
+import { EVIDENCE_LABELS, TYPE_LABELS, formatDate, humanize, hybridCapability, isCheckDue, minimumVersions } from '../catalog'
 import { Algorithm, Badge, CONTAINER, Hops, PageHeader, ReviewState } from '../components'
 import type { Capability, Catalog, ServiceRecord } from '../types'
 
@@ -42,6 +42,13 @@ export function Compare({ catalog, query }: { catalog: Catalog; query: URLSearch
     { label: 'Connections', cell: (_, hybrid) => <Hops capability={hybrid} /> },
     { label: 'Protocol', cell: (_, hybrid) => protocolOf(hybrid) },
     { label: 'Algorithms', cell: (_, { algorithms }) => (algorithms.length ? <span className="flex flex-wrap gap-1.5">{algorithms.map(({ name }) => <Algorithm key={name} name={name} />)}</span> : <Muted>None stated in the reviewed pages</Muted>) },
+    // Most services have no version to choose, so these rows appear only when one of the compared services does.
+    ...(hybrids.some(({ applies_to }) => applies_to)
+      ? [
+          { label: 'Minimum version', cell: (_: ServiceRecord, hybrid: Capability) => minimumVersions(hybrid).join(', ') || <Muted>None recorded</Muted> },
+          { label: 'Platforms', cell: (_: ServiceRecord, { applies_to }: Capability) => <Items items={applies_to?.platforms ?? []} /> },
+        ]
+      : []),
     { label: 'Action needed from you', cell: ({ configuration }) => yesNo(configuration.customer_action_required) },
     { label: 'Can you change it?', cell: ({ configuration }) => yesNo(configuration.configurable) },
     { label: 'Requirements', cell: ({ configuration }, { requirements }) => <Items items={[...new Set([...configuration.prerequisites, ...requirements])]} /> },
@@ -101,7 +108,7 @@ export function Compare({ catalog, query }: { catalog: Catalog; query: URLSearch
                       <th scope="row" className="text-sm font-medium text-muted">{label}</th>
                       {cells.map((caps, index) => (
                         <td key={ids[index]}>
-                          {caps.length ? <ul className="space-y-3">{caps.map((cap) => <li key={cap.id}><a className="quiet-link" href={`#/services/${ids[index]}/capability-${cap.id}`}>{cap.name}</a><span className="mt-1 block"><Badge kind={cap.status} /></span></li>)}</ul> : <Muted>No equivalent recorded</Muted>}
+                          {caps.length ? <ul className="space-y-3">{caps.map((cap) => <li key={cap.id}><a className="quiet-link" href={`#/services/${ids[index]}/capability-${cap.id}`}>{cap.name}</a>{minimumVersions(cap).map((text) => <span key={text} className="block text-sm text-muted">{text}</span>)}<span className="mt-1 block"><Badge kind={cap.status} /></span></li>)}</ul> : <Muted>No equivalent recorded</Muted>}
                         </td>
                       ))}
                     </tr>

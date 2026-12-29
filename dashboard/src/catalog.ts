@@ -64,6 +64,9 @@ export function hybridCapability(record: ServiceRecord): Capability {
   return found
 }
 
+/** The first version of each product with the capability, such as "PAN-OS 11.2 or later". Empty when none is recorded. */
+export const minimumVersions = ({ applies_to }: Capability) => (applies_to?.minimum_versions ?? []).map(({ product, version }) => `${product} ${version} or later`)
+
 export const REVIEW_DAYS = 90
 
 /** Whole UTC days since a date, so the time of day never matters. */

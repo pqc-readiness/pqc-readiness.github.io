@@ -119,3 +119,15 @@ def test_open_findings_are_matched_to_cited_pages_and_unknown_is_not_none(tmp_pa
     path.write_text(json.dumps([{"source": source_key(url), "number": 7, "kind": "changed"}, {"source": "0" * 16, "number": 8, "kind": "moved"}]), encoding="utf-8")
     assert bh.open_changes(path, {url, "https://learn.microsoft.com/en-us/y"}) == [{"url": url, "issue": 7, "kind": "changed"}]
     assert bh.open_changes(None, {url}) is None
+
+
+def test_a_new_minimum_version_or_platform_is_a_changed_requirement(repo, record):
+    record["schema_version"] = "2.2"
+    applies = hybrid(record)["applies_to"] = {"minimum_versions": [{"product": "PAN-OS", "version": "11.2"}], "evidence_refs": ["doc"]}
+    repo.commit({"azure/valid-service.yaml": record})
+    applies["minimum_versions"][0]["version"] = "12.1"
+    applies["platforms"] = ["VM-Series"]
+    repo.commit({"azure/valid-service.yaml": record})
+    change = next(event for event in repo.events() if event["kind"] == "requirements")
+    assert change["added"] == ["PAN-OS 12.1 or later", "Platform: VM-Series"]
+    assert change["removed"] == ["PAN-OS 11.2 or later"]

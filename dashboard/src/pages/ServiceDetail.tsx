@@ -1,5 +1,5 @@
 import { useEffect, type ReactNode } from 'react'
-import { EVIDENCE_LABELS, REVIEW_DAYS, STATUS_HELP, TYPE_LABELS, flagOf, flagsOf, formatDate, humanize, hybridCapability, isCheckDue } from '../catalog'
+import { EVIDENCE_LABELS, REVIEW_DAYS, STATUS_HELP, TYPE_LABELS, flagOf, flagsOf, formatDate, humanize, hybridCapability, isCheckDue, minimumVersions } from '../catalog'
 import { Algorithm, Badge, BulletList, CONTAINER, ConnectionPath, ConnectionRows, CopyButton, CopyLink, ExternalLink, PageHeader, PlainScope, ReviewState, SectionTitle, scopeRows } from '../components'
 import { editUrl, issueUrl, reportUrl, repositoryUrl } from '../repository'
 import type { Capability, History, Policy, ServiceRecord } from '../types'
@@ -12,6 +12,9 @@ const RELEVANCE = {
   prerequisite: 'Needed for hybrid key exchange, but not evidence of it.',
   none: 'Recorded for context. The documentation makes no post-quantum claim about it.',
 }
+
+const relevanceOf = (cap: Capability) =>
+  cap.pqc_relevance === 'quantum_resistant' && cap.type === 'key_exchange' ? 'Documented as quantum-resistant, but it is not hybrid key exchange.' : RELEVANCE[cap.pqc_relevance]
 
 /** A section, capability, connection or source of one record, as an address that can be shared. */
 export const recordHref = (id: string, part?: string) => `#/services/${id}${part ? `/${part}` : ''}`
@@ -89,6 +92,7 @@ export function ServiceDetail({ record, provider, part, history }: { record: Ser
         <div className="space-y-8">
           <Statement capability={hybrid} record={record} provider={provider} />
           <Facts capability={hybrid} />
+          <AppliesTo capability={hybrid} />
         </div>
       </Section>
 
@@ -221,6 +225,19 @@ function Facts({ capability: cap }: { capability: Capability }) {
   )
 }
 
+/** Versions and platforms, only for capabilities that depend on them. What the pages leave out is said, not guessed. */
+function AppliesTo({ capability: cap }: { capability: Capability }) {
+  if (!cap.applies_to) return null
+  const versions = minimumVersions(cap)
+  const notStated = <span className="text-muted">Not stated in the reviewed pages</span>
+  return (
+    <dl className="grid gap-x-12 gap-y-4 sm:grid-cols-[auto_1fr]">
+      <Fact term="Minimum version">{versions.length ? versions.join(', ') : notStated}</Fact>
+      <Fact term="Platforms">{cap.applies_to.platforms ? <ul>{cap.applies_to.platforms.map((name) => <li key={name}>{name}</li>)}</ul> : notStated}</Fact>
+    </dl>
+  )
+}
+
 function RelatedCapability({ capability: cap, record, provider }: { capability: Capability; record: ServiceRecord; provider: string }) {
   const flag = flagOf(cap)
   return (
@@ -231,9 +248,10 @@ function RelatedCapability({ capability: cap, record, provider }: { capability: 
         <span className="flex flex-wrap gap-2"><Badge kind={cap.status} />{flag && <Badge kind={flag} />}</span>
       </summary>
       <div className="space-y-8 border-t border-line p-5">
-        {RELEVANCE[cap.pqc_relevance] && <p className="font-medium">{RELEVANCE[cap.pqc_relevance]}</p>}
+        {relevanceOf(cap) && <p className="font-medium">{relevanceOf(cap)}</p>}
         <Statement capability={cap} record={record} provider={provider} />
         <Facts capability={cap} />
+        <AppliesTo capability={cap} />
         <Sub title={`Where ${cap.name} applies`} flush><PlainScope capability={cap} /></Sub>
         {cap.requirements.length > 0 && <Sub title="Requirements" flush><BulletList items={cap.requirements} /></Sub>}
         <Sub title="Fallback" flush><p className="max-w-prose">{cap.fallback.description}</p></Sub>

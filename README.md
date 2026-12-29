@@ -1,6 +1,6 @@
 # PQC Readiness Toolkit
 
-An evidence-based catalog of which cloud connections have publicly documented post-quantum cryptography (PQC) support. Every claim links to the provider's own page. It covers 29 services from Akamai, AWS, Cloudflare, Fastly, Google Cloud, IBM Cloud, Microsoft Azure and Oracle Cloud.
+An evidence-based catalog of which cloud connections have publicly documented post-quantum cryptography (PQC) support. Every claim links to the provider's own page. It covers 30 services from Akamai, AWS, Cloudflare, Fastly, Google Cloud, IBM Cloud, Microsoft Azure, Oracle Cloud and Palo Alto Networks.
 
 > This is an independent open-source project. It is not affiliated with, endorsed, certified or supported by any provider listed here.
 >

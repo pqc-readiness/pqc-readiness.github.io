@@ -11,7 +11,7 @@ body:
     id: provider
     attributes:
       label: Provider
-      options: [Akamai, AWS, Cloudflare, Fastly, Google Cloud, IBM Cloud, Microsoft Azure, Oracle Cloud, Another provider]
+      options: [Akamai, AWS, Cloudflare, Fastly, Google Cloud, IBM Cloud, Microsoft Azure, Oracle Cloud, Palo Alto Networks, Another provider]
     validations:
       required: true
   - type: input

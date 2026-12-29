@@ -176,6 +176,8 @@ def test_a_provider_cannot_be_supported_by_another_providers_page(record, check)
         ("ibm-cloud", "https://cloud.ibm.com/docs/x", "documentation"),
         ("oracle-cloud", "https://docs.oracle.com/x", "documentation"),
         ("oracle-cloud", "https://blogs.oracle.com/x", "blog"),
+        ("palo-alto-networks", "https://docs.paloaltonetworks.com/x", "documentation"),
+        ("palo-alto-networks", "https://www.paloaltonetworks.com/blog/x", "blog"),
     ],
 )
 def test_official_sources_of_each_provider(provider, url, evidence_type):
@@ -183,7 +185,7 @@ def test_official_sources_of_each_provider(provider, url, evidence_type):
     assert lib.official_source_problem(url, "azure", evidence_type)
 
 
-@pytest.mark.parametrize("url", ["https://repost.aws/x", "https://community.cloudflare.com/x", "https://medium.com/google-cloud/x", "https://aws.amazon.com/partners/x", "https://www.fastly.com/products/x", "https://www.akamai.com/products/x", "https://cloud.ibm.com/catalog/x"])
+@pytest.mark.parametrize("url", ["https://repost.aws/x", "https://community.cloudflare.com/x", "https://medium.com/google-cloud/x", "https://aws.amazon.com/partners/x", "https://www.fastly.com/products/x", "https://www.akamai.com/products/x", "https://cloud.ibm.com/catalog/x", "https://www.paloaltonetworks.com/products/x", "https://live.paloaltonetworks.com/x"])
 def test_community_and_marketing_pages_are_not_evidence(url):
     assert "not an approved official" in lib.official_source_problem(url)
 
@@ -353,3 +355,31 @@ def test_kms_key_types_do_not_confirm_the_connection(published):
 def test_backend_connections_are_not_claimed(published, service):
     supported = {c["connection"] for c in lib.hybrid_capability(published[service])["connection_scope"]["supported"]}
     assert not supported & {"load_balancer_to_backend", "edge_to_origin"}
+
+
+def with_version(record):
+    record["schema_version"] = "2.2"
+    record["capabilities"][0]["applies_to"] = {"minimum_versions": [{"product": "PAN-OS", "version": "11.2"}], "evidence_refs": ["doc"]}
+    return record["capabilities"][0]
+
+
+def test_versions_need_the_schema_version_that_added_them(record, check):
+    with_version(record)
+    record["schema_version"] = "2.1"
+    assert any("applies_to: needs schema_version 2.2" in e for e in check(record))
+
+
+def test_versions_need_evidence_the_capability_cites(record, check):
+    with_version(record)["applies_to"]["evidence_refs"] = ["other"]
+    assert any("applies_to.evidence_refs: 'other' is not in the evidence_refs" in e for e in check(record))
+
+
+def test_one_minimum_version_per_product(record, check):
+    with_version(record)["applies_to"]["minimum_versions"].append({"product": "PAN-OS", "version": "12.1"})
+    assert any("'PAN-OS' has more than one minimum version" in e for e in check(record))
+
+
+@pytest.mark.parametrize("status", ["not_publicly_confirmed", "documented_unsupported"])
+def test_an_unconfirmed_capability_has_no_minimum_version(record, check, status):
+    with_version(record)["status"] = status
+    assert any(f"applies_to: must be left out when status is {status}" in e for e in check(record))

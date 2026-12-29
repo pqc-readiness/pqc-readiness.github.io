@@ -1,0 +1,351 @@
+{
+ "blocks": [
+  {
+   "hash": "4ea140588150773ce3aace786aeef7f4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1f17b9bab5013005bb9fb0ddfd9a7ce4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configure Quantum Resistant IKEv2 VPNs",
+   "hash": "aa09e18c34f0cc04793762106091253f",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "hash": "8af39e2f684467c191bb3e64402cbb1e",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "82dae230673a43d1204a75c655865aa2",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b6234d2ea0d6022be63db80d7b80e221",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "182f5fc8455557e022ca009cb1b9daff",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "98118e6dd0ba195e9f0dd8c586b17c0f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "57368a3ddbecda8bb68697d1bb2e5759",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b13f9e5a0f27891f834311fe12723198",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "db9ee73b634a9e3f9e6c4f775e862abb",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1f17b9bab5013005bb9fb0ddfd9a7ce4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "hash": "8af39e2f684467c191bb3e64402cbb1e",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Table of Contents",
+   "hash": "2245deff319191e3054931d600362b34",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Filter",
+   "hash": "dfc3376b8266c66e8c24736645128a5f",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Expand All",
+   "hash": "c677585df17ae203bdf07d90cbfcff33",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "|",
+   "hash": "cbe5cfdf7c2118a9c3d78ef1d684f3af",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Collapse All",
+   "hash": "733c8ec158f0f14f61384aa09aea22d5",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "hash": "24ff0ea93197cbb05334056a80ec16d3",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "57689a7c5afec84739f30ed7369fb671",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "744d3449be5a6a4debae3dc522667807",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "2e386c970e2e8b5701a3e773ffee6a97",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "bd732105ef89cf8edd2606a5309c8a26",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "excerpt": "Quantum Security",
+   "hash": "c66f90825bbfe22c2d1734b532bb45b9",
+   "heading": "Network Security Docs",
+   "relevant": true
+  },
+  {
+   "hash": "64972fa3c1045198c50ed061bfcd9f3e",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "6da0633528deaa0144e7b058315f0b75",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "hash": "a51835c929dd7f4ad35bb87f2ec9b3a6",
+   "heading": "Network Security Docs",
+   "relevant": true
+  },
+  {
+   "hash": "c6c1c9a9c8543f1e4cd980064cf1625e",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-Quantum IKEv2 RFC 8784 Configuration Example",
+   "hash": "6125b6564d34e7a9649d54d83f2d25b2",
+   "heading": "Network Security Docs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "hash": "8af39e2f684467c191bb3e64402cbb1e",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum RFC 9242 and RFC 9370 hybrid keys make IKEv2 VPNs resistant to attacks by quantum comp…",
+   "hash": "34e40cbe2d964e800785c164156fa5c4",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Where Can I Use This? What Do I Need?",
+   "hash": "10566e01969727aa0936d60fca819972",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS",
+   "hash": "accc575c3bd69d26456737cbd5d4bcd2",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS 11.2 or later.",
+   "hash": "c4a1a7aed2153e0c5cb62e10ee3acf1b",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum IKEv2 VPNs based on RFC 9242 and RFC 9370 create a hybrid key using two or more key ex…",
+   "hash": "1543a60932bf4e8777e0bb7de7250497",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "As the standards are still relatively new and each vendor can have different interpretations of the…",
+   "hash": "4a4830bfac418be3f8c1d1a241e80e86",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Set up IKEv2 peering and an IPSec tunnel before configuring your post-quantum components. Additiona…",
+   "hash": "c4991e92793a159ff61165b470f7a78d",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "To ensure data is protected for long durations, more than two KEMs should be used, and you can furt…",
+   "hash": "741acbc5c8d872384cea4dec2efb59d0",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "If your firewalls are managed by Strata Cloud Manager, the Quantum-Safe Security app can assess you…",
+   "hash": "8e2d3894bfe709cba588610b19837344",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "To make your IKEv2 VPNs resistant to quantum attacks:",
+   "hash": "e132bcd33e08ece1b2709e99a3d5f112",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Select Network Network Profiles IKE Gateways and Add a new gateway.",
+   "hash": "29d1c7b4a8c535c69609c35e82130a19",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure the General settings and select either IKEv2 only mode or IKEv2 preferred mode as the Ver…",
+   "hash": "abff9d6eab938883a84a1b35d2caab39",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure the non-quantum Advanced Options . Dynamic peer IKE gateways on the same local IP address…",
+   "hash": "3f59f563c58f7550f5178a1aa15b0a79",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure the post-quantum Advanced Options .",
+   "hash": "ebfbb55a9e9bafcf3ff9f1fe8ef71e8b",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Select PQ KEM , and then Enable Post-Quantum Key Exchange . This option is disabled by default. Sel…",
+   "hash": "287655feece785177fe2d3cfdb4462fd",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "( Optional ) Select Block IKEv2 if vulnerable cipher is used . If this option is enabled, the firew…",
+   "hash": "d4c19b82ab971ccfc2011f144a213a38",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Click OK to create the IKE Gateway.",
+   "hash": "9b4487d09d56ef27f872c3f7c38ccfcd",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Select Network Network Profiles IKE Crypto and Add a new profile.",
+   "hash": "19d5215f59b65ef818bfbe4cd0f60c7a",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure the General settings and select the cryptographic components (DH Group, Encryption, Authe…",
+   "hash": "eb194ea73fc7b2029002121537957a9b",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Select Advanced Options and configure the optional Post-Quantum IKEv2 Additional Key Exchange round…",
+   "hash": "4806ec19192991c067770be1f7c34b8a",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Click OK to create the IKE Crypto profile.",
+   "hash": "ef9562ba30381ce5649dbec14f246513",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Select Network Network Profiles IPSec Crypto and Add a new profile.",
+   "hash": "8b0e2d858d80c3af32791cce5abd75eb",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure the General settings and select the cryptographic components for the IPSec ESP protocol (…",
+   "hash": "66941a8941673647e48d0d2d501fd96b",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Select the Advanced Options and configure the optional Post-Quantum IPSec Additional Key Exchange r…",
+   "hash": "d6b9f7c855e736916645953061b06659",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Click OK to create the IPSec Crypto profile.",
+   "hash": "c3a228954bd75039b9ecfdff85886854",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Commit the configuration. If you are not the administrator of both IKEv2 peers, communicate the IKE…",
+   "hash": "df727c1502450cd379ab5a48d0e094a3",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Previous",
+   "hash": "6da0633528deaa0144e7b058315f0b75",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "hash": "a51835c929dd7f4ad35bb87f2ec9b3a6",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Next",
+   "hash": "c6c1c9a9c8543f1e4cd980064cf1625e",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-Quantum IKEv2 RFC 8784 Configuration Example",
+   "hash": "6125b6564d34e7a9649d54d83f2d25b2",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "relevant": true
+  }
+ ],
+ "etag": "\"4c65e-663c118f1911c-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 07:54:18 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.paloaltonetworks.com/network-security/quantum-security/administration/configure-quantum-resistant-ikev2-vpns/configure-post-quantum-ikev2-vpns-with-rfc-9242-and-rfc-9370-hybrid-keys"
+}

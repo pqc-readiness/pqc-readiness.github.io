@@ -88,6 +88,23 @@ describe('service details', () => {
     for (const bad of ['javascript:alert(1)', 'https://example.com/a/b', 'https://github.com/only-owner', undefined]) expect(repositoryUrl(bad ?? null)).toBeNull()
   })
 
+  test('states versions and platforms for each capability, and says when a page does not', async () => {
+    await open('#/services/pan-os-site-to-site-vpn')
+    const fact = (area: HTMLElement, term: string) => within(area).getByText(term).nextElementSibling!.textContent
+    const documented = screen.getByRole('region', { name: 'What is documented' })
+    expect(fact(documented, 'Minimum version')).toBe('PAN-OS 11.2 or later')
+    expect(fact(documented, 'Platforms')).toContain('VM-Series')
+    const related = screen.getByRole('region', { name: 'Related capabilities' })
+    expect(fact(related, 'Minimum version')).toBe('PAN-OS 11.1 or later')
+    expect(fact(related, 'Platforms')).toBe('Not stated in the reviewed pages')
+    // Pre-shared keys protect the connection's key exchange, so the note about encryption at rest does not fit.
+    expect(related.textContent).toContain('not hybrid key exchange')
+    expect(related.textContent).not.toContain('does not protect the network connection')
+    cleanup()
+    await open('#/services/aws-site-to-site-vpn')
+    expect(screen.queryByText('Minimum version')).toBeNull()
+  })
+
   test('unknown services get a helpful page', async () => {
     expect((await open('#/services/nope')).textContent).toBe('Page not found')
   })

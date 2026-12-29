@@ -31,6 +31,7 @@ AVAILABLE_STATUSES = {"generally_available", "public_preview", "phased_rollout"}
 PROVIDERS = {
     "azure": "Microsoft Azure", "aws": "AWS", "google-cloud": "Google Cloud", "cloudflare": "Cloudflare",
     "akamai": "Akamai", "fastly": "Fastly", "ibm-cloud": "IBM Cloud", "oracle-cloud": "Oracle Cloud",
+    "palo-alto-networks": "Palo Alto Networks",
 }
 
 # (provider, host, path prefix) -> evidence types that may use it. Anything else is not official evidence.
@@ -60,6 +61,8 @@ OFFICIAL_SOURCES: dict[tuple[str, str, str], set[str]] = {
     ("ibm-cloud", "cloud.ibm.com", "/docs/"): {"documentation"},
     ("oracle-cloud", "docs.oracle.com", "/"): {"documentation"},
     ("oracle-cloud", "blogs.oracle.com", "/"): {"blog"},
+    ("palo-alto-networks", "docs.paloaltonetworks.com", "/"): {"documentation"},
+    ("palo-alto-networks", "www.paloaltonetworks.com", "/blog/"): {"blog"},
 }
 RESOURCE_TYPES = {
     "azure": re.compile(r"Microsoft\.[A-Za-z]+(/[A-Za-z]+)+"),
@@ -73,7 +76,7 @@ QA_PATH = re.compile(r"^/([a-z]{2}-[a-z]{2}/)?answers(/|$)", re.IGNORECASE)
 
 # A backstop for obvious mistakes. It does not replace human review.
 CONFIDENTIAL_MARKERS = re.compile(
-    r"(microsoft|amazon|aws|google|cloudflare|akamai|fastly|ibm|oracle|company)\s+confidential|internal\s+(use\s+)?only|under\s+(an?\s+)?NDA\b|do\s+not\s+(share|distribute)"
+    r"(microsoft|amazon|aws|google|cloudflare|akamai|fastly|ibm|oracle|palo\s+alto\s+networks|company)\s+confidential|internal\s+(use\s+)?only|under\s+(an?\s+)?NDA\b|do\s+not\s+(share|distribute)"
     r"|not\s+for\s+(public|external)\s+(release|distribution)|private[\s_]preview"
     r"|\.corp\.microsoft\.com|microsoft\.sharepoint\.com|\bmsft\s*internal\b",
     re.IGNORECASE,
@@ -280,6 +283,16 @@ def rule_issues(name: str, record: dict[str, Any], today: date | None = None) ->
                     add(f"{where}.provider_statement.evidence_refs", f"'{ref}' is not in the evidence_refs of this capability")
         elif cap["pqc_relevance"] == "hybrid_pqc":
             add(f"{where}.provider_statement", "is required for the hybrid PQC capability")
+        if applies := cap.get("applies_to"):
+            if record["schema_version"] == "2.1":
+                add(f"{where}.applies_to", "needs schema_version 2.2")
+            for ref in applies["evidence_refs"]:
+                if ref not in cap["evidence_refs"]:
+                    add(f"{where}.applies_to.evidence_refs", f"'{ref}' is not in the evidence_refs of this capability")
+            for duplicate in _duplicates([item["product"] for item in applies.get("minimum_versions", [])]):
+                add(f"{where}.applies_to.minimum_versions", f"'{duplicate}' has more than one minimum version")
+            if status in {"not_publicly_confirmed", "documented_unsupported"}:
+                add(f"{where}.applies_to", f"must be left out when status is {status}")
         if status == "documented_unsupported" and cap["evidence_status"] != "confirmed":
             add(f"{where}.status", "needs a page that explicitly says so; otherwise use not_publicly_confirmed")
         if status in {"not_publicly_confirmed", "documented_unsupported"}:

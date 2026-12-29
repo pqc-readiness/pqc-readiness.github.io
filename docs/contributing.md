@@ -5,10 +5,11 @@ Read the [contribution rules](../CONTRIBUTING.md) first. For setup, see [Run it 
 ## Add a service
 
 1. **Find the sources.** Start with the service's TLS or encryption page in the provider's documentation. Check whether the page names hybrid groups such as X25519MLKEM768, and for which connection.
-2. **Copy the closest record.** Use `catalog/azure/azure-front-door.yaml` for confirmed support, `catalog/azure/azure-storage.yaml` for unconfirmed support, and `catalog/aws/aws-site-to-site-vpn.yaml` for IPsec. Put the file in the provider's folder and name it after the service ID.
+2. **Copy the closest record.** Use `catalog/azure/azure-front-door.yaml` for confirmed support, `catalog/azure/azure-storage.yaml` for unconfirmed support, `catalog/aws/aws-site-to-site-vpn.yaml` for IPsec, and `catalog/palo-alto-networks/pan-os-site-to-site-vpn.yaml` for support that depends on a product version. Put the file in the provider's folder and name it after the service ID.
 3. **List every connection.** Put each one under `supported`, `not_covered` or `not_verified`. Use `not_covered` only when a page excludes it.
 4. **Record what you read.** Add each page to `evidence` with the date you read it. Write what the pages say in `provider_statement`, and your own reasoning in `status_basis`.
-5. **Validate and preview:**
+5. **Add versions and platforms** in `applies_to` if you run the product yourself, such as a firewall, and the pages state them. See [Versions and platforms](catalog-schema.md#versions-and-platforms).
+6. **Validate and preview:**
 
    ```bash
    python scripts/validate_catalog.py
@@ -16,13 +17,13 @@ Read the [contribution rules](../CONTRIBUTING.md) first. For setup, see [Run it 
    npm run dev --prefix dashboard
    ```
 
-6. **Create the monitoring baselines** for the new pages:
+7. **Create the monitoring baselines** for the new pages:
 
    ```bash
    python scripts/check_documentation.py --service <service-id> --accept
    ```
 
-7. **Open a pull request** with the YAML file and the new files in `monitoring/snapshots/`.
+8. **Open a pull request** with the YAML file and the new files in `monitoring/snapshots/`.
 
 If a connection type is missing, add it to the `connection` list in the schema and explain why in the pull request.
 
@@ -81,6 +82,7 @@ Each provider folder should have at least one person who reads that provider's d
 | `catalog/google-cloud/` | None yet |
 | `catalog/ibm-cloud/` | None yet |
 | `catalog/oracle-cloud/` | None yet |
+| `catalog/palo-alto-networks/` | None yet |
 
 A folder without a reviewer is unmaintained. Its records stay online with their dates, but nobody has promised to update them.
 

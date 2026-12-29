@@ -19,7 +19,7 @@ from update_news import ITEMS_PATH, NewsError, load_news
 from update_news import render as render_news
 
 DEFAULT_OUTPUT = ROOT / "dashboard" / "public" / "catalog.json"
-FORMAT_VERSION = "2.1"
+FORMAT_VERSION = "2.2"
 
 
 def build_service(record: dict[str, Any]) -> dict[str, Any]:

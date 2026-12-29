@@ -1,0 +1,491 @@
+{
+ "blocks": [
+  {
+   "hash": "4ea140588150773ce3aace786aeef7f4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1f17b9bab5013005bb9fb0ddfd9a7ce4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Quantum Security Concepts",
+   "hash": "096405df631b28bdf9731461e93caf69",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Support for Post-Quantum Features",
+   "hash": "a8d8919a2ba0a6e06fd3404cff6ce34c",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "82dae230673a43d1204a75c655865aa2",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b6234d2ea0d6022be63db80d7b80e221",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "182f5fc8455557e022ca009cb1b9daff",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "98118e6dd0ba195e9f0dd8c586b17c0f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "57368a3ddbecda8bb68697d1bb2e5759",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b13f9e5a0f27891f834311fe12723198",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "db9ee73b634a9e3f9e6c4f775e862abb",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1f17b9bab5013005bb9fb0ddfd9a7ce4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Support for Post-Quantum Features",
+   "hash": "a8d8919a2ba0a6e06fd3404cff6ce34c",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Table of Contents",
+   "hash": "2245deff319191e3054931d600362b34",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Filter",
+   "hash": "dfc3376b8266c66e8c24736645128a5f",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Expand All",
+   "hash": "c677585df17ae203bdf07d90cbfcff33",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "|",
+   "hash": "cbe5cfdf7c2118a9c3d78ef1d684f3af",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Collapse All",
+   "hash": "733c8ec158f0f14f61384aa09aea22d5",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "hash": "24ff0ea93197cbb05334056a80ec16d3",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "57689a7c5afec84739f30ed7369fb671",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "744d3449be5a6a4debae3dc522667807",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "2e386c970e2e8b5701a3e773ffee6a97",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "bd732105ef89cf8edd2606a5309c8a26",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "excerpt": "Quantum Security",
+   "hash": "c66f90825bbfe22c2d1734b532bb45b9",
+   "heading": "Network Security Docs",
+   "relevant": true
+  },
+  {
+   "hash": "64972fa3c1045198c50ed061bfcd9f3e",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "6da0633528deaa0144e7b058315f0b75",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "excerpt": "How Quantum Key Distribution Resists Quantum Computing Threats",
+   "hash": "c3b5148257bec95bbe119b8f5fabb845",
+   "heading": "Network Security Docs",
+   "relevant": true
+  },
+  {
+   "hash": "c6c1c9a9c8543f1e4cd980064cf1625e",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-Quantum Migration Planning and Preparation",
+   "hash": "3c622de363c2dd04db7c3c4b23b8e599",
+   "heading": "Network Security Docs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Support for Post-Quantum Features",
+   "hash": "a8d8919a2ba0a6e06fd3404cff6ce34c",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Supported quantum RFCs, upgrade and downgrade considerations, HA, etc.",
+   "hash": "88365d1ab0014ca211d9b1dc07299481",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Where Can I Use This? What Do I Need?",
+   "hash": "10566e01969727aa0936d60fca819972",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS",
+   "hash": "accc575c3bd69d26456737cbd5d4bcd2",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS 11.1 or later for RFC 8784",
+   "hash": "17594fa37589a692f1058c5e32faf094",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS 12.1 or later for remediation (site-to-site tunnel and cipher translation)",
+   "hash": "509da0047eefa4ce94aab2167adff786",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Support for post-quantum features and capabilities includes RFCs, HA, and upgrade and downgrade con…",
+   "hash": "c50cc2604a3c579b8240381816301d0d",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Standards Supported and Interoperability",
+   "hash": "7de16f813dfbfb439f64ee512cb2da9c",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "HA Support",
+   "hash": "392eb02a1f1c22b08e03e5bd312be70f",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Upgrade and Downgrade Considerations",
+   "hash": "595d2880ca85f8c772a8c58ff00c6bce",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-Quantum Cryptography and Use Cases",
+   "hash": "1404d0c4e1ec982d1addd73978f734e5",
+   "heading": "Support for Post-Quantum Features",
+   "relevant": true
+  },
+  {
+   "hash": "7de16f813dfbfb439f64ee512cb2da9c",
+   "heading": "Standards Supported and Interoperability",
+   "relevant": false
+  },
+  {
+   "hash": "42694087f5cae919ca34f1fc30fe4cdf",
+   "heading": "Standards Supported and Interoperability",
+   "relevant": false
+  },
+  {
+   "excerpt": "Palo Alto Networks devices interoperate with other devices that support the same standards, althoug…",
+   "hash": "9a1bb303ab4f1bef2675b9d30cf47af7",
+   "heading": "Standards Supported and Interoperability",
+   "relevant": true
+  },
+  {
+   "hash": "392eb02a1f1c22b08e03e5bd312be70f",
+   "heading": "HA Support",
+   "relevant": false
+  },
+  {
+   "excerpt": "High availability (HA) for IKE VPNs is the same as before the introduction of post-quantum features…",
+   "hash": "bf1139c1397aeab7e49923034f1c516e",
+   "heading": "HA Support",
+   "relevant": true
+  },
+  {
+   "excerpt": "Quantum-Safe Cipher Translation",
+   "hash": "a880a848164c31b12fa425388d3306fd",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "As quantum computing advances, traditional public key cryptography becomes increasingly vulnerable…",
+   "hash": "e86a7e39ac0d7bb50dedfd4be1a91f53",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "Quantum-Safe Cipher Translation functions as an intermediary between quantum-safe connections of en…",
+   "hash": "9dc6de784936f8fd86c0474084669b87",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "This translation occurs transparently, allowing modern clients that implement post-quantum cryptogr…",
+   "hash": "8d36f57027f14847c2f7be7a1bdccbca",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cipher translation operates in two modes depending on whether the legacy endpoint is the source or…",
+   "hash": "8fac95b32dcdda179f28a72ad9ed3f0e",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "Forward Proxy (Outbound) —Protects outbound sessions from legacy clients or IoT devices that cannot…",
+   "hash": "8245399f59f08d2007d639fbeea2701f",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "Inbound Inspection —Protects inbound sessions to legacy application servers that cannot use PQC. An…",
+   "hash": "1dec7f8838e727e559ebf412a60afcd6",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can implement Quantum-Safe Cipher Translation as part of a decryption profile configured on you…",
+   "hash": "da7399604ea1b43dc0feb7e303fda29c",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQC-Standard allows your NGFW to use ML-KEM and Kyber key exchange mechanisms (KEM) families.",
+   "hash": "9bb3c29aeff4c7c445f188b3fc8c3435",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQC-Experimental allows your NGFW to use Frodo, Bike, and HQC KEM families.",
+   "hash": "5a637f23ee093685dbf1311b5e83a5ee",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "Additionally, you can specify your Preferred Session Settings, which allows you to secure your clie…",
+   "hash": "0cabca8e3aa554b156747f1d764798d1",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "In the following example, the user selected PQC-Standard, as well as, allowing client-side and serv…",
+   "hash": "b99e3f5aa4821a3d436bbd720485a328",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "Client-side —if a PQC-Standard family is available in the ClientHello, the NGFWuses that PQC-Standa…",
+   "hash": "3e0473b753e1407f14bf6318b276fbea",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "excerpt": "Server-side —the NGFW sends both classical and PQC-Standard KEMs in the ClientHello. If the server…",
+   "hash": "c5ea64c16e5fd56c60610e62377ae2c5",
+   "heading": "Quantum-Safe Cipher Translation",
+   "relevant": true
+  },
+  {
+   "hash": "595d2880ca85f8c772a8c58ff00c6bce",
+   "heading": "Upgrade and Downgrade Considerations",
+   "relevant": false
+  },
+  {
+   "excerpt": "When you upgrade from a version that doesn't support post-quantum IKEv2 VPNs, the platform provides…",
+   "hash": "b791585c0cd9663647711c86d5f43790",
+   "heading": "Upgrade and Downgrade Considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "When you downgrade to a version that supports the post-quantum features you configured, the configu…",
+   "hash": "9e573421c74fb48ba30506980d245f2f",
+   "heading": "Upgrade and Downgrade Considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "When you downgrade to a version that doesn't support the post-quantum IKEv2 VPN features:",
+   "hash": "1f3b37c7a2e780cc2b5c0a306cc0c078",
+   "heading": "Upgrade and Downgrade Considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "If you didn't configure post-quantum IKEv2 VPNs, the downgrade proceeds as usual and the post-quant…",
+   "hash": "d9655551e83a4c847a1c7f123e121149",
+   "heading": "Upgrade and Downgrade Considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "If you configured post-quantum IKEv2 VPNs, the downgrade is blocked because the downgrade version d…",
+   "hash": "1a29333986b6a4fb4cf4c4fde6998da1",
+   "heading": "Upgrade and Downgrade Considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "The log files retain the post-quantum logs after the downgrade.",
+   "hash": "c76d8e87055e1dc48ffeae24a68219b7",
+   "heading": "Upgrade and Downgrade Considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-Quantum Cryptography and Use Cases",
+   "hash": "1404d0c4e1ec982d1addd73978f734e5",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "Feature Palo Alto Networks Products & Features Use Case",
+   "hash": "b454941416d11b2c28a549e7e08d042b",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "Quantum-Ready NGFW All 4th Generation NGFW (PA-x4xx): PA-400, PA-1400, PA-3400, PA-5400; All other…",
+   "hash": "174f767df04a83c758b2fd9514f72810",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "Quantum-Optimized NGFW Hardware New High-end 5th Generation NGFW: PA-5500 Series New hardware desig…",
+   "hash": "c4a7f2bb1b803f1495366ee61b111abe",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQC Visibility of all traffic NGFW and Panorama logs All non-EoL PAN-OS versions View cipher log in…",
+   "hash": "6098d213741be707b12580d21164b2fc",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQC Visibility of SaaS apps in ACE ACE and Applipedia PQ support in Applipedia (requires login) for…",
+   "hash": "649887d53784f93e0c4eded800a65f99",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQC Detection & Control NGFW: Allow/block post-quantum traffic (no decrypt) supported on all non-Eo…",
+   "hash": "f18db851246e8b16f6b97d74b5fd8b2e",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQC site-to-site VPN NGFW: Site-to-site VPN tunnels PAN-OS 11.2, 12.1 or higher Secure site-to-site…",
+   "hash": "fb6a8088eaa45b115efdf393bbe2f1e5",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cryptographic Inventory and Remediation Quantum-Safe Security app All non-EoL PAN-OS versions (10.2…",
+   "hash": "6c4c6ded8cbb14183f198744f196cb18",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQC Dataplane: Decryption & Inspection NGFW: Forward Proxy, Inbound inspection PAN-OS 12.1 or highe…",
+   "hash": "85182cd724a05ef9d4ad147afe45d470",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQC Crypto Agility NGFW: Support new/changed cryptography PAN-OS 12.1 or higher PQC is in early sta…",
+   "hash": "551e1e21b5fca1be44ce39074e068b63",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQC Cipher Translation NGFW: Cipher Translation between PQ and classical cryptography PAN-OS 12.1 o…",
+   "hash": "22eacffead3dcbd203bf3e255b6123e4",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQC Management Plane NGFW & Panorama use TLS PQC for management PAN-OS 12.1 or higher Quantum-safe…",
+   "hash": "bc0a3e21fd3fbd0f6ea5892bd8b0d041",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "Quantum Key Distribution (QKD) NGFW: ETSI-014 compliant key distribution PAN-OS 12.1 or higher Key…",
+   "hash": "8959804d3e38af2318d338c8bb9f86be",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "Previous",
+   "hash": "6da0633528deaa0144e7b058315f0b75",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "How Quantum Key Distribution Resists Quantum Computing Threats",
+   "hash": "c3b5148257bec95bbe119b8f5fabb845",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "Next",
+   "hash": "c6c1c9a9c8543f1e4cd980064cf1625e",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-Quantum Migration Planning and Preparation",
+   "hash": "3c622de363c2dd04db7c3c4b23b8e599",
+   "heading": "Post-Quantum Cryptography and Use Cases",
+   "relevant": true
+  }
+ ],
+ "etag": "\"4a7ec-663c10f53fa13-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 07:51:37 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.paloaltonetworks.com/network-security/quantum-security/administration/quantum-security-concepts/support-for-quantum-features"
+}
