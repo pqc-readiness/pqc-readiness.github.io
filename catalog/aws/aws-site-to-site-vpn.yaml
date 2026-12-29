@@ -28,12 +28,14 @@ capabilities:
         until you do.
       evidence_refs:
         - vpn-tunnel-options
+        - aws-pq-readiness
     status_basis: >-
       The documentation describes this without a preview label. "Generally available" is this project's classification.
     pqc_relevance: hybrid_pqc
     evidence_status: confirmed
     evidence_refs:
       - vpn-tunnel-options
+      - aws-pq-readiness
     algorithms:
       - name: DH + ML-KEM-512
         class: hybrid_pqc
@@ -80,6 +82,12 @@ evidence:
     url: https://docs.aws.amazon.com/vpn/latest/s2svpn/tunnel-configure.html
     published_date: null
     last_checked: "2026-12-26"
+  - id: aws-pq-readiness
+    type: documentation
+    title: Support for Post-Quantum Confidentiality
+    url: https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/
+    published_date: null
+    last_checked: "2026-12-29"
 
 verification:
   evidence_status: confirmed

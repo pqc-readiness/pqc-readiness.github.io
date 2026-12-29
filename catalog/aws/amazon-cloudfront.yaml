@@ -9,7 +9,7 @@ service:
     - AWS::CloudFront::Distribution
   summary: >-
     CloudFront supports hybrid post-quantum key exchange for TLS 1.3 connections from viewers. The connection from
-    CloudFront to the origin is separate, and its documentation lists only classical curves.
+    CloudFront to the origin is separate, and AWS says post-quantum support for it is still to come.
 
 capabilities:
   - id: hybrid-pqc-key-exchange
@@ -21,10 +21,13 @@ capabilities:
     provider_statement:
       text: >-
         The viewer page lists X25519MLKEM768 and SecP256r1MLKEM768 as quantum-safe key exchanges that CloudFront
-        supports, only with TLS 1.3. The origin page lists only classical curves.
+        supports, only with TLS 1.3. The origin page lists only classical curves. The AWS readiness page says viewer
+        connections are covered by default with every existing security policy, and that support for origin
+        connections is still to come.
       evidence_refs:
         - viewer-ciphers
         - origin-ciphers
+        - aws-pq-readiness
     status_basis: >-
       The documentation describes this without a preview label. "Generally available" is this project's classification.
     pqc_relevance: hybrid_pqc
@@ -32,6 +35,7 @@ capabilities:
     evidence_refs:
       - viewer-ciphers
       - origin-ciphers
+      - aws-pq-readiness
     algorithms:
       - name: X25519MLKEM768
         class: hybrid_pqc
@@ -41,12 +45,12 @@ capabilities:
       supported:
         - connection: client_to_edge
           detail: Viewer connections that use TLS 1.3 and a supported hybrid group.
-      not_covered: []
-      not_verified:
+      not_covered:
         - connection: edge_to_origin
           detail: >-
-            The origin page lists three classical curves (prime256v1, secp384r1 and X25519) and does not mention post-quantum
-            groups.
+            The AWS readiness page says support for origin connections is still to come. The origin page lists only
+            three classical curves (prime256v1, secp384r1 and X25519).
+      not_verified: []
     requirements:
       - A viewer that supports TLS 1.3 and one of the hybrid groups.
     fallback:
@@ -80,6 +84,12 @@ evidence:
       https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/secure-connections-supported-ciphers-cloudfront-to-origin.html
     published_date: null
     last_checked: "2026-12-26"
+  - id: aws-pq-readiness
+    type: documentation
+    title: Support for Post-Quantum Confidentiality
+    url: https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/
+    published_date: null
+    last_checked: "2026-12-29"
 
 verification:
   evidence_status: confirmed

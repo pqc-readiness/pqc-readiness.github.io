@@ -23,15 +23,18 @@ capabilities:
     provider_statement:
       text: >-
         Amazon S3 supports hybrid post-quantum key exchange for requests that use TLS 1.3, in all AWS Regions
-        and on all S3 endpoints except Multi-Region Access Points.
+        and on all S3 endpoints except Multi-Region Access Points. The AWS readiness page says this applies to all
+        bucket types.
       evidence_refs:
         - s3-pq-tls
+        - aws-pq-readiness
     status_basis: >-
       The documentation describes this without a preview label. "Generally available" is this project's classification.
     pqc_relevance: hybrid_pqc
     evidence_status: confirmed
     evidence_refs:
       - s3-pq-tls
+      - aws-pq-readiness
     algorithms:
       - name: X25519MLKEM768
         class: hybrid_pqc
@@ -40,7 +43,9 @@ capabilities:
     connection_scope:
       supported:
         - connection: client_to_service
-          detail: Requests to S3 endpoints over TLS 1.3. Multi-Region Access Points are not included.
+          detail: >-
+            Requests to S3 endpoints over TLS 1.3, for all bucket types. AWS names regional S3, S3 Tables, S3 Express One
+            Zone, S3 Vectors and AWS PrivateLink interface endpoints. Multi-Region Access Points are not included.
       not_covered: []
       not_verified:
         - connection: service_to_service
@@ -102,6 +107,12 @@ evidence:
       https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryptionInTransit.PQ-TLS.html
     published_date: null
     last_checked: "2026-12-26"
+  - id: aws-pq-readiness
+    type: documentation
+    title: Support for Post-Quantum Confidentiality
+    url: https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/
+    published_date: null
+    last_checked: "2026-12-29"
 
 verification:
   evidence_status: confirmed

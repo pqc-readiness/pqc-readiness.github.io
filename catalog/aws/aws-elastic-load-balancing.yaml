@@ -30,10 +30,12 @@ capabilities:
       text: >-
         Security policies with PQ in their names offer hybrid post-quantum key exchange on TLS 1.3 connections
         and keep classical groups for compatibility. AWS recommends moving to one of them. The policy for
-        backend connections follows from the listener policy.
+        backend connections follows from the listener policy. The AWS readiness page says there is no PQC plan for
+        Classic Load Balancer and advises moving to a newer type.
       evidence_refs:
         - alb-policies
         - nlb-policies
+        - aws-pq-readiness
     status_basis: >-
       The documentation describes this without a preview label. "Generally available" is this project's classification.
     pqc_relevance: hybrid_pqc
@@ -42,6 +44,7 @@ capabilities:
       - alb-policies
       - nlb-policies
       - alb-target-groups
+      - aws-pq-readiness
     algorithms:
       - name: X25519MLKEM768
         class: hybrid_pqc
@@ -77,6 +80,8 @@ capabilities:
       - >-
         Two CNSA 2.0 interoperability policies offer ML-KEM-1024 on its own. That is post-quantum but not hybrid,
         so it is not listed as a hybrid group here.
+      - >-
+        Classic Load Balancer is not included. AWS lists no PQC plan for it.
 
 configuration:
   customer_action_required: true
@@ -162,6 +167,12 @@ evidence:
       https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-target-groups.html
     published_date: null
     last_checked: "2026-12-26"
+  - id: aws-pq-readiness
+    type: documentation
+    title: Support for Post-Quantum Confidentiality
+    url: https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/
+    published_date: null
+    last_checked: "2026-12-29"
 
 verification:
   evidence_status: confirmed
@@ -174,4 +185,4 @@ notes:
   - >-
     Connection logs record the TLS version and key exchange for each Application Load Balancer request, so you can
     check what clients really negotiate.
-  - Classic Load Balancer and Gateway Load Balancer are not assessed in this record.
+  - Gateway Load Balancer is not assessed in this record.

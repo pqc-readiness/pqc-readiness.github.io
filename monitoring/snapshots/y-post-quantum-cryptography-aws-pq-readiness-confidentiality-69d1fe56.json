@@ -1,0 +1,1272 @@
+{
+ "blocks": [
+  {
+   "hash": "d6b1ad0d773427745b26c4b203b73246",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "3509ac1d551d97b7f3d8caf5ca88642a",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "8797b80db9caac5941bd067a4294d2af",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "29a3e14798aa2363dc0ca5d6cf18f3a0",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "4b7fc161c400ded3ef85a04a5ab6f681",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "def53e95f1fc7a2aa7dbc4685f282f1e",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "06cb75f132725b4bb3365dbbe3bed8c5",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "41d311a605520fc7b8b9a980a79437a2",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "8797b80db9caac5941bd067a4294d2af",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "42f04205f9240e9def0342040f1b163a",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "0008e005a2639d57989d1062744d4637",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "526070847f3a84c1d9e133827959bb35",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-Quantum Cryptography",
+   "hash": "a8d1abe8345472246a0f116e5dc62686",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "c00daf06408eac0e7c7a9502b660e6cc",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "6b1038a424291512e1b6acdf5fc1f036",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "220a6f83479be7b66bd5676003658a2b",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "29a3e14798aa2363dc0ca5d6cf18f3a0",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "912318f644954ab05449a66102d3a79c",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "ab5434035cd9b653053fd8cc522f65b4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "6163d947dae085e59132745fd8f91372",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "60966a04c4c630b2d79324d523beaa8e",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1f3b16e32db57cacd0240ae67b878140",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "4b7fc161c400ded3ef85a04a5ab6f681",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "4b7fc161c400ded3ef85a04a5ab6f681",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "8c793b22d24b1fc03de9c4fcb0717c61",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "f05c60472afd437084282ba133dd8014",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "06cb75f132725b4bb3365dbbe3bed8c5",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "a8385bb68668c36ff9c2d133429e65d9",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "5e2f4ea112f04ce6d98d8ed15302ea48",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "c882ba14b946a2ae8fb987c373ac7574",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "33bf3a68663cf98a3b96dbf13ee16396",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "e7240830050aecf37c07c652b321023a",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "390ce15689b47a5558440134b9a071a4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "41d311a605520fc7b8b9a980a79437a2",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "a72cb101a1d2c6fc462d6ed1c2af3daa",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "3ffe8296011d03b18dc3b9b225fa1fa6",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "257aa7b9bc4df55a70bdceb8fd2fa22a",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "de1e42992d4e297684379478be0e179f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "f38e6488b6da5df672075c7cf3be7b39",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "57ab42c9a7acc7ccf5c7670bef95e3b9",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-Quantum Confidentiality Readiness on AWS",
+   "hash": "8b17bbd4f6a0f653b2deadd28791ecae",
+   "heading": "Post-Quantum Confidentiality Readiness on AWS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Explore service-wise status and resources to strengthen security of data in transit against harvest…",
+   "hash": "72c2c5e98b2911798e3a824d3d646022",
+   "heading": "Post-Quantum Confidentiality Readiness on AWS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Migrating to PQC in AWS",
+   "hash": "82c32198510943cfe239d6ff72a9c3bb",
+   "heading": "Post-Quantum Confidentiality Readiness on AWS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Request a PQ migration consult",
+   "hash": "3e10ec665255daa235528144ded8a44a",
+   "heading": "Post-Quantum Confidentiality Readiness on AWS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Shared responsibility for post-quantum confidentiality",
+   "hash": "e2fdff3307bdd4009f8bff8e44a75830",
+   "heading": "Shared responsibility for post-quantum confidentiality",
+   "relevant": true
+  },
+  {
+   "excerpt": "Data in transit over an untrusted network could be recorded today and decrypted in the future when…",
+   "hash": "e947b7a133a88efda346c5b2db01f245",
+   "heading": "Shared responsibility for post-quantum confidentiality",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQ Key Exchange Support in AWS services",
+   "hash": "398cca9cbcef5f5aef30d53df2c352a3",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Service endpoint support is transparent for updated clients. For managed resources, you can opt-in…",
+   "hash": "f5c632b761acad55a523d71a7e205119",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Service Name Status of ML-KEM support for quantum-resistant confidentiality Shared Responsibility:…",
+   "hash": "ca7666776b24d9f41367ff82ad012776",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon API Gateway REST API endpoints can be configured with policies that prefer hybrid PQ key exc…",
+   "hash": "ebd304519a5fb2e7a31789f85e6dae57",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS App Config On the control plane, hybrid PQ key exchange launched in endpoints in commercial and…",
+   "hash": "026dfd5d8d999d3d17fc6eccbdacea8d",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Application Auto Scaling On the control plane, hybrid PQ key exchange launched in endpoints in…",
+   "hash": "a84ca3335ab1924de1e24dad151d59cc",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Application Migration Service On the control plane, hybrid PQ key exchange launched in endpoint…",
+   "hash": "aca53e930950b74a99065d73586a1795",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Application Recovery Controller (ARC) On the control plane, hybrid PQ key exchange launched…",
+   "hash": "b95338c845bbe2a39fc9d943fe00d762",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS AppSync On the control plane, hybrid PQ key exchange launched in endpoints in commercial and US…",
+   "hash": "6d0e1380f91ab90e60305b15be35e5a1",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Artifact Hybrid PQ key exchange available when accessing the service. Transparent. Customers mu…",
+   "hash": "5525e1ad5c72638789ae725a19e2e163",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Aurora MySQL TLS information for connections can be included in database logs. Review the la…",
+   "hash": "53eb0b6481dcb3e2ed36a8bc39df7211",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in commercial and US GovCloud regions.",
+   "hash": "07d4a934038f9a8f3f520bbdfc6e0d2d",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid PQ key exchange available to secure database communications",
+   "hash": "7efdd5dc23bb7a559428a3d448296367",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "For control plane - Transparent: Customers must update clients .",
+   "hash": "5589de5fc52c4b47ea7ac53420e72dc7",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "For database communication - Opt in: Customers must upgrade to at least MySQL version 8.4.8, and up…",
+   "hash": "af2853f7ad9e04dacef4b4b0bc916bbe",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Aurora PostgreSQL TLS information for connections can be included in database logs ( blog ).…",
+   "hash": "039f1c5682ee63b544e8f15155c7591b",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in commercial and US GovCloud regions.",
+   "hash": "07d4a934038f9a8f3f520bbdfc6e0d2d",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid PQ key exchange available to secure database communications",
+   "hash": "7efdd5dc23bb7a559428a3d448296367",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "For control plane - Transparent: Customers must update clients .",
+   "hash": "5589de5fc52c4b47ea7ac53420e72dc7",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "For database communications - Opt in: Customers must upgrade to at least PostgreSQL version 18, upd…",
+   "hash": "9cb7b9b366ed2ae7b3add8a77891e534",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Auto Scaling On the control plane, hybrid PQ key exchange launched in endpoints in commercial a…",
+   "hash": "1c449fdde8341f44f7a4073144498cbd",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS B2B Data Interchange On the control plane, hybrid PQ key exchange launched in endpoints in comm…",
+   "hash": "ce41b248b64e0913f14f36107ea5761c",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Backup On the control plane, hybrid PQ key exchange launched in endpoints in commercial and US…",
+   "hash": "0b4c7b93f9afb3d74354e23ef8a58565",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Certificate Manager (ACM) Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in comm…",
+   "hash": "2d98a714188bc24929b1029d6ee21d8e",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Classic Load Balancer (CLB) No PQC plan Customers should migrate to Elastic Load Balancer (ELB)…",
+   "hash": "5188adc405473847a1dead28376d96cf",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Clean Rooms AWS Clean Rooms ML On the control plane, hybrid PQ key exchange launched in endpoin…",
+   "hash": "e0ef6310bf035c60a3c90b89702ab317",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Client VPN Client VPN endpoints support hybrid PQ key exchange Transparent. Customers must upda…",
+   "hash": "2db6b3d14402c630af107459c2af6915",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Cloud Control API On the control plane, hybrid PQ key exchange launched in endpoints in commerc…",
+   "hash": "4b5cf06d785257842de1f73abaaa045c",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Cloud Directory On the control plane, hybrid PQ key exchange launched in endpoints in commer…",
+   "hash": "0b704f237d18f6f8bad7fd0ad1ab53d2",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Cloud Map On the control plane, hybrid PQ key exchange launched in endpoints in commercial and…",
+   "hash": "3fa37509360e5b08876432c977695d9b",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Cloud9 On the control plane, hybrid PQ key exchange launched in endpoints in commercial and US…",
+   "hash": "693f9cedca5aaf25ee0b8d9668c02ff8",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon CloudFront Transparent. No action needed by customers. End users should use updated web brow…",
+   "hash": "104ad6d3b4adc45968404337dfba7288",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Connections between TLS client and CloudFront POP prefer hybrid PQ key exchange.",
+   "hash": "fbe7040da5878c98586ab5cf866397cb",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Read the What's New post announcing automatically enabled support for hybrid PQ key exchange. Explo…",
+   "hash": "92952f69940239e3f1afeddff04508c8",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note: For client-to-edge connections, PQC support is available on all existing security policies by…",
+   "hash": "6bb5ebb02fa3338c840c7590f383101e",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS CloudFormation On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "724dffbbd8347d551f28e1b98fb41579",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS CloudHSM On the control plane, hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in…",
+   "hash": "aa6c27fb163a11026d164d4a33412da1",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "This row covers TLS security for data exchanged with public service endpoints.",
+   "hash": "b816f06635d01745ca6ac467c80ca0dc",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "On the data plane, HSM instances are accessed by your clients within your VPC, over a channel that…",
+   "hash": "767a4d8bb749c1bda98cf7d9f0d0a6fb",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "For details on algorithms and key types supported within CloudHSM for direct use by your workloads,…",
+   "hash": "3d90ca182b31477d5be5ccf09b0034ff",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon CloudSearch On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "6d365eb9c61142e11b1d2c94ca523153",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS CloudShell Hybrid PQ key exchange launched in endpoints in all available regions with FIPS as a…",
+   "hash": "8c64f836b677cdda30fc2f44574c3371",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS CloudTrail On the control plane, hybrid PQ key exchange launched in endpoints in commercial and…",
+   "hash": "fb7e8d989f2d6c065db0b5db8ead446e",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS CodeArtifact On the control plane, hybrid PQ key exchange launched in endpoints in commercial a…",
+   "hash": "e2836720c8444e67a2ddeaf3ad6889b9",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS CodeBuild Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in commercial and US Go…",
+   "hash": "e60847e5e71f43319cf536c0a1140286",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS CodeCommit AWS CodeConnections AWS CodeDeploy On the control plane, hybrid PQ key exchange laun…",
+   "hash": "43326006f3852f12262b949ff1cc5391",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS CodeGuru Profiler On the control plane, hybrid PQ key exchange launched in endpoints in commerc…",
+   "hash": "e369a3d68e0b71a3478de33f1d37804f",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS CodePipeline Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in commercial and US…",
+   "hash": "c41b6139e065dcc04ef18588f83004f1",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Cognito TLS policies that prefer hybrid PQ key exchange are available for custom user pool d…",
+   "hash": "8e2abc943e7a857eb982fb2ea1f1b6b2",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Comprehend On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "0e5a26e1e66fed7f53a8cf0c7af9ca24",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Config On the control plane, hybrid PQ key exchange launched in endpoints in commercial and US…",
+   "hash": "937571a580533fcdefa90cd3f06ed395",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Connect Health On the control plane, hybrid PQ key exchange launched in endpoints in commerc…",
+   "hash": "cc78a646580ccd46bf7a99d7a74de355",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Connect Customer On the control plane, hybrid PQ key exchange launched in endpoints in comme…",
+   "hash": "47fc69ea781cd13983e1843b55dc3348",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Control Tower Hybrid PQ key exchange launched in endpoints in commercial and US GovCloud region…",
+   "hash": "500d2c5e28967cf4361772d3cbf3f185",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Data Sync On the control plane, hybrid PQ key exchange launched in endpoints in commercial and…",
+   "hash": "e4d3b2afd4525da426b2c1848178f432",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Database Migration Service (DMS) On the control plane, hybrid PQ key exchange launched in endpo…",
+   "hash": "303f8c0eddf9e5d75b1f09006e7d25ff",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Deadline Cloud On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "503af26946612f4d6202a1df88479a5e",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Detective Hybrid PQ key exchange launched in endpoints in all available regions with FIPS as…",
+   "hash": "96a2c5683996310d4238a3f37d91eb12",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Device Farm On the control plane, hybrid PQ key exchange launched in endpoints in commercial an…",
+   "hash": "f3df9f05b6cb721fd6ec4cffdd95baf7",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Direct Connect Hybrid PQ key exchange launched in API endpoints. Transparent. Customers must en…",
+   "hash": "97cc52e074c49778a4d248441ad2a870",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon DocumentDB On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "7a3fc2ea1ed303b3d21b6aec1b024f7f",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Control plane: Transparent. Customers must update clients .",
+   "hash": "00abfd0964c54286b03e6e419312acc6",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Data plane: Opt-in. Customers must upgrade database to at least version 8.0.3, and update clients a…",
+   "hash": "ea3dcd6a8f12a6ddab948637a70c358a",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon DynamoDB DynamoDB KeySpaces DynamoDB Streams Transparent. Customers must update clients . Cl…",
+   "hash": "1b178f7758d021f7e7ad782604bbafc3",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid PQ key exchange launched in FIPS and non-FIPS endpoints, in commercial and US GovCloud regio…",
+   "hash": "3467189758b9db0c5436c10d060c1075",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note: Support in DynamoDB Accelerator is coming soon.",
+   "hash": "b4904691bbda49499b4eecec5156faea",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon EC2 Auto Scaling On the control plane, hybrid PQ key exchange launched in endpoints in comme…",
+   "hash": "d5cf53a372aaf4069994e4987530f037",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon EC2 Instance Connect On the control plane, hybrid PQ key exchange launched in endpoints in c…",
+   "hash": "d9b53b43681ef0895caf2df94338fd7e",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Elastic Container Service (ECS) On the control plane, hybrid PQ key exchange launched in end…",
+   "hash": "6a017a2cf3d57af277455df18b5d0393",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Elasticache On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "13291a763eeb51d47f3b9ea43ad341ed",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Elastic Block Store (Amazon EBS) On the control plane, hybrid PQ key exchange launched in en…",
+   "hash": "fc25b9a9b497f73825e8f05201f7adf5",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Elastic Container Registry (ECR) On the control plane, hybrid PQ key exchange launched in en…",
+   "hash": "18e227b5786b3b1d9ede4527f389a98f",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Elastic File System (EFS) On the control plane, hybrid PQ key exchange launched in endpoints…",
+   "hash": "c43b47862ff3a956fcf4d305c15c7164",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Elastic Load Balancing: Application Load Balancer ( ALB) TLS policies that prefer hybrid PQ key exc…",
+   "hash": "cbe4416c8af095c5086a035abceb0bc3",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Connection logs include keyExchange ( documentation )",
+   "hash": "693dae7c0413bf17ad06e68b81c02d1f",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "IAM condition keys support allowlist of PQ-ready SSL policies and denylist of legacy SSL policies (…",
+   "hash": "64ed7f6604e41371ebcb9b50f21bdbdf",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Read the What's New post announcing support for hybrid PQ-key exchange.",
+   "hash": "23d75b87912a6a1d680f5705b48e5478",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Explore Application Load Balancer (ALB) Documentation .",
+   "hash": "311dc61042cddb01b017ac139eb16412",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "This documentation also explains how the security policy that ALB applies to backend connections de…",
+   "hash": "14e222bddee2326a57dcb67ba02ca32e",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Elastic Load Balancing: Network Load Balancer (NLB) TLS policies that prefer hybrid PQ key exchange…",
+   "hash": "164aebcf7fb1dfa9feabaec0b04350e4",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Read the What's New post announcing support for hybrid PQ key exchange.",
+   "hash": "59bbd0017a2f557b51455c1ca8b9829b",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Explore Network Load Balancer (NLB) Documentation .",
+   "hash": "bdeedc9eda1d5b2e3eac0a043be5cbf8",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Elemental Inference On the control plane, hybrid PQ key exchange launched in endpoints in comme…",
+   "hash": "e66e77a15e50a6e2ebd5eb5ba568f98c",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Elemental MediaConnect On the control plane, hybrid PQ key exchange launched in endpoints in co…",
+   "hash": "1344eaf7f2fff4c546c1fe6abf61c6e3",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Elemental MediaStore On the control plane, hybrid PQ key exchange launched in endpoints in comm…",
+   "hash": "e1dc104a146f27ab58db24be853358bf",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS End User Messaging On the control plane, hybrid PQ key exchange launched in endpoints in commer…",
+   "hash": "b82b41184b076989c094fd80b3cf50ff",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Entity Resolution Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in all regions…",
+   "hash": "2dbcb4e3ac1138ad47489e870b00cc87",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon EventBridge On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "ce25654cca95648c1fad80f4c0e96c46",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Firewall Manager Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in commercial an…",
+   "hash": "2f5a301b12c02d2d6ece106897936d33",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Fraud Detector On the control plane, hybrid PQ key exchange launched in endpoints in commerc…",
+   "hash": "ada55de3ee109d8f9616963415b72e49",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon FSx On the control plane, hybrid PQ key exchange launched in endpoints in all available regi…",
+   "hash": "6bd027a7f936989519e6174c1da00c7f",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "On the control plane, hybrid PQ key exchange launched in endpoints in all available regions. Transp…",
+   "hash": "5a5065fd687fa99df30b28dc64c5ddc8",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon GameLift Server",
+   "hash": "be2da9795579a8597ff53213f7503fc9",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon GameLift Streams",
+   "hash": "a6d6cc6161125d83d83b2bdca68f0ce9",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Glacier On the control plane, hybrid PQ key exchange launched in endpoints in commercial and…",
+   "hash": "8c327b4be116c1294fda94af7880bda8",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Ground Station On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "83464f9d332516e49fca1b2e82153c3a",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Health On the control plane, hybrid PQ key exchange launched in endpoints in commercial and US…",
+   "hash": "d4886932dfe7b7de1d9328dde1c1a38e",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS HealthImaging On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "3008116116a2602b7caef5040ede64cc",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon HealthLake On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "cc459705adbec64f4795b37eb26db8ea",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS HealthOmics On the control plane, hybrid PQ key exchange launched in endpoints in commercial an…",
+   "hash": "93b9eef853c85c17262b45d502ff3757",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Identity and Access Management (IAM) Hybrid PQ key exchange launched in FIPS & non-FIPS endpoin…",
+   "hash": "480164e7efee9a73b2f912a3565fa3ed",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS IAM Identity Center Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in commercial…",
+   "hash": "e859c3565e8d2e03e4c9c72c60dac6a5",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS IAM Roles Anywhere (IAM RA) Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in co…",
+   "hash": "6144898c46e84c7d2903f3a3f0113f20",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Interactive Video Service (IVS) On the control plane, hybrid PQ key exchange launched in end…",
+   "hash": "6194a1a141c2794f483d68c94daf9990",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Invoicing On the control plane, hybrid PQ key exchange launched in endpoints in commercial and…",
+   "hash": "52f28bba6f9a3049d173d810a479fdc0",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Key Management Service (KMS) Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in c…",
+   "hash": "c959ab22617f1b0925c66bbd7af996c2",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Read the Launch blog , including in-depth performance analysis of hybrid PQ key exchange.",
+   "hash": "c059600eb48ddb5cccb1a000483cddae",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Refer to service documentation .",
+   "hash": "957c10cfc84ce3440a80b7c86088c309",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Explore the hands-on Builder Workshop",
+   "hash": "c6d4a3cd45cd275f6ee1f715f594063f",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note: This row covers TLS security for data exchanged with public service endpoints. For details on…",
+   "hash": "6d29b99fd988587d55b62d22115278de",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Keyspaces On the control plane, hybrid PQ key exchange launched in endpoints in commercial a…",
+   "hash": "ae5d4bd7a30a1f9fbb795a14a386f46d",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Kinesis Data Streams On the control plane, hybrid PQ key exchange launched in endpoints in c…",
+   "hash": "35639f2235dc956a13e0e1941a8fefb6",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Lightsail On the control plane, hybrid PQ key exchange launched in endpoints in commercial a…",
+   "hash": "6a05cc76946a4da0aadeb743981f95cd",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Lookout For Equipment On the control plane, hybrid PQ key exchange launched in endpoints in…",
+   "hash": "c43602a3d56812e90f7a94795dd824b0",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Machine Learning (ML) On the control plane, hybrid PQ key exchange launched in endpoints in…",
+   "hash": "6c29eff6d64e3c9daf1c67675654f7a8",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Macie On the control plane, hybrid PQ key exchange launched in endpoints in commercial and U…",
+   "hash": "842e3d4cb921b850176c57c6366d88c3",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Mainframe Modernization On the control plane, hybrid PQ key exchange launched in endpoints in c…",
+   "hash": "0ddea738839572194b376b02c05bda70",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Marketplace On the control plane, hybrid PQ key exchange launched in endpoints in commercial an…",
+   "hash": "1b04f5189baa75d4e8b544546337bc5d",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Managed Service for Apache Flink On the control plane, hybrid PQ key exchange launched in en…",
+   "hash": "4443aaa0a933f94c5f6b143c58114e6c",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Monitron On the control plane, hybrid PQ key exchange launched in endpoints in commercial an…",
+   "hash": "b56f13c7aeafa9782d1d6943717c9d37",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Network Firewall (NFW) Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in commerc…",
+   "hash": "d54b94dfdcfaa4a9c0413d60be205240",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Nova On the control plane, hybrid PQ key exchange launched in endpoints in commercial and US…",
+   "hash": "c86e88743ad974faff6f274a06d3652b",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon OpenSearch Service On the control plane, hybrid PQ key exchange launched in endpoints in com…",
+   "hash": "e7da3cfa4092720f7755eb7b59d3ff45",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Organizations On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "31386d528d3dc0490bc9743972f3da39",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Parallel Computing Service On the control plane, hybrid PQ key exchange launched in endpoints i…",
+   "hash": "4338f1242f6cfaaf943f637c24084abe",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Payment Cryptography (APC) Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in com…",
+   "hash": "f018d8ee135b03c6aa50687180065697",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Polly Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in commercial and US Gov…",
+   "hash": "169b15c4b682567501f0dc8c1cbf3e80",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Private Certificate Authority (Private CA) Hybrid PQ key exchange launched in FIPS & non-FIPS e…",
+   "hash": "1fdc23d9202d85139f908330c817ebb0",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Managed Service for Prometheus On the control plane, hybrid PQ key exchange launched in endp…",
+   "hash": "043d5fffce63601b6b21783b633bf157",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Q On the control plane, hybrid PQ key exchange launched in endpoints in commercial and US Go…",
+   "hash": "febcc20fa21272f1b21dbd6f182badb6",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Relational Database Service (RDS) for MariaDB Hybrid PQ key exchange available to secure dat…",
+   "hash": "08b3f02faefefeca3182352f34acee3c",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Relational Database Service (RDS) for MySQL Hybrid PQ key exchange available to secure datab…",
+   "hash": "5f85b72e36e6f87404a7a3305d0557d2",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Relational Database Service (RDS) for PostgreSQL Hybrid PQ key exchange available to secure…",
+   "hash": "bdd41d9994b0a7481d9973bf9d37fe3b",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Resilience Hub On the control plane, hybrid PQ key exchange launched in endpoints in available…",
+   "hash": "a240efcd86bb4f144d1eb7683af76581",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS RTB Fabric Hybrid PQ key exchange launched in available regions with FIPS as applicable . Trans…",
+   "hash": "9705137a032af8a471cc637b6ec12e5a",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Secrets Manager (ASM) Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in commerci…",
+   "hash": "1be93674cec4843d306f30c44a849fc9",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Read the Launch blog , including in-depth performance analysis of hybrid PQ key exchange.",
+   "hash": "c059600eb48ddb5cccb1a000483cddae",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note: As of April 2026, current versions of all caching clients including the Secrets Manager Agent…",
+   "hash": "13f69202a29981e56f5b68e7af263e3e",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Secure Token Service (STS) Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in com…",
+   "hash": "cceccbcee193c161428d5270c40c546e",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Security Incident Response Hybrid PQ key exchange launched in available regions with FIPS as ap…",
+   "hash": "49a4df62bd5e4f473ed4ee19ff6200bd",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Security Lake On the control plane, hybrid PQ key exchange launched in endpoints in commerci…",
+   "hash": "6929924828d067c1c47b17425419056b",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Service Catalog Hybrid PQ key exchange launched in available regions with FIPS as applicable. T…",
+   "hash": "4778939254b298aa44f54f3995a8c714",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Service Quotas On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "d6efc73c84fecd43764680f2ccbda51c",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon SimpleDB Hybrid PQ key exchange launched in available regions with FIPS as applicable . Tran…",
+   "hash": "24f84af6ac62f514856bc9c29f64bccd",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Simple Email Service (SES) On the control plane, hybrid PQ key exchange launched in endpoint…",
+   "hash": "fe73a0e250f57e4c4f65d106546d89ad",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Simple Notification Service (SNS) On the control plane, hybrid PQ key exchange launched in e…",
+   "hash": "3815b3cfc1e12814614a8d195f0ac1e5",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Simple Storage Service (S3) Hybrid PQ key exchange launched in FIPS & non-FIPS endpoints, in…",
+   "hash": "0955550c693c5e5f85f6d2491a5bc15a",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "CloudTrail events, through tlsDetails, provide TLS version, cipher suite, and key exchange.",
+   "hash": "b34dbc697b5f3fbe1b4a3f27b8a20f18",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Data plane logs include TLS version and ciphersuite, with key exchange coming soon.",
+   "hash": "fd4f3c6de1e3e4c9bfde4ffe3a769623",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "IAM condition keys support enforcing use of TLS to access buckets.",
+   "hash": "adf3b4ffd709efa6002864ae341b3f28",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Coverage includes regional S3, S3 Tables, S3 Express One Zone, S3 Vectors, and AWS PrivateLink for…",
+   "hash": "d1a5abb616f4bf62ff0589b2d8ad75ea",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Explore service documentation .",
+   "hash": "ebfbf3c3c6027a2e0db919cb87c638c3",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Simple Queue Service (SQS) On the control plane, hybrid PQ key exchange launched in endpoint…",
+   "hash": "35670ea1b51adb50b4c2fe115dc4cd6d",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Simple Workflow Service (SWF) On the control plane, hybrid PQ key exchange launched in endpo…",
+   "hash": "f46f42f36b779820345363bd72927151",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Site-to-Site VPN (S2S VPN) Tunnel encryption options include post-quantum algorithms. Opt-in. C…",
+   "hash": "a1336892a95298b35e10aae640344a51",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Snow Family On the control plane, hybrid PQ key exchange launched in endpoints in commercial an…",
+   "hash": "ae27ce9a28a55f1f9a5ccb5c0cbf7e90",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Textract On the control plane, hybrid PQ key exchange launched in endpoints in commercial an…",
+   "hash": "6c3d075c4ef3375a981910a085875cdf",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Transcribe On the control plane, hybrid PQ key exchange launched in endpoints in commercial…",
+   "hash": "888060634be52f3cb1dcc8280ec50140",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Transfer Family (SFTP domains) SFTP configurations that prefer ML-KEM are available for custome…",
+   "hash": "5c5515a4c01788d0a5d31034bf38fc36",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Read the blog post to understand how AWS Transfer Family supports post-quantum hybrid SFTP file tra…",
+   "hash": "628e27021025bce10844e2c345494717",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Refer to service documentation for in-depth guidance on upgrading your SFTP endpoint and clients th…",
+   "hash": "15a31b689cd66df022c1e0b7a1248de4",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Translate On the control plane, hybrid PQ key exchange launched in endpoints in commercial a…",
+   "hash": "e87b1be76b46241efc899738a16b7146",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Verified Permissions On the control plane, hybrid PQ key exchange launched in endpoints in c…",
+   "hash": "394bd2fad2b3a5a172880ff13e08327f",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Well Architected Tool Hybrid PQ key exchange launched in endpoints in commercial and US GovClou…",
+   "hash": "479fd8947f715c6bb624156e8092b1ad",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS Wickr On the control plane, hybrid PQ key exchange launched in endpoints in commercial and US G…",
+   "hash": "da3d03d13212f50c08c3ece03bc72a38",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Workdocs On the control plane, hybrid PQ key exchange launched in endpoints in commercial an…",
+   "hash": "0c7c6ceb8c5797ce754815c1910f4573",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Workmail On the control plane, hybrid PQ key exchange launched in endpoints in commercial an…",
+   "hash": "f7b420c9c0d575f3909967f927067317",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Amazon Workspaces Amazon Workspaces Applications Amazon Workspaces Thin Client On the control plane…",
+   "hash": "4c74a87872cdc2eceea21ffc1c100547",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS X-Ray On the control plane, hybrid PQ key exchange launched in endpoints in commercial and US G…",
+   "hash": "66b026db329c99852c7038184c27cf28",
+   "heading": "PQ Key Exchange Support in AWS services",
+   "relevant": true
+  },
+  {
+   "excerpt": "Learn More about Migrating to PQC",
+   "hash": "eb64a03e315a6ff5d69a2a03700c4e5b",
+   "heading": "Learn More about Migrating to PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "To explore resources on your migration to PQC, visit PQC Migration Strategies or Contact Us .",
+   "hash": "4944a44fc3eb5bb1ef4b91b400d86a3d",
+   "heading": "Learn More about Migrating to PQC",
+   "relevant": true
+  }
+ ],
+ "etag": null,
+ "extractor_version": 2,
+ "last_modified": "Tue, 22 Dec 2026 16:35:39 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/"
+}
