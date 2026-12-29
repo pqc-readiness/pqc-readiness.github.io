@@ -258,6 +258,16 @@ def test_aws_pages_are_read_from_their_own_container():
     assert [b["text"] for b in docs.extract_blocks(html)] == ["TLS", "Supports X25519MLKEM768."]
 
 
+def test_a_small_article_does_not_hide_the_page():
+    bio = "<article><p>The author writes about TLS.</p></article>"
+    body = "<h1>TLS</h1><p>Supports X25519MLKEM768.</p>" + "<p>More about hybrid key exchange.</p>" * 20
+    texts = [b["text"] for b in docs.extract_blocks(f"<body><main>{body}{bio}</main></body>")]
+    assert "Supports X25519MLKEM768." in texts
+    # An article that holds the page's text still wins over the menus around it.
+    texts = [b["text"] for b in docs.extract_blocks(f"<body><main><p>Menu for TLS.</p><article>{body}</article></main></body>")]
+    assert "Supports X25519MLKEM768." in texts and "Menu for TLS." not in texts
+
+
 def test_notes_and_hidden_tabs_are_read_and_menus_are_not():
     html = page().replace("Costs vary.</p>", '''Costs vary.</p><aside aria-label="Note"><p>Hybrid key exchange is generally available.</p></aside>
         <section role="tabpanel" hidden><p>Set the minimum to TLS 1.2 with the CLI.</p></section>

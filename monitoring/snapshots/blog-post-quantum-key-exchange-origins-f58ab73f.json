@@ -1,0 +1,307 @@
+{
+ "blocks": [
+  {
+   "excerpt": "If this week's NSA advisory sent you looking at your post-quantum plans, here is the short version:…",
+   "hash": "90385ec51b0320eaa55bddb5b4f61925",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "f2567922e2b750f8f042c2659c129453",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "For most customers, PQC is already enabled on your Fastly service.",
+   "hash": "1e212e102ac8f672afe125aff56966db",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "We also support PQC connections back to your origins. This is enabled by default in Compute and is…",
+   "hash": "31106bf2c3dd2391b245fd1b3b82741b",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "The NSA advisory is aimed at National Security Systems, but the threat applies to everyone: encrypt…",
+   "hash": "a9ea12a687370eff9f4d4244fbd4868f",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "What Does ML-KEM Support from Fastly Enable?",
+   "hash": "aff5d64f65eb26ae6ccf2265a1a9f7b6",
+   "heading": "What Does ML-KEM Support from Fastly Enable?",
+   "relevant": true
+  },
+  {
+   "excerpt": "When turned on for a CDN backend, Fastly offers hybrid X25519MLKEM768 key exchange over TLS 1.3 con…",
+   "hash": "5e527cd7153ce020a4e718995d0227de",
+   "heading": "What Does ML-KEM Support from Fastly Enable?",
+   "relevant": true
+  },
+  {
+   "excerpt": "A few practical details to keep in mind:",
+   "hash": "c23388b09ac95170319fb431669592b4",
+   "heading": "What Does ML-KEM Support from Fastly Enable?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Origin compatibility: Your origin must support TLS 1.3 and X25519MLKEM768 (this also supports stric…",
+   "hash": "b958328376aebf637c3accb6d5b1075a",
+   "heading": "What Does ML-KEM Support from Fastly Enable?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid offer, not strict enforcement: This setting offers post-quantum key exchange when negotiatin…",
+   "hash": "ef9c75ca1233d0be2b932d2d23c11aa4",
+   "heading": "What Does ML-KEM Support from Fastly Enable?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Delivery-specific: This setting applies to delivery services, as Compute services already use post-…",
+   "hash": "e803da98a3647cbf2c496f7f82dd1096",
+   "heading": "What Does ML-KEM Support from Fastly Enable?",
+   "relevant": true
+  },
+  {
+   "excerpt": "How to Turn ML-KEM Support On",
+   "hash": "1179951da5a92dbb491246a22e107bb0",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Choose the method that matches how you manage your delivery backends:",
+   "hash": "189d029769b2cd5fc18146d1cc76fcce",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "In the Fastly Control Panel",
+   "hash": "021f3f15ef735e7bbc859b19f1c9a677",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Clone your delivery service configuration to an editable version.",
+   "hash": "b5102c36a51d5a997fd6aaa671f74e06",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Go to Origins → Hosts → Edit host → TLS → Advanced TLS options",
+   "hash": "d401b9506d810b56656e4714b99c23a1",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Ensure the MAX TLS version is 1.3.",
+   "hash": "aa34466d8821e56244f335d6ed3a5634",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Set Enable post-quantum key exchange explicitly to Yes .",
+   "hash": "391924ed4f09bd708824af0c71f0db86",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Save and activate your service version, repeating for each relevant origin. (See Working with hosts…",
+   "hash": "efe3ebb0c4d2c29d97ecd53ac72c424f",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Using the API",
+   "hash": "ef9fd1fa9d8078fccae4e7e5007cbd4f",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "On an editable service version, update each applicable TLS-enabled backend with ssl_enable_pq_kex s…",
+   "hash": "d6ce1e124c1356de237c06de5c28b575",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Copied!",
+   "hash": "fcf40a4b66a7d74482d4596fbdc5e4eb",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "curl --request PUT \\ \"https://api.fastly.com/service/SERVICE_ID/version/VERSION/backend/BACKEND_NAM…",
+   "hash": "5aa2d3cedb5a43ac46435743fb204c35",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "2. Replace the placeholders with your service ID, editable version number, and URL-encoded backend…",
+   "hash": "8163e334a982fca992d8435ddb2881be",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "3. Review the updated configuration and activate the service version to apply the change. See the B…",
+   "hash": "33b25b30df05ce8e67f8538fafb38387",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "In VCL If you already define your backends in custom VCL, add this property inside each applicable…",
+   "hash": "bf5c1a1625bdc563fbc0b2e8c2dc44ad",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Copied!",
+   "hash": "fcf40a4b66a7d74482d4596fbdc5e4eb",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": ".ssl_enable_pq_kex = yes;",
+   "hash": "74dad6423d8bf8da41e2753d65185160",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note: Enabling the setting in the UI generates this exact VCL property under the hood, so you can i…",
+   "hash": "b074e759a660ec64f6f9724732e25087",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "As with any TLS change, we recommend enabling this on a single origin first, confirming connectivit…",
+   "hash": "42da50493e87b1218526c631b66a5ed0",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "For CLI",
+   "hash": "fd811c845c97c4ae2b30810f7c70d1da",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Copied!",
+   "hash": "fcf40a4b66a7d74482d4596fbdc5e4eb",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "fastly service backend update \\ --service-id SERVICE_ID \\ --version VERSION \\ --name BACKEND_NAME \\…",
+   "hash": "c695d09dda8a682477a62b08ac60a09f",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "If the version is active, add --autoclone so the CLI clones it into a new draft version. Then activ…",
+   "hash": "92dbd34bfa8db30bbc6da35920c3cd62",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "For a new backend, the same flag goes on create:",
+   "hash": "11995966fc2d6f1d1a4c154d3c8a576c",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Copied!",
+   "hash": "fcf40a4b66a7d74482d4596fbdc5e4eb",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "fastly service backend create \\ --service-id SERVICE_ID \\ --version VERSION \\ --name BACKEND_NAME \\…",
+   "hash": "5af1ea58e64e3ce0953f96c1d46071bf",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Links:",
+   "hash": "73669725bc1c8a5110569996114f42dd",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "https://github.com/fastly/cli",
+   "hash": "e7a8ac4bea2c907130635730035e7739",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "https://www.fastly.com/documentation/reference/cli/service/backend/create/",
+   "hash": "3e5b702aad9b7ef1192bd9d505b7d9b9",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "For Terraform",
+   "hash": "48d8750f5af551728b0976eb6d44509b",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "The attribute ssl_enable_pq_kex sits inside the backend block of fastly_service_vcl .",
+   "hash": "cad8ce6794a0e87ddb36ee89542ec6c7",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Copied!",
+   "hash": "fcf40a4b66a7d74482d4596fbdc5e4eb",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "backend { name = \"BACKEND_NAME\" address = \"origin.example.com\" port = 443 use_ssl = true ssl_cert_h…",
+   "hash": "78eb46115600b06e7f5ba7c4361f3294",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note: The value \"true\" is quoted because it's a string that can also be set to \"default\" although a…",
+   "hash": "c947e7ca84569df6dab5383641f619ae",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "Links:",
+   "hash": "73669725bc1c8a5110569996114f42dd",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "https://github.com/fastly/terraform-provider-fastly",
+   "hash": "2349e2910fccf4895407e0329b8f3414",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "excerpt": "https://registry.terraform.io/providers/fastly/fastly/latest/docs/resources/service_vcl#ssl_enable_…",
+   "hash": "2178df67291cb5737c3fdacdca485302",
+   "heading": "How to Turn ML-KEM Support On",
+   "relevant": true
+  },
+  {
+   "hash": "009d127c67c06c922bb65da6a239c19d",
+   "heading": "Future Plans",
+   "relevant": false
+  },
+  {
+   "excerpt": "Fastly is planning to support Merkle Tree Certificates (MTCs) in the future. This is the next big s…",
+   "hash": "929847414498943995da938ef7a30754",
+   "heading": "Future Plans",
+   "relevant": true
+  }
+ ],
+ "etag": "\"9dda4f63bfb5cc6bf1bbb2e589a3f6b4\"",
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://www.fastly.com/blog/post-quantum-key-exchange-origins"
+}

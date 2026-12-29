@@ -1,0 +1,188 @@
+{
+ "blocks": [
+  {
+   "excerpt": "To protect your data and address the privacy and security goals, Akamai uses Post Quantum Cryptogra…",
+   "hash": "f981bc74518f316a37daa7878ba54a0b",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "41774367ac2344e709024c6556e8a16f",
+   "heading": "How it works",
+   "relevant": false
+  },
+  {
+   "excerpt": "The Post Quantum Cryptography to Origin behavior allows you to manage Post Quantum Cryptography (PQ…",
+   "hash": "a93a5060b940c0112ab91845ca0a89d2",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "hash": "9d5003232d270b0626cf3744bac08c26",
+   "heading": "How it works",
+   "relevant": false
+  },
+  {
+   "excerpt": "To use Post Quantum Cryptography to Origin, your Origin TLS version needs transport layer security…",
+   "hash": "fc100dc038c4db6f76783d507a9c5a7c",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post Quantum Cryptography (PQC) to Origin supports both Enhanced TLS and Standard TLS hostnames.",
+   "hash": "10af943bbb850eb4ed9dff7e42a6a027",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "hash": "fd7a11d6f942d80695e90085f5506e69",
+   "heading": "How it works",
+   "relevant": false
+  },
+  {
+   "hash": "277d648b7bd09fd1ec5498019b63ecb2",
+   "heading": "How it works",
+   "relevant": false
+  },
+  {
+   "excerpt": "With Post Quantum Cryptography to Origin enabled, connections to origins that don't support PQC tra…",
+   "hash": "505d7d2af9fd0de1f5d148b5568166b8",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "hash": "5b8a8b56dada6ce7567442b4935298df",
+   "heading": "How it works",
+   "relevant": false
+  },
+  {
+   "excerpt": "Enabling or disabling PQC under a match doesn’t cause Akamai servers to close existing persistent c…",
+   "hash": "957b21bf070be244cb76230a9825be7b",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "hash": "6b43005017990f0df49e33f98f3d2cfc",
+   "heading": "How it works",
+   "relevant": false
+  },
+  {
+   "excerpt": "An origin can simultaneously have PCONNs that perform PQC key exchange and PCONNs that don't.",
+   "hash": "91019eba033a4e964cf9a24b7eec2f36",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "excerpt": "If no existing PCONN is available, the match’s PQC status will be honored for new requests.",
+   "hash": "7cc62673d2f2d801d993b64e1cf0788c",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "excerpt": "Given the rules above, a property may set PQC off in the default rule and enable PQC under a match…",
+   "hash": "1fef5a39aee51f41798c82957c4c72b1",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "excerpt": "Key share without PQC",
+   "hash": "094a89e73a1407ff7d8887b8abe98868",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "excerpt": "In a default TLS 1.3 handshake without PQC, the ClientHello message includes the classic, X25519 ke…",
+   "hash": "e1a07bf421f291059bad8c041e335cd0",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "excerpt": "Key share with PQC enabled",
+   "hash": "64855a39c9285d69c425941638db1711",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "excerpt": "Enabling Post Quantum Cryptography to Origin turns on PQC and instructs Akamai to immediately inclu…",
+   "hash": "6cbb5709d26dc8a3333f479a11cfee4c",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "hash": "cfb58ea0ec1298c22b8ed029d7732390",
+   "heading": "Features and options",
+   "relevant": false
+  },
+  {
+   "hash": "7bd3817b2642971a5f90f07c56e9a276",
+   "heading": "Features and options",
+   "relevant": false
+  },
+  {
+   "excerpt": "Enable Enables the Post Quantum Cryptography to Origin behavior, enhancing security with your origi…",
+   "hash": "65de91f21038443661b83fae01a14973",
+   "heading": "Features and options",
+   "relevant": true
+  },
+  {
+   "hash": "da31012c40330e7e21538e7dd57503b1",
+   "heading": "Implementation",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post Quantum Cryptography (PQC) to Origin is disabled by default. To enable PQC to Origin for eithe…",
+   "hash": "578b1a4a8b7bd6ff270cb45509c0e121",
+   "heading": "Implementation",
+   "relevant": true
+  },
+  {
+   "hash": "79ea41e19e974bc09e2994297a05635d",
+   "heading": "Persistent connections",
+   "relevant": false
+  },
+  {
+   "excerpt": "Changing the value of Post Quantum Cryptography to Origin doesn’t impact existing persistent connec…",
+   "hash": "73c234359ad104f6fc3a60abb94be066",
+   "heading": "Persistent connections",
+   "relevant": true
+  },
+  {
+   "excerpt": "After changing the status of the behavior, any new connections start to adopt the new behavior stat…",
+   "hash": "ad1bfd433d6ba3b2ad470e4d8915601c",
+   "heading": "Persistent connections",
+   "relevant": true
+  },
+  {
+   "hash": "1b3b8eea9dd70e294f952ddce13aeb42",
+   "heading": "Origin control over TLS negotiation",
+   "relevant": false
+  },
+  {
+   "excerpt": "While the Post Quantum Cryptography to Origin behavior allows Akamai to offer key exchange options,…",
+   "hash": "23656bdf0e36e08f175bd7133e1801fd",
+   "heading": "Origin control over TLS negotiation",
+   "relevant": true
+  },
+  {
+   "excerpt": "With PQC enabled, Akamai includes key exchange options, such as X25519MLKEM768, in the ClientHello…",
+   "hash": "0d15f08ba3e9ea10499d217510c70fa4",
+   "heading": "Origin control over TLS negotiation",
+   "relevant": true
+  },
+  {
+   "hash": "d5bc0890337abba68943661ee69d764d",
+   "heading": "Origin control over TLS negotiation",
+   "relevant": false
+  },
+  {
+   "hash": "0c5ff7411d90d885fd89e127a4de5439",
+   "heading": "Origin control over TLS negotiation",
+   "relevant": false
+  }
+ ],
+ "etag": "W/\"a3bda-CtNA1LIOJi5Tt9k1qJyiOmmUBw8\"",
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://techdocs.akamai.com/property-mgr/docs/pqc-origin"
+}

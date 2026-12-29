@@ -34,7 +34,7 @@ Corrections and new services are welcome. Accuracy matters more than coverage: a
 
 Look for issues labeled **good first issue**, or pick one of these:
 
-- Review one record against its pages and add your GitHub username as `reviewed_by` and the date as `reviewed_on`.
+- Review one record against its pages. Use **Review this record** on its page, or [edit the file yourself](docs/contributing.md#review-a-record).
 - Re-check a record marked "check due".
 - Fix a link that moved.
 - Check whether a "not publicly confirmed" service now has a page that confirms it.

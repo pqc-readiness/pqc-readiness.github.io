@@ -1,0 +1,20 @@
+{
+ "blocks": [
+  {
+   "hash": "c889e8efd54d26bebefa426b53a21b8d",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "The Post Quantum Cryptography (PQC) to Origin and Post Quantum Cryptography (PQC) Client to Edge be…",
+   "hash": "9803e57de1aa2c55e93aa083c1bae527",
+   "heading": "",
+   "relevant": true
+  }
+ ],
+ "etag": "W/\"61920-1+Qg/GHAhUP45EvniUIQFPMik2U\"",
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://techdocs.akamai.com/property-mgr/changelog/aug-13-2026-post-quantum-cryptography-support-for-standard-tls"
+}

@@ -2,6 +2,10 @@
   "format_version": "1.0",
   "publishers": [
     {
+      "id": "akamai",
+      "name": "Akamai"
+    },
+    {
       "id": "aws",
       "name": "AWS"
     },
@@ -10,12 +14,28 @@
       "name": "Cloudflare"
     },
     {
+      "id": "fastly",
+      "name": "Fastly"
+    },
+    {
       "id": "google-cloud",
       "name": "Google Cloud"
     },
     {
+      "id": "ibm-cloud",
+      "name": "IBM Cloud"
+    },
+    {
       "id": "azure",
       "name": "Microsoft Azure"
+    },
+    {
+      "id": "oracle-cloud",
+      "name": "Oracle Cloud"
+    },
+    {
+      "id": "palo-alto-networks",
+      "name": "Palo Alto Networks"
     },
     {
       "id": "standards",
@@ -27,79 +47,121 @@
       "id": "aws-security-blog",
       "name": "AWS Security Blog",
       "publisher": "aws",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
     },
     {
       "id": "aws-security-blog-latest",
       "name": "AWS Security Blog (latest posts)",
       "publisher": "aws",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
     },
     {
       "id": "aws-whats-new",
       "name": "AWS What's New",
       "publisher": "aws",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
     },
     {
       "id": "azure-updates",
       "name": "Azure updates",
       "publisher": "azure",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
     },
     {
       "id": "microsoft-security-blog",
       "name": "Microsoft Security Blog",
       "publisher": "azure",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
     },
     {
       "id": "cloudflare-blog",
       "name": "Cloudflare Blog",
       "publisher": "cloudflare",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
     },
     {
       "id": "cloudflare-changelog",
       "name": "Cloudflare changelog",
       "publisher": "cloudflare",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
     },
     {
       "id": "google-cloud-blog",
       "name": "Google Cloud security blog",
       "publisher": "google-cloud",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
     },
     {
       "id": "google-security-blog",
       "name": "Google Security Blog",
       "publisher": "google-cloud",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
     },
     {
       "id": "google-safety-blog",
       "name": "Google safety and security blog",
       "publisher": "google-cloud",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
+    },
+    {
+      "id": "akamai-blog",
+      "name": "Akamai Blog",
+      "publisher": "akamai",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "id": "akamai-property-manager",
+      "name": "Akamai Property Manager changelog",
+      "publisher": "akamai",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "id": "fastly-blog",
+      "name": "Fastly Blog",
+      "publisher": "fastly",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "id": "ibm-newsroom",
+      "name": "IBM Newsroom",
+      "publisher": "ibm-cloud",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "id": "ibm-research",
+      "name": "IBM Research",
+      "publisher": "ibm-cloud",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "id": "oracle-news",
+      "name": "Oracle News",
+      "publisher": "oracle-cloud",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "id": "palo-alto-networks-blog",
+      "name": "Palo Alto Networks Blog",
+      "publisher": "palo-alto-networks",
+      "last_checked": "2026-12-29"
     },
     {
       "id": "nist-news",
       "name": "NIST",
       "publisher": "standards",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
     },
     {
       "id": "ietf-blog",
       "name": "IETF Blog",
       "publisher": "standards",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
     },
     {
       "id": "uk-ncsc",
       "name": "UK National Cyber Security Centre",
       "publisher": "standards",
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-29"
     }
   ],
   "items": [
@@ -108,6 +170,12 @@
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
       "published": "2026-12-22",
       "source": "aws-whats-new"
+    },
+    {
+      "title": "NSPM-19 and Beyond: The PQC Clock Is Ticking for Public Sector",
+      "url": "https://www.akamai.com/blog/security/2026/dec/nspm-19-pqc-clock-ticking-public-sector",
+      "published": "2026-12-22",
+      "source": "akamai-blog"
     },
     {
       "title": "Accelerating the transition to stronger cryptography",
@@ -140,10 +208,22 @@
       "source": "cloudflare-changelog"
     },
     {
+      "title": "AI Hype, the Race to Post-Quantum, and Predictions for 2027",
+      "url": "https://www.fastly.com/blog/ai-hype-race-to-post-quantum-predictions-for-2027/",
+      "published": "2026-12-16",
+      "source": "fastly-blog"
+    },
+    {
       "title": "AWS Continuum for penetration testing now includes post-quantum TLS checks",
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-pq-tls-checks/",
       "published": "2026-12-16",
       "source": "aws-whats-new"
+    },
+    {
+      "title": "Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography",
+      "url": "https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/",
+      "published": "2026-12-16",
+      "source": "palo-alto-networks-blog"
     },
     {
       "title": "Supporting the UK through the migration to post-quantum cryptography",
@@ -162,6 +242,18 @@
       "url": "https://blog.cloudflare.com/pq-your-domain/",
       "published": "2026-12-11",
       "source": "cloudflare-blog"
+    },
+    {
+      "title": "Beyond Post-Quantum: Reducing Your Exposure to Today’s Weak Cryptography",
+      "url": "https://www.akamai.com/blog/security/2026/dec/beyond-post-quantum-reducing-exposure-weak-cryptography",
+      "published": "2026-12-11",
+      "source": "akamai-blog"
+    },
+    {
+      "title": "IBM Accelerates Efforts to Help Businesses and Governments Transition to Post-Quantum Cryptography",
+      "url": "https://newsroom.ibm.com/2026-12-07-ibm-accelerates-efforts-to-help-businesses-and-governments-transition-to-post-quantum-cryptography",
+      "published": "2026-12-07",
+      "source": "ibm-newsroom"
     },
     {
       "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
@@ -188,10 +280,34 @@
       "source": "uk-ncsc"
     },
     {
+      "title": "End-to-End Post Quantum",
+      "url": "https://www.fastly.com/blog/post-quantum-key-exchange-origins/",
+      "published": "2026-12-03",
+      "source": "fastly-blog"
+    },
+    {
+      "title": "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today",
+      "url": "https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today",
+      "published": "2026-12-03",
+      "source": "ibm-newsroom"
+    },
+    {
       "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
       "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
       "published": "2026-12-03",
       "source": "google-cloud-blog"
+    },
+    {
+      "title": "Post-Quantum Cryptography: Move Calmly, with Urgency",
+      "url": "https://www.akamai.com/blog/security/2026/dec/post-quantum-cryptography-move-calmly-with-urgency",
+      "published": "2026-12-03",
+      "source": "akamai-blog"
+    },
+    {
+      "title": "Post-Quantum Readiness: What Akamai Has Deployed and Where to Start",
+      "url": "https://www.akamai.com/blog/security/2026/dec/post-quantum-readiness-akamai-deployment",
+      "published": "2026-12-03",
+      "source": "akamai-blog"
     },
     {
       "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
@@ -222,6 +338,12 @@
       "url": "https://blog.cloudflare.com/pq-is-still-safe/",
       "published": "2026-12-01",
       "source": "cloudflare-blog"
+    },
+    {
+      "title": "What Anthropic’s new research means for PQC",
+      "url": "https://research.ibm.com/blog/anthropic-pqc-security?utm_medium=rss&utm_source=rss",
+      "published": "2026-12-01",
+      "source": "ibm-research"
     },
     {
       "title": "Make post-quantum cryptography updates routine with AWS-LC",
@@ -326,6 +448,18 @@
       "source": "cloudflare-changelog"
     },
     {
+      "title": "Future-Proofing the Internet: Akamai Achieves End-to-End PQC",
+      "url": "https://www.akamai.com/blog/security/2026/aug/future-proofing-internet-akamai-achieves-end-to-end-pqc",
+      "published": "2026-08-19",
+      "source": "akamai-blog"
+    },
+    {
+      "title": "Aug 13, 2026 - Post Quantum Cryptography support for Standard TLS",
+      "url": "https://techdocs.akamai.com/property-mgr/changelog/aug-13-2026-post-quantum-cryptography-support-for-standard-tls",
+      "published": "2026-08-18",
+      "source": "akamai-property-manager"
+    },
+    {
       "title": "Email security - Post-quantum key exchange for MX deployments",
       "url": "https://developers.cloudflare.com/changelog/post/2026-08-17-post-quantum-key-exchange-mx/",
       "published": "2026-08-17",
@@ -336,6 +470,18 @@
       "url": "https://blog.cloudflare.com/post-quantum-authentication-to-origins/",
       "published": "2026-07-29",
       "source": "cloudflare-blog"
+    },
+    {
+      "title": "PQC Migration Now Has a Deadline. Does Your DNS Estate?",
+      "url": "https://www.akamai.com/blog/security/2026/jul/pqc-migration-deadline-dns-estate",
+      "published": "2026-07-23",
+      "source": "akamai-blog"
+    },
+    {
+      "title": "Post-Quantum Cryptography: What’s Next for Edge Security",
+      "url": "https://www.akamai.com/blog/security/2026/jul/post-quantum-cryptography-whats-next-edge-security",
+      "published": "2026-07-15",
+      "source": "akamai-blog"
     },
     {
       "title": "Why we cannot wait for better post-quantum signature algorithms",
@@ -390,6 +536,12 @@
       "url": "https://security.googleblog.com/2026/03/post-quantum-cryptography-in-android.html",
       "published": "2026-03-25",
       "source": "google-security-blog"
+    },
+    {
+      "title": "Post-Quantum Cryptography Beyond TLS: Remain Quantum Safe",
+      "url": "https://www.akamai.com/blog/security/2026/mar/post-quantum-cryptography-beyond-tls",
+      "published": "2026-03-02",
+      "source": "akamai-blog"
     },
     {
       "title": "Bringing more transparency to post-quantum usage, encrypted messaging, and routing security",

@@ -1,3 +1,4 @@
+import { minimumVersions } from './catalog'
 import { hopName, scopeRows } from './components'
 import { matchingCapabilities, type Filters } from './filters'
 import type { Capability, Catalog, ServiceRecord } from './types'
@@ -16,6 +17,7 @@ export function csvCell(value: string): string {
 const COLUMNS = [
   'provider', 'service_id', 'service', 'category', 'capability', 'type', 'hybrid_pqc', 'status', 'evidence_status', 'connection', 'coverage', 'detail',
   'protocol', 'algorithms', 'sources', 'oldest_source_check', 'human_review', 'reviewed_by', 'reviewed_on', 'catalog_version',
+  'minimum_versions', 'platforms',
 ] as const
 
 function capabilityRows(record: ServiceRecord, cap: Capability, provider: string, version: string): string[][] {
@@ -28,6 +30,7 @@ function capabilityRows(record: ServiceRecord, cap: Capability, provider: string
     connection && hopName(connection), cap.pqc_relevance !== 'hybrid_pqc' && label === 'Covered' ? 'Supported' : label, detail,
     [cap.protocol, cap.protocol_version].filter(Boolean).join(' '), cap.algorithms.map(({ name }) => name).join('; '), sources.map(({ url }) => url).join(' '), checks[0] ?? '',
     record.derived.review_state, record.verification.reviewed_by ?? '', record.verification.reviewed_on ?? '', version,
+    minimumVersions(cap).join('; '), (cap.applies_to?.platforms ?? []).join('; '),
   ])
 }
 

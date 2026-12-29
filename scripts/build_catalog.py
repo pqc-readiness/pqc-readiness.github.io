@@ -19,7 +19,7 @@ from update_news import ITEMS_PATH, NewsError, load_news
 from update_news import render as render_news
 
 DEFAULT_OUTPUT = ROOT / "dashboard" / "public" / "catalog.json"
-FORMAT_VERSION = "2.1"
+FORMAT_VERSION = "2.2"
 
 
 def build_service(record: dict[str, Any]) -> dict[str, Any]:
@@ -58,7 +58,7 @@ def build_summary(services: list[dict[str, Any]]) -> dict[str, Any]:
         "oldest_checked": checked[0] if checked else None,
         "last_verified": dates[-1] if dates else None,
         "oldest_verified": dates[0] if dates else None,
-        "providers": [{"id": key, "name": name} for key, name in sorted(PROVIDERS.items(), key=lambda p: p[1]) if key in used],
+        "providers": [{"id": key, "name": name} for key, name in sorted(PROVIDERS.items(), key=lambda p: p[1].lower()) if key in used],
         "categories": sorted({service["service"]["category"] for service in services}),
     }
 

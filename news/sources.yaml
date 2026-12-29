@@ -67,6 +67,48 @@ sources:
     url: https://blog.google/technology/safety-security/rss/
     match: title
     hosts: [blog.google]
+  - id: akamai-blog
+    name: Akamai Blog
+    publisher: akamai
+    url: https://feeds.feedburner.com/akamai/blog # Akamai publishes its blog feed here; links must still point to akamai.com
+    match: title
+    hosts: [www.akamai.com]
+  - id: akamai-property-manager
+    name: Akamai Property Manager changelog
+    publisher: akamai
+    url: https://techdocs.akamai.com/property-mgr/changelog.rss
+    match: title
+    hosts: [techdocs.akamai.com]
+  - id: fastly-blog
+    name: Fastly Blog
+    publisher: fastly
+    url: https://www.fastly.com/blog_rss.xml
+    match: text
+    hosts: [www.fastly.com]
+  - id: ibm-newsroom
+    name: IBM Newsroom
+    publisher: ibm-cloud
+    url: https://newsroom.ibm.com/announcements?pagetemplate=rss
+    match: title
+    hosts: [newsroom.ibm.com]
+  - id: ibm-research
+    name: IBM Research
+    publisher: ibm-cloud
+    url: https://research.ibm.com/rss
+    match: title
+    hosts: [research.ibm.com]
+  - id: oracle-news
+    name: Oracle News
+    publisher: oracle-cloud
+    url: https://www.oracle.com/corporate/press/rss/rss-pr.xml # the Oracle blog feeds refuse automated requests
+    match: title
+    hosts: [www.oracle.com]
+  - id: palo-alto-networks-blog
+    name: Palo Alto Networks Blog
+    publisher: palo-alto-networks
+    url: https://www.paloaltonetworks.com/blog/feed/
+    match: title
+    hosts: [www.paloaltonetworks.com]
   - id: nist-news
     name: NIST
     publisher: standards

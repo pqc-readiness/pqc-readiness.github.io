@@ -15,13 +15,14 @@ describe('overview', () => {
     expect(screen.getByRole('link', { name: new RegExp(`^${unconfirmed} ?Not Publicly Confirmed.*does not mean unsupported`) })).toBeTruthy()
     // Each provider row states the same totals as its records and opens its services.
     const summary = within(screen.getByRole('region', { name: 'Connections by provider' }))
+    expect(catalog.summary.providers.slice(0, 2).map(({ name }) => name)).toEqual(['Akamai', 'AWS'])
     expect(within(summary.getAllByRole('list')[0]!).getAllByRole('link')).toHaveLength(catalog.summary.providers.length)
     for (const { id, name } of catalog.summary.providers) {
       const scopes = catalog.services.filter((s) => s.service.provider === id).map((s) => hybridCapability(s).connection_scope)
       const total = (key: 'supported' | 'not_covered' | 'not_verified') => scopes.reduce((sum, scope) => sum + scope[key].length, 0)
       const [covered, not, unverified] = [total('supported'), total('not_covered'), total('not_verified')]
       const row = summary.getByRole('link', { name: new RegExp(`^${name}`) })
-      expect(row.textContent).toBe(`${name}${scopes.length} services${covered} covered of ${covered + not + unverified} connections, ${not} not covered, ${unverified} not publicly confirmed`)
+      expect(row.textContent).toBe(`${name}${scopes.length} ${scopes.length === 1 ? 'service' : 'services'}${covered} covered of ${covered + not + unverified} connections, ${not} not covered, ${unverified} not publicly confirmed`)
       expect(row.getAttribute('href')).toBe(`#/services?provider=${id}`)
     }
     // The totals below the bars add up to every connection, and open the services that have one.

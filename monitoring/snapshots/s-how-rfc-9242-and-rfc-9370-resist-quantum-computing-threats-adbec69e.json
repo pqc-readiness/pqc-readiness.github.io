@@ -1,0 +1,477 @@
+{
+ "blocks": [
+  {
+   "hash": "4ea140588150773ce3aace786aeef7f4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1f17b9bab5013005bb9fb0ddfd9a7ce4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Quantum Security Concepts",
+   "hash": "096405df631b28bdf9731461e93caf69",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "hash": "25de11b4460aaa5f8b2083c158b21627",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "82dae230673a43d1204a75c655865aa2",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b6234d2ea0d6022be63db80d7b80e221",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "182f5fc8455557e022ca009cb1b9daff",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "98118e6dd0ba195e9f0dd8c586b17c0f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "57368a3ddbecda8bb68697d1bb2e5759",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b13f9e5a0f27891f834311fe12723198",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "db9ee73b634a9e3f9e6c4f775e862abb",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1f17b9bab5013005bb9fb0ddfd9a7ce4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "hash": "25de11b4460aaa5f8b2083c158b21627",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Table of Contents",
+   "hash": "2245deff319191e3054931d600362b34",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Filter",
+   "hash": "dfc3376b8266c66e8c24736645128a5f",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Expand All",
+   "hash": "c677585df17ae203bdf07d90cbfcff33",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "|",
+   "hash": "cbe5cfdf7c2118a9c3d78ef1d684f3af",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Collapse All",
+   "hash": "733c8ec158f0f14f61384aa09aea22d5",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "hash": "24ff0ea93197cbb05334056a80ec16d3",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "57689a7c5afec84739f30ed7369fb671",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "744d3449be5a6a4debae3dc522667807",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "2e386c970e2e8b5701a3e773ffee6a97",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "bd732105ef89cf8edd2606a5309c8a26",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "excerpt": "Quantum Security",
+   "hash": "c66f90825bbfe22c2d1734b532bb45b9",
+   "heading": "Network Security Docs",
+   "relevant": true
+  },
+  {
+   "hash": "64972fa3c1045198c50ed061bfcd9f3e",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "6da0633528deaa0144e7b058315f0b75",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "excerpt": "How RFC 8784 Resists Quantum Computing Threats",
+   "hash": "03c1e29d5010bc28b2487a7a75ee7dd8",
+   "heading": "Network Security Docs",
+   "relevant": true
+  },
+  {
+   "hash": "c6c1c9a9c8543f1e4cd980064cf1625e",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "excerpt": "How Quantum Key Distribution Resists Quantum Computing Threats",
+   "hash": "c3b5148257bec95bbe119b8f5fabb845",
+   "heading": "Network Security Docs",
+   "relevant": true
+  },
+  {
+   "excerpt": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "hash": "25de11b4460aaa5f8b2083c158b21627",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKEv2 VPNs based on RFC 9242 and RFC 9370 resist quantum attacks today by safeguarding key exchange…",
+   "hash": "22fd0305eb4d087f9b3c13509c9b153e",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Where Can I Use This? What Do I Need?",
+   "hash": "10566e01969727aa0936d60fca819972",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS",
+   "hash": "accc575c3bd69d26456737cbd5d4bcd2",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS 11.2 or later.",
+   "hash": "c4a1a7aed2153e0c5cb62e10ee3acf1b",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "The RFC 9242 standard, Intermediate Key Exchange in the Internet Key Exchange Protocol 2 (IKEv2) ,…",
+   "hash": "dd9837e8f1076a6833c392b290be3568",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Together, these two RFC standards give IKEv2 the ability to create hybrid keys using both classic a…",
+   "hash": "8546f24c00adca125d4062785807a608",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Lattice",
+   "hash": "4cbe09597b76794b5f6b854c1c1c035e",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Code-based",
+   "hash": "9bf47562590519afb964f597fa167d35",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hash-based",
+   "hash": "bc49246267205f190a9c1f9b69c89657",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Symmetric Key",
+   "hash": "05314743d731ad945d49f89c97b07237",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Isogeny-based",
+   "hash": "e50dc8db065087729493edb71df7786a",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Multi-variate",
+   "hash": "aad5710e3822ca5e64b4f7288c6d2f0f",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "The RFC 9370 standard allows an additional seven key exchange rounds, and these can be classic or P…",
+   "hash": "24bf4e4f539792e27a34e088a0143954",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "To break the hybrid key, all KEM technologies used to create the encryption key must fall to a vuln…",
+   "hash": "28100b8deb12783c1d306b53df9c8ce2",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Default KEM Round: Diffie-Hellman (DH) Group 21",
+   "hash": "b4a6a8ad205e9e2e154249a233b4309e",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Additional Key Exchange Round 1: ML-KEM-768 (CRYSTALS-Kyber-786)",
+   "hash": "2a85ed8e4c87c0884209d1059edf7b5a",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Additional Key Exchange Round 2: BIKE-L3",
+   "hash": "87518e410fec04f1dea89c7b051ed838",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "In the previous example, classic DH Group 21 provides protection for today's prequantum attacks. Ad…",
+   "hash": "889254fdb953abe10d37006224c64acc",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "The transition to the post-quantum world where PQCs are the only key exchange mechanism will take m…",
+   "hash": "ae130b8f85088ce1cc6f23f272882de7",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "The standards process to approve new PQCs will come in phases, with NIST approving groups of PQCs f…",
+   "hash": "13c02f1d3210c48484deb04ed2cf0681",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "World governments are recommending a security level of L3 or above to provide strong security and r…",
+   "hash": "e7b6a07c8cd42442c150fcbdcc8a5c64",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "During the transition period from classic encryption to post-quantum encryption, cryptographic agil…",
+   "hash": "e70a87dae4da3950546518e9ae837ed8",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following PQCs are supported for PAN-OS IKEv2:",
+   "hash": "69e7053324555a44a219a8af54aadbe9",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-KEM (Kyber) 512, 768, 1024",
+   "hash": "80220a0127fa3a0119dbaf5bf6b49804",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "BIKE L1, L3, L5",
+   "hash": "a35d4aaf2bd3964d820c6ad75689dbb4",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "FrodoKEM 640-aes, 640-shake, 976-aes, 976-shake, 1344-aes, 1344-shake",
+   "hash": "8c2f82acf24b6b3a6be574736e4fffab",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "HQC 128, 192, 256",
+   "hash": "af67c3fa0222ec2b433f0d5747bb2a99",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "NTRU-Prime sntrup761",
+   "hash": "1f3059046a2610abc7c72761ff458f3e",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Classic McEliece 348864, 348864f",
+   "hash": "8ebfc2ef08657f7d83851eae5e630352",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "The benefits of RFC 9242 and RFC 9370 include:",
+   "hash": "882318e33fb840af77bdfb2dd8207e28",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Approved standards with multivendor support.",
+   "hash": "79faf668c6aa57a8d20ae20a26c92678",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "High scalability with dynamic key exchange instead of RFC 8784’s static PPKs.",
+   "hash": "955265c7c3196bdc466090824e1611fc",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Support for a broad range of PQC KEMs.",
+   "hash": "532360f4776a6cde9c2c1dcd7909d70f",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKEv2 backward compatibility allows fallback if the peer can’t support the RFCs.",
+   "hash": "3dae1eeee304d5dbcb58d5dca09df218",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid keys are more resistant to Shor’s algorithm as different PQC technologies can be used togeth…",
+   "hash": "43a5603979737342335dd3ced21cc4a5",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Can be layered with RFC 8784 for quantum defense-in-depth and cryptographic agility.",
+   "hash": "ad5c123edaa6c55e35d6a63939defbe4",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "The disadvantages of RFC 9242 and RFC 9370 include:",
+   "hash": "e99c82774a1d2f001bb687d6e180f523",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Early PQC standardized lists might not provide enough PQCs to achieve cryptographic agility at the…",
+   "hash": "3cc4a369b66fedc4d3c2d786fb87ee6f",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "New PQC might need many years to be fully vetted and trusted by industry.",
+   "hash": "589b211b882f09ef839c506eaa439f23",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Multiple KEMs can add additional overhead and slow the IKEv2 peering process.",
+   "hash": "23e32e096506f232ebad2271b3bfd073",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "New PQC KEMs can cause fragmentation as key sizes and data payloads are larger.",
+   "hash": "0c5168198c9875171953bbd7479e3f3a",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Not every device can be upgraded to support PQC KEMs.",
+   "hash": "eb5561c93a43a0e27847db2fbea26005",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Risk of Denial of Service (DoS) attacks can increase with the extended key exchange during the IKE_…",
+   "hash": "2687aad7b9369697f0f355c49bfd382e",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid keys are designed to protect against harvesting attacks where the encrypted information is s…",
+   "hash": "eb4a58ebef7ab4d72e470647df01795e",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Authentication is still performed using classical methods, either pre-shared key or digital signatu…",
+   "hash": "5594f19980cd1a3d5c44b954f5e1f93c",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQCs are designed to provide resistance to harvesting attacks and until CRQCs become available, att…",
+   "hash": "6349e658850b3647e268b57ed94ce6da",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "It's recommended that you use RFC 9242 and RFC 9370 based IKEv2 VPNs to secure VPN connections agai…",
+   "hash": "d1936640c0aad5ad40ea83505db54dd2",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Previous",
+   "hash": "6da0633528deaa0144e7b058315f0b75",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "How RFC 8784 Resists Quantum Computing Threats",
+   "hash": "03c1e29d5010bc28b2487a7a75ee7dd8",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Next",
+   "hash": "c6c1c9a9c8543f1e4cd980064cf1625e",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  },
+  {
+   "excerpt": "How Quantum Key Distribution Resists Quantum Computing Threats",
+   "hash": "c3b5148257bec95bbe119b8f5fabb845",
+   "heading": "How RFC 9242 and RFC 9370 Resist Quantum Computing Threats",
+   "relevant": true
+  }
+ ],
+ "etag": "\"45f1d-663c10f48e9d6-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 07:51:36 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.paloaltonetworks.com/network-security/quantum-security/administration/quantum-security-concepts/how-rfc-9242-and-rfc-9370-resist-quantum-computing-threats"
+}

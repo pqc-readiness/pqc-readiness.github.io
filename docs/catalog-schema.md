@@ -4,8 +4,8 @@ Each file describes one service. It must be in `catalog/<provider>/` and be name
 
 | Section | Contents |
 |---|---|
-| `schema_version` | `"2.1"` |
-| `service` | ID, name, optional `aliases` used by search, provider, category, resource types and a summary. `provider` is `aws`, `azure`, `cloudflare` or `google-cloud`. |
+| `schema_version` | `"2.2"`. Files with `"2.1"` stay valid. |
+| `service` | ID, name, optional `aliases` used by search, provider, category, resource types and a summary. `provider` is an ID from `PROVIDERS` in `scripts/catalog_lib.py`. |
 | `capabilities` | What is documented, one entry per capability |
 | `configuration` | Whether the customer must or can act, plus policies and prerequisites |
 | `evidence` | Official pages, referenced by ID |
@@ -28,9 +28,36 @@ Each service has exactly one capability with `pqc_relevance: hybrid_pqc`, even w
 | `evidence_refs` | IDs from `evidence`. At least one is required. |
 | `algorithms` | Name and class: `hybrid_pqc`, `pqc`, `classical` or `symmetric` |
 | `connection_scope` | `supported`, `not_covered` and `not_verified` connections, each with a detail |
+| `applies_to` | Optional. The product versions and platforms it applies to. See below. |
 | `requirements` | Conditions for it to work |
 | `fallback` | What happens when it cannot be negotiated |
 | `limitations` | Known limits |
+
+### Versions and platforms
+
+Use `applies_to` when support depends on what the customer runs, such as a firewall's software version. Cloud services rarely need it.
+
+```yaml
+applies_to:
+  minimum_versions:
+    - product: PAN-OS
+      version: "11.2"
+  platforms:
+    - VM-Series
+  evidence_refs:
+    - post-quantum-support
+```
+
+| Field | Meaning |
+|---|---|
+| `minimum_versions` | The first version of each product that has the capability. One entry per product. Quote the number, or YAML turns 11.10 into 11.1. |
+| `platforms` | Hardware models or editions, named as the pages name them |
+| `evidence_refs` | The pages that state them. Required, and each must also be in the `evidence_refs` of the capability. |
+
+- Give at least one of `minimum_versions` and `platforms`. Leave out what the pages do not state, and the site says "Not stated in the reviewed pages". It never means all versions or all platforms.
+- Each capability has its own `applies_to`, because one product often adds capabilities in different versions.
+- If pages disagree about a version, say so in `limitations`.
+- A license or an upper version limit has no field yet. Put it in `requirements`.
 
 ### Status
 
@@ -91,16 +118,20 @@ Validation also rejects:
 - the same page cited twice
 - available key exchange or transport security that covers no connection
 - a reviewer without a date, a date without a reviewer, or a reviewer while `method` still says review is pending
+- `applies_to` in a 2.1 file, on an unconfirmed or unsupported capability, or with two minimum versions for one product
 - future dates, placeholder text and possible confidentiality markings
 
 ## Versions
 
-`schema_version` describes the YAML files and `format_version` the published `catalog.json`. A minor version only adds optional information, so anything that reads 2.0 can read 2.1. A major version may remove or rename fields. All files in the repository use the current version, and validation rejects any other.
+`schema_version` describes the YAML files and `format_version` the published `catalog.json`. A minor version only adds optional information, so anything that reads 2.1 can read 2.2. A major version may remove or rename fields. New files use the current version. Validation also accepts 2.1, because 2.2 only adds an optional field, and rejects any other.
 
 | Version | Change |
 |---|---|
+| 2.2 | Added the optional `applies_to` to capabilities. The CSV export gained `minimum_versions` and `platforms` as its last columns. No existing value changed. |
 | 2.1 | Added `aliases`, `provider_statement` and `reviewed_on`, and fixed lists of protocols and algorithms. `catalog.json` gained `derived.evidence_checked`, `derived.review_state` and `summary.pending_human_review`, `last_checked` and `oldest_checked`. No existing value changed. |
 | 2.0 | Added `provider`, for more than one cloud |
 | 1.0 | First version, Azure only |
+
+To move a 2.1 file to 2.2, change `schema_version`. Nothing else is needed.
 
 To move a 2.0 file to 2.1: change `schema_version`, add `reviewed_on: null` under `verification`, and write a `provider_statement` for the hybrid capability.

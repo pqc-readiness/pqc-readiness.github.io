@@ -1,6 +1,6 @@
 # PQC Readiness Toolkit
 
-An evidence-based catalog of which cloud connections have publicly documented post-quantum cryptography (PQC) support. Every claim links to the provider's own page. It covers 25 services from AWS, Cloudflare, Google Cloud and Microsoft Azure.
+An evidence-based catalog of which cloud connections have publicly documented post-quantum cryptography (PQC) support. Every claim links to the provider's own page. It covers 30 services from Akamai, AWS, Cloudflare, Fastly, Google Cloud, IBM Cloud, Microsoft Azure, Oracle Cloud and Palo Alto Networks.
 
 > This is an independent open-source project. It is not affiliated with, endorsed, certified or supported by any provider listed here.
 >
@@ -106,7 +106,7 @@ Open the address that Vite prints. [docs/development.md](docs/development.md) co
 
 ## Contribute
 
-The most useful thing you can do is **review one record against its cited pages**. You can also report a documentation gap or a mistake with an issue form.
+The most useful thing you can do is **review one record against its cited pages**. Use **Review this record** on its page. You can also report a documentation gap or a mistake with an issue form.
 
 - Every claim cites a public page from the provider itself.
 - TLS 1.3 is not evidence of hybrid key exchange. Neither is AES-256.

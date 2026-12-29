@@ -45,15 +45,20 @@ export function About() {
           />
         </Topic>
         <Topic title="Independence">
-          <p>This is an independent open-source project. It is not affiliated with, endorsed, certified or supported by any of the companies listed here. Microsoft and Azure are trademarks of the Microsoft group of companies. Amazon Web Services and AWS are trademarks of Amazon.com, Inc. or its affiliates. Google Cloud is a trademark of Google LLC. Cloudflare is a trademark of Cloudflare, Inc. Names are used only to identify the services described.</p>
+          <p>This is an independent open-source project. It is not affiliated with, endorsed, certified or supported by any of the companies listed here. Microsoft and Azure are trademarks of the Microsoft group of companies. Amazon Web Services and AWS are trademarks of Amazon.com, Inc. or its affiliates. Google Cloud is a trademark of Google LLC. Cloudflare is a trademark of Cloudflare, Inc. Akamai is a trademark of Akamai Technologies, Inc. Fastly is a trademark of Fastly, Inc. IBM and IBM Cloud are trademarks of International Business Machines Corporation. Oracle is a trademark of Oracle and/or its affiliates. Palo Alto Networks and PAN-OS are trademarks of Palo Alto Networks, Inc. Names are used only to identify the services described.</p>
         </Topic>
         <Topic title="Further reading">
           <ul className="list-disc space-y-1.5 pl-5">
+            <li><ExternalLink href="https://techdocs.akamai.com/property-mgr/docs/pqc-client-to-edge">Akamai: Post Quantum Cryptography (PQC) Client to Edge</ExternalLink></li>
             <li><ExternalLink href="https://aws.amazon.com/security/post-quantum-cryptography/">AWS: Post-quantum cryptography</ExternalLink></li>
             <li><ExternalLink href="https://developers.cloudflare.com/ssl/post-quantum-cryptography/">Cloudflare: Post-quantum cryptography</ExternalLink></li>
+            <li><ExternalLink href="https://www.fastly.com/documentation/guides/getting-started/hosts/enabling-post-quantum-key-exchange/">Fastly: Enabling post-quantum key exchange for your origins</ExternalLink></li>
             <li><ExternalLink href="https://cloud.google.com/security/resources/post-quantum-cryptography">Google Cloud: Post-quantum cryptography</ExternalLink></li>
+            <li><ExternalLink href="https://cloud.ibm.com/docs/key-protect?topic=key-protect-quantum-safe-cryptography-tls-introduction">IBM Cloud: Post quantum cryptography in TLS</ExternalLink></li>
             <li><ExternalLink href="https://learn.microsoft.com/en-us/security/saf/foundations/post-quantum-cryptography-readiness">Microsoft: Plan cryptographic agility and post-quantum readiness</ExternalLink></li>
             <li><ExternalLink href="https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3">Microsoft: Implement TLS 1.3 with hybrid post-quantum key exchange</ExternalLink></li>
+            <li><ExternalLink href="https://docs.oracle.com/en/database/oracle/oracle-database/19/dbseg/config-post-quantum-crypto.html">Oracle: Configuring Post-Quantum Cryptography</ExternalLink></li>
+            <li><ExternalLink href="https://docs.paloaltonetworks.com/network-security/quantum-security/administration/quantum-security-concepts/support-for-quantum-features">Palo Alto Networks: Support for Post-Quantum Features</ExternalLink></li>
           </ul>
         </Topic>
       </div>

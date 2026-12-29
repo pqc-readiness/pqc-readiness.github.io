@@ -1,9 +1,9 @@
-import { cleanup, screen, within } from '@testing-library/react'
+import { cleanup, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, test, vi } from 'vitest'
 import { STATUS_LABELS, flagOf, hybridCapability, isCheckDue, isReviewOverdue } from './catalog'
 import { connectionPaths, scopeRows } from './components'
-import { editUrl, reportUrl, repositoryUrl } from './repository'
+import { editUrl, reportUrl, repositoryUrl, reviewUrl } from './repository'
 import { catalog, open, reply } from './testing'
 
 describe('service details', () => {
@@ -78,14 +78,34 @@ describe('service details', () => {
   test('repository links appear only for a valid repository address', async () => {
     vi.stubEnv('VITE_REPO_URL', '')
     await open('#/services/aws-kms')
-    expect(screen.queryByRole('link', { name: /Report a problem/ })).toBeNull()
+    expect(screen.queryByRole('link', { name: /Report a problem|Review this record/ })).toBeNull()
     cleanup()
     vi.stubEnv('VITE_REPO_URL', 'https://github.com/example/pqc-readiness')
     await open('#/services/aws-kms')
     const record = catalog.services.find((s) => s.service.id === 'aws-kms')!
     expect(screen.getByRole('link', { name: /Report a problem/ }).getAttribute('href')).toBe(reportUrl('https://github.com/example/pqc-readiness', record))
+    const review = screen.getByRole('link', { name: /Review this record/ }).getAttribute('href')!
+    expect(review).toBe(reviewUrl('https://github.com/example/pqc-readiness', record))
+    expect(Object.fromEntries(new URL(review).searchParams)).toEqual({ template: 'review.yml', title: `[Review] ${record.service.name}`, record: 'aws/aws-kms' })
     expect(editUrl('https://github.com/example/pqc-readiness', record)).toBe('https://github.com/example/pqc-readiness/edit/main/catalog/aws/aws-kms.yaml')
     for (const bad of ['javascript:alert(1)', 'https://example.com/a/b', 'https://github.com/only-owner', undefined]) expect(repositoryUrl(bad ?? null)).toBeNull()
+  })
+
+  test('states versions and platforms for each capability, and says when a page does not', async () => {
+    await open('#/services/pan-os-site-to-site-vpn')
+    const fact = (area: HTMLElement, term: string) => within(area).getByText(term).nextElementSibling!.textContent
+    const documented = screen.getByRole('region', { name: 'What is documented' })
+    expect(fact(documented, 'Minimum version')).toBe('PAN-OS 11.2 or later')
+    expect(fact(documented, 'Platforms')).toContain('VM-Series')
+    const related = screen.getByRole('region', { name: 'Related capabilities' })
+    expect(fact(related, 'Minimum version')).toBe('PAN-OS 11.1 or later')
+    expect(fact(related, 'Platforms')).toBe('Not stated in the reviewed pages')
+    // Pre-shared keys protect the connection's key exchange, so the note about encryption at rest does not fit.
+    expect(related.textContent).toContain('not hybrid key exchange')
+    expect(related.textContent).not.toContain('does not protect the network connection')
+    cleanup()
+    await open('#/services/aws-site-to-site-vpn')
+    expect(screen.queryByText('Minimum version')).toBeNull()
   })
 
   test('unknown services get a helpful page', async () => {
@@ -118,7 +138,7 @@ describe('service details', () => {
     const scrolled: string[] = []
     Element.prototype.scrollIntoView = function () { scrolled.push(this.id) }
     await open('#/services/azure-front-door/capability-tls-1-3')
-    expect(scrolled).toEqual(['capability-tls-1-3'])
+    await waitFor(() => expect(scrolled).toEqual(['capability-tls-1-3']))
     expect((document.getElementById('capability-tls-1-3') as HTMLDetailsElement).open).toBe(true)
     expect(document.activeElement?.tagName).toBe('SUMMARY')
     cleanup()

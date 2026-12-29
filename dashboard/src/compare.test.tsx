@@ -1,4 +1,4 @@
-import { screen, within } from '@testing-library/react'
+import { cleanup, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, test, vi } from 'vitest'
 import { csvCell, toCsv, toJson } from './export'
@@ -24,6 +24,17 @@ describe('comparison', () => {
     expect(table.getAllByText('No equivalent recorded').length).toBeGreaterThan(0)
     expect(screen.getByText(/different protocols, so their hybrid key exchange is not directly comparable/)).toBeTruthy()
     expect(screen.getByRole('table').textContent).not.toMatch(/better|best|winner|score|%/i)
+  })
+
+  test('shows versions and platforms only when a compared service has them', async () => {
+    await open('#/compare?services=pan-os-site-to-site-vpn,aws-site-to-site-vpn')
+    const cells = (name: string) => within(screen.getByRole('row', { name: new RegExp(`^${name}`) })).getAllByRole('cell').map((cell) => cell.textContent)
+    expect(cells('Minimum version')).toEqual(['PAN-OS 11.2 or later', 'None recorded'])
+    expect(cells('Platforms')[0]).toContain('VM-Series')
+    expect(screen.getByText('PAN-OS 11.1 or later')).toBeTruthy()
+    cleanup()
+    await open('#/compare?services=azure-front-door,aws-site-to-site-vpn')
+    expect(screen.queryByText('Minimum version')).toBeNull()
   })
 
   test('keeps the choice in the address', async () => {
@@ -87,6 +98,17 @@ describe('export', () => {
         expect(cell('human_review')).toBe(find(cell('service_id')!).derived.review_state)
       }
     }
+  })
+
+  test('both files carry the versions and platforms of each capability', () => {
+    const filters = { ...NO_FILTERS, provider: 'palo-alto-networks', type: 'any' }
+    const records = filterServices(catalog, filters)
+    const [head, ...rows] = parseCsv(toCsv(records, filters, catalog).slice(1))
+    const column = (name: string) => rows.map((row) => row[head!.indexOf(name)])
+    expect(column('minimum_versions')).toEqual(['PAN-OS 11.2 or later', 'PAN-OS 11.1 or later'])
+    expect(column('platforms')[0]).toContain('; VM-Series')
+    expect(column('platforms')[1]).toBe('')
+    expect(JSON.parse(toJson(records, catalog)).services[0].capabilities[0].applies_to.minimum_versions).toEqual([{ product: 'PAN-OS', version: '11.2' }])
   })
 
   test('JSON keeps complete records and says which catalog they came from', () => {

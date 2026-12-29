@@ -1,0 +1,447 @@
+{
+ "blocks": [
+  {
+   "hash": "4ea140588150773ce3aace786aeef7f4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1f17b9bab5013005bb9fb0ddfd9a7ce4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configure Quantum Resistant IKEv2 VPNs",
+   "hash": "aa09e18c34f0cc04793762106091253f",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "hash": "a51835c929dd7f4ad35bb87f2ec9b3a6",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "82dae230673a43d1204a75c655865aa2",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b6234d2ea0d6022be63db80d7b80e221",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "182f5fc8455557e022ca009cb1b9daff",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "98118e6dd0ba195e9f0dd8c586b17c0f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "57368a3ddbecda8bb68697d1bb2e5759",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b13f9e5a0f27891f834311fe12723198",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "db9ee73b634a9e3f9e6c4f775e862abb",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1f17b9bab5013005bb9fb0ddfd9a7ce4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "hash": "a51835c929dd7f4ad35bb87f2ec9b3a6",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Table of Contents",
+   "hash": "2245deff319191e3054931d600362b34",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Filter",
+   "hash": "dfc3376b8266c66e8c24736645128a5f",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Expand All",
+   "hash": "c677585df17ae203bdf07d90cbfcff33",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "|",
+   "hash": "cbe5cfdf7c2118a9c3d78ef1d684f3af",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Collapse All",
+   "hash": "733c8ec158f0f14f61384aa09aea22d5",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "hash": "24ff0ea93197cbb05334056a80ec16d3",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "57689a7c5afec84739f30ed7369fb671",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "744d3449be5a6a4debae3dc522667807",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "2e386c970e2e8b5701a3e773ffee6a97",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "bd732105ef89cf8edd2606a5309c8a26",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "excerpt": "Quantum Security",
+   "hash": "c66f90825bbfe22c2d1734b532bb45b9",
+   "heading": "Network Security Docs",
+   "relevant": true
+  },
+  {
+   "hash": "64972fa3c1045198c50ed061bfcd9f3e",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "hash": "6da0633528deaa0144e7b058315f0b75",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configure Quantum Resistant IKEv2 VPNs",
+   "hash": "aa09e18c34f0cc04793762106091253f",
+   "heading": "Network Security Docs",
+   "relevant": true
+  },
+  {
+   "hash": "c6c1c9a9c8543f1e4cd980064cf1625e",
+   "heading": "Network Security Docs",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "hash": "8af39e2f684467c191bb3e64402cbb1e",
+   "heading": "Network Security Docs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "hash": "a51835c929dd7f4ad35bb87f2ec9b3a6",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum RFC 8784 pre-shared keys make IKEv2 VPNs resistant to attacks by quantum computers.",
+   "hash": "1b5e3132539d646e98764c6c95148ba1",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Where Can I Use This? What Do I Need?",
+   "hash": "10566e01969727aa0936d60fca819972",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS",
+   "hash": "accc575c3bd69d26456737cbd5d4bcd2",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS 11.1 or later.",
+   "hash": "12085edf5b8c30d66543cf101bcaca76",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum IKEv2 VPNs based on RFC 8784 work by transmitting a pre-shared secret separately (out-…",
+   "hash": "361a199f0be2c2c45f12f4181ae3bb87",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Each IKEv2 peer uses the Key ID to look up the pre-shared secret, which is transmitted securely bet…",
+   "hash": "1087b77cc3a5df475b887ce87bd4c534",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Both IKEv2 peers must have the same active pairs of Key ID plus pre-shared secret so that when peer…",
+   "hash": "661dad2949df5f3023131987a41535ea",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Set up IKEv2 peering and an IPSec tunnel before configuring post-quantum components. Additionally,…",
+   "hash": "f702eb8feb12e3a5f654045450e54e9f",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Dynamic peer IKE gateways on the same local IP address must use the same IKE Crypto profiles and ha…",
+   "hash": "fae5b9fe4125c5218e5b4962342aa38c",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Enable NAT Traversal",
+   "hash": "5f7ef6a26da47e0912ecd614c475bcb4",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-Quantum Pre-Shared Key (PPK)",
+   "hash": "f16250ffb5f99125281730a089e8c12b",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Enable Post-Quantum Pre-Shared Key (PPK)",
+   "hash": "17f9dd636489c2e85c54db4461e09457",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Negotiation Mode",
+   "hash": "1ab3c5c2d122508e2cc7852f95bc6cfe",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "To make your IKEv2 VPNs resistant to quantum attacks:",
+   "hash": "e132bcd33e08ece1b2709e99a3d5f112",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Select Network Network Profiles IKE Gateways , and then Add a new gateway . For Version , select ei…",
+   "hash": "94c885a60c6542a037bc3db2b82109d4",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure non-quantum Advanced Options for your IKEv2 VPN. Dynamic peer IKE gateways on the same lo…",
+   "hash": "4c240d67a74b99458e83c188eef906e4",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "If you selected IKEv2 preferred mode as the Version (in step 1), there are tabs for IKEv1 and IKEv2…",
+   "hash": "b2f1b3c8e9010040a73ecd8fe97c944d",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "If you selected IKEv2 only mode as the Version , only IKEv2 options display.",
+   "hash": "eb8c477b1b1ab52818c5e8f9fb6a8e3f",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Select Advanced Options IKEv2 General .",
+   "hash": "ee66eedfe7602bdc3225abf7316ec8d0",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "( Optional ) Select an IKE Crypto Profile . Otherwise, the default profile is used.",
+   "hash": "369a7cbad709632eb9ed61cf45f436d9",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "( Optional ) Enable IKEv2 Fragmentation and set the MTU (Maximum Transmission Unit) value. The maxi…",
+   "hash": "5cf3f0fb04a307e7a104593c69ce634f",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "( Optional ) Enable Liveness Check . For Interval (sec) , enter a number from 2 to 100 (default is…",
+   "hash": "9558ba581c7a632f05e0bd137adf1ea9",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure the post-quantum Advanced Options .",
+   "hash": "ebfbb55a9e9bafcf3ff9f1fe8ef71e8b",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Select Advanced Options IKEv2 PQ PPK (post-quantum pre-shared key).",
+   "hash": "6a80a3801c98cf57c1513a306a4fea2e",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "To use post-quantum resistance features on the VPN, Enable Post-Quantum Pre-Shared Key (PPK) . This…",
+   "hash": "3c5730d25ac9ce72ee550fcd705d43a4",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Set the Negotiation Mode to Preferred or Mandatory . Enable the same mode for dynamic peer IKE gate…",
+   "hash": "a2fe244a6cb93592580212939d0a946d",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Preferred (default mode)—When the firewall negotiates with the peer, the firewall first attempts to…",
+   "hash": "5fd202f9fab1355a22fa9a687ece180e",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Mandatory —When the firewall negotiates with the peer, the peer must support RFC 8784 PQ PPKs. If t…",
+   "hash": "6951063da9e814412ba927cc01d0f56d",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Add and Activate up to 10 unique PQ PPKs. A PQ PPK consists of two paired elements: a PPK KeyID and…",
+   "hash": "e4d25c4f45eca8ca73219dce7196459c",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Specify a unique PPK KeyID of up to 31 characters.",
+   "hash": "339bc1e031457650809777f742a19580",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Specify a unique, random PPK Secret string. The string can be from 32-128 characters (16-64 bytes,…",
+   "hash": "806d863b87f730960743fd0ab96a9519",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Specify exactly the same string in Confirm PPK Secret . Store the PPK secret securely. The PPK secr…",
+   "hash": "40c39e0f8f0dfff5ccfdb6edab60f6f2",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Activate is selected by default so the firewall can use the PPK KeyID and PPK Secret pair (the PQ P…",
+   "hash": "fd720694a962d158f087776e3a68644e",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Click OK . The PQ PPK tab shows the PPK KeyID in cleartext, hides the pre-shared key, and shows the…",
+   "hash": "f64d4188d0f7fa7323d30373b89c2c9b",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Specify a unique PPK KeyID of up to 31 characters.",
+   "hash": "339bc1e031457650809777f742a19580",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Set the PPK length (characters) to the length you want to generate for the PPK Secret . The default…",
+   "hash": "65132096164780e77505dfa4b1be5941",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Click Generate Strong PPK . The firewall generates and displays a strong PPK secret of the length s…",
+   "hash": "a558c46c9f7f72411e13750af360a11f",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Activate is selected by default so the firewall can use the PPK KeyID and PPK Secret pair (the PQ P…",
+   "hash": "fd720694a962d158f087776e3a68644e",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Click OK . The PQ PPK tab shows the PPK KeyID in cleartext, hides the pre-shared key, and shows the…",
+   "hash": "e91d1f41f5a1fd367401a79988b84e7b",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Click OK to create the VPN.",
+   "hash": "2ec7be5fc976338597572958594d06c9",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Commit the configuration. The Post-Quantum IKEv2 RFC 8784 Configuration Example topic provides an e…",
+   "hash": "f714d78b5ca715374d1b53b9eadfc2a6",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "If you aren't the administrator of both IKEv2 peers, securely communicate the PQ PPK (KeyID plus PP…",
+   "hash": "e102332c8a5121f89243a1b60dd68384",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Previous",
+   "hash": "6da0633528deaa0144e7b058315f0b75",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure Quantum Resistant IKEv2 VPNs",
+   "hash": "aa09e18c34f0cc04793762106091253f",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Next",
+   "hash": "c6c1c9a9c8543f1e4cd980064cf1625e",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys",
+   "hash": "8af39e2f684467c191bb3e64402cbb1e",
+   "heading": "Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs",
+   "relevant": true
+  }
+ ],
+ "etag": "\"4c1f7-663c10efa5b00-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 07:51:31 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.paloaltonetworks.com/network-security/quantum-security/administration/configure-quantum-resistant-ikev2-vpns/configure-post-quantum-ikev2-vpns"
+}

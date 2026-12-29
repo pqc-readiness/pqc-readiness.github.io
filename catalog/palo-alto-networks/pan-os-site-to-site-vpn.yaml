@@ -1,0 +1,203 @@
+schema_version: "2.2"
+
+service:
+  id: pan-os-site-to-site-vpn
+  name: PAN-OS Site-to-Site VPN
+  aliases:
+    - Palo Alto firewall
+    - Palo Alto Networks NGFW
+    - IPsec VPN
+  provider: palo-alto-networks
+  category: networking
+  resource_types: []
+  summary: >-
+    From PAN-OS 11.2, IKEv2 tunnels support hybrid post-quantum key exchange by adding key exchange rounds after the
+    first Diffie-Hellman exchange. It is off until you configure it on both ends.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum IKEv2 key exchange
+    type: key_exchange
+    protocol: IKEv2
+    protocol_version: null
+    status: generally_available
+    provider_statement:
+      text: >-
+        PAN-OS 11.2 introduced hybrid keys for IKEv2 VPNs, based on RFC 9242 and RFC 9370. Up to seven key exchange
+        rounds can follow the default one, and at least one must use a post-quantum algorithm. ML-KEM, called Kyber in
+        some lists, is offered at 512, 768 and 1024. BIKE, HQC, FrodoKEM, Classic McEliece and NTRU-Prime are offered
+        too. The option is disabled by default.
+      evidence_refs:
+        - release-notes-11-2
+        - configure-hybrid-keys
+        - rfc-9370-concepts
+    status_basis: >-
+      The documentation and the release notes describe this without a preview label. "Generally available" is this
+      project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - configure-hybrid-keys
+      - rfc-9370-concepts
+      - post-quantum-support
+      - release-notes-11-2
+      - ike-ciphers-11-2
+      - ike-ciphers-12-1
+    algorithms:
+      - name: DH + ML-KEM-512
+        class: hybrid_pqc
+      - name: DH + ML-KEM-768
+        class: hybrid_pqc
+      - name: DH + ML-KEM-1024
+        class: hybrid_pqc
+    applies_to:
+      minimum_versions:
+        - product: PAN-OS
+          version: "11.2"
+      platforms:
+        - "4th generation firewalls: PA-400, PA-1400, PA-3400 and PA-5400"
+        - "5th generation firewalls: PA-5xx, PA-75xx and PA-5500 Series"
+        - VM-Series
+      evidence_refs:
+        - post-quantum-support
+        - configure-hybrid-keys
+    connection_scope:
+      supported:
+        - connection: gateway_to_gateway
+          detail: >-
+            IKEv2 site-to-site tunnels between firewalls, or to another device that supports RFC 9242 and RFC 9370, with
+            a post-quantum round configured.
+      not_covered: []
+      not_verified: []
+    requirements:
+      - IKEv2. The post-quantum options are not available if the tunnel falls back to IKEv1.
+      - Post-quantum key exchange enabled on the IKE gateway, and at least one post-quantum round in the IKE Crypto profile.
+      - A post-quantum round in the IPSec Crypto profile too, to protect the rekey exchanges.
+      - A peer that supports RFC 9242 and RFC 9370, configured with the same algorithms and strengths.
+    fallback:
+      behavior: classical
+      description: >-
+        If the peer does not support these RFCs, IKEv2 can fall back to a classical exchange. In "IKEv2 preferred" mode
+        the tunnel can also fall back to IKEv1. If the IPsec rounds do not match on both ends, the rekey fails.
+    limitations:
+      - >-
+        The IKE cipher list for PAN-OS 11.2 says Kyber, and the list for 12.1 says ML-KEM. The reviewed pages do not say
+        whether 11.2 uses the final ML-KEM standard, so check this if you need FIPS 203.
+      - The cipher lists cover normal operation mode. FIPS-CC mode has its own lists, which were not reviewed.
+      - The support page names the platforms listed here. It does not say whether other models are supported.
+      - Peers still authenticate with classical methods, either a pre-shared key or a digital signature.
+      - Post-quantum key sizes are larger, so Palo Alto Networks recommends enabling IKEv2 fragmentation.
+
+  - id: rfc-8784-pre-shared-keys
+    name: Post-quantum pre-shared keys for IKEv2 (RFC 8784)
+    type: key_exchange
+    protocol: IKEv2
+    protocol_version: null
+    status: generally_available
+    provider_statement:
+      text: >-
+        From PAN-OS 11.1, IKEv2 VPNs can mix in a secret that both administrators share outside the connection. The
+        exchange carries only a key ID, never the secret. The option is disabled by default and can be combined with
+        hybrid keys.
+      evidence_refs:
+        - configure-pre-shared-keys
+        - release-notes-11-2
+    status_basis: >-
+      The documentation describes this without a preview label. It uses no post-quantum algorithm, so it is recorded
+      apart from hybrid key exchange.
+    pqc_relevance: quantum_resistant
+    evidence_status: confirmed
+    evidence_refs:
+      - configure-pre-shared-keys
+      - post-quantum-support
+      - release-notes-11-2
+    algorithms: []
+    applies_to:
+      minimum_versions:
+        - product: PAN-OS
+          version: "11.1"
+      evidence_refs:
+        - configure-pre-shared-keys
+        - post-quantum-support
+    connection_scope:
+      supported:
+        - connection: gateway_to_gateway
+          detail: IKEv2 site-to-site tunnels where both ends hold the same key ID and secret.
+      not_covered: []
+      not_verified: []
+    requirements:
+      - IKEv2 on both ends.
+      - The same active key IDs and secrets on both peers, shared over a secure channel.
+    fallback:
+      behavior: classical
+      description: >-
+        In "Preferred" mode, the default, the firewall uses a classical exchange if the peer does not support RFC 8784.
+        In "Mandatory" mode it ends the connection.
+    limitations:
+      - If the peers hold different secrets for a key ID, the connection is ended.
+
+configuration:
+  customer_action_required: true
+  configurable: true
+  summary: >-
+    Enable post-quantum key exchange on the IKE gateway, then add at least one ML-KEM round to the IKE Crypto and IPSec
+    Crypto profiles. Configure the peer to match.
+  policies: []
+  prerequisites:
+    - PAN-OS 11.2 or later for hybrid keys.
+    - A working IKEv2 peering and IPsec tunnel.
+
+evidence:
+  - id: configure-hybrid-keys
+    type: documentation
+    title: Configure Post-Quantum IKEv2 VPNs with RFC 9242 and RFC 9370 Hybrid Keys
+    url: https://docs.paloaltonetworks.com/network-security/quantum-security/administration/configure-quantum-resistant-ikev2-vpns/configure-post-quantum-ikev2-vpns-with-rfc-9242-and-rfc-9370-hybrid-keys
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: rfc-9370-concepts
+    type: documentation
+    title: How RFC 9242 and RFC 9370 Resist Quantum Computing Threats
+    url: https://docs.paloaltonetworks.com/network-security/quantum-security/administration/quantum-security-concepts/how-rfc-9242-and-rfc-9370-resist-quantum-computing-threats
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: post-quantum-support
+    type: documentation
+    title: Support for Post-Quantum Features
+    url: https://docs.paloaltonetworks.com/network-security/quantum-security/administration/quantum-security-concepts/support-for-quantum-features
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: release-notes-11-2
+    type: documentation
+    title: "PAN-OS 11.2 Release Notes: Networking Features"
+    url: https://docs.paloaltonetworks.com/pan-os/11-2/pan-os-release-notes/features-introduced-in-pan-os/networking-features
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: ike-ciphers-11-2
+    type: documentation
+    title: PAN-OS 11.2 IKE and Web Certificate Cipher Suites
+    url: https://docs.paloaltonetworks.com/compatibility-matrix/reference/supported-cipher-suites/cipher-suites-supported-in-pan-os-11-2/cipher-suites-supported-in-pan-os-11-2-ike-web-certs
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: ike-ciphers-12-1
+    type: documentation
+    title: PAN-OS 12.1 IKE and Web Certificate Cipher Suites
+    url: https://docs.paloaltonetworks.com/compatibility-matrix/reference/supported-cipher-suites/cipher-suites-supported-in-pan-os-12-1/cipher-suites-supported-in-pan-os-12-1-ike-web-certs
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: configure-pre-shared-keys
+    type: documentation
+    title: Configure Post-Quantum IKEv2 VPNs with RFC 8784 PPKs
+    url: https://docs.paloaltonetworks.com/network-security/quantum-security/administration/configure-quantum-resistant-ikev2-vpns/configure-post-quantum-ikev2-vpns
+    published_date: null
+    last_checked: "2026-12-29"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-29"
+  method: AI-assisted review of the cited public Palo Alto Networks documentation. Maintainer review pending.
+  reviewed_by: null
+  reviewed_on: null
+
+notes:
+  - TLS decryption, management access and GlobalProtect have their own post-quantum options and version requirements. They are not assessed in this record.
+  - Prisma Access and Prisma SD-WAN are separate products and are not assessed in this record.

@@ -6,10 +6,15 @@
 
 # *                        @your-username
 
+# /catalog/akamai/         @akamai-reviewer
 # /catalog/aws/            @aws-reviewer
 # /catalog/azure/          @azure-reviewer
 # /catalog/cloudflare/     @cloudflare-reviewer
+# /catalog/fastly/         @fastly-reviewer
 # /catalog/google-cloud/   @google-cloud-reviewer
+# /catalog/ibm-cloud/      @ibm-cloud-reviewer
+# /catalog/oracle-cloud/   @oracle-cloud-reviewer
+# /catalog/palo-alto-networks/ @palo-alto-networks-reviewer
 
 # Rules that decide what may be published
 # /schema/                 @your-username

@@ -1,0 +1,985 @@
+{
+ "blocks": [
+  {
+   "excerpt": "Configuring Post-Quantum Cryptography",
+   "hash": "9a475098b1f8d21d4810614241ebd518",
+   "heading": "Configuring Post-Quantum Cryptography",
+   "relevant": true
+  },
+  {
+   "excerpt": "When the next-generation cryptographic provider is enabled for Oracle Database 19c, ML-KEM and hybr…",
+   "hash": "8931ea076c7bf272395de7a39ee41f13",
+   "heading": "Configuring Post-Quantum Cryptography",
+   "relevant": true
+  },
+  {
+   "excerpt": "See Switching the Cryptographic Provider for Oracle Database 19c and Configuring TLS 1.3 for more i…",
+   "hash": "fd2b6cad2ba24a8e05f7f3bc0b96ba46",
+   "heading": "Configuring Post-Quantum Cryptography",
+   "relevant": true
+  },
+  {
+   "excerpt": "Enabling Post-Quantum Cryptography with ML-KEM for TLS",
+   "hash": "4f1953a4ee11946316ddfe7f919f3f18",
+   "heading": "Enabling Post-Quantum Cryptography with ML-KEM for TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-KEM in Oracle Database 19c requires the next-generation cryptographic provider, TLS 1.3, and cli…",
+   "hash": "b6ec0c765e667da7ed4fa13a95223ce9",
+   "heading": "Enabling Post-Quantum Cryptography with ML-KEM for TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "The reason to plan this work now is not that quantum computers can already break modern Oracle Data…",
+   "hash": "bea267f1aa75ed417826d2441154877d",
+   "heading": "Enabling Post-Quantum Cryptography with ML-KEM for TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For TLS, the main quantum concern is the public-key cryptography used to establish session keys and…",
+   "hash": "d201cb28697df47c90ce3970bbe4daa8",
+   "heading": "Enabling Post-Quantum Cryptography with ML-KEM for TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Treat ML-KEM adoption as infrastructure modernization work. Inventory the affected clients, drivers…",
+   "hash": "ac751402a4831fbd11f9d37d402edc72",
+   "heading": "Enabling Post-Quantum Cryptography with ML-KEM for TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure Key Exchange Groups",
+   "hash": "fa41f1e5396a90bb25a3945c93dafbef",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "Start with a hybrid rollout before considering a stricter ML-KEM-first policy. Hybrid key establish…",
+   "hash": "784f5cd773bd508a7ab76b4c0c6a2ca6",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "Build a cryptographic inventory for the Oracle Database 19c environment, including systems, protoco…",
+   "hash": "d67865fc74f4a119053e16768aac6e5c",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "Enforce TLS 1.3 where possible and maintain TLS 1.2 only where compatibility still requires it.",
+   "hash": "2e5b2f08262c70d16304e904c9984a65",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "Login to the database server or the client server.",
+   "hash": "6a8c11b00a38a833c0bfeda44495375e",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "Edit the sqlnet.ora or listener.ora file to include the TLS_KEY_EXCHANGE_GROUPS parameter. The defa…",
+   "hash": "f707c2221565283089b74516668044c7",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "For example:",
+   "hash": "c0cd17322f6ff27aadb359708582acd6",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_KEY_EXCHANGE_GROUPS=(hybrid,ml-kem)",
+   "hash": "dfb812f8a23e8158430c688c0684921f",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "See TLS_KEY_EXCHANGE_GROUPS in Oracle Database Net Services Reference for more information.",
+   "hash": "807c5999fb87c8a1af1278ecbd05d408",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "Test each client driver, application server, and partner integration path separately before requiri…",
+   "hash": "f607d3966266dfd8ab46e88d10d99f37",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "Validate both successful connections and expected failures.",
+   "hash": "4fdb3d39315df6431e57de2d0d1dffa6",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "Keep fallback behavior explicit during transition and document each exception.",
+   "hash": "7f63c6026dbe5af6aae30376966d12e8",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "Confirm policy expectations for FIPS and PQC independently, because they address different requirem…",
+   "hash": "84e2846e2dbef475dbf5bfee92f089cf",
+   "heading": "Configure Key Exchange Groups",
+   "relevant": true
+  },
+  {
+   "excerpt": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "hash": "bc1df6e91ac1b635835cdb9a96c9575e",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "Client support for TLS 1.3 and ML-KEM in Oracle Database 19c depends on both the driver implementat…",
+   "hash": "f0df391a8977a1ed224803703379aab5",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table summarizes which clients support TLS 1.3 and post-quantum cryptography.",
+   "hash": "ede204b2433ace996e75c85a7ff96923",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "Client driver Variant or platform TLS 1.3 support ML-KEM / Post-Quantum Cryptography (PQC) support…",
+   "hash": "c38ec0700b47d2f53fc765204f4aa851",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "OCI / C client OCI-based client stack Yes; Driver version: 19.32 or later Yes; Driver version: 19.3…",
+   "hash": "b6cad367ffd041f78e2e476728b3a6e3",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "JDBC Thin Java thin driver Yes; Driver version: All Yes; Driver version: 19.31 or later TLS 1.3: Re…",
+   "hash": "27f5760d4d951375c682f35b6fc01a1b",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "JDBC Thick JDBC with OCI/thick path Yes; Driver version: Depends on OCI client version Yes; Driver…",
+   "hash": "6c3b28835a70c516aac47e11df8721f8",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "Python Thin ( python-oracledb ) Runtime-dependent Yes; Driver version: All Yes; Driver version: 26.…",
+   "hash": "356f2f91c793edb341d3a78c3963885d",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "Node.js Thin ( node-oracledb ) Runtime-dependent Yes; Driver version: All Yes; Driver version: 26.1…",
+   "hash": "c43e8103e8bf5bd719d8d6ab3970f556",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "Unmanaged ODP.NET OCI-based Yes; Driver version: Depends on OCI client version Yes; Driver version:…",
+   "hash": "15352e39ca24270edce24d84918bcc7d",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "ODP.NET Core .NET Core thin driver Yes; Driver version: 19.16 or later Yes; Driver version: 19.32 o…",
+   "hash": "1ae773e14ce878431a71637363c6c55d",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "Managed ODP.NET .NET Framework thin driver (Windows only) Yes; Driver version: 19.16 or later Yes;…",
+   "hash": "afedb4e51ad5c024d483bd1224ccb645",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "Rust driver ( rust-oracledb ) Runtime-dependent Yes; Driver version: All Yes; Driver version: All M…",
+   "hash": "7f1adb531b0e57f18aec343e72b62290",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "Go driver ( go-oracledb ) Runtime-dependent Yes; Driver version: All Yes; Driver version: 26.4.1 or…",
+   "hash": "4ec9654ec6e653cc457ae398c2c34d15",
+   "heading": "Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configuring Post-Quantum Cryptography with ML-DSA Signed Certificates",
+   "hash": "d08345c0af63b5898e46f1e788715e62",
+   "heading": "Configuring Post-Quantum Cryptography with ML-DSA Signed Certificates",
+   "relevant": true
+  },
+  {
+   "excerpt": "Public certificate authorities do not yet broadly issue ML-DSA certificates for production TLS depl…",
+   "hash": "abe689a79ac284666ce02aed43bb919b",
+   "heading": "Configuring Post-Quantum Cryptography with ML-DSA Signed Certificates",
+   "relevant": true
+  },
+  {
+   "excerpt": "For Oracle Database TLS, ML-DSA certificates are relevant to authentication and certificate validat…",
+   "hash": "454d35e553ca147064858634742383a9",
+   "heading": "Configuring Post-Quantum Cryptography with ML-DSA Signed Certificates",
+   "relevant": true
+  },
+  {
+   "hash": "dabe88a1049e76873f9437ba4dc8ffd7",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "excerpt": "Oracle environment with the next-generation cryptographic provider and PQC support",
+   "hash": "8638a90b5aef10528a38b7ed87a28cab",
+   "heading": "Prerequisites",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki with JDK 24 or later for ML-DSA certificate creation and wallet operations",
+   "hash": "58c81b23c0484fd0c595e9ca50c81f2a",
+   "heading": "Prerequisites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.3 enabled on both client and server",
+   "hash": "6d5ed7bbec013836dfc224fd86f3c4fe",
+   "heading": "Prerequisites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Both peers must support ML-DSA certificate parsing and validation",
+   "hash": "2f315a8a138e0afd510db0097f76b18e",
+   "heading": "Prerequisites",
+   "relevant": true
+  },
+  {
+   "excerpt": "A test or internal trust model, because self-signed ML-DSA certificates are not publicly trusted",
+   "hash": "651cb54cac655ea02785b0a0f52b6c48",
+   "heading": "Prerequisites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Client driver support for ML-DSA",
+   "hash": "562bbcb6eef568b6f6b0cfc747073477",
+   "heading": "Client driver support for ML-DSA",
+   "relevant": true
+  },
+  {
+   "excerpt": "Before you use ML-DSA certificates, check the runtime requirements for your client driver in the Cl…",
+   "hash": "e760da510a5788284717a36cd8eb531b",
+   "heading": "Client driver support for ML-DSA",
+   "relevant": true
+  },
+  {
+   "excerpt": "JDBC Thin: Requires a JDK that supports ML-KEM and ML-DSA. See the Oracle JRE and JDK Cryptographic…",
+   "hash": "eff4efdb6a518a0ee5ba9120a0389bfd",
+   "heading": "Client driver support for ML-DSA",
+   "relevant": true
+  },
+  {
+   "excerpt": "ODP.NET Core: Supports ML-DSA only on Linux.",
+   "hash": "aeab76c83683f058faa5869b42e9c259",
+   "heading": "Client driver support for ML-DSA",
+   "relevant": true
+  },
+  {
+   "excerpt": "Managed ODP.NET: Does not support ML-DSA.",
+   "hash": "6b437fc88e2c195216d5b3bafff0a1df",
+   "heading": "Client driver support for ML-DSA",
+   "relevant": true
+  },
+  {
+   "excerpt": "Go driver: Does not support ML-DSA.",
+   "hash": "40cafde192b6267dda1f4e3e26792758",
+   "heading": "Client driver support for ML-DSA",
+   "relevant": true
+  },
+  {
+   "excerpt": "For more information about TLS 1.3 and post-quantum cryptography, see the documentation for your cl…",
+   "hash": "581049474ff7d58c6dbc615f76c91547",
+   "heading": "Client driver support for ML-DSA",
+   "relevant": true
+  },
+  {
+   "excerpt": "Supported ML-DSA variants in orapki",
+   "hash": "1733251589719e6ccb571cb6b1fe2b2a",
+   "heading": "Supported ML-DSA variants in orapki",
+   "relevant": true
+  },
+  {
+   "excerpt": "The Oracle PKI command-line interface supports the following ML-DSA key variants:",
+   "hash": "7533a752a738cfb2fb5343650f197929",
+   "heading": "Supported ML-DSA variants in orapki",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-DSA-44",
+   "hash": "8dd44c70e5366abdf3b82b075e6502be",
+   "heading": "Supported ML-DSA variants in orapki",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-DSA-65",
+   "hash": "4f596ba9765d9933786e58a7a472d2b5",
+   "heading": "Supported ML-DSA variants in orapki",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-DSA-87",
+   "hash": "72aac9940b8c7ee1a32441e9c8bbdc8e",
+   "heading": "Supported ML-DSA variants in orapki",
+   "relevant": true
+  },
+  {
+   "excerpt": "The corresponding signature algorithm names are:",
+   "hash": "da1e0c060ae9880676fbb1e02d172519",
+   "heading": "Supported ML-DSA variants in orapki",
+   "relevant": true
+  },
+  {
+   "excerpt": "mldsa44",
+   "hash": "5819dabdbff9b71586dabcaf20ec6ecf",
+   "heading": "Supported ML-DSA variants in orapki",
+   "relevant": true
+  },
+  {
+   "excerpt": "mldsa65",
+   "hash": "d7a4bfd7b8e930a2d9fcea5b3a44ba23",
+   "heading": "Supported ML-DSA variants in orapki",
+   "relevant": true
+  },
+  {
+   "excerpt": "mldsa87",
+   "hash": "7d2c69db079773fbe5b90b2431e36299",
+   "heading": "Supported ML-DSA variants in orapki",
+   "relevant": true
+  },
+  {
+   "excerpt": "Oracle PKI help for addition of certificate or certificate-request shows the relevant options in th…",
+   "hash": "bb4455669879cfc32e869263d32356d7",
+   "heading": "Supported ML-DSA variants in orapki",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet add -wallet <wallet> -pwd <pwd> -dn <dn> -alias <alias> \\ -asym_alg [RSA | ECC | ML-D…",
+   "hash": "729e9c1be2a0a54fd2d0e66920647a94",
+   "heading": "Supported ML-DSA variants in orapki",
+   "relevant": true
+  },
+  {
+   "hash": "b959b0ba047a7642ed0bef9a8a2a86d2",
+   "heading": "Important behavior and limitations",
+   "relevant": false
+  },
+  {
+   "excerpt": "orapki currently supports creation of self-signed ML-DSA certificates.",
+   "hash": "f53ff55d1d2471e67f00b4468e31e9ca",
+   "heading": "Important behavior and limitations",
+   "relevant": true
+  },
+  {
+   "excerpt": "The same tooling supports reading ML-DSA certificates and adding them to Oracle Wallet.",
+   "hash": "0854414bb181ed4e79240fc32e599d2e",
+   "heading": "Important behavior and limitations",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.3 is required for ML-DSA certificates in TLS.",
+   "hash": "eb76c364187851b88e8011056be37d69",
+   "heading": "Important behavior and limitations",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.2 handshake fails if either side uses an ML-DSA certificate.",
+   "hash": "916595fabffaee097f229cde4a9ffca0",
+   "heading": "Important behavior and limitations",
+   "relevant": true
+  },
+  {
+   "excerpt": "If one side uses an ML-DSA certificate and the peer does not support PQC certificate handling, the…",
+   "hash": "d767aa854bb8da6b39dcaaec72770709",
+   "heading": "Important behavior and limitations",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-KEM negotiation is independent of whether the certificate is RSA, ECC, or ML-DSA.",
+   "hash": "2970c81dc72c75251966b7d8feb53ea7",
+   "heading": "Important behavior and limitations",
+   "relevant": true
+  },
+  {
+   "hash": "c0080cefee828050c2491cdcdc6e5695",
+   "heading": "Recommended internal workflow",
+   "relevant": false
+  },
+  {
+   "hash": "64cffb073dd57db77d92f5c65c35e71a",
+   "heading": "Recommended internal workflow",
+   "relevant": false
+  },
+  {
+   "excerpt": "One self-signed ML-DSA root certificate",
+   "hash": "75b1585cc10e8206420ad477c5df6bc3",
+   "heading": "Recommended internal workflow",
+   "relevant": true
+  },
+  {
+   "hash": "5164c4a275165b2c0a67038aae36fc10",
+   "heading": "Recommended internal workflow",
+   "relevant": false
+  },
+  {
+   "excerpt": "One client certificate signed by that root if mutual TLS is required",
+   "hash": "ffaf0ce4bd89eb55a26a37e668416be9",
+   "heading": "Recommended internal workflow",
+   "relevant": true
+  },
+  {
+   "hash": "07aab234b90cec8c1e3957c789338a8b",
+   "heading": "Recommended internal workflow",
+   "relevant": false
+  },
+  {
+   "excerpt": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "hash": "3d5c589be818210dc6f9ea7379b0325b",
+   "heading": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Create the root CA wallet.",
+   "hash": "831ad36120fa9a8c1edce002331f9a06",
+   "heading": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet create -wallet <root_wallet_dir> -pwd <root_wallet_password> -auto_login",
+   "hash": "c4151633c6a7777127d571fd0c3d82ef",
+   "heading": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Generate a self-signed ML-DSA-65 root CA certificate using the following command:",
+   "hash": "9837fe9f13571ff0625f3766f887eac5",
+   "heading": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet add \\ -wallet <root_wallet_dir> \\ -dn \"CN=PQC Root CA,O=Example,C=US\" \\ -asym_alg ML-…",
+   "hash": "19fc120a582b8dcb658f849abad0c0da",
+   "heading": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "This command generates an ML-DSA-65 key pair and a self-signed root CA certificate. The certificate…",
+   "hash": "e4e62bf97f05f0a23d3fecc7807aafb3",
+   "heading": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Verify that the generated certificate contains the critical basicConstraints=CA:TRUE extension, the…",
+   "hash": "b4d0cd62a5ecdd0513217fe6326a10aa",
+   "heading": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note: ML-DSA certificates generated using orapki may contain an encoding issue with GO and RUST dri…",
+   "hash": "cefc2f8be135091f9c3fcdd4d4813c22",
+   "heading": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Display the root wallet.",
+   "hash": "4d73dc318817bd8df48cc480eb0bad1c",
+   "heading": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet display -wallet <root_wallet_dir> -pwd <root_wallet_password> -complete",
+   "hash": "8968970b5d5d4abe1ecbfe719d17d2d3",
+   "heading": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Export the root CA certificate so it can be imported as a trusted certificate elsewhere.",
+   "hash": "94b5af8701ac6d6cecba4562e1cbece4",
+   "heading": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet export \\ -wallet <root_wallet_dir> \\ -dn \"CN=PQC Root CA,O=Example,C=US\" \\ -cert <pqc…",
+   "hash": "163c18b768358f188454fca7938ecdf4",
+   "heading": "Create the ML-DSA root CA wallet and self-signed root certificate",
+   "relevant": true
+  },
+  {
+   "excerpt": "Create a server certificate request and sign it with the ML-DSA root",
+   "hash": "49de55bfb4b01701f7e5edfcc454afe1",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Create the server wallet.",
+   "hash": "d16340ca63105f5fc376493f2362d1c3",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet create -wallet <server_wallet_dir> -pwd <server_wallet_password> -auto_login",
+   "hash": "8b84691b547594201c6fd8154899de82",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Add the server key and certificate request to the wallet.",
+   "hash": "4c1f7adf86914b0b6c95ffdd50e75929",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet add \\ -wallet <server_wallet_dir> \\ -pwd <server_wallet_password> \\ -dn \"CN=dbserver.…",
+   "hash": "db1875d5758c5e9d5a62a12adb4c7331",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Export the server certificate request.",
+   "hash": "9a68a5223465f243860706c50f833e44",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet export \\ -wallet <server_wallet_dir> \\ -dn \"CN=dbserver.example.com,O=Example,C=US\" \\…",
+   "hash": "53713652831b2fed12166bbe5c0f16c3",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Sign the server certificate request with the ML-DSA root wallet.",
+   "hash": "95596c8ce5c290bae592ff8bc02ec67f",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki cert create \\ -wallet <root_wallet_dir> \\ -request <server_mldsa_req.pem> \\ -cert <server_ml…",
+   "hash": "7cba3deeba625f03257a4970b71d616d",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Add the root CA certificate to the server wallet as a trusted certificate.",
+   "hash": "1c1c63ff35e772e03d97177aebe0c74c",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet add \\ -wallet <server_wallet_dir> \\ -trusted_cert \\ -cert <pqc_root_ca_cert.pem> \\ -p…",
+   "hash": "b983598f2337fa67882e692677d954b3",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Add the signed server certificate to the server wallet as the user certificate.",
+   "hash": "2971cb51ec9430656bb72c68510ebe78",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet add \\ -wallet <server_wallet_dir> \\ -user_cert \\ -cert <server_mldsa_cert.pem> \\ -pwd…",
+   "hash": "0d28a8c5c5fe55945b5c1b09e37e2a6b",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Display the server wallet to confirm both the trusted root and user certificate are present.",
+   "hash": "e770da41ef338d6283b5ddfbc9efd414",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet display -wallet <server_wallet_dir> -pwd <server_wallet_password> -complete",
+   "hash": "f8ad4918e9e0e8d57febcd908bfca971",
+   "heading": "Create a server certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Create a client certificate request and sign it with the ML-DSA root",
+   "hash": "187d1f84d6b2410d0ba7b8ae05449bbc",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Use this section when mutual TLS is required.",
+   "hash": "90efc2a53e7fec642c17962b554f9642",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Create the client wallet.",
+   "hash": "d03bd90d40d212d4719264e21925533f",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet create -wallet <client_wallet_dir> -pwd <client_wallet_password> -auto_login",
+   "hash": "9e13529ce73720a1a74d00a85edae829",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Add the client key and certificate request to the wallet.",
+   "hash": "db25de8d5f861385bc167c2b6eafa85c",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet add \\ -wallet <client_wallet_dir> \\ -pwd <client_wallet_password> \\ -dn \"CN=dbclient.…",
+   "hash": "ce27c4412cb88d84b1d8fd1a5155a9ec",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Export the client certificate request.",
+   "hash": "19c201e372f0f990c417428fc0b39bad",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet export \\ -wallet <client_wallet_dir> \\ -dn \"CN=dbclient.example.com,O=Example,C=US\" \\…",
+   "hash": "02ea5598898da9dde5f8022debd8237d",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Sign the client request with the ML-DSA root wallet.",
+   "hash": "4d79ed9f0e01ca00f7709925c1cc6877",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki cert create \\ -wallet <root_wallet_dir> \\ -request <client_mldsa_req.pem> \\ -cert <client_ml…",
+   "hash": "49c172b8c4481567737a3ba928423160",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Add the root CA certificate to the client wallet as a trusted certificate.",
+   "hash": "f0a7dffcb40782ea082978e349a1db37",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet add \\ -wallet <client_wallet_dir> \\ -trusted_cert \\ -cert <pqc_root_ca_cert.pem> \\ -p…",
+   "hash": "23f713638da0ad4f7e7d443ce1b1e51b",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Add the signed client certificate to the client wallet as the user certificate.",
+   "hash": "41986e51c4c1267c89a82c526627e097",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet add \\ -wallet <client_wallet_dir> \\ -user_cert \\ -cert <client_mldsa_cert.pem> \\ -pwd…",
+   "hash": "63edf96e9a997af41986dbd478ef4113",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Display the client wallet.",
+   "hash": "79ec21621eee8d39a04460eca8b1e4d1",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet display -wallet <client_wallet_dir> -pwd <client_wallet_password> -complete",
+   "hash": "268099ec0a7e7be23820b745b1614f70",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "Oracle PKI help for addition of certificate or certificate-request shows the relevant options in th…",
+   "hash": "bb4455669879cfc32e869263d32356d7",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet add -wallet <wallet> -pwd <pwd> -dn <dn> -alias <alias> \\ -asym_alg [RSA | ECC | ML-D…",
+   "hash": "729e9c1be2a0a54fd2d0e66920647a94",
+   "heading": "Create a client certificate request and sign it with the ML-DSA root",
+   "relevant": true
+  },
+  {
+   "hash": "84913860faa647ffa4650e3d79ad48c0",
+   "heading": "Establish trust for one-way TLS",
+   "relevant": false
+  },
+  {
+   "hash": "1e9000119d0efa4f58bd193d05336bbb",
+   "heading": "Establish trust for one-way TLS",
+   "relevant": false
+  },
+  {
+   "hash": "0eadd24c17175160ac1240482081df54",
+   "heading": "Establish trust for one-way TLS",
+   "relevant": false
+  },
+  {
+   "excerpt": "orapki wallet add \\ -wallet <client_wallet_dir> \\ -trusted_cert \\ -cert <server_mldsa_cert.pem> \\ -…",
+   "hash": "294c94a6fc95ea7ff727bb5480157a9d",
+   "heading": "Establish trust for one-way TLS",
+   "relevant": true
+  },
+  {
+   "hash": "1164c3e65dcdd1716c7def0e7ef156b5",
+   "heading": "Establish trust for one-way TLS",
+   "relevant": false
+  },
+  {
+   "excerpt": "Establish trust for mutual TLS",
+   "hash": "919e4a59a9ba87caf26aa7064485add4",
+   "heading": "Establish trust for mutual TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "For mutual TLS, each side must trust the other side’s self-signed certificate.",
+   "hash": "ff3dcd308faf1ed9ac408df00c8b9438",
+   "heading": "Establish trust for mutual TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Import the client certificate into the server wallet:",
+   "hash": "8b9bc10f65030a18cac538218f13ca03",
+   "heading": "Establish trust for mutual TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet add \\ -wallet <server_wallet_dir> \\ -trusted_cert \\ -cert <client_mldsa_cert.pem> \\ -…",
+   "hash": "1b0b0e705287ad522a7f03c144c93c0d",
+   "heading": "Establish trust for mutual TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Import the server certificate into the client wallet:",
+   "hash": "168d529546c424e22eab2600ec770532",
+   "heading": "Establish trust for mutual TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "orapki wallet add \\ -wallet <client_wallet_dir> \\ -trusted_cert \\ -cert <server_mldsa_cert.pem> \\ -…",
+   "hash": "294c94a6fc95ea7ff727bb5480157a9d",
+   "heading": "Establish trust for mutual TLS",
+   "relevant": true
+  },
+  {
+   "hash": "cbaea64050364838cc567e2fe6b110e3",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": false
+  },
+  {
+   "hash": "27f505813988cb9002c73c0e41ba71fc",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": false
+  },
+  {
+   "hash": "724aa7fb36bb2893735a31c4023cbb91",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": false
+  },
+  {
+   "hash": "5137344eeadfa869a9d4b1f005eacb2d",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": false
+  },
+  {
+   "excerpt": "Use TLS 1.3",
+   "hash": "5050ff0932012a1cc2edf8ea9bd5ea1f",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": true
+  },
+  {
+   "excerpt": "If testing ML-KEM key exchange, configure:",
+   "hash": "4ba961757010ae347a1401e3ec9baf77",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_VERSION=(1.3) TLS_KEY_EXCHANGE_GROUPS=(ml-kem)",
+   "hash": "4b5c97deb1c57cc9acbd69287266b923",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": true
+  },
+  {
+   "hash": "ffde8e75d6088045fcc0d6e16bc06cd3",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLS_VERSION=(1.3) TLS_KEY_EXCHANGE_GROUPS=(hybrid,ml-kem)",
+   "hash": "40d34261418c25fc41314ab7e2386cc8",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": true
+  },
+  {
+   "hash": "9d7fd3f1ffebf15ddafb5002afd636ad",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": false
+  },
+  {
+   "hash": "e468a77033a70de872b417bd642ce28e",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": false
+  },
+  {
+   "excerpt": "For mutual TLS:",
+   "hash": "92b7395ef54f456d1cff83c4b167b491",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": true
+  },
+  {
+   "hash": "1fee3e6045e30057e06ff84394fca6d2",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": false
+  },
+  {
+   "hash": "14cbcefd3db7b043b018c18b4b40c09c",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": false
+  },
+  {
+   "hash": "a7e0c8d718dae0f2b057516b099a85b2",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": false
+  },
+  {
+   "hash": "71cc4c9e24251ede1ab513c77cb2b6ac",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": false
+  },
+  {
+   "excerpt": "Use TLS 1.3",
+   "hash": "5050ff0932012a1cc2edf8ea9bd5ea1f",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": true
+  },
+  {
+   "excerpt": "For mTLS, present the client wallet containing the client ML-DSA key and certificate",
+   "hash": "d07235be5e621de3251ce9e8aa689e2e",
+   "heading": "Use the certificates in TLS connections",
+   "relevant": true
+  },
+  {
+   "hash": "ab64b1b5ef06226091190d8835d2a52f",
+   "heading": "Validation steps",
+   "relevant": false
+  },
+  {
+   "hash": "b5dc21a9900eca4666c212ede57fdc50",
+   "heading": "Validation steps",
+   "relevant": false
+  },
+  {
+   "hash": "1cb26a94173b3aa4e0e946b58430df33",
+   "heading": "Validation steps",
+   "relevant": false
+  },
+  {
+   "excerpt": "Confirm the connection negotiates tcps and TLS 1.3.",
+   "hash": "8c60fe3b9a5b29e4b828f5002dc21b13",
+   "heading": "Validation steps",
+   "relevant": true
+  },
+  {
+   "excerpt": "If ML-KEM testing is in scope, verify the negotiated TLS key exchange group with supported diagnost…",
+   "hash": "6d90417ece9a0745083da833eba04e7b",
+   "heading": "Validation steps",
+   "relevant": true
+  },
+  {
+   "hash": "015fde6c59855f04c2b16ddd92e73921",
+   "heading": "Validation steps",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLS 1.3 with both peers PQC-capable",
+   "hash": "a8397a118a941ecdebc4e24c03b51195",
+   "heading": "Validation steps",
+   "relevant": true
+  },
+  {
+   "excerpt": "Handshake failure when one side lacks ML-DSA certificate support",
+   "hash": "34856f0ca31cd5e9fc23a7f13432d572",
+   "heading": "Validation steps",
+   "relevant": true
+  },
+  {
+   "excerpt": "Handshake failure when TLS 1.2 is forced",
+   "hash": "aa77e5f99e4c8c8579d6549c5e6fb8fa",
+   "heading": "Validation steps",
+   "relevant": true
+  },
+  {
+   "hash": "0cd3dffe3ed51d4cc616d965e13fd719",
+   "heading": "Suggested usage guidance",
+   "relevant": false
+  },
+  {
+   "excerpt": "Use self-signed ML-DSA certificates for:",
+   "hash": "616bea8bc8423ea4542dbbdf9109fd53",
+   "heading": "Suggested usage guidance",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQC interoperability testing",
+   "hash": "141b1d20cd4ac8c0435b93adf3f9466c",
+   "heading": "Suggested usage guidance",
+   "relevant": true
+  },
+  {
+   "hash": "3681a02140b72150c411c8f5e8f78669",
+   "heading": "Suggested usage guidance",
+   "relevant": false
+  },
+  {
+   "hash": "09a98157fb83f444282e253b9909715d",
+   "heading": "Suggested usage guidance",
+   "relevant": false
+  },
+  {
+   "excerpt": "Early TLS 1.3 PQC rollout testing",
+   "hash": "24729feed6df3c47d59f30b465e73b29",
+   "heading": "Suggested usage guidance",
+   "relevant": true
+  },
+  {
+   "hash": "95cba14b79e642bc884c971ee085ab9e",
+   "heading": "Suggested usage guidance",
+   "relevant": false
+  },
+  {
+   "hash": "d6bdf2fbe8aec7e81d3531a106b6203f",
+   "heading": "Related Topics",
+   "relevant": false
+  },
+  {
+   "hash": "50aa8e82b93c797ee177f9fb52483917",
+   "heading": "Related Topics",
+   "relevant": false
+  },
+  {
+   "hash": "7d401c43cb646417ab5bd2aae5108684",
+   "heading": "Related Topics",
+   "relevant": false
+  }
+ ],
+ "etag": "\"f5cee6360e9c52701d0b71dcc1741014:1797599587.090335\"",
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/dbseg/config-post-quantum-crypto.html"
+}

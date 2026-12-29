@@ -69,3 +69,43 @@ def test_every_scope_list_is_required(record, check, key):
 def test_unknown_fields_are_rejected(record, check):
     record["capabilities"][0]["roadmap"] = "soon"
     assert any("'roadmap' was unexpected" in e for e in check(record))
+
+
+APPLIES = {"minimum_versions": [{"product": "PAN-OS", "version": "11.2"}], "platforms": ["VM-Series"], "evidence_refs": ["doc"]}
+
+
+def with_applies(record, **changes):
+    applies = {**APPLIES, **changes}
+    record["schema_version"] = "2.2"
+    record["capabilities"][0]["applies_to"] = {key: value for key, value in applies.items() if value is not None}
+    return record
+
+
+def test_versions_and_platforms_are_optional_and_older_records_stay_valid(record, check):
+    assert record["schema_version"] == "2.1" and check(record) == []
+    record["schema_version"] = "2.2"
+    assert check(record) == []
+
+
+@pytest.mark.parametrize("changes", [{}, {"platforms": None}, {"minimum_versions": None}])
+def test_a_capability_may_state_a_version_a_platform_or_both(record, check, changes):
+    assert check(with_applies(record, **changes)) == []
+
+
+@pytest.mark.parametrize(
+    "changes",
+    [
+        {"minimum_versions": None, "platforms": None},
+        {"minimum_versions": []},
+        {"platforms": []},
+        {"platforms": ["VM-Series", "VM-Series"]},
+        {"evidence_refs": None},
+        {"evidence_refs": []},
+        {"license": "Premium"},
+        {"minimum_versions": [{"product": "PAN-OS", "version": 11.1}]},  # an unquoted 11.10
+        {"minimum_versions": [{"product": "PAN-OS", "version": "11.2 or later"}]},
+        {"minimum_versions": [{"version": "11.2"}]},
+    ],
+)
+def test_malformed_versions_and_platforms_are_rejected(record, check, changes):
+    assert any("capabilities[0].applies_to" in e for e in check(with_applies(record, **changes)))

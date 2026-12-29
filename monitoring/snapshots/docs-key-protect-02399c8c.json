@@ -1,0 +1,1496 @@
+{
+ "blocks": [
+  {
+   "hash": "f61c60a071a0ac4a264bef0376eb1f7c",
+   "heading": "Release notes for Key Protect features and updates",
+   "relevant": false
+  },
+  {
+   "hash": "a94d6533ccb74f137180a79fc4f953f8",
+   "heading": "Release notes for Key Protect features and updates",
+   "relevant": false
+  },
+  {
+   "hash": "ab1f7d6662e126805f47100f47377448",
+   "heading": "December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "92f1cde702a2212edc00adfef51d028d",
+   "heading": "December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "e5bec18c7a93ab3483206e0866606d24",
+   "heading": "December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "c3aa57fe74c3e7c1735bbe19eacffd14",
+   "heading": "October 2026",
+   "relevant": false
+  },
+  {
+   "hash": "3f43440a15e7a2b9b99745e9204bb872",
+   "heading": "October 2026",
+   "relevant": false
+  },
+  {
+   "hash": "3c61d83b7a194cd78aff870b0f80ea8a",
+   "heading": "October 2026",
+   "relevant": false
+  },
+  {
+   "hash": "7bb33a9091d06d2ee572aeb5186cec22",
+   "heading": "October 2026",
+   "relevant": false
+  },
+  {
+   "hash": "2df73f07bbe307df2beb7903edc0b25e",
+   "heading": "October 2026",
+   "relevant": false
+  },
+  {
+   "hash": "885b860dccf14136ef36b39dbacba63f",
+   "heading": "October 2026",
+   "relevant": false
+  },
+  {
+   "hash": "400b897ba60224d8cecfec3632d39b38",
+   "heading": "October 2026",
+   "relevant": false
+  },
+  {
+   "hash": "6fcb2d3f02ba3bea52f8da7145a9abc3",
+   "heading": "September 2026",
+   "relevant": false
+  },
+  {
+   "hash": "f1b92595bd849415cad348b98b0eab6f",
+   "heading": "September 2026",
+   "relevant": false
+  },
+  {
+   "hash": "1d394c63d961524c9f3edb5d7151f2a5",
+   "heading": "September 2026",
+   "relevant": false
+  },
+  {
+   "hash": "1615e77f8df9cc183562a5b6ef8db114",
+   "heading": "July 2026",
+   "relevant": false
+  },
+  {
+   "hash": "07eb468ff3126224f98e430b8a6bb129",
+   "heading": "July 2026",
+   "relevant": false
+  },
+  {
+   "hash": "95da0618f34511702d9b4e7e02d0e407",
+   "heading": "July 2026",
+   "relevant": false
+  },
+  {
+   "hash": "69644e37c411d7aa52138165f22f6af8",
+   "heading": "July 2026",
+   "relevant": false
+  },
+  {
+   "hash": "37acb0255b30770dae2f8eb002cba392",
+   "heading": "July 2026",
+   "relevant": false
+  },
+  {
+   "hash": "e7a7fdb1b0e61bb735f80b829a9ad505",
+   "heading": "June 2026",
+   "relevant": false
+  },
+  {
+   "hash": "4ccd88a68c972899abd8985872bf3567",
+   "heading": "June 2026",
+   "relevant": false
+  },
+  {
+   "hash": "802157f9e55c161e3ae7997d83bf5bd6",
+   "heading": "June 2026",
+   "relevant": false
+  },
+  {
+   "hash": "4c7ec77ada266b4d0e77498b5bc757f1",
+   "heading": "May 2026",
+   "relevant": false
+  },
+  {
+   "hash": "a58be014cba4c1c1dc59b0ecd76efa13",
+   "heading": "May 2026",
+   "relevant": false
+  },
+  {
+   "hash": "d3fd556cf0b8d8d9ed745176abafa8ea",
+   "heading": "May 2026",
+   "relevant": false
+  },
+  {
+   "hash": "121945302e2adcb00a2f3c905380d400",
+   "heading": "March 2026",
+   "relevant": false
+  },
+  {
+   "hash": "5b34083fba357b4b35cdac5903a46a22",
+   "heading": "March 2026",
+   "relevant": false
+  },
+  {
+   "hash": "957aaf7c1c2f08138e45c1c9dbbaf5df",
+   "heading": "March 2026",
+   "relevant": false
+  },
+  {
+   "hash": "5680997c968d7567de45cbfed4fd4bf0",
+   "heading": "March 2026",
+   "relevant": false
+  },
+  {
+   "hash": "4a6476b857202965805476e42a2411cc",
+   "heading": "February 2026",
+   "relevant": false
+  },
+  {
+   "hash": "a9994aabb7c4b91a92c88d3504ffb364",
+   "heading": "February 2026",
+   "relevant": false
+  },
+  {
+   "hash": "83997a5e6ab3c23a925c0f6f9dbe7d3a",
+   "heading": "February 2026",
+   "relevant": false
+  },
+  {
+   "hash": "746dc1f9121eb3a498693926184afcff",
+   "heading": "February 2026",
+   "relevant": false
+  },
+  {
+   "hash": "b302f1d2289459e26d71481185d8bfff",
+   "heading": "June 2025",
+   "relevant": false
+  },
+  {
+   "hash": "9bd6a2203999362cf8366e21da2cb645",
+   "heading": "June 2025",
+   "relevant": false
+  },
+  {
+   "hash": "eeb6ab4581c970be5202181ee92a4c76",
+   "heading": "March 2025",
+   "relevant": false
+  },
+  {
+   "hash": "dd4fd1ff9dd3d838fa8a3ab819dbfaac",
+   "heading": "March 2025",
+   "relevant": false
+  },
+  {
+   "hash": "df3dbff5c77e4d45cf8a0b09b8147522",
+   "heading": "January 2025",
+   "relevant": false
+  },
+  {
+   "hash": "1ff0ccbb5a552cefb4ce92995e3f215a",
+   "heading": "January 2025",
+   "relevant": false
+  },
+  {
+   "hash": "5e9244c61d75523e487f11e1de14ab6a",
+   "heading": "January 2025",
+   "relevant": false
+  },
+  {
+   "hash": "742e913eda6868269fdb993dd71b8628",
+   "heading": "July 2024",
+   "relevant": false
+  },
+  {
+   "hash": "0add67277a5e872a4a230010fd4e6525",
+   "heading": "July 2024",
+   "relevant": false
+  },
+  {
+   "hash": "8f3d3881fb0f11e14d9e64ada716c6c2",
+   "heading": "July 2024",
+   "relevant": false
+  },
+  {
+   "hash": "7d1c6ae1e1a2c9515948de0a6c9bb91e",
+   "heading": "July 2024",
+   "relevant": false
+  },
+  {
+   "hash": "cb0fcf65b76b920f8c8e4a5695afaeb6",
+   "heading": "July 2024",
+   "relevant": false
+  },
+  {
+   "hash": "0ab7b3abda048a0bb6f1dde1e6ec04bd",
+   "heading": "April 2024",
+   "relevant": false
+  },
+  {
+   "hash": "92f5431916ce802932d80c6c9d49114d",
+   "heading": "April 2024",
+   "relevant": false
+  },
+  {
+   "hash": "fd12649156709af3a2b56b85986fee00",
+   "heading": "February 2024",
+   "relevant": false
+  },
+  {
+   "hash": "08ba4c5421022206d3dfc5241e61c523",
+   "heading": "February 2024",
+   "relevant": false
+  },
+  {
+   "hash": "8f8bb31c12543cb8d7df7f03f68557a0",
+   "heading": "February 2024",
+   "relevant": false
+  },
+  {
+   "hash": "a10af2b42c46b82025c1dca79886f7d3",
+   "heading": "February 2024",
+   "relevant": false
+  },
+  {
+   "hash": "c811da7314d3fe06788323a0eeeba898",
+   "heading": "December 2023",
+   "relevant": false
+  },
+  {
+   "hash": "a10af2b42c46b82025c1dca79886f7d3",
+   "heading": "December 2023",
+   "relevant": false
+  },
+  {
+   "hash": "34d95f9c7eb56d51fc5ded7465b49866",
+   "heading": "December 2023",
+   "relevant": false
+  },
+  {
+   "hash": "4df53d09e578db99a10d8a17977b0b42",
+   "heading": "November 2023",
+   "relevant": false
+  },
+  {
+   "hash": "0add67277a5e872a4a230010fd4e6525",
+   "heading": "November 2023",
+   "relevant": false
+  },
+  {
+   "hash": "f9692325de69f7a57c9cd4e75b5742ef",
+   "heading": "November 2023",
+   "relevant": false
+  },
+  {
+   "hash": "72ee5a3e0191d08e0ec2d3ccaa6f2ffc",
+   "heading": "November 2023",
+   "relevant": false
+  },
+  {
+   "hash": "47cf80a3bd927584b396272e529b2519",
+   "heading": "September 2023",
+   "relevant": false
+  },
+  {
+   "hash": "3d231095ee3d2c007db098da46169d9e",
+   "heading": "September 2023",
+   "relevant": false
+  },
+  {
+   "hash": "92f5426450fb137cddc7be94d34d2dfc",
+   "heading": "September 2023",
+   "relevant": false
+  },
+  {
+   "hash": "4a65d9eb8d969e72609843322a371efe",
+   "heading": "August 2023",
+   "relevant": false
+  },
+  {
+   "hash": "8ca148cf728256f05b3c7222a6e4b37c",
+   "heading": "August 2023",
+   "relevant": false
+  },
+  {
+   "hash": "aca0c5e41a6486bbb85c7a7bfd98c194",
+   "heading": "August 2023",
+   "relevant": false
+  },
+  {
+   "hash": "11e58905e21858ca652e9751ba903d6d",
+   "heading": "August 2023",
+   "relevant": false
+  },
+  {
+   "hash": "3624ce3ea0427cfa339a07fe04140513",
+   "heading": "June 2023",
+   "relevant": false
+  },
+  {
+   "hash": "0d6f767cf196b76809d829bcd4d64c65",
+   "heading": "June 2023",
+   "relevant": false
+  },
+  {
+   "hash": "893875593a335455a1ae051ffb7bb5c1",
+   "heading": "May 2023",
+   "relevant": false
+  },
+  {
+   "hash": "156a86d93e9a9f6d0f5a875ab6bb7ebb",
+   "heading": "May 2023",
+   "relevant": false
+  },
+  {
+   "hash": "b988acd87c83ed9458a4f82675a4aecd",
+   "heading": "May 2023",
+   "relevant": false
+  },
+  {
+   "hash": "7989864224334628ed61b7b1a35f5b45",
+   "heading": "May 2023",
+   "relevant": false
+  },
+  {
+   "hash": "b3558cc074781c4bcaf935a86b99d304",
+   "heading": "April 2023",
+   "relevant": false
+  },
+  {
+   "hash": "a10af2b42c46b82025c1dca79886f7d3",
+   "heading": "April 2023",
+   "relevant": false
+  },
+  {
+   "hash": "604de9c0a097555a5919c44e1355cb17",
+   "heading": "April 2023",
+   "relevant": false
+  },
+  {
+   "hash": "f85261a62f820866f69c08ea15352545",
+   "heading": "March 2023",
+   "relevant": false
+  },
+  {
+   "hash": "e7018a14455a2e92e192a6f49fa91425",
+   "heading": "March 2023",
+   "relevant": false
+  },
+  {
+   "hash": "f405a344da0624236b116188b876acb8",
+   "heading": "February 2023",
+   "relevant": false
+  },
+  {
+   "hash": "d63b068d27509e94052b7f8eb2d3d777",
+   "heading": "February 2023",
+   "relevant": false
+  },
+  {
+   "hash": "36023fd29f2aa5d525095db9c385b67d",
+   "heading": "February 2023",
+   "relevant": false
+  },
+  {
+   "hash": "d09351e73b81f66e8b25616bb908a7f8",
+   "heading": "February 2023",
+   "relevant": false
+  },
+  {
+   "hash": "e6a5a8519482defb41902aa626304731",
+   "heading": "December 2022",
+   "relevant": false
+  },
+  {
+   "hash": "ef9dfbfc1530a1883fa8b4f58276326e",
+   "heading": "December 2022",
+   "relevant": false
+  },
+  {
+   "hash": "ec750ad0a2cb8923ca239e290fefe989",
+   "heading": "December 2022",
+   "relevant": false
+  },
+  {
+   "hash": "b4a19b8881d0795839ef0775b166ae06",
+   "heading": "October 2022",
+   "relevant": false
+  },
+  {
+   "hash": "fc8b5607a203955b5fba93a467e29802",
+   "heading": "October 2022",
+   "relevant": false
+  },
+  {
+   "hash": "a79dddeb7cf54fb9585e0488ad40d28d",
+   "heading": "October 2022",
+   "relevant": false
+  },
+  {
+   "hash": "e9f9d6d58ae2b7b037cbc404288ce2a9",
+   "heading": "October 2022",
+   "relevant": false
+  },
+  {
+   "hash": "c5cb5cd97555fbc38dbd8fac652a912c",
+   "heading": "October 2022",
+   "relevant": false
+  },
+  {
+   "hash": "870085d710c877f838fc13101d30e424",
+   "heading": "August 2022",
+   "relevant": false
+  },
+  {
+   "hash": "8cbadb046d4c30d71b57888cbbd8ad61",
+   "heading": "August 2022",
+   "relevant": false
+  },
+  {
+   "hash": "905b72e583151f70a851b42ced6173a4",
+   "heading": "August 2022",
+   "relevant": false
+  },
+  {
+   "hash": "c2acd73764666b34390d3b69eefd94d9",
+   "heading": "June 2022",
+   "relevant": false
+  },
+  {
+   "hash": "48594bfb63705a2caac29243618b2762",
+   "heading": "June 2022",
+   "relevant": false
+  },
+  {
+   "hash": "8e6767256cac842a764e4178d0d93f06",
+   "heading": "June 2022",
+   "relevant": false
+  },
+  {
+   "hash": "1b20f0573e49393b845c74b1c7124418",
+   "heading": "May 2022",
+   "relevant": false
+  },
+  {
+   "hash": "48594bfb63705a2caac29243618b2762",
+   "heading": "May 2022",
+   "relevant": false
+  },
+  {
+   "hash": "27680194204def8e602436e04c5427b7",
+   "heading": "May 2022",
+   "relevant": false
+  },
+  {
+   "hash": "c7c4fd09c2d4826b09ed4a8117fb3204",
+   "heading": "March 2022",
+   "relevant": false
+  },
+  {
+   "hash": "6b6f4d2c4b7654888be040b88b8636e8",
+   "heading": "March 2022",
+   "relevant": false
+  },
+  {
+   "hash": "8c017132835464b4663fa591f593fcfb",
+   "heading": "March 2022",
+   "relevant": false
+  },
+  {
+   "hash": "28ad966e0ee9758a26f0cb9420542bdc",
+   "heading": "December 2021",
+   "relevant": false
+  },
+  {
+   "hash": "a10af2b42c46b82025c1dca79886f7d3",
+   "heading": "December 2021",
+   "relevant": false
+  },
+  {
+   "hash": "30a3c8d61ba5538a27007afac1804e1f",
+   "heading": "December 2021",
+   "relevant": false
+  },
+  {
+   "hash": "bbe72e90dfeabb2ffcc243e578e3d268",
+   "heading": "December 2021",
+   "relevant": false
+  },
+  {
+   "hash": "b6002fe99024cd0a0ced934a315267f3",
+   "heading": "September 2021",
+   "relevant": false
+  },
+  {
+   "hash": "3c878f9a269f9c4e5915cdc6bc0a2628",
+   "heading": "September 2021",
+   "relevant": false
+  },
+  {
+   "hash": "e6e4a923d16907a1bf4b78a4cd170597",
+   "heading": "September 2021",
+   "relevant": false
+  },
+  {
+   "hash": "587ba0969d3978989cf6b69f35d5200d",
+   "heading": "September 2021",
+   "relevant": false
+  },
+  {
+   "hash": "3221aaaabd64c22c29969bdc377e979e",
+   "heading": "September 2021",
+   "relevant": false
+  },
+  {
+   "hash": "19b0e1225c1a948023b2fe04bb9bbef5",
+   "heading": "September 2021",
+   "relevant": false
+  },
+  {
+   "hash": "4b49cd552ecc36c23b6e11bc6d7bbb69",
+   "heading": "September 2021",
+   "relevant": false
+  },
+  {
+   "hash": "6336d6b9b73391492ed0d31ecc14dc9d",
+   "heading": "August 2021",
+   "relevant": false
+  },
+  {
+   "hash": "2d80d88b95cf6b2d3eaa5c4c9f9ed8dc",
+   "heading": "August 2021",
+   "relevant": false
+  },
+  {
+   "hash": "a2a6b897a5e43452af69b45f254d9af2",
+   "heading": "August 2021",
+   "relevant": false
+  },
+  {
+   "hash": "b72da2d21eb6ac9490156b3de42334ca",
+   "heading": "June 2021",
+   "relevant": false
+  },
+  {
+   "hash": "830ca98e2747761d2137cb1207770e0f",
+   "heading": "June 2021",
+   "relevant": false
+  },
+  {
+   "hash": "ba872dc98d9f8ac25ead2aba557a2308",
+   "heading": "June 2021",
+   "relevant": false
+  },
+  {
+   "hash": "f3feea96f0dd1f686023c78a6e654a04",
+   "heading": "April 2021",
+   "relevant": false
+  },
+  {
+   "hash": "83401579563437b708516a11da423127",
+   "heading": "April 2021",
+   "relevant": false
+  },
+  {
+   "hash": "efae4191660b2a9948dd232cd9ccf12b",
+   "heading": "April 2021",
+   "relevant": false
+  },
+  {
+   "hash": "a58dde2149e09e84891c6a607921c5ff",
+   "heading": "April 2021",
+   "relevant": false
+  },
+  {
+   "hash": "99e7103d1487537bfd79f97ebf35c273",
+   "heading": "April 2021",
+   "relevant": false
+  },
+  {
+   "hash": "35a6d6600b89773e76b1a816e1f779ee",
+   "heading": "April 2021",
+   "relevant": false
+  },
+  {
+   "hash": "6dcd81bf293d25f9dde752aba8a116c0",
+   "heading": "March 2021",
+   "relevant": false
+  },
+  {
+   "hash": "87ce1887103ab593cab4ce27bfa25125",
+   "heading": "March 2021",
+   "relevant": false
+  },
+  {
+   "hash": "7ecbf5876417f5ad37dd8acd5b1c92d2",
+   "heading": "March 2021",
+   "relevant": false
+  },
+  {
+   "hash": "f03c439886181b4fc6cd19fefffb2da0",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "c65c8ebfa7d2f6f065163ba349d2d05e",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "9519be518de0cf5f3553e7e472210dfc",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "5510f8b754e357c4eacbc99290f2da0c",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "3d0a60d2c6fd5bec365d6c8f8614f037",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "26c8c09d1ee8a2b70f231af51abe1ad2",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "6e1e9ddb121af94f3307c673cf4a29dd",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "9631445acf1da3922dfde2fbbf0050e1",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "088b79f978e0201135b3c79c097fc5f0",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "a094621c09e09a9e73b5c9728f870dc2",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "303dbdffc56e811a9c2f0c189f2457b6",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "50136bf8165ed9ac8f13b0f41630caa4",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "589f797d41e5572ea13977e98bf5097f",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "a894c69e6dc4248b88412851a9cf95ee",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "d83720b676090e6c4782f68f30aaf45e",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "07445f9b3b5652bee593fad96baa0e96",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "dfd70a7f04ffcbcdcc7a72db333bb5ab",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "055fec988ebadd891f3105fcbcd2fc48",
+   "heading": "February 2021",
+   "relevant": false
+  },
+  {
+   "hash": "a6d2a3eca60d216d1d2e3b62f9a33dd7",
+   "heading": "January 2021",
+   "relevant": false
+  },
+  {
+   "hash": "60c06b51fea467fbce94b377bcaee7f8",
+   "heading": "January 2021",
+   "relevant": false
+  },
+  {
+   "hash": "abb6d129c48b797954c2bd20a103ac17",
+   "heading": "January 2021",
+   "relevant": false
+  },
+  {
+   "hash": "66a4a06c9073746a7de42f906eac65c6",
+   "heading": "January 2021",
+   "relevant": false
+  },
+  {
+   "hash": "6bb8893a3334e8c201f5ea61fb5bc5e7",
+   "heading": "January 2021",
+   "relevant": false
+  },
+  {
+   "hash": "3fd36533f3b4f735c60314624cf90e1b",
+   "heading": "January 2021",
+   "relevant": false
+  },
+  {
+   "hash": "bc54bb3f88624fdb6d142d81be15661b",
+   "heading": "December 2020",
+   "relevant": false
+  },
+  {
+   "hash": "f992897ac8393cd8169e9628d58b27a1",
+   "heading": "December 2020",
+   "relevant": false
+  },
+  {
+   "hash": "dd5d04f495daa5983bfd3fc9840ab700",
+   "heading": "December 2020",
+   "relevant": false
+  },
+  {
+   "hash": "2dd109328875bc55051bb0ea821190a9",
+   "heading": "December 2020",
+   "relevant": false
+  },
+  {
+   "hash": "3642cbf742cd18356d610a038a5ffd33",
+   "heading": "December 2020",
+   "relevant": false
+  },
+  {
+   "hash": "433e82cbea90387415608fd83018e240",
+   "heading": "October 2020",
+   "relevant": false
+  },
+  {
+   "excerpt": "Announcing Quantum Safe Cryptography",
+   "hash": "46ce1d6fc8e060224c631698d41723d6",
+   "heading": "October 2020",
+   "relevant": true
+  },
+  {
+   "excerpt": "In preparation for the post-quantum era, you can use a quantum safe enabled TLS connection to secur…",
+   "hash": "2e2346e4084d145cb9920af6ca61a67f",
+   "heading": "October 2020",
+   "relevant": true
+  },
+  {
+   "hash": "cc4331ffaffa84e0ead8a00ad08e717d",
+   "heading": "October 2020",
+   "relevant": false
+  },
+  {
+   "hash": "a81417e82bc61798bd1a8a749c35c262",
+   "heading": "October 2020",
+   "relevant": false
+  },
+  {
+   "hash": "da05ca71ae090c5c9893cbfe1817b469",
+   "heading": "September 2020",
+   "relevant": false
+  },
+  {
+   "hash": "db30fe8c04ed2c843e5512c060733bf8",
+   "heading": "September 2020",
+   "relevant": false
+  },
+  {
+   "hash": "c287e251f392d26cd68c2c85edd97441",
+   "heading": "September 2020",
+   "relevant": false
+  },
+  {
+   "hash": "a7c7fd420139f6fa29da1dcde082a76e",
+   "heading": "September 2020",
+   "relevant": false
+  },
+  {
+   "hash": "65128f30d30f8efa86db0fafc3c37d13",
+   "heading": "September 2020",
+   "relevant": false
+  },
+  {
+   "hash": "23f9f032b938e25e831b23eae58fd83e",
+   "heading": "September 2020",
+   "relevant": false
+  },
+  {
+   "hash": "ff3b21dd8e7cef721ee3545cc1349acf",
+   "heading": "September 2020",
+   "relevant": false
+  },
+  {
+   "hash": "b7088d27b56d3b139efce373d5f8f7b2",
+   "heading": "September 2020",
+   "relevant": false
+  },
+  {
+   "hash": "75690ca212decab3d262e39d6956986d",
+   "heading": "September 2020",
+   "relevant": false
+  },
+  {
+   "hash": "17faae5c97477630aa3b59e9402b6063",
+   "heading": "September 2020",
+   "relevant": false
+  },
+  {
+   "hash": "2589faf21dee0c3864ece674014af035",
+   "heading": "July 2020",
+   "relevant": false
+  },
+  {
+   "hash": "2b5cd01304a8a45786f814f3d4eb6246",
+   "heading": "July 2020",
+   "relevant": false
+  },
+  {
+   "hash": "316c3362a6f4e43c2645a60c77e79bd2",
+   "heading": "July 2020",
+   "relevant": false
+  },
+  {
+   "hash": "550dd5ce2e846a0e35ce59a4f673ea89",
+   "heading": "June 2020",
+   "relevant": false
+  },
+  {
+   "hash": "a7c7fd420139f6fa29da1dcde082a76e",
+   "heading": "June 2020",
+   "relevant": false
+  },
+  {
+   "hash": "feb2f9abc011607a6bf4c05ce7a518dc",
+   "heading": "June 2020",
+   "relevant": false
+  },
+  {
+   "hash": "092f2385818e3e6cb70d711d5151febb",
+   "heading": "June 2020",
+   "relevant": false
+  },
+  {
+   "hash": "ab21837dc6b8e9cb3d674a780f5f5844",
+   "heading": "June 2020",
+   "relevant": false
+  },
+  {
+   "hash": "7852d5bc3114bd75a68a5d621fc3496a",
+   "heading": "June 2020",
+   "relevant": false
+  },
+  {
+   "hash": "ca69715a59074ad5f26fe4e4e5daf8a8",
+   "heading": "June 2020",
+   "relevant": false
+  },
+  {
+   "hash": "f228e75b063f56aa168eb53a4d0186d5",
+   "heading": "June 2020",
+   "relevant": false
+  },
+  {
+   "hash": "2cd97869b2b28a617d4bf3c4352d3a83",
+   "heading": "June 2020",
+   "relevant": false
+  },
+  {
+   "hash": "72415f56e4fec936b381ebc44524fa78",
+   "heading": "May 2020",
+   "relevant": false
+  },
+  {
+   "hash": "5271a434dc67b7be0cde52d399c33ec0",
+   "heading": "May 2020",
+   "relevant": false
+  },
+  {
+   "hash": "dc9cb3802f3e4bab1653093339cf5ce0",
+   "heading": "May 2020",
+   "relevant": false
+  },
+  {
+   "hash": "4b05eb16701ea0313c20df44f6f17147",
+   "heading": "May 2020",
+   "relevant": false
+  },
+  {
+   "hash": "6e64159c17ec230e7249617a52f84088",
+   "heading": "May 2020",
+   "relevant": false
+  },
+  {
+   "hash": "6cbf04bccf324f406e6d73a4ad9b046d",
+   "heading": "May 2020",
+   "relevant": false
+  },
+  {
+   "hash": "50df1abb59426c31d6a369681f7b7d93",
+   "heading": "May 2020",
+   "relevant": false
+  },
+  {
+   "hash": "4b9afc7439bf9214e21adac43b2c88bb",
+   "heading": "May 2020",
+   "relevant": false
+  },
+  {
+   "hash": "5b530cbd2780b75484af46009fce408f",
+   "heading": "May 2020",
+   "relevant": false
+  },
+  {
+   "hash": "dad8af716928043b4990e54753ed20ca",
+   "heading": "May 2020",
+   "relevant": false
+  },
+  {
+   "hash": "c20b274025d021d21fc544240bc820b5",
+   "heading": "April 2020",
+   "relevant": false
+  },
+  {
+   "hash": "01776da31aa98a05c6add29adcdedf6f",
+   "heading": "April 2020",
+   "relevant": false
+  },
+  {
+   "hash": "ef92b30396d11f476354bcb4806f53df",
+   "heading": "April 2020",
+   "relevant": false
+  },
+  {
+   "hash": "f0a1f47d4b9e76e7bcc2f2ab383553fd",
+   "heading": "March 2020",
+   "relevant": false
+  },
+  {
+   "hash": "2b7b46d560b2054fb8eae505dd9ed420",
+   "heading": "March 2020",
+   "relevant": false
+  },
+  {
+   "hash": "9de2bc9090ee75ccc61e90c1519a268f",
+   "heading": "March 2020",
+   "relevant": false
+  },
+  {
+   "hash": "7f3089ae103ae4835b8aad261a548564",
+   "heading": "February 2020",
+   "relevant": false
+  },
+  {
+   "hash": "aeb92ae555d18cb4a31d0fc507a42cf0",
+   "heading": "February 2020",
+   "relevant": false
+  },
+  {
+   "hash": "7effb837c49353396d368b8757fb5bf6",
+   "heading": "February 2020",
+   "relevant": false
+  },
+  {
+   "hash": "50df1abb59426c31d6a369681f7b7d93",
+   "heading": "February 2020",
+   "relevant": false
+  },
+  {
+   "hash": "4b9afc7439bf9214e21adac43b2c88bb",
+   "heading": "February 2020",
+   "relevant": false
+  },
+  {
+   "hash": "01b1fd3364cfb69d0ec7a2e2854881dc",
+   "heading": "February 2020",
+   "relevant": false
+  },
+  {
+   "hash": "dfe8e394a3113a3f4c8bd99a88e36a5a",
+   "heading": "February 2020",
+   "relevant": false
+  },
+  {
+   "hash": "1c84a12e1d7e5791f79e7acc6e655d6c",
+   "heading": "February 2020",
+   "relevant": false
+  },
+  {
+   "hash": "a6bbad273eda310a05d7525aa8712586",
+   "heading": "February 2020",
+   "relevant": false
+  },
+  {
+   "hash": "1031ad6de47b3a76ee9b2fbadc300a53",
+   "heading": "February 2020",
+   "relevant": false
+  },
+  {
+   "hash": "06b41191bd251a4b2d4e159cfedc16e6",
+   "heading": "February 2020",
+   "relevant": false
+  },
+  {
+   "hash": "c080e29d182533dcc6568cef7fcac4f1",
+   "heading": "January 2020",
+   "relevant": false
+  },
+  {
+   "hash": "a64ff42b56a9d75e3e6f990a37f71f88",
+   "heading": "January 2020",
+   "relevant": false
+  },
+  {
+   "hash": "f238e5944e0293d19db4b2a75e8a5c3a",
+   "heading": "January 2020",
+   "relevant": false
+  },
+  {
+   "hash": "6df895eb8bd6b23444b8be1929715f4a",
+   "heading": "January 2020",
+   "relevant": false
+  },
+  {
+   "hash": "d77277bec9981c61fccf0c41acb1d8dd",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "ae9fe23aff15b2b74f76dacfbc563a52",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "0c7ce58a42195940131c1b971e7b52f1",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "f35a1ee53d6e94133edf3a73eebb68aa",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "bde6887a18250973f1ced10fc1f3aa2d",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "01f282e45b2338b374e2350aa659a086",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "942c2bfe533d50adac9aa84d62e6e7dc",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "ae457f6ca403fb76e8be1aead8ca71b3",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "0680fe4ab17c43e47a770fc9afbfe05d",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "b9c6d91ca21480eafefd62fa0637f4ee",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "41bc5a343f4f9318a32c3743ed0ead79",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "b1797020db7bd56743c236662eaf72cc",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "6e00590ef5a288ad98fbf444279997e7",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "560e15df71acf17d060c815a6ad20612",
+   "heading": "November 2019",
+   "relevant": false
+  },
+  {
+   "hash": "08cf84f283a1e6549e6ffc219db979aa",
+   "heading": "September 2019",
+   "relevant": false
+  },
+  {
+   "hash": "30da397e77aae3719d6a5142b894abf9",
+   "heading": "September 2019",
+   "relevant": false
+  },
+  {
+   "hash": "1e5368fb16a1fb4559facafded35f8d2",
+   "heading": "September 2019",
+   "relevant": false
+  },
+  {
+   "hash": "d775dcec21e942eec4399085c8e62b7e",
+   "heading": "September 2019",
+   "relevant": false
+  },
+  {
+   "hash": "44c818a909dcc4392a85c304fbd6e445",
+   "heading": "September 2019",
+   "relevant": false
+  },
+  {
+   "hash": "09ed6a360b76463210bd255144540026",
+   "heading": "September 2019",
+   "relevant": false
+  },
+  {
+   "hash": "c520d6ef4936ab683ca0aa8d00f9bbe2",
+   "heading": "September 2019",
+   "relevant": false
+  },
+  {
+   "hash": "75eef6803145d6d94ec57fd09d9b98d5",
+   "heading": "September 2019",
+   "relevant": false
+  },
+  {
+   "hash": "1cb06a235cb520d5170b3902f54b0e1d",
+   "heading": "September 2019",
+   "relevant": false
+  },
+  {
+   "hash": "978054b4fc4f4a03e953b28bbc4513e2",
+   "heading": "September 2019",
+   "relevant": false
+  },
+  {
+   "hash": "024d815e477e8ae75a71eda7efa949db",
+   "heading": "July 2019",
+   "relevant": false
+  },
+  {
+   "hash": "049ac1e5425f66ab3da4b15ce217e22a",
+   "heading": "July 2019",
+   "relevant": false
+  },
+  {
+   "hash": "2e6123bcbdf54f15a2794712870bc2ee",
+   "heading": "July 2019",
+   "relevant": false
+  },
+  {
+   "hash": "ee66cea483c5d62035480b2336387075",
+   "heading": "July 2019",
+   "relevant": false
+  },
+  {
+   "hash": "cd4aad306d7b9d22014e5ebf1601c1a8",
+   "heading": "May 2019",
+   "relevant": false
+  },
+  {
+   "hash": "63d4ddc26371a0327ec2b7c1c67bb8ce",
+   "heading": "May 2019",
+   "relevant": false
+  },
+  {
+   "hash": "d26344da5a830fd88e825c996ec4c6f5",
+   "heading": "May 2019",
+   "relevant": false
+  },
+  {
+   "hash": "230352303a0a86f8ecd5b46f313fd8cb",
+   "heading": "May 2019",
+   "relevant": false
+  },
+  {
+   "hash": "60b9ec0253d7cf2f2245b0d13204a829",
+   "heading": "May 2019",
+   "relevant": false
+  },
+  {
+   "hash": "0bb8c88bd0fa3dc223ce900e06b7581c",
+   "heading": "March 2019",
+   "relevant": false
+  },
+  {
+   "hash": "cd80ec07a8b2f1003a294a1f7dcc8fdd",
+   "heading": "March 2019",
+   "relevant": false
+  },
+  {
+   "hash": "0a730b295965c87d61412e71ffe22111",
+   "heading": "March 2019",
+   "relevant": false
+  },
+  {
+   "hash": "aedcb8046fbe67ea97ed8db58ec2b5d4",
+   "heading": "March 2019",
+   "relevant": false
+  },
+  {
+   "hash": "0819fcbea24ca05d9aa77feada4bfa72",
+   "heading": "March 2019",
+   "relevant": false
+  },
+  {
+   "hash": "a4bccb2c85f36c7392fbf7efd202e269",
+   "heading": "February 2019",
+   "relevant": false
+  },
+  {
+   "hash": "caea6f92bd8cafba92d5145472294e6d",
+   "heading": "February 2019",
+   "relevant": false
+  },
+  {
+   "hash": "6d938a26dfe9719e60edb1f8d41c752c",
+   "heading": "February 2019",
+   "relevant": false
+  },
+  {
+   "hash": "c0c3c2f1bed60ddbfa46201d4b156253",
+   "heading": "February 2019",
+   "relevant": false
+  },
+  {
+   "hash": "59a3b26d38c796c976a45f942d23b904",
+   "heading": "December 2018",
+   "relevant": false
+  },
+  {
+   "hash": "644da1e925318f10b01c7c81c2772234",
+   "heading": "December 2018",
+   "relevant": false
+  },
+  {
+   "hash": "a205e48c31af281d32140b8a1a57baad",
+   "heading": "December 2018",
+   "relevant": false
+  },
+  {
+   "hash": "9972b69b917c18a8c53f1f71c37b0f85",
+   "heading": "December 2018",
+   "relevant": false
+  },
+  {
+   "hash": "2870340f6d094e995e3884cf13080202",
+   "heading": "December 2018",
+   "relevant": false
+  },
+  {
+   "hash": "902212e7c8b1850eea8d932037e75e96",
+   "heading": "December 2018",
+   "relevant": false
+  },
+  {
+   "hash": "f578c9f2cd7fe390ad181bc11cf7ba98",
+   "heading": "December 2018",
+   "relevant": false
+  },
+  {
+   "hash": "51adf85b05ce64268e6d1354e25bfcb7",
+   "heading": "December 2018",
+   "relevant": false
+  },
+  {
+   "hash": "3a44b7687bb1fed853c422689cda7f17",
+   "heading": "December 2018",
+   "relevant": false
+  },
+  {
+   "hash": "381159578a3e29177954cafe151e59e1",
+   "heading": "December 2018",
+   "relevant": false
+  },
+  {
+   "hash": "28d4974833168457c9cebabe1e653d1b",
+   "heading": "October 2018",
+   "relevant": false
+  },
+  {
+   "hash": "67af03f9e2d2678772e9cff121d6b31a",
+   "heading": "October 2018",
+   "relevant": false
+  },
+  {
+   "hash": "c8b7fd8d6a3c0b32a497a54e66dcdbdd",
+   "heading": "October 2018",
+   "relevant": false
+  },
+  {
+   "hash": "57b964badafdff9ca5fde09ddc933a73",
+   "heading": "October 2018",
+   "relevant": false
+  },
+  {
+   "hash": "19cad496a851c21109c92e3a42aa77c9",
+   "heading": "October 2018",
+   "relevant": false
+  },
+  {
+   "hash": "dd14f510ce065277008614d01d47df6a",
+   "heading": "September 2018",
+   "relevant": false
+  },
+  {
+   "hash": "1c3276ee8db9165a2bebae212ba4fef4",
+   "heading": "September 2018",
+   "relevant": false
+  },
+  {
+   "hash": "15c5d2252dc6bc24d4d4d13283e9e29b",
+   "heading": "September 2018",
+   "relevant": false
+  },
+  {
+   "hash": "e9c40c1c6cd5883d481e6969a11582a0",
+   "heading": "September 2018",
+   "relevant": false
+  },
+  {
+   "hash": "d24845558654530a57bad4d9f6bd49f2",
+   "heading": "September 2018",
+   "relevant": false
+  },
+  {
+   "hash": "67af03f9e2d2678772e9cff121d6b31a",
+   "heading": "September 2018",
+   "relevant": false
+  },
+  {
+   "hash": "84dbcd6b3265ee48a3d2ad9193f2b86a",
+   "heading": "September 2018",
+   "relevant": false
+  },
+  {
+   "hash": "f14c5b9823b7a6c76e622569a9f3df4b",
+   "heading": "August 2018",
+   "relevant": false
+  },
+  {
+   "hash": "be573ce63b610e72967624297dac5e38",
+   "heading": "August 2018",
+   "relevant": false
+  },
+  {
+   "hash": "90749f98862d7398c6fb574cd4286a2f",
+   "heading": "August 2018",
+   "relevant": false
+  },
+  {
+   "hash": "8e2a89dc2083982ea47493235b5229b0",
+   "heading": "March 2018",
+   "relevant": false
+  },
+  {
+   "hash": "67af03f9e2d2678772e9cff121d6b31a",
+   "heading": "March 2018",
+   "relevant": false
+  },
+  {
+   "hash": "c3e15f1a5e146371c7f681af0f177086",
+   "heading": "March 2018",
+   "relevant": false
+  },
+  {
+   "hash": "0e39a432f0fad5d26dff8467482fe788",
+   "heading": "January 2018",
+   "relevant": false
+  },
+  {
+   "hash": "67af03f9e2d2678772e9cff121d6b31a",
+   "heading": "January 2018",
+   "relevant": false
+  },
+  {
+   "hash": "2ff24d2ef8b2f9b9fb6b8e9db29e3eb1",
+   "heading": "January 2018",
+   "relevant": false
+  },
+  {
+   "hash": "078a8e9882dfe7ae7322c42787bc0aec",
+   "heading": "December 2017",
+   "relevant": false
+  },
+  {
+   "hash": "e9ddb370fc4294ef59076ed908c12af7",
+   "heading": "December 2017",
+   "relevant": false
+  },
+  {
+   "hash": "0e553b35497318b7439f69fe43c1b612",
+   "heading": "December 2017",
+   "relevant": false
+  },
+  {
+   "hash": "0e989a3f57b25ebf617fe421c80bf986",
+   "heading": "December 2017",
+   "relevant": false
+  },
+  {
+   "hash": "71ed11aba7f43f154541b7acc4abe6f5",
+   "heading": "December 2017",
+   "relevant": false
+  },
+  {
+   "hash": "1c42cbd393d681334e94605e14b48829",
+   "heading": "December 2017",
+   "relevant": false
+  },
+  {
+   "hash": "582118fddfeabcab208e4557f806212f",
+   "heading": "December 2017",
+   "relevant": false
+  },
+  {
+   "hash": "32c8c8854999e2b212a9cd59dbe7bae8",
+   "heading": "September 2017",
+   "relevant": false
+  },
+  {
+   "hash": "055a6d6627735ceedce381c5ebc50d33",
+   "heading": "September 2017",
+   "relevant": false
+  },
+  {
+   "hash": "5a7d93d417a04210b5fe4625e27aaf82",
+   "heading": "September 2017",
+   "relevant": false
+  }
+ ],
+ "etag": "W/\"17f48-Ol/+/MkzP3p7amfg4x/jUR1cNIc\"",
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://cloud.ibm.com/docs/key-protect?topic=key-protect-key-protect-relnotes"
+}

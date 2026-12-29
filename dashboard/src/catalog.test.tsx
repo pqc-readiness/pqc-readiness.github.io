@@ -124,7 +124,7 @@ describe('service catalog', () => {
     expect(names({ protocol: 'TLS' })).toContain('azure-vpn-gateway')
     expect(names({ algorithm: 'SecP384r1MLKEM1024' })).toEqual(hybrid((cap) => cap.algorithms.some(({ name }) => name === 'SecP384r1MLKEM1024')))
     // The same connection must have that coverage. Front Door covers client to edge, not edge to origin.
-    expect(names({ connection: 'edge_to_origin', scope: 'supported' })).toEqual(['cloudflare-proxy'])
+    expect(names({ connection: 'edge_to_origin', scope: 'supported' })).toEqual(['akamai-cdn', 'cloudflare-proxy', 'fastly-cdn'])
     expect(names({ connection: 'edge_to_origin', scope: 'not_covered' })).toContain('azure-front-door')
     expect(names({ connection: 'edge_to_origin', scope: 'supported', type: 'transport_security' })).toContain('azure-front-door')
     expect(names({ action: 'required' })).toEqual(catalog.services.filter((s) => s.configuration.customer_action_required).map((s) => s.service.id).sort())

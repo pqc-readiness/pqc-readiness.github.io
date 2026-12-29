@@ -1,0 +1,505 @@
+{
+ "blocks": [
+  {
+   "hash": "4ea140588150773ce3aace786aeef7f4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "accc575c3bd69d26456737cbd5d4bcd2",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "557884ea84b19ce30d1343dda3b7a879",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "fddc836cc0dfcbe8947b6ea71e0c4a4f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "82dae230673a43d1204a75c655865aa2",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "fddc836cc0dfcbe8947b6ea71e0c4a4f",
+   "heading": "Networking Features",
+   "relevant": false
+  },
+  {
+   "hash": "2245deff319191e3054931d600362b34",
+   "heading": "Networking Features",
+   "relevant": false
+  },
+  {
+   "hash": "dfc3376b8266c66e8c24736645128a5f",
+   "heading": "Networking Features",
+   "relevant": false
+  },
+  {
+   "hash": "c677585df17ae203bdf07d90cbfcff33",
+   "heading": "Networking Features",
+   "relevant": false
+  },
+  {
+   "hash": "cbe5cfdf7c2118a9c3d78ef1d684f3af",
+   "heading": "Networking Features",
+   "relevant": false
+  },
+  {
+   "hash": "733c8ec158f0f14f61384aa09aea22d5",
+   "heading": "Networking Features",
+   "relevant": false
+  },
+  {
+   "hash": "1fc56e83dbb59209cf2ebf46d5b7120b",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "81d7c5323a63759a7dba7bc4ed9a0d1f",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "512afb6c763173d396baa0d08494e584",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "fefdcdb71779b768562667473b56f837",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "ed4f0b24c45258342c1851760d29b3f5",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "52367a6622b19f08825e915fad80c542",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "6328a2b88fd541f97b39afc901c0f609",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "5efddd34726f7442e19329f69cd936bb",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "2441b360f2414d6b94f3ea781a3008c5",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "f97efb84eeebf6a83754572f97ddbf2c",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "594e4a0c77a29ecd00a0e930f665daf9",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "7dcc75653e6734a6fb63e7efafea621c",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "d4036f6d42e11ef9dcd08d8a13ca1fc9",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "b472ee8a5cae5f410d58a280f86ab69f",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "c02ec0ba724eb0a24b0179172d9b17fb",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "8062b51da66f58c5e9510fe1e2a896e5",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "0a90bfbfd9e451f8bc7e75559c91e156",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "4ceb8371f017df420e8c8f518feaf9c4",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "73836247a2f39a78472c04800724f2bf",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "0a9969b430ca6972c29948be9a5e796e",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "2441b360f2414d6b94f3ea781a3008c5",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "f97efb84eeebf6a83754572f97ddbf2c",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "594e4a0c77a29ecd00a0e930f665daf9",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "7dcc75653e6734a6fb63e7efafea621c",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "b472ee8a5cae5f410d58a280f86ab69f",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "468819262c76413f994ff5235d921cca",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "6da0633528deaa0144e7b058315f0b75",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "2ae444f9bc67ccd3531e02ab4595b1f5",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "c6c1c9a9c8543f1e4cd980064cf1625e",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "6bd70ca26be8216e89d29e9908f4f7ce",
+   "heading": "Next-Generation Firewall Docs",
+   "relevant": false
+  },
+  {
+   "hash": "fddc836cc0dfcbe8947b6ea71e0c4a4f",
+   "heading": "Networking Features",
+   "relevant": false
+  },
+  {
+   "hash": "8e9171ee333fc3a8fb6f5d4fab2372bc",
+   "heading": "Networking Features",
+   "relevant": false
+  },
+  {
+   "hash": "a403061602a9a81b08fd30c99546f0bc",
+   "heading": "Networking Features",
+   "relevant": false
+  },
+  {
+   "hash": "90710d925e27b4b4cc97e497f9b82652",
+   "heading": "Support for HTTP/2 Networking",
+   "relevant": false
+  },
+  {
+   "hash": "821f9d95161b0344550b8dc1a814208b",
+   "heading": "Support for HTTP/2 Networking",
+   "relevant": false
+  },
+  {
+   "hash": "82697b43b498fb1e917e184f26dde1f5",
+   "heading": "Support for HTTP/2 Networking",
+   "relevant": false
+  },
+  {
+   "hash": "07fceab905ae4bd179d41651df3273f5",
+   "heading": "Support for HTTP/2 Networking",
+   "relevant": false
+  },
+  {
+   "hash": "f15772424527e06ae075837931af9fd9",
+   "heading": "Support for HTTP/2 Networking",
+   "relevant": false
+  },
+  {
+   "hash": "4ff6a9ae8db8ca82bbc2c1e4abdc92cc",
+   "heading": "Support for HTTP/2 Networking",
+   "relevant": false
+  },
+  {
+   "hash": "28485b2c23d6982eb88f2c68188bb710",
+   "heading": "Preventing DoS Attacks with Enhanced DoS and PBP Configurations",
+   "relevant": false
+  },
+  {
+   "hash": "cc886a731abad00db55c0f18bc224b65",
+   "heading": "Preventing DoS Attacks with Enhanced DoS and PBP Configurations",
+   "relevant": false
+  },
+  {
+   "hash": "64ffdfe6a0a48e1d54bdcd06261d4a08",
+   "heading": "Preventing DoS Attacks with Enhanced DoS and PBP Configurations",
+   "relevant": false
+  },
+  {
+   "hash": "1b0ac0754c9691f457b99f02dffeafc6",
+   "heading": "Preventing DoS Attacks with Enhanced DoS and PBP Configurations",
+   "relevant": false
+  },
+  {
+   "hash": "7c0a10870414b7f88789286a81d0218d",
+   "heading": "Preventing DoS Attacks with Enhanced DoS and PBP Configurations",
+   "relevant": false
+  },
+  {
+   "hash": "85b75088f90814a9baa0c8e0d8df74e2",
+   "heading": "Preventing DoS Attacks with Enhanced DoS and PBP Configurations",
+   "relevant": false
+  },
+  {
+   "hash": "88e58de81329ca0eb6f45280299f70de",
+   "heading": "Preventing DoS Attacks with Enhanced DoS and PBP Configurations",
+   "relevant": false
+  },
+  {
+   "hash": "2e8cfe02b881d53815dd9dd9214c95fe",
+   "heading": "Preventing DoS Attacks with Enhanced DoS and PBP Configurations",
+   "relevant": false
+  },
+  {
+   "hash": "860dca0d48a4636c95d9134381310d06",
+   "heading": "Preventing DoS Attacks with Enhanced DoS and PBP Configurations",
+   "relevant": false
+  },
+  {
+   "hash": "ce5a613c09ab48b5e2342ccea69b4bdb",
+   "heading": "Preventing DoS Attacks with Enhanced DoS and PBP Configurations",
+   "relevant": false
+  },
+  {
+   "hash": "bafe4672c619f37dca938b96fcfdd9d1",
+   "heading": "IPv6 Support on Cellular Interface for PA-415-5G Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "cc886a731abad00db55c0f18bc224b65",
+   "heading": "IPv6 Support on Cellular Interface for PA-415-5G Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "64ffdfe6a0a48e1d54bdcd06261d4a08",
+   "heading": "IPv6 Support on Cellular Interface for PA-415-5G Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "922727c5bd4037f6217effcb23c23b37",
+   "heading": "IPv6 Support on Cellular Interface for PA-415-5G Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "972bb95d8a4bd4970e5b8c6859e442bd",
+   "heading": "IPv6 Support on Cellular Interface for PA-415-5G Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "8a4bb4b7f82f645f81482c1db3eb02b7",
+   "heading": "IPv6 Support on Cellular Interface for PA-415-5G Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "47158b3c66a087379ef6ac909b97a6d5",
+   "heading": "Encrypted DNS for DNS Proxy and the Management Interface",
+   "relevant": false
+  },
+  {
+   "hash": "742e913eda6868269fdb993dd71b8628",
+   "heading": "Encrypted DNS for DNS Proxy and the Management Interface",
+   "relevant": false
+  },
+  {
+   "hash": "5e4854fb8055a2f39c0822b8b90da66c",
+   "heading": "Encrypted DNS for DNS Proxy and the Management Interface",
+   "relevant": false
+  },
+  {
+   "hash": "cafce8a9e69e8639785d7dc0374aa4d6",
+   "heading": "Encrypted DNS for DNS Proxy and the Management Interface",
+   "relevant": false
+  },
+  {
+   "hash": "12574760f581e2f2fd2a9a6d0c5d7693",
+   "heading": "Encrypted DNS for DNS Proxy and the Management Interface",
+   "relevant": false
+  },
+  {
+   "hash": "2867f9475c969d8ee9b40f1d32be6f66",
+   "heading": "Encrypted DNS for DNS Proxy and the Management Interface",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post Quantum Hybrid Key Exchange VPN",
+   "hash": "e74775e96558015f73b1aa74b287c425",
+   "heading": "Post Quantum Hybrid Key Exchange VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "May 2024",
+   "hash": "0d7223e74fa0704d3284cb5e519f685c",
+   "heading": "Post Quantum Hybrid Key Exchange VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Introduced in PAN-OS 11.2.",
+   "hash": "a2b7079839e2048b9e617bd3e0f2be14",
+   "heading": "Post Quantum Hybrid Key Exchange VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post Quantum Hybrid Key Exchange VPN extends your PAN-OS post-quantum VPN security by adding the ab…",
+   "hash": "2eb9a1da29140c8cc74efb2845c947e7",
+   "heading": "Post Quantum Hybrid Key Exchange VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "The hybrid key technology is based on RFC 9242 and RFC 9370, and allows you to add up to seven addi…",
+   "hash": "13352147db00dbeb6ef82048470c0de5",
+   "heading": "Post Quantum Hybrid Key Exchange VPN",
+   "relevant": true
+  },
+  {
+   "excerpt": "To provide in-depth quantum defense, you can also enable both of its post quantum VPN technologies…",
+   "hash": "8cddb80ed2c6e09696574c4d7473a71c",
+   "heading": "Post Quantum Hybrid Key Exchange VPN",
+   "relevant": true
+  },
+  {
+   "hash": "b13ea9b33da840606236e6f1aaa4dc0b",
+   "heading": "Increased Maximum Number of Security Rules for the PA-3400 Series Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "0d7223e74fa0704d3284cb5e519f685c",
+   "heading": "Increased Maximum Number of Security Rules for the PA-3400 Series Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "a2b7079839e2048b9e617bd3e0f2be14",
+   "heading": "Increased Maximum Number of Security Rules for the PA-3400 Series Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "698724aa8c5ca4dce450a557232070da",
+   "heading": "Increased Maximum Number of Security Rules for the PA-3400 Series Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "c3ebee1d11577d1d0202fb2da9f23a5c",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "306404b8f1eeef7c7517b3c7d2aae103",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "f63d6b1c27e1284ff0b1e2afcb8f181a",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "b81efcd63bd6c3aa142cefe66503e0b6",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "465cc17862b46d76e12afe998448fd53",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "cc522a44b3de423d4c82ed6e096187e2",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "c798604a6fcee4f44fa75b0f41a37c07",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "a65d742a89e58f8c4d3afaca6664e290",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "adb9f296a2bf7497aab0eae49ce435ad",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "7cc688417b79ce32772acd447a1c1e20",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "ced9caeaa38f6d58f376dfe91df3e33d",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "9f4e5fcfbc5cb78a67d5f17817f535a3",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "6da0633528deaa0144e7b058315f0b75",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "2ae444f9bc67ccd3531e02ab4595b1f5",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "c6c1c9a9c8543f1e4cd980064cf1625e",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  },
+  {
+   "hash": "6bd70ca26be8216e89d29e9908f4f7ce",
+   "heading": "Authenticate LSVPN Satellite with Serial Number and IP Method",
+   "relevant": false
+  }
+ ],
+ "etag": "\"4bd48-663bbc6f95cb9-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 01:33:28 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.paloaltonetworks.com/pan-os/11-2/pan-os-release-notes/features-introduced-in-pan-os/networking-features"
+}

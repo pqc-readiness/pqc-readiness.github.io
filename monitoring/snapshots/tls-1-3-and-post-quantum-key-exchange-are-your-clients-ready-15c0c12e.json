@@ -1,0 +1,227 @@
+{
+ "blocks": [
+  {
+   "hash": "c3216bd0927459dab78526c578ff5108",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "hash": "b1115842a742c1715faa305199af308a",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Michelle Malcher",
+   "hash": "3b77c7cb2b749643499d9b3ab1f2ec8e",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Director, Autonomous Database Product Managment",
+   "hash": "425a3a63dfbdf749d906d0b434a49e48",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "The U.S. National Security Agency urged owners, operators, and vendors of National Security Systems…",
+   "hash": "edf01a89af1757e91ab5dc0f169d24b6",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.3 is supported; post-quantum readiness depends on your client connections",
+   "hash": "4ce2b79e586cef136684fb2e703fa87c",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Autonomous AI Database Serverless (ADB-S) is configured for TLS 1.3 and supports both hybrid and ML…",
+   "hash": "3d99a1d838b8f11c10feaf640c8a6d5a",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "With a supported Oracle AI Database 26ai client and default setting, hybrid is enabled and preferre…",
+   "hash": "2654b47e6b9862e561ca64c37fa18f53",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "For Oracle Database 19c clients, update to release 19.32 or later and switch to the next-generation…",
+   "hash": "5eef193f573abac82d31327832d94d8a",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "See client steps for Preparing Oracle Client 19c installation for PQC and OpenSSL",
+   "hash": "9e022bd5d9ddf13ff0967e7cad2f3ab7",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.2 remains a compatibility option with ADB-S, but it does not provide ML-KEM key exchange. Che…",
+   "hash": "293c6ba945ca3b395b2ec87443b36114",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "What should ADB-S customers check?",
+   "hash": "4775b788bd9138a73ab309bc2ea7a38d",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Check whether your database clients support hybrid ML-KEM and test connections to identify any upgr…",
+   "hash": "03f2d5226555e49bd7224b4481a047a2",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Inventory the drivers, runtime versions, operating systems, connection pools, and explicit TLS sett…",
+   "hash": "8f2d6846d6c951ba0bb67389cd7bdc7e",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Update Oracle Database 19c clients (Oracle Call Interface (OCI), Instant Client, Full Oracle Client…",
+   "hash": "7e710682a4f76b4b90fb463605008511",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Use TLS 1.2 connections as a compatibility path where needed and track them for migration.",
+   "hash": "67f72a258ca383209abd5ac9d3f16a0b",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Customers do not need to download or replace existing connection wallet solely to use TLS 1.3 with…",
+   "hash": "701f19ae7fe5e4bbe99dd97f5a6559a8",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "How does ADB-S support data at rest? Encryption for stored data",
+   "hash": "843b17ef3cc2eff243a06528b43a5b80",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum cryptography support is not limited to network connections; it can also extend to data…",
+   "hash": "26743b6d20e6ab81a609a8cc3a4a017b",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "What about ML-DSA certificates?",
+   "hash": "cc1de70074b7f4a1f5f96eaf29e3e2a3",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-DSA certificates are a separate part of the post-quantum transition from the hybrid ML-KEM key e…",
+   "hash": "c7311b920ec9af89491b8cd61ace16de",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Summary: What should ADB-S customers do next to prepare for PQC?",
+   "hash": "88a8bcd4719a690a4538c1a2f0ea6248",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Autonomous AI Database Serverless provides a strong foundation with managed TLS and encryption at r…",
+   "hash": "7879bad191555696064e423c26a0a21e",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Where can customers find ADB-S TLS and PQC guidance?",
+   "hash": "021eb8650253d642d411fef6f8151ccf",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "ADB-S customers should check out the following related documentation and guidance for additional de…",
+   "hash": "f012ad03446461b3f776df82f0135be7",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Blog: Start your post-quantum transition with Oracle Database today",
+   "hash": "43929c60972b68a89d06483cba1b806e",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Blog: Adopting TLS 1.3, Post-Quantum Cryptography, and FIPS 140-3 Mode in Oracle Database 19c",
+   "hash": "467c0fe9d498e525e685979ac833e710",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Docs: Connecting to an Autonomous AI Database Instance",
+   "hash": "e0ed7a0427c0b22fc2747625a4e95239",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "excerpt": "Docs: Client Driver Support Matrix for TLS 1.3 and ML-KEM",
+   "hash": "6b2c30c0d070b230b61f1eb8e79df882",
+   "heading": "Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange. Are yo…",
+   "relevant": true
+  },
+  {
+   "hash": "8409421872147ea83473d444bfb4a562",
+   "heading": "Authors",
+   "relevant": false
+  },
+  {
+   "hash": "3b77c7cb2b749643499d9b3ab1f2ec8e",
+   "heading": "Michelle Malcher",
+   "relevant": false
+  },
+  {
+   "hash": "425a3a63dfbdf749d906d0b434a49e48",
+   "heading": "Director, Autonomous Database Product Managment",
+   "relevant": false
+  },
+  {
+   "hash": "fa30c443fe24e7cad96f29b9fbb0384f",
+   "heading": "Director, Autonomous Database Product Managment",
+   "relevant": false
+  },
+  {
+   "hash": "574ef2bc29e3b6b9b3c68347d8163bda",
+   "heading": "Oracle Essbase 26.1.1: December CSPU Update and a Look at Autonomous AI Lakehouse",
+   "relevant": false
+  },
+  {
+   "hash": "439e18deb707b1e240dd77a74baa4f5e",
+   "heading": "Oracle Essbase 26.1.1: December CSPU Update and a Look at Autonomous AI Lakehouse",
+   "relevant": false
+  },
+  {
+   "hash": "cbe5cfdf7c2118a9c3d78ef1d684f3af",
+   "heading": "Oracle Essbase 26.1.1: December CSPU Update and a Look at Autonomous AI Lakehouse",
+   "relevant": false
+  },
+  {
+   "hash": "d4735e3a265e16eee03f59718b9b5d03",
+   "heading": "Oracle Essbase 26.1.1: December CSPU Update and a Look at Autonomous AI Lakehouse",
+   "relevant": false
+  },
+  {
+   "hash": "5d8210e65f0d6388af7b2ef8f55b9770",
+   "heading": "Oracle Essbase 26.1.1: December CSPU Update and a Look at Autonomous AI Lakehouse",
+   "relevant": false
+  }
+ ],
+ "etag": null,
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://blogs.oracle.com/autonomous-ai-database/oracle-autonomous-ai-database-serverless-is-ready-for-tls-1-3-and-post-quantum-key-exchange-are-your-clients-ready"
+}

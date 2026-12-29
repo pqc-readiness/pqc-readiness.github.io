@@ -1,0 +1,481 @@
+{
+ "blocks": [
+  {
+   "hash": "4ea140588150773ce3aace786aeef7f4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b08dcd3a79db0407ee0b43376d986d88",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Supported Cipher Suites",
+   "hash": "88e07e66fcc7ebf140b02356b250b13e",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Cipher Suites Supported in PAN-OS 12.1",
+   "hash": "fff5e4fa67e479a7a09b4297d0ece4e4",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "hash": "6012227a90167499b89d5675a20a0e51",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "82dae230673a43d1204a75c655865aa2",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "b08dcd3a79db0407ee0b43376d986d88",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "hash": "6012227a90167499b89d5675a20a0e51",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Table of Contents",
+   "hash": "2245deff319191e3054931d600362b34",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Filter",
+   "hash": "dfc3376b8266c66e8c24736645128a5f",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Expand All",
+   "hash": "c677585df17ae203bdf07d90cbfcff33",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "|",
+   "hash": "cbe5cfdf7c2118a9c3d78ef1d684f3af",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Collapse All",
+   "hash": "733c8ec158f0f14f61384aa09aea22d5",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "hash": "b08dcd3a79db0407ee0b43376d986d88",
+   "heading": "Compatibility Matrix",
+   "relevant": false
+  },
+  {
+   "hash": "52367a6622b19f08825e915fad80c542",
+   "heading": "Compatibility Matrix",
+   "relevant": false
+  },
+  {
+   "hash": "6da0633528deaa0144e7b058315f0b75",
+   "heading": "Compatibility Matrix",
+   "relevant": false
+  },
+  {
+   "excerpt": "PAN-OS 12.1 IPSec Cipher Suites",
+   "hash": "010b33a993a1a8620ad07fcb3b5d6a52",
+   "heading": "Compatibility Matrix",
+   "relevant": true
+  },
+  {
+   "hash": "c6c1c9a9c8543f1e4cd980064cf1625e",
+   "heading": "Compatibility Matrix",
+   "relevant": false
+  },
+  {
+   "excerpt": "PAN-OS 12.1 Decryption Cipher Suites",
+   "hash": "395a7fc4905ae200c464d3bdc9bf9912",
+   "heading": "Compatibility Matrix",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "hash": "6012227a90167499b89d5675a20a0e51",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "List of cipher suites supported for Internet Key Exchange (IKE) and PAN-OS® web certificates on fir…",
+   "hash": "c17ae607caac5102ea254e2f9ff5a921",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table lists cipher suites for Internet Key Exchange (IKE) and PAN-OS® web certificate…",
+   "hash": "ff37df3fb49e153af3a1a7c578f825a3",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "If your firewall is running in FIPS-CC mode, see the list of PAN-OS 12.1 Cipher Suites Supported in…",
+   "hash": "b4363ea951418a6a3719c41a6373d1e1",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE—Post-Quantum Cryptographic Suites (PQCs)",
+   "hash": "dedcc9f27087583fa7425f1070f98abc",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE Certificate Support",
+   "hash": "8bf9024ed909b16e1a293ab297a55799",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE—Encryption",
+   "hash": "9944b071787dde4aef3ef4977df2e7a5",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE—Message Authentication",
+   "hash": "2e568149e79050f77d421729fc7415f5",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE—Key Exchange",
+   "hash": "0715e4d0b18340418b2642854e26dee2",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS Web Certificates",
+   "hash": "307f2dbacb71e8a30cb101e838316ddd",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Feature or Function Ciphers Supported in PAN-OS 12.1 Releases",
+   "hash": "3990b7c66113e50864e446970e155251",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE—Post-Quantum Cryptographic Suites (PQCs)",
+   "hash": "dedcc9f27087583fa7425f1070f98abc",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-KEM—512-bit, 768-bit, and 1024-bit keys",
+   "hash": "b65a38857dbafac233a6ba9dfa7c54ac",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "HQC—128-bit, 192-bit, and 256-bit keys",
+   "hash": "327c00b05782d6543338b2943ba22cb9",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "BIKE—bike-L1, bike-L3, & bike-L5",
+   "hash": "8beb1203337140348a9bae78c1c458dc",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Classic McEliece—348,864-bit and 348,864f-bit",
+   "hash": "fab9ed8f3964c859f1f0df9c14c10050",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "FrodoKEM:",
+   "hash": "684091b0da0132ea86b69a41169c9ce6",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "640-AES, 976-AES, and 1344-AES",
+   "hash": "c424fde6685ed41184bf0d67d060a8e9",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "640-SHAKE, 976-SHAKE, and 1344-SHAKE",
+   "hash": "4939a4d8bfee0b9fcd2c772140cbf27b",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "NTRU-Prime—sntrup761",
+   "hash": "3d738533ff1b78874a830a2b03ad7e5e",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE Certificate Support",
+   "hash": "8bf9024ed909b16e1a293ab297a55799",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "RSA",
+   "hash": "f5f69168bba3cfa1e2a80dff839b48db",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Keys—512-bit, 1024-bit, 2048-bit, and 3072-bit keys",
+   "hash": "afcf05e8ef89eb4f19aa5bf81a2b7bf7",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Digital signature algorithms—SHA-1, SHA-256, SHA-384, or SHA-512",
+   "hash": "f332d89e189b9a2c149cb93b392139b6",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDSA",
+   "hash": "318f9f812b9e89ec3bd948c00afc7517",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Keys—256-bit and 384-bit keys",
+   "hash": "85861937334300b217030b027683dec6",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Digital signature algorithms—SHA-256, SHA-384, or SHA-512",
+   "hash": "2805321b62a3da9b0756d20ab9c89cb1",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE—Encryption Starting with PAN-OS 10.0.3:",
+   "hash": "5bc72d9fc39147906d1708007c505137",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "3DES",
+   "hash": "03273f1c5eef0e2b692e1abef094b6c1",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES-128-CBC",
+   "hash": "bcf8a6d05fea44aa40852647f37b18e8",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES-192-CBC",
+   "hash": "9896d86c062bd01d9df2f76ea2fc1e50",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES-256-CBC",
+   "hash": "84aa4b971ce0f0d7c288044d77d7c7a4",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES-128-GCM",
+   "hash": "c4069b890680dce6c229cd04a5d117a2",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES-256-GCM",
+   "hash": "a38d3c0eed2458f86c2829505812c69a",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE—Message Authentication",
+   "hash": "2e568149e79050f77d421729fc7415f5",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "HMAC-MD5",
+   "hash": "4339ee9b2e7eda537b374ac6a5ba87e5",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "HMAC-SHA-1",
+   "hash": "8b86c35d35fc6138e409ac763b8b1a97",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "HMAC-SHA-256",
+   "hash": "e8bea5c94fd8f1d231c5c230f6b187ed",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "HMAC-SHA-384",
+   "hash": "47b8ff4585bc3c2bb7ad97efdd3c5e02",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "HMAC-SHA-512",
+   "hash": "65e1292194a76f52d5cf0a0466333668",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE—Key Exchange Diffie-Hellman groups",
+   "hash": "8401c41fae4537262b01d789785f052c",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Group 1 (768-bit keys)",
+   "hash": "1ac9c771bfd4b2526a6c0a1488e381aa",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Group 2 (1024-bit keys)",
+   "hash": "a7ff7851a81aec5895008f858706c23d",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Group 5 (1536-bit keys)",
+   "hash": "7d0ffe57f9d2043155d45c8f5fe6bc38",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Group 14 (2048-bit keys)",
+   "hash": "3fa31bcc9ed718396047fbe53851b73c",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Group 15 (3072-bit modular exponential group)",
+   "hash": "b73b9df0c60b1eaef3adfa653d5deb6b",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Group 16 (4096-bit modular exponential group)",
+   "hash": "cdc168f315446cd9ce4474e603055941",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Group 19 (256-bit elliptic curve group)",
+   "hash": "27287a4af9da8d68b39cd16132531561",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Group 20 (384-bit elliptic curve group)",
+   "hash": "df91d3cca0757416608d5179a8f71106",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Group 21 (512-bit random elliptic curve group)",
+   "hash": "1f0052ab5a1b167ed92c86649572378c",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS Web Certificates",
+   "hash": "307f2dbacb71e8a30cb101e838316ddd",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "RSA",
+   "hash": "f5f69168bba3cfa1e2a80dff839b48db",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Keys—2048-bit, 3072-bit, and 4096-bit keys",
+   "hash": "a6ee32b8deccb3267476ab2fba39d4cd",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Digital signature algorithms—SHA-256, SHA-384, or SHA-512",
+   "hash": "2805321b62a3da9b0756d20ab9c89cb1",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDSA",
+   "hash": "318f9f812b9e89ec3bd948c00afc7517",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Keys—256-bit and 384-bit keys",
+   "hash": "85861937334300b217030b027683dec6",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Digital signature algorithms—SHA-256, SHA-384, or SHA-512",
+   "hash": "2805321b62a3da9b0756d20ab9c89cb1",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Previous",
+   "hash": "6da0633528deaa0144e7b058315f0b75",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS 12.1 IPSec Cipher Suites",
+   "hash": "010b33a993a1a8620ad07fcb3b5d6a52",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Next",
+   "hash": "c6c1c9a9c8543f1e4cd980064cf1625e",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "PAN-OS 12.1 Decryption Cipher Suites",
+   "hash": "395a7fc4905ae200c464d3bdc9bf9912",
+   "heading": "PAN-OS 12.1 IKE and Web Certificate Cipher Suites",
+   "relevant": true
+  }
+ ],
+ "etag": "\"404dc-662e416163fd0-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Fri, 18 Dec 2026 08:13:42 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.paloaltonetworks.com/compatibility-matrix/reference/supported-cipher-suites/cipher-suites-supported-in-pan-os-12-1/cipher-suites-supported-in-pan-os-12-1-ike-web-certs"
+}

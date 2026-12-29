@@ -35,6 +35,8 @@ export interface Capability {
   evidence_status: EvidenceStatus
   evidence_refs: string[]
   algorithms: { name: string; class: 'hybrid_pqc' | 'pqc' | 'classical' | 'symmetric' }[]
+  /** Product versions and platforms the pages name. A missing part means the pages do not state it. */
+  applies_to?: { minimum_versions?: { product: string; version: string }[]; platforms?: string[]; evidence_refs: string[] }
   connection_scope: { supported: Connection[]; not_covered: Connection[]; not_verified: Connection[] }
   requirements: string[]
   fallback: { behavior: string; description: string }
