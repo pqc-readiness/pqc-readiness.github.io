@@ -1,6 +1,6 @@
 # Updating the catalog
 
-Read the [contribution rules](../CONTRIBUTING.md) first. For setup, see [Run it locally](../README.md#run-it-locally).
+Read the [contribution rules](../CONTRIBUTING.md) first. For setup, see [Run it locally](development.md#run-it-locally).
 
 ## Add a service
 

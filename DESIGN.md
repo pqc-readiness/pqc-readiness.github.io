@@ -74,3 +74,4 @@ Values live in [`styles.css`](dashboard/src/styles.css). Use the names, not raw 
 - `accessibility.test.tsx` runs axe on every page. It cannot see contrast, so run axe in a browser in both themes after a color change.
 - Printing opens every folded section, uses black on white, hides controls and writes out source addresses. Line shapes, not colors, carry the state.
 - Header links are for the main tasks. Reference pages are linked from the footer, so the header fits on a phone.
+- An area that scrolls sideways needs `relative`. Without it, hidden labels inside it widen the whole page on phones.

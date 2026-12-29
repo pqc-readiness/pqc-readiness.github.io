@@ -146,7 +146,7 @@ function ServiceRow({ record, provider, filters }: { record: ServiceRecord; prov
 
 function ServiceTable({ results, providers }: { results: ServiceRecord[]; providers: Map<string, string> }) {
   return (
-    <div className="mt-5 overflow-x-auto border-t-2 border-ink" tabIndex={0} role="region" aria-label="Services as a table">
+    <div className="relative mt-5 overflow-x-auto border-t-2 border-ink" tabIndex={0} role="region" aria-label="Services as a table">
       <table className="w-full min-w-5xl text-left text-sm">
         <thead className="border-b border-line">
           <tr>{['Service', 'Provider', 'Hybrid key exchange', 'Connections', 'Hybrid groups', 'Documentation checked', 'Human review'].map((title) => <th key={title} scope="col" className="py-3 pr-5 font-semibold">{title}</th>)}</tr>

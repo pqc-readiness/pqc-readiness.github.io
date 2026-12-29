@@ -248,7 +248,7 @@ function Policies({ policies }: { policies: Policy[] }) {
   const groups = [...new Set(policies.flatMap((policy) => policy.hybrid_groups))].sort()
   return (
     <Sub title="Hybrid groups by policy">
-      <div className="panel overflow-x-auto" tabIndex={0} role="region" aria-label="Hybrid groups by policy">
+      <div className="panel relative overflow-x-auto" tabIndex={0} role="region" aria-label="Hybrid groups by policy">
         <table className="w-full min-w-xl text-left">
           <thead className="border-b border-line bg-sunken text-sm">
             <tr>

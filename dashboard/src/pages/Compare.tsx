@@ -78,7 +78,7 @@ export function Compare({ catalog, query }: { catalog: Catalog; query: URLSearch
         ) : (
           <>
             {differentProtocols && <p className="mb-6 max-w-prose rounded bg-sunken px-4 py-3">These services use different protocols, so their hybrid key exchange is not directly comparable.</p>}
-            <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Comparison">
+            <div className="relative overflow-x-auto" tabIndex={0} role="region" aria-label="Comparison">
               <table className="w-full text-left" style={{ minWidth: `${8 + records.length * 16}rem` }}>
                 <thead className="border-b-2 border-ink">
                   <tr>
