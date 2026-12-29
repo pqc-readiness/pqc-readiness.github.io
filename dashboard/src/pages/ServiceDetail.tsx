@@ -1,8 +1,9 @@
 import { useEffect, type ReactNode } from 'react'
 import { EVIDENCE_LABELS, REVIEW_DAYS, STATUS_HELP, TYPE_LABELS, flagOf, flagsOf, formatDate, humanize, hybridCapability, isCheckDue } from '../catalog'
 import { Algorithm, Badge, BulletList, CONTAINER, ConnectionPath, ConnectionRows, CopyButton, CopyLink, ExternalLink, PageHeader, PlainScope, ReviewState, SectionTitle, scopeRows } from '../components'
-import { editUrl, reportUrl, repositoryUrl } from '../repository'
-import type { Capability, Policy, ServiceRecord } from '../types'
+import { editUrl, issueUrl, reportUrl, repositoryUrl } from '../repository'
+import type { Capability, History, Policy, ServiceRecord } from '../types'
+import { EventList, Unavailable } from './Changes'
 
 const RELEVANCE = {
   hybrid_pqc: null,
@@ -14,7 +15,7 @@ const RELEVANCE = {
 /** A section, capability, connection or source of one record, as an address that can be shared. */
 export const recordHref = (id: string, part?: string) => `#/services/${id}${part ? `/${part}` : ''}`
 
-export function ServiceDetail({ record, provider, part }: { record: ServiceRecord; provider: string; part?: string }) {
+export function ServiceDetail({ record, provider, part, history }: { record: ServiceRecord; provider: string; part?: string; history?: History | null }) {
   const { service, configuration, verification } = record
   const hybrid = hybridCapability(record)
   const others = record.capabilities.filter((cap) => cap !== hybrid)
@@ -23,6 +24,9 @@ export function ServiceDetail({ record, provider, part }: { record: ServiceRecor
   const uncovered = rows.filter(({ state }) => state !== 'supported')
   const limits = [...new Set([...configuration.prerequisites, ...hybrid.requirements])]
   const repo = repositoryUrl()
+  // Set only when the monitor's open findings were read. Otherwise the page says nothing about them.
+  const pageChanges = new Map(history?.documentation_changes?.map((item) => [item.url, item]))
+  const changedPages = record.evidence.filter(({ url }) => pageChanges.has(url))
   const connectionHref = (connection: string) => recordHref(service.id, `connection-${connection}`)
   const contents = [
     { id: 'documented', title: 'What is documented' },
@@ -32,6 +36,7 @@ export function ServiceDetail({ record, provider, part }: { record: ServiceRecor
     ...(others.length ? [{ id: 'related', title: 'Related capabilities' }] : []),
     { id: 'evidence', title: 'Official documentation' },
     { id: 'review', title: 'Review' },
+    { id: 'changes', title: 'Changes' },
   ]
 
   // A shared link can point at one part of the page. Open what hides it, then go there.
@@ -72,6 +77,7 @@ export function ServiceDetail({ record, provider, part }: { record: ServiceRecor
       </nav>
       <div className="min-w-0">
       {isCheckDue(record) && <p className="mt-10 max-w-prose rounded bg-warn-soft px-4 py-3">The documentation behind this record was last checked more than {REVIEW_DAYS} days ago. Read the linked pages before you rely on it.</p>}
+      {changedPages.length > 0 && <p className="mt-10 max-w-prose rounded bg-warn-soft px-4 py-3">{changedPages.length === 1 ? 'One cited page' : `${changedPages.length} cited pages`} changed, moved or disappeared after this record was checked. Nobody has reviewed that yet. The sources below show which.</p>}
 
       <Section title="What is documented" id="documented">
         {(hybrid.status === 'not_publicly_confirmed' || hybrid.status === 'documented_unsupported') && <p className="mb-7 max-w-prose rounded bg-sunken px-4 py-3">{STATUS_HELP[hybrid.status]}</p>}
@@ -125,6 +131,7 @@ export function ServiceDetail({ record, provider, part }: { record: ServiceRecor
                 {humanize(item.type)}{item.published_date && `, published ${formatDate(item.published_date)}`}. Page checked {formatDate(item.last_checked)}.
                 {' '}Supports: {record.capabilities.filter((cap) => cap.evidence_refs.includes(item.id)).map(({ name }) => name).join(', ')}.
               </p>
+              <PageChange found={pageChanges.get(item.url)} repo={repo} />
               <p className="mt-1.5 flex flex-wrap gap-x-5">
                 <CopyLink href={recordHref(service.id, `source-${item.id}`)} name={item.title} />
                 <CopyButton label="Copy citation" name={`for ${item.title}`} text={`${provider}, "${item.title}", ${item.url}${item.last_checked ? `, checked ${item.last_checked}` : ''}`} />
@@ -149,6 +156,10 @@ export function ServiceDetail({ record, provider, part }: { record: ServiceRecor
           </div>
         )}
       </Section>
+
+      <Section title="Changes" id="changes">
+        {history ? <EventList events={history.events.filter((event) => event.service === service.id)} /> : history === null ? <Unavailable /> : <p role="status">Loading the changes…</p>}
+      </Section>
       </div>
       </div>
     </>
@@ -162,6 +173,13 @@ function jumpTo(id: string) {
   target.scrollIntoView()
   const focusable = target instanceof HTMLDetailsElement ? target.querySelector('summary') : target
   focusable?.focus({ preventScroll: true })
+}
+
+const PAGE_CHANGES = { changed: 'The page changed after it was checked', missing: 'The page no longer exists', moved: 'The page has moved' }
+
+function PageChange({ found, repo }: { found?: NonNullable<History['documentation_changes']>[number]; repo: string | null }) {
+  if (!found) return null
+  return <p className="mt-1 text-sm font-medium text-warn">{PAGE_CHANGES[found.kind]}, waiting for review.{repo && <> <ExternalLink href={issueUrl(repo, found.issue)}>See the finding</ExternalLink></>}</p>
 }
 
 /** What the provider says and what this project concludes from it, always apart. */

@@ -194,8 +194,8 @@
   }
  ],
  "etag": "\"6LBJQu6WdNVcFMxYSGl/6MoDfck=-gzip\"",
- "extractor_version": 1,
- "last_modified": "Fri, 25 Dec 2026 12:58:34 GMT",
- "retrieved_on": "2026-12-27",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 14:55:22 GMT",
+ "retrieved_on": "2026-12-29",
  "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryptionInTransit.PQ-TLS.html"
 }

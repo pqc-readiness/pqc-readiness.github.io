@@ -178,6 +178,17 @@
    "relevant": true
   },
   {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Cloudflare to origin",
+   "relevant": false
+  },
+  {
+   "excerpt": "If your origin server does not yet support PQC, you can onboard it to Cloudflare's network with a P…",
+   "hash": "1dba8b897b3131dadb70878396561c10",
+   "heading": "Cloudflare to origin",
+   "relevant": true
+  },
+  {
    "hash": "095414f43cee446558994984b2b0bdef",
    "heading": "Cloudflare Tunnel",
    "relevant": false
@@ -484,8 +495,8 @@
   }
  ],
  "etag": null,
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": null,
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-cloudflare-products/"
 }

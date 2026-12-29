@@ -546,6 +546,124 @@
    "relevant": false
   },
   {
+   "excerpt": "To get the SMB protocol settings, use the Get-AzStorageFileServiceProperty cmdlet. Replace <resourc…",
+   "hash": "614aa9b850229cb43bdb55e4439b5f7d",
+   "heading": "SMB security settings",
+   "relevant": true
+  },
+  {
+   "excerpt": "$resourceGroupName = \"<resource-group>\" $storageAccountName = \"<storage-account>\" # Get reference t…",
+   "hash": "6a3c921c1a75e0b7f53cb100b31431ad",
+   "heading": "SMB security settings",
+   "relevant": true
+  },
+  {
+   "hash": "7703e8a5a7fce2a11834c78aa090b643",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "excerpt": "Restricting SMB Azure file shares to only the most secure options might result in some clients not…",
+   "hash": "7f17bfb4d46950640663ae90bfed5a6a",
+   "heading": "SMB security settings",
+   "relevant": true
+  },
+  {
+   "excerpt": "Update-AzStorageFileServiceProperty ` -ResourceGroupName $resourceGroupName ` -StorageAccountName $…",
+   "hash": "921700c35f6e7a157f9cf0feb36a7df9",
+   "heading": "SMB security settings",
+   "relevant": true
+  },
+  {
+   "hash": "458569b930f08acb43cf731ffe52c514",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "cae08ae64373703f63f89ba63767c6dd",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "04b6036924012574ca35b508d114eed2",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "89efe356b60446957bcf1c1faac621bf",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "e6b52abed9896d7eb6693b880103852d",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "excerpt": "To get the status of the SMB security settings, use the az storage account file-service-properties…",
+   "hash": "c1a44cbafbd030a23cab589f1d70ffd9",
+   "heading": "SMB security settings",
+   "relevant": true
+  },
+  {
+   "excerpt": "RESOURCE_GROUP_NAME=\"<resource-group>\" STORAGE_ACCOUNT_NAME=\"<storage-account>\" # If you've never c…",
+   "hash": "552e34f150b0b456bcd8b6b85d317d49",
+   "heading": "SMB security settings",
+   "relevant": true
+  },
+  {
+   "hash": "d98132f25bd8d01aa46b4adef624e95b",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "excerpt": "Restricting SMB Azure file shares to only the most secure options might result in some clients not…",
+   "hash": "7f17bfb4d46950640663ae90bfed5a6a",
+   "heading": "SMB security settings",
+   "relevant": true
+  },
+  {
+   "excerpt": "az storage account file-service-properties update \\ --resource-group $RESOURCE_GROUP_NAME \\ --accou…",
+   "hash": "483ee0781525343936820fac69a8ed26",
+   "heading": "SMB security settings",
+   "relevant": true
+  },
+  {
+   "hash": "458569b930f08acb43cf731ffe52c514",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "39920ae2be431dba88bb8966d518ebb2",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "a4d165e5b129316cc08b1159b506d623",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "733f6e574068e77332df1427c9ec7b21",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
+   "hash": "d584e9d4e032c5dc6307771426f61582",
+   "heading": "SMB security settings",
+   "relevant": false
+  },
+  {
    "hash": "3fec832ee7433b110b7470c2b959d958",
    "heading": "Disable SMB 1 on Linux clients",
    "relevant": false
@@ -727,8 +845,8 @@
   }
  ],
  "etag": "\"EoqxxlEGodNm324TrUrOeUV1VFc=\"",
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Thu, 26 Nov 2026 06:17:26 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://learn.microsoft.com/en-us/azure/storage/files/files-smb-protocol"
 }

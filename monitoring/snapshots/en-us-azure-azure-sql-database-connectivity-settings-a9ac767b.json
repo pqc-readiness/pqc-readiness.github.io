@@ -116,6 +116,46 @@
    "relevant": false
   },
   {
+   "hash": "9720faa872cc921cb7b5a3027d97d3e5",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "a46e44f1769d495d698f78e07364371b",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "ec7da0c18bf59cddb4a0b8430a38088b",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "a5086059fa79ac36ab321ef90c06fad6",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "971ffa117ca7ddec353295d8adc1ccdd",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "2af872a9bd8a3e1b2b16775e06a916c6",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
+   "hash": "88aaddab1060a844d990f4ad710c6884",
+   "heading": "Change public network access",
+   "relevant": false
+  },
+  {
    "hash": "954e0b266c315e39b43c7da367b136ec",
    "heading": "Deny public network access",
    "relevant": false
@@ -265,6 +305,66 @@
    "relevant": false
   },
   {
+   "hash": "ecbf4159454bfd721894830f0f5c2985",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "a46e44f1769d495d698f78e07364371b",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "473b2d58d333fd274c78b44f367b2450",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "bcb0f202546b411405d39956bd622db5",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "3f61392eb40ae12b85e01b65f5c4c0ea",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "774f795a90e3c2b839e047f4aed6f426",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "417d1af9e581ec89793f4b5dc2ca9c09",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "46a7756f1c87061adbe596fdedf53aa0",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "d8487cc91d51162ce560d0f738f54be1",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
+   "hash": "f4afafab6c1a66049240ad691fce815b",
+   "heading": "Configure minimum TLS version",
+   "relevant": false
+  },
+  {
    "hash": "b40113314e9dd4cf6487f236db34f3ba",
    "heading": "Identify client connections",
    "relevant": false
@@ -338,6 +438,81 @@
   {
    "hash": "f9634ee5f7c575c29088856d930bf15e",
    "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "94255d0623f3fe3bbdcdd20a725c30e8",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "a46e44f1769d495d698f78e07364371b",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "1aad4975553cc27c44e66d193220386a",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "db38e7cc4c119492289405ca6fa87900",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "37c39c74f0425b2838355f61c4fc8a5a",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "34a989eb3e220e6b0b19fcb3c08c06f3",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "46a7756f1c87061adbe596fdedf53aa0",
+   "heading": "Change the connection policy",
+   "relevant": false
+  },
+  {
+   "hash": "b23e41746193f313f3ed406e14566ff3",
+   "heading": "Azure CLI in a Bash shell",
+   "relevant": false
+  },
+  {
+   "hash": "5c867118c5e106e2a0b26648a051aff8",
+   "heading": "Azure CLI in a Bash shell",
+   "relevant": false
+  },
+  {
+   "hash": "006be1f7366b92486f0bb7a6540d59df",
+   "heading": "Azure CLI in a Bash shell",
+   "relevant": false
+  },
+  {
+   "hash": "5a9e00053ed3117a53689a574c8e2699",
+   "heading": "Azure CLI in a Bash shell",
+   "relevant": false
+  },
+  {
+   "hash": "b93a49d0586011dadb3e71a047406927",
+   "heading": "Azure CLI from a Windows command prompt",
+   "relevant": false
+  },
+  {
+   "hash": "94bf02834e010e42c5f140955f5df622",
+   "heading": "Azure CLI from a Windows command prompt",
+   "relevant": false
+  },
+  {
+   "hash": "d284da93734b9ca8d92ba6e6997cab2a",
+   "heading": "Azure CLI from a Windows command prompt",
    "relevant": false
   },
   {
@@ -532,8 +707,8 @@
   }
  ],
  "etag": "\"EXtfl2URf7XQiFFB3+5Hyjrrh9U=\"",
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Sat, 12 Dec 2026 22:04:38 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://learn.microsoft.com/en-us/azure/azure-sql/database/connectivity-settings"
 }

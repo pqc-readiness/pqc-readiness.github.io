@@ -702,8 +702,8 @@
   }
  ],
  "etag": "\"FWslq5Z62oKhFn+vfMzrzWVYH+4=\"",
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Sun, 08 Nov 2026 12:48:54 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://learn.microsoft.com/en-us/azure/azure-functions/security-concepts"
 }

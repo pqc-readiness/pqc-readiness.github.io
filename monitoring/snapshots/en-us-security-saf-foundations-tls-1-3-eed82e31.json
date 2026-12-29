@@ -652,8 +652,8 @@
   }
  ],
  "etag": "\"g3FHJtmSmA8WsQEuqFYDFxYJloA=\"",
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Fri, 18 Dec 2026 18:34:00 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3"
 }

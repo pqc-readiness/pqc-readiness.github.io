@@ -352,8 +352,8 @@
   }
  ],
  "etag": "\"eetiSYcJALl6+IPreNPKE1NPXw4=\"",
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Sat, 12 Dec 2026 22:05:36 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://learn.microsoft.com/en-us/sql/relational-databases/security/networking/tls-1-3"
 }

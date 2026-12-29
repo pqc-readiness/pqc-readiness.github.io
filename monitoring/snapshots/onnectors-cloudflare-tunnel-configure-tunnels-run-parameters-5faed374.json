@@ -191,6 +191,16 @@
    "relevant": false
   },
   {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "config",
+   "relevant": false
+  },
+  {
+   "hash": "40707eeaa33a51a8e6d219bf90ddf13c",
+   "heading": "config",
+   "relevant": false
+  },
+  {
    "hash": "f0b0bb1da4f12850e54d275ede6b9ab3",
    "heading": "config",
    "relevant": false
@@ -207,6 +217,16 @@
   },
   {
    "hash": "aea4700662a461d285c7058d87f6d1a5",
+   "heading": "disable-path-normalization",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "disable-path-normalization",
+   "relevant": false
+  },
+  {
+   "hash": "fbfb01ea4f59b16df18e7ad365a0f471",
    "heading": "disable-path-normalization",
    "relevant": false
   },
@@ -237,6 +257,16 @@
   },
   {
    "hash": "8cea038ec5e683a50c9e26141e10d1d0",
+   "heading": "dns-resolver-addrs",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "dns-resolver-addrs",
+   "relevant": false
+  },
+  {
+   "hash": "e4bd53832a1ea205d26de9690ac98655",
    "heading": "dns-resolver-addrs",
    "relevant": false
   },
@@ -431,6 +461,21 @@
    "relevant": false
   },
   {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "no-autoupdate",
+   "relevant": false
+  },
+  {
+   "hash": "d266c5ac0a3ca8fca445cb6f40d3b751",
+   "heading": "no-autoupdate",
+   "relevant": false
+  },
+  {
+   "hash": "f1bcf119bef821d0b37f94b3bccb6f6a",
+   "heading": "no-autoupdate",
+   "relevant": false
+  },
+  {
    "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
    "heading": "no-autoupdate",
    "relevant": false
@@ -447,6 +492,16 @@
   },
   {
    "hash": "e0ee8bb50685e05fa0f47ed04203ae95",
+   "heading": "output",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "output",
+   "relevant": false
+  },
+  {
+   "hash": "2e428f442c76c701082e104dd9071ef2",
    "heading": "output",
    "relevant": false
   },
@@ -472,6 +527,16 @@
   },
   {
    "hash": "ad374ba66c240b07226e0f39f0264f83",
+   "heading": "origincert",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "origincert",
+   "relevant": false
+  },
+  {
+   "hash": "40707eeaa33a51a8e6d219bf90ddf13c",
    "heading": "origincert",
    "relevant": false
   },
@@ -572,6 +637,21 @@
    "relevant": false
   },
   {
+   "hash": "90ef2b014ff51877c8c5534503260e83",
+   "heading": "protocol",
+   "relevant": false
+  },
+  {
+   "hash": "b5a2382dda50d1bb1571d2ac50badcca",
+   "heading": "protocol",
+   "relevant": false
+  },
+  {
+   "hash": "78e62d9b14921171bc7c058e780a4218",
+   "heading": "protocol",
+   "relevant": false
+  },
+  {
    "hash": "c697d2981bf416569a16cfbcdec1542b",
    "heading": "region",
    "relevant": false
@@ -593,6 +673,16 @@
   },
   {
    "hash": "06dbe215067774c0814d311e1e1a580e",
+   "heading": "region",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "region",
+   "relevant": false
+  },
+  {
+   "hash": "e7da14254f631b073c66d08904ee5892",
    "heading": "region",
    "relevant": false
   },
@@ -642,6 +732,16 @@
    "relevant": false
   },
   {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "token",
+   "relevant": false
+  },
+  {
+   "hash": "3bd72aa8fc4f4cacf2218395bb114ec6",
+   "heading": "token",
+   "relevant": false
+  },
+  {
    "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
    "heading": "token",
    "relevant": false
@@ -662,6 +762,16 @@
    "relevant": false
   },
   {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "token-file",
+   "relevant": false
+  },
+  {
+   "hash": "5e394ed75cc22a6b7c549e2650a58490",
+   "heading": "token-file",
+   "relevant": false
+  },
+  {
    "hash": "efac7d9dc2126a8fb56c8c37f04c2cb1",
    "heading": "token-file",
    "relevant": false
@@ -678,8 +788,8 @@
   }
  ],
  "etag": null,
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": null,
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/configure-tunnels/run-parameters/"
 }

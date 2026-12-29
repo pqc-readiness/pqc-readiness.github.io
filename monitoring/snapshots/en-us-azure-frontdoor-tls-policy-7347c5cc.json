@@ -312,8 +312,8 @@
   }
  ],
  "etag": "\"dQKHJqb5ClmOm9gxA/gBNsKRqvo=\"",
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Tue, 15 Dec 2026 06:14:27 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://learn.microsoft.com/en-us/azure/frontdoor/tls-policy"
 }

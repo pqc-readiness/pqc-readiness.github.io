@@ -1,7 +1,8 @@
 import { Component, useEffect, useRef, useState, type ReactNode } from 'react'
-import { loadCatalog, loadNews } from './catalog'
+import { loadCatalog, loadHistory, loadNews } from './catalog'
 import { CONTAINER, PageHeader } from './components'
 import { About } from './pages/About'
+import { Changes } from './pages/Changes'
 import { NewsPage } from './pages/News'
 import { Overview } from './pages/Overview'
 import { ServiceDetail } from './pages/ServiceDetail'
@@ -9,7 +10,7 @@ import { Services } from './pages/Services'
 import { Simulator } from './pages/Simulator'
 import { readFilters } from './filters'
 import { useRoute } from './router'
-import type { Catalog, News } from './types'
+import type { Catalog, History, News } from './types'
 
 const SITE = 'PQC Readiness Toolkit'
 const NAV = [
@@ -20,10 +21,15 @@ const NAV = [
   { href: '#/about', label: 'About', match: (path: string) => path === '/about' },
 ]
 
+const MORE = [
+  { href: '#/changes', label: "What's changed" },
+]
+
 export function App() {
   const [catalog, setCatalog] = useState<Catalog>()
   // Undefined while loading, null when it failed. The catalog still works without news.
   const [news, setNews] = useState<News | null>()
+  const [history, setHistory] = useState<History | null>()
   const [error, setError] = useState<string>()
   const [attempt, setAttempt] = useState(0)
   const { path: address, query } = useRoute()
@@ -39,6 +45,7 @@ export function App() {
       if (!controller.signal.aborted) setError(reason instanceof Error ? reason.message : 'The catalog could not be loaded.')
     })
     loadNews(controller.signal).then(setNews, () => { if (!controller.signal.aborted) setNews(null) })
+    loadHistory(controller.signal).then(setHistory, () => { if (!controller.signal.aborted) setHistory(null) })
     return () => controller.abort()
   }, [attempt])
 
@@ -86,6 +93,8 @@ export function App() {
           <Simulator />
         ) : path === '/news' ? (
           <NewsPage news={news} />
+        ) : path === '/changes' ? (
+          <Changes history={history} />
         ) : error ? (
           <div role="alert">
             <PageHeader title="The catalog did not load" lead={`${error} Check your connection and try again.`}>
@@ -93,14 +102,17 @@ export function App() {
             </PageHeader>
           </div>
         ) : catalog ? (
-          <Page catalog={catalog} news={news} path={path} part={part} query={query} />
+          <Page catalog={catalog} news={news} history={history} path={path} part={part} query={query} />
         ) : (
           <div className="on-band min-h-[60vh]"><p role="status" className={`${CONTAINER} py-14 text-muted`}>Loading the catalog…</p></div>
         )}
         </ErrorBoundary>
       </main>
       <footer className="border-t border-line bg-surface text-sm text-muted">
-        <div className={`${CONTAINER} grid gap-x-12 gap-y-3 py-10 lg:grid-cols-[1fr_1fr_auto]`}>
+        <nav aria-label="More" className={`${CONTAINER} flex flex-wrap gap-x-7 pt-6`}>
+          {MORE.map(({ href, label }) => <a key={href} href={href} aria-current={`#${path}` === href ? 'page' : undefined} className="link flex min-h-11 items-center">{label}</a>)}
+        </nav>
+        <div className={`${CONTAINER} grid gap-x-12 gap-y-3 pt-4 pb-10 lg:grid-cols-[1fr_1fr_auto]`}>
           <p>Independent open-source project. Not affiliated with, endorsed or supported by any provider listed here.</p>
           <p>Tracks public documentation only. It does not show what your resources are configured to do or what a connection negotiated.</p>
           {catalog && <p>Catalog version <span className="font-mono">{catalog.content_hash.slice(0, 12)}</span></p>}
@@ -128,13 +140,13 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean
   }
 }
 
-function Page({ catalog, news, path, part, query }: { catalog: Catalog; news: News | null | undefined; path: string; part?: string; query: URLSearchParams }) {
-  if (path === '/') return <Overview catalog={catalog} news={news} />
+function Page({ catalog, news, history, path, part, query }: { catalog: Catalog; news: News | null | undefined; history: History | null | undefined; path: string; part?: string; query: URLSearchParams }) {
+  if (path === '/') return <Overview catalog={catalog} news={news} history={history} />
   if (path === '/services') return <Services catalog={catalog} {...readFilters(query, catalog)} />
   const id = path.match(/^\/services\/([a-z0-9-]+)$/)?.[1]
   const record = catalog.services.find((item) => item.service.id === id)
   // The key resets expanded sections when moving between services.
-  if (record) return <ServiceDetail key={id} record={record} part={part} provider={catalog.summary.providers.find((item) => item.id === record.service.provider)?.name ?? record.service.provider} />
+  if (record) return <ServiceDetail key={id} record={record} history={history} part={part} provider={catalog.summary.providers.find((item) => item.id === record.service.provider)?.name ?? record.service.provider} />
   return (
     <PageHeader title="Page not found" lead="There is no page at this address.">
       <a className="button button-primary mt-7" href="#/services">Browse all services</a>

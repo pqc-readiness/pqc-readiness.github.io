@@ -1,4 +1,4 @@
-import type { Capability, Catalog, EvidenceStatus, News, ServiceRecord, Status } from './types'
+import type { Capability, Catalog, EvidenceStatus, History, News, ServiceRecord, Status } from './types'
 
 export type BadgeKind = Status | Flag
 
@@ -136,4 +136,12 @@ export async function loadNews(signal?: AbortSignal): Promise<News> {
   const news = (await response.json()) as News
   if (news.format_version?.split('.')[0] !== '1') throw new Error('This dashboard does not support the news format it received.')
   return news
+}
+
+export async function loadHistory(signal?: AbortSignal): Promise<History> {
+  const response = await fetch(`${import.meta.env.BASE_URL}history.json`, { signal })
+  if (!response.ok) throw new Error(`The history could not be loaded (HTTP ${response.status}).`)
+  const history = (await response.json()) as History
+  if (history.format_version?.split('.')[0] !== '1' || !Array.isArray(history.events)) throw new Error('This dashboard does not support the history format it received.')
+  return history
 }

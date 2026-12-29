@@ -9,6 +9,7 @@ dashboard/dist/
 # Generated from catalog/*.yaml by scripts/build_catalog.py
 dashboard/public/catalog.json
 dashboard/public/news.json
+dashboard/public/history.json
 
 # Monitoring output (accepted baselines in monitoring/snapshots are committed)
 reports/

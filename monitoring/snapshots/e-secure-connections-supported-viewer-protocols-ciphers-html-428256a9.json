@@ -590,8 +590,8 @@
   }
  ],
  "etag": "\"uFYdFBUsEIxWdUiMr2GF9qEHBcA=-gzip\"",
- "extractor_version": 1,
- "last_modified": "Fri, 25 Dec 2026 12:58:56 GMT",
- "retrieved_on": "2026-12-27",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 14:53:33 GMT",
+ "retrieved_on": "2026-12-29",
  "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/secure-connections-supported-viewer-protocols-ciphers.html"
 }

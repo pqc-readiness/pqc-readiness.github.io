@@ -270,6 +270,85 @@
    "relevant": false
   },
   {
+   "excerpt": "To configure the minimum TLS version for a storage account with PowerShell, install Azure PowerShel…",
+   "hash": "a06e7ff06c4aea0df06dddb175f17863",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following example creates a storage account and sets the MinimumTLSVersion to TLS 1.1, then upd…",
+   "hash": "5bdca25c01fb1e8d4f3050aa8e5a8dbb",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": true
+  },
+  {
+   "excerpt": "$rgName = \"<resource-group>\" $accountName = \"<storage-account>\" $location = \"<location>\" # Create a…",
+   "hash": "dc4562f320261d9ff1eef5c06d2c833d",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": true
+  },
+  {
+   "excerpt": "To configure the minimum TLS version for a storage account with Azure CLI, install Azure CLI versio…",
+   "hash": "2c54f0a3d2355a3e10bdf25a698dc0ac",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following example creates a storage account and sets the minimumTLSVersion to TLS 1.1. It then…",
+   "hash": "b5ad0d0ec6378b2bd6f45e7603f1a35f",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": true
+  },
+  {
+   "excerpt": "az storage account create \\ --name <storage-account> \\ --resource-group <resource-group> \\ --kind S…",
+   "hash": "93765d75741ce26bb0277d099ed7318a",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": true
+  },
+  {
+   "excerpt": "To configure the minimum TLS version for a storage account with a template, create a template with…",
+   "hash": "222fee51c2dbf47c50beb4aeaf5952b5",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": true
+  },
+  {
+   "hash": "781260e392595c93e6a64221c3fa9a4e",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "8b35fb1f727e13b58f8487002a044756",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "6d74945dd97927a0b0956de14795c734",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "excerpt": "In the template editor, paste in the following JSON to create a new account and set the minimum TLS…",
+   "hash": "92c4a7a174b9cf1c4181fda39fa1c8a8",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": true
+  },
+  {
+   "excerpt": "{ \"$schema\": \"https://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#\", \"co…",
+   "hash": "2a15fde2e3481277221bb16499c47eb8",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": true
+  },
+  {
+   "hash": "224faa6438a25e7ce0357b97d666a946",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
+   "hash": "891516b38856a59d247d6c5ed96f0ef1",
+   "heading": "Configure the minimum TLS version for a storage account",
+   "relevant": false
+  },
+  {
    "hash": "edb465624291e4053c6c5ea4b7eb320d",
    "heading": "Configure the minimum TLS version for a storage account",
    "relevant": false
@@ -605,8 +684,8 @@
   }
  ],
  "etag": "\"mVFODxtvttkGs0XqiZETf1Qx+KQ=\"",
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Mon, 26 Oct 2026 11:48:28 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://learn.microsoft.com/en-us/azure/storage/common/transport-layer-security-configure-minimum-version"
 }

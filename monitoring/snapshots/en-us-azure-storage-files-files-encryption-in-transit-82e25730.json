@@ -149,6 +149,36 @@
    "relevant": false
   },
   {
+   "hash": "4fe6f3d53f1916aa745ff4a661cd9e32",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "2c6887d69a1442364466547fd6b3871a",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "3202276701363b62925edbf2aaaa8cc2",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "256c5289348d2a1f90ab48bf107cb36f",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "5ba0d961f1e840625e60e67f030095ba",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
+   "hash": "21c32e79ada2153aee47622b57f6059a",
+   "heading": "SMB",
+   "relevant": false
+  },
+  {
    "hash": "b5c257740f3b8158e130205bd1903e4a",
    "heading": "NFS",
    "relevant": false
@@ -250,6 +280,36 @@
    "relevant": false
   },
   {
+   "hash": "cd64e56f7167bbdcdd25d67a48d45c75",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "292f70fa2d5173cdc5fbbc0f17bfe874",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "d0af682ba5525dccb206b5dc30e7b42e",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "d20b44dfca3d156af641ca5b5f67897d",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "dc4bdcdc203ce2f0f7496c7159f7cd96",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "9d088001edd98b328d4b4db48c643c33",
+   "heading": "Enforce encryption in transit",
+   "relevant": false
+  },
+  {
    "hash": "1613046857f473a97b00af4a59abe313",
    "heading": "FileREST",
    "relevant": false
@@ -338,6 +398,28 @@
    "relevant": false
   },
   {
+   "hash": "6c13672abdc1af8d8f89ee7e82082e75",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": false
+  },
+  {
+   "excerpt": "$params = @{ ResourceGroupName = \"<resource-group>\" Name = \"<storage-account-name>\" EnableHttpsTraf…",
+   "hash": "3862f49b0ad657dfc89a6ea1ea76b1e7",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": true
+  },
+  {
+   "hash": "17e5a8b4faccdf5591f9276f7f999720",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": false
+  },
+  {
+   "excerpt": "az storage account update \\ --resource-group <resource-group> \\ --name <storage-account-name> \\ --h…",
+   "hash": "bd132efeca3e7511f59eee00270982f1",
+   "heading": "Configure FileREST encryption settings",
+   "relevant": true
+  },
+  {
    "hash": "96aa985125d912e782fd198c3cf14e5e",
    "heading": "Related content",
    "relevant": false
@@ -354,8 +436,8 @@
   }
  ],
  "etag": "\"A4a5YH4IkyK5cYBRYUlWz+cVqic=\"",
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Thu, 26 Nov 2026 06:17:32 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://learn.microsoft.com/en-us/azure/storage/files/files-encryption-in-transit"
 }

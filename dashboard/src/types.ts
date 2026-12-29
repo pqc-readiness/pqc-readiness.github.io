@@ -119,3 +119,28 @@ export interface News {
   sources: (Named & { publisher: string; last_checked: string | null })[]
   items: { title: string; url: string; published: string; source: string }[]
 }
+
+/** One change to the catalog, read from git by scripts/build_history.py. Which fields are set depends on the kind. */
+export interface HistoryEvent {
+  kind: string
+  commit: string
+  date: string
+  service: string
+  service_name: string
+  capability?: string
+  capability_name?: string
+  connection?: string
+  from?: string | boolean | null
+  to?: string | boolean | null
+  added?: string[]
+  removed?: string[]
+  evidence: string[]
+}
+
+// The shape of public/history.json.
+export interface History {
+  format_version: string
+  events: HistoryEvent[]
+  /** Cited pages with an open monitoring issue. Null when nobody looked, which is not the same as none. */
+  documentation_changes: { url: string; issue: number; kind: 'changed' | 'missing' | 'moved' }[] | null
+}

@@ -2,8 +2,9 @@ import type { ReactNode } from 'react'
 import { STATUS_HELP, flagsOf, formatDate, hybridCapability, isCheckDue } from '../catalog'
 import { Badge, CONTAINER, Fold, Hops, PageTitle, SCOPE, SectionTitle, scopeRows } from '../components'
 import { servicesHref } from '../filters'
+import { EventList } from './Changes'
 import { NewsList } from './News'
-import type { Catalog, News, ServiceRecord, Status } from '../types'
+import type { Catalog, History, News, ServiceRecord, Status } from '../types'
 
 const STATUSES: Status[] = ['generally_available', 'phased_rollout', 'public_preview', 'planned', 'not_publicly_confirmed', 'documented_unsupported', 'deprecated']
 
@@ -20,7 +21,7 @@ function scopeCounts(records: ServiceRecord[]): string {
   return `${records.length} services: ${counts.map(({ label, count }) => `${count} ${label.toLowerCase()}`).join(', ')}`
 }
 
-export function Overview({ catalog, news }: { catalog: Catalog; news: News | null | undefined }) {
+export function Overview({ catalog, news, history }: { catalog: Catalog; news: News | null | undefined; history: History | null | undefined }) {
   const { summary, services } = catalog
   const providers = byProvider(catalog)
   const statuses = STATUSES.map((kind) => ({ kind, count: services.filter((record) => record.derived.hybrid_pqc_status === kind).length })).filter(({ count }) => count > 0)
@@ -98,6 +99,17 @@ export function Overview({ catalog, news }: { catalog: Catalog; news: News | nul
           ))}
           </div>
         </section>
+
+        {history && history.events.length > 0 && (
+          <section aria-labelledby="changes" className="grid gap-x-16 gap-y-8 pb-16 lg:grid-cols-[20rem_1fr] lg:pb-24">
+            <div>
+              <SectionTitle id="changes">Recent changes</SectionTitle>
+              <p className="mt-3 text-muted">The latest changes to these records.</p>
+              <a className="button mt-6" href="#/changes">See all {history.events.length} changes</a>
+            </div>
+            <EventList events={history.events.slice(0, 5)} showService />
+          </section>
+        )}
       </div>
 
       {news && news.items.length > 0 && (
