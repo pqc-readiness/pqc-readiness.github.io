@@ -1,8 +1,11 @@
 import { useState, type ReactNode } from 'react'
 import { flagsOf, formatDate, humanize, hybridCapability, isCheckDue } from '../catalog'
-import { Algorithm, Badge, CONTAINER, Hops, PageHeader, ReviewState, SCOPE, scopeRows } from '../components'
+import { Algorithm, Badge, CONTAINER, ExternalLink, Hops, PageHeader, ReviewState, SCOPE, scopeRows } from '../components'
 import { FILTERS, NO_FILTERS, SORTS, activeFilters, filterServices, matchingCapabilities, showFilters, withFilter, type Filters } from '../filters'
+import { download, toCsv, toJson } from '../export'
+import { gapUrl, repositoryUrl } from '../repository'
 import type { Catalog, ServiceRecord } from '../types'
+import { MAX_COMPARED, compareHref } from './Compare'
 
 export function Services({ catalog, filters, ignored }: { catalog: Catalog; filters: Filters; ignored: string[] }) {
   const results = filterServices(catalog, filters)
@@ -13,6 +16,8 @@ export function Services({ catalog, filters, ignored }: { catalog: Catalog; filt
   const [moreOpen, setMoreOpen] = useState(more > 0)
   const providers = new Map(catalog.summary.providers.map(({ id, name }) => [id, name]))
   const set = (key: keyof Filters, value: string) => showFilters(withFilter(filters, key, value, catalog), key === 'search')
+  const repo = repositoryUrl()
+  const save = (kind: 'csv' | 'json') => download(`pqc-readiness-${catalog.content_hash.slice(0, 12)}.${kind}`, kind === 'csv' ? 'text/csv;charset=utf-8' : 'application/json', kind === 'csv' ? toCsv(results, filters, catalog) : toJson(results, catalog))
   const reset = () => showFilters({ ...NO_FILTERS, sort: filters.sort, view: filters.view })
 
   const menu = ({ key, label, all, choices }: (typeof FILTERS)[number]) => (
@@ -27,7 +32,7 @@ export function Services({ catalog, filters, ignored }: { catalog: Catalog; filt
   return (
     <>
       <PageHeader title="Service catalog" lead="Find what you run and see what its provider documents. Every record links to the provider's own pages.">
-        <form role="search" aria-label="Filter services" className="mt-9" onSubmit={(event) => event.preventDefault()}>
+        <form role="search" aria-label="Filter services" className="mt-9 print:hidden" onSubmit={(event) => event.preventDefault()}>
           <Field label="Search">
             <input type="search" className="control min-h-14 text-lg" value={filters.search} onChange={(event) => set('search', event.target.value)} placeholder="Service, provider, algorithm, protocol or connection" />
           </Field>
@@ -60,7 +65,7 @@ export function Services({ catalog, filters, ignored }: { catalog: Catalog; filt
         )}
         <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
           <p role="status" className="min-h-6 font-semibold">{results.length} of {catalog.services.length} services</p>
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3 print:hidden">
             <div role="group" aria-label="View" className="flex">
               {(['list', 'table'] as const).map((view) => (
                 <button key={view} type="button" aria-pressed={filters.view === view} onClick={() => set('view', view)} className="min-h-11 cursor-pointer border border-control px-4 text-sm first:rounded-l last:-ml-px last:rounded-r aria-pressed:bg-ink aria-pressed:text-page">{humanize(view)}</button>
@@ -75,11 +80,22 @@ export function Services({ catalog, filters, ignored }: { catalog: Catalog; filt
           </div>
         </div>
 
+        {results.length > 0 && (
+          <p className="mt-2 flex flex-wrap gap-x-6 text-sm print:hidden">
+            <button type="button" className="link min-h-11 cursor-pointer" onClick={() => save('csv')}>Download these results as CSV</button>
+            <button type="button" className="link min-h-11 cursor-pointer" onClick={() => save('json')}>Download as JSON</button>
+            {results.length >= 2 && results.length <= MAX_COMPARED && <a className="link flex min-h-11 items-center" href={compareHref(results.map(({ service }) => service.id))}>Compare these {results.length} services</a>}
+          </p>
+        )}
+
         {results.length === 0 ? (
           <div className="mt-5 border-y border-line py-16">
             <h2 className="text-2xl font-semibold tracking-tight">No services match these filters</h2>
             <p className="mt-2 max-w-prose text-muted">An empty result only describes this catalog. It does not mean a provider lacks the capability.</p>
-            <button type="button" onClick={reset} className="button button-primary mt-6">Clear filters</button>
+            <p className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <button type="button" onClick={reset} className="button button-primary">Clear filters</button>
+              {repo && <ExternalLink href={gapUrl(repo)}>Report a documentation gap</ExternalLink>}
+            </p>
           </div>
         ) : filters.view === 'table' ? (
           <ServiceTable results={results} providers={providers} />

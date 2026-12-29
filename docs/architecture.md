@@ -88,6 +88,14 @@ Browsers do not let a page choose TLS groups, read the negotiated one or open a 
 
 The published site has no server. A hosted version would let strangers send traffic from it, so it would need authentication, rate limits and blocked private addresses.
 
+## Exports and comparison
+
+Both run in the browser, on the results on screen.
+
+- **CSV** has one row for every connection of the capabilities that match the filters. Cells that a spreadsheet could run as a formula start with an apostrophe.
+- **JSON** holds the complete records and the hash of the catalog they came from.
+- **Compare** lines up capabilities only when their type and protocol are the same. Otherwise it says "No equivalent recorded". It never names a winner.
+
 ## Security
 
 - Source URLs must be on a short list of official locations for that provider. Redirects must also stay on an official location.

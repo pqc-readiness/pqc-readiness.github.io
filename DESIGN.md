@@ -68,3 +68,9 @@ Values live in [`styles.css`](dashboard/src/styles.css). Use the names, not raw 
 - [ ] Light and dark switch. The site follows the device setting today.
 - [ ] Print layout for a service record
 - [ ] Custom domain
+
+## Accessibility and print
+
+- `accessibility.test.tsx` runs axe on every page. It cannot see contrast, so run axe in a browser in both themes after a color change.
+- Printing opens every folded section, uses black on white, hides controls and writes out source addresses. Line shapes, not colors, carry the state.
+- Header links are for the main tasks. Reference pages are linked from the footer, so the header fits on a phone.

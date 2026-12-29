@@ -1,14 +1,17 @@
-import { Component, useEffect, useRef, useState, type ReactNode } from 'react'
+import { Component, useEffect, useRef, useState, type ComponentType, type ReactNode } from 'react'
 import { loadCatalog, loadHistory, loadNews } from './catalog'
 import { CONTAINER, PageHeader } from './components'
 import { About } from './pages/About'
 import { Changes } from './pages/Changes'
+import { Compare } from './pages/Compare'
+import { Glossary } from './pages/Glossary'
+import { Methodology } from './pages/Methodology'
 import { NewsPage } from './pages/News'
 import { Overview } from './pages/Overview'
 import { ServiceDetail } from './pages/ServiceDetail'
 import { Services } from './pages/Services'
-import { Simulator } from './pages/Simulator'
 import { readFilters } from './filters'
+import { gapUrl, repositoryUrl } from './repository'
 import { useRoute } from './router'
 import type { Catalog, History, News } from './types'
 
@@ -22,7 +25,10 @@ const NAV = [
 ]
 
 const MORE = [
+  { href: '#/compare', label: 'Compare services' },
   { href: '#/changes', label: "What's changed" },
+  { href: '#/methodology', label: 'Methodology' },
+  { href: '#/glossary', label: 'Glossary' },
 ]
 
 export function App() {
@@ -30,12 +36,15 @@ export function App() {
   // Undefined while loading, null when it failed. The catalog still works without news.
   const [news, setNews] = useState<News | null>()
   const [history, setHistory] = useState<History | null>()
+  // Loaded when first opened, because most visitors never need it. Null when it failed.
+  const [Simulator, setSimulator] = useState<ComponentType | null>()
   const [error, setError] = useState<string>()
   const [attempt, setAttempt] = useState(0)
   const { path: address, query } = useRoute()
   // A service page can be opened at one of its parts. That is still the same page.
   const [, servicePath, part] = address.match(/^(\/services\/[^/]+)\/([\w-]+)$/) ?? []
   const path = servicePath ?? address
+  const repo = repositoryUrl()
   const main = useRef<HTMLElement>(null)
   const lastPath = useRef(path)
 
@@ -49,17 +58,42 @@ export function App() {
     return () => controller.abort()
   }, [attempt])
 
+  const wantsSimulator = path === '/simulator' && Simulator === undefined
+  useEffect(() => {
+    if (wantsSimulator) import('./pages/Simulator').then((page) => setSimulator(() => page.Simulator), () => setSimulator(null))
+  }, [wantsSimulator])
+
+  // Paper cannot be clicked, so printing opens every folded section and closes it again afterwards.
+  useEffect(() => {
+    let opened: HTMLDetailsElement[] = []
+    const before = () => {
+      opened = [...document.querySelectorAll<HTMLDetailsElement>('details:not([open])')]
+      for (const item of opened) item.open = true
+    }
+    const after = () => {
+      for (const item of opened) item.open = false
+      opened = []
+    }
+    window.addEventListener('beforeprint', before)
+    window.addEventListener('afterprint', after)
+    return () => {
+      window.removeEventListener('beforeprint', before)
+      window.removeEventListener('afterprint', after)
+    }
+  }, [])
+
   // After navigation, start at the top and move focus to the new heading, as a page load would.
   useEffect(() => {
     const heading = main.current?.querySelector('h1')
     document.title = heading && path !== '/' ? `${heading.textContent} | ${SITE}` : SITE
-    if (lastPath.current !== path) {
+    // A page that is still loading has no heading yet. This runs again when it has.
+    if (heading && lastPath.current !== path) {
       lastPath.current = path
       if (part) return // The page goes to that part itself.
       window.scrollTo(0, 0)
-      heading?.focus({ preventScroll: true })
+      heading.focus({ preventScroll: true })
     }
-  }, [path, catalog, news === undefined])
+  }, [path, catalog, news === undefined, Simulator])
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -90,7 +124,21 @@ export function App() {
         {path === '/about' ? (
           <About />
         ) : path === '/simulator' ? (
-          <Simulator />
+          Simulator ? (
+            <Simulator />
+          ) : Simulator === null ? (
+            <div role="alert">
+              <PageHeader title="This page did not load" lead="Check your connection and try again. The rest of the site still works.">
+                <button type="button" className="button button-primary mt-7" onClick={() => setSimulator(undefined)}>Try again</button>
+              </PageHeader>
+            </div>
+          ) : (
+            <div className="on-band min-h-[60vh]"><p role="status" className={`${CONTAINER} py-14 text-muted`}>Loading…</p></div>
+          )
+        ) : path === '/methodology' ? (
+          <Methodology />
+        ) : path === '/glossary' ? (
+          <Glossary />
         ) : path === '/news' ? (
           <NewsPage news={news} />
         ) : path === '/changes' ? (
@@ -111,6 +159,7 @@ export function App() {
       <footer className="border-t border-line bg-surface text-sm text-muted">
         <nav aria-label="More" className={`${CONTAINER} flex flex-wrap gap-x-7 pt-6`}>
           {MORE.map(({ href, label }) => <a key={href} href={href} aria-current={`#${path}` === href ? 'page' : undefined} className="link flex min-h-11 items-center">{label}</a>)}
+          {repo && <a href={gapUrl(repo)} target="_blank" rel="noopener noreferrer" className="link flex min-h-11 items-center">Report a documentation gap <span className="sr-only">(opens in a new tab)</span></a>}
         </nav>
         <div className={`${CONTAINER} grid gap-x-12 gap-y-3 pt-4 pb-10 lg:grid-cols-[1fr_1fr_auto]`}>
           <p>Independent open-source project. Not affiliated with, endorsed or supported by any provider listed here.</p>
@@ -143,6 +192,7 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean
 function Page({ catalog, news, history, path, part, query }: { catalog: Catalog; news: News | null | undefined; history: History | null | undefined; path: string; part?: string; query: URLSearchParams }) {
   if (path === '/') return <Overview catalog={catalog} news={news} history={history} />
   if (path === '/services') return <Services catalog={catalog} {...readFilters(query, catalog)} />
+  if (path === '/compare') return <Compare catalog={catalog} query={query} />
   const id = path.match(/^\/services\/([a-z0-9-]+)$/)?.[1]
   const record = catalog.services.find((item) => item.service.id === id)
   // The key resets expanded sections when moving between services.

@@ -61,7 +61,7 @@ export function About() {
   )
 }
 
-function Topic({ title, children }: { title: string; children: ReactNode }) {
+export function Topic({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="grid gap-x-16 gap-y-5 py-12 lg:grid-cols-[22rem_1fr] lg:py-16">
       <SectionTitle>{title}</SectionTitle>

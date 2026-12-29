@@ -4,6 +4,7 @@ import { Algorithm, Badge, BulletList, CONTAINER, ConnectionPath, ConnectionRows
 import { editUrl, issueUrl, reportUrl, repositoryUrl } from '../repository'
 import type { Capability, History, Policy, ServiceRecord } from '../types'
 import { EventList, Unavailable } from './Changes'
+import { compareHref } from './Compare'
 
 const RELEVANCE = {
   hybrid_pqc: null,
@@ -49,7 +50,7 @@ export function ServiceDetail({ record, provider, part, history }: { record: Ser
       <PageHeader
         title={service.name}
         lead={service.summary}
-        before={<nav aria-label="Breadcrumb" className="mb-3"><a className="link inline-flex min-h-11 items-center" href="#/services">All services</a></nav>}
+        before={<nav aria-label="Breadcrumb" className="mb-3 print:hidden"><a className="link inline-flex min-h-11 items-center" href="#/services">All services</a></nav>}
       >
       <dl className="mt-9 flex flex-wrap gap-x-12 gap-y-5 border-t border-line pt-6">
         <Fact term="Hybrid PQC">
@@ -61,6 +62,10 @@ export function ServiceDetail({ record, provider, part, history }: { record: Ser
         <Fact term="Human review"><ReviewState record={record} /></Fact>
         <Fact term="Category">{humanize(service.category)}</Fact>
       </dl>
+      <p className="mt-7 flex flex-wrap gap-3 print:hidden">
+        <a className="button" href={compareHref([service.id])}>Compare with another service</a>
+        <button type="button" className="button" onClick={() => window.print()}>Print this record</button>
+      </p>
       </PageHeader>
 
       <div className={`${CONTAINER} grid gap-x-20 pb-20 lg:grid-cols-[1fr_14rem]`}>
@@ -127,6 +132,7 @@ export function ServiceDetail({ record, provider, part, history }: { record: Ser
           {record.evidence.map((item) => (
             <li key={item.id} id={`source-${item.id}`} tabIndex={-1} className="scroll-mt-6 py-4">
               <ExternalLink href={item.url}>{item.title}</ExternalLink>
+              <span className="hidden text-sm break-all print:block">{item.url}</span>
               <p className="text-sm text-muted">
                 {humanize(item.type)}{item.published_date && `, published ${formatDate(item.published_date)}`}. Page checked {formatDate(item.last_checked)}.
                 {' '}Supports: {record.capabilities.filter((cap) => cap.evidence_refs.includes(item.id)).map(({ name }) => name).join(', ')}.
