@@ -1,0 +1,748 @@
+{
+ "blocks": [
+  {
+   "hash": "428821350e9691491f616b754cd8315f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "3c482346f375027677fa8a0d6830a327",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "428821350e9691491f616b754cd8315f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "310ff200149b44a32f124023d7caba19",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "dd98f32bb95af272e214d5aa1a64f3a8",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "44290fa6ad09587e6776c13ff4fe172a",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "3c482346f375027677fa8a0d6830a327",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "428821350e9691491f616b754cd8315f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "310ff200149b44a32f124023d7caba19",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "eca6e98cb6d687a942341c92c405c55b",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "332c1044808d759d2f1c881786bdac7e",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Post-Quantum Readiness: What Akamai Has Deployed and Where to Start",
+   "hash": "b09dbb5b9b388e15cf7842549882501d",
+   "heading": "Post-Quantum Readiness: What Akamai Has Deployed and Where to Start",
+   "relevant": true
+  },
+  {
+   "excerpt": "by Mani Sundaram",
+   "hash": "6cbc83f36d2a347e04e5d8defda214e0",
+   "heading": "Post-Quantum Readiness: What Akamai Has Deployed and Where to Start",
+   "relevant": true
+  },
+  {
+   "excerpt": "In Post-Quantum Cryptography: Move Calmly, with Urgency we set out what happened in the industry th…",
+   "hash": "46762942272933166ec9ad8337cb8686",
+   "heading": "Post-Quantum Readiness: What Akamai Has Deployed and Where to Start",
+   "relevant": true
+  },
+  {
+   "excerpt": "This post covers the practical side: what Akamai has already deployed, the tools that help you find…",
+   "hash": "ef33506d88493b0ad1e711b42cfd7088",
+   "heading": "Post-Quantum Readiness: What Akamai Has Deployed and Where to Start",
+   "relevant": true
+  },
+  {
+   "hash": "59c549285f391c1ec978fdec5f893f79",
+   "heading": "Our position has not changed",
+   "relevant": false
+  },
+  {
+   "excerpt": "Our recommendation continues to align with the advice of the Cryptography Incident Review Group : C…",
+   "hash": "6050307d9920868b00152cace324f320",
+   "heading": "Our position has not changed",
+   "relevant": true
+  },
+  {
+   "hash": "ee3e647e7756d423f8f1cc46efb8329a",
+   "heading": "Our position has not changed",
+   "relevant": false
+  },
+  {
+   "hash": "68d9bed9e4c53f7da63384b5105199c5",
+   "heading": "What Akamai has deployed",
+   "relevant": false
+  },
+  {
+   "excerpt": "Akamai has deployed and enabled by default the industry-standard hybrid key exchange, X25519MLKEM76…",
+   "hash": "cafdeff541b29cb2368ba7665c560c38",
+   "heading": "What Akamai has deployed",
+   "relevant": true
+  },
+  {
+   "excerpt": "Protection without a project . Traffic between clients and the Akamai edge negotiates post-quantum…",
+   "hash": "16abed8793f360f7360e62959858afa7",
+   "heading": "What Akamai has deployed",
+   "relevant": true
+  },
+  {
+   "excerpt": "Protection against harvest now, decrypt later (HNDL) . Adversaries record encrypted traffic today a…",
+   "hash": "8f73a801807b8bebdd8d27db3afdf537",
+   "heading": "What Akamai has deployed",
+   "relevant": true
+  },
+  {
+   "excerpt": "Control where you need it . Review your client to edge settings and, if your origin supports post-q…",
+   "hash": "04548961886e864aa7eb155d2dd2bf0e",
+   "heading": "What Akamai has deployed",
+   "relevant": true
+  },
+  {
+   "excerpt": "You have TLS 1.3 enable for client to edge.",
+   "hash": "6d1dac30bebd6b4f00ce2fb60b16268b",
+   "heading": "What Akamai has deployed",
+   "relevant": true
+  },
+  {
+   "hash": "07d5d9f96fd0e97294ca1a9475afd518",
+   "heading": "What Akamai has deployed",
+   "relevant": false
+  },
+  {
+   "hash": "953dcb4fe85cdfa5f8e8cfc2b14fb0cb",
+   "heading": "What Akamai has deployed",
+   "relevant": false
+  },
+  {
+   "excerpt": "We continue to pursue support for ML-DSA post-quantum certificates and Merkle Tree Certificates.",
+   "hash": "56b466d06e00a6757ea1ee05f5efccc1",
+   "heading": "What Akamai has deployed",
+   "relevant": true
+  },
+  {
+   "hash": "ad63f119a514bf47506f835c68a1439c",
+   "heading": "Find your exposure: Certificate Posture Management",
+   "relevant": false
+  },
+  {
+   "excerpt": "Every migration plan, including the NSA's, begins with an inventory. Many organizations cannot say…",
+   "hash": "439dbd7556751fd76ccd8ecd224985c8",
+   "heading": "Find your exposure: Certificate Posture Management",
+   "relevant": true
+  },
+  {
+   "hash": "f13b339bd6c2b4c87d00ad56fbd4f9ef",
+   "heading": "Find your exposure: Certificate Posture Management",
+   "relevant": false
+  },
+  {
+   "hash": "4d8f94491de71311b4aadd1735cc8f60",
+   "heading": "Find your exposure: Certificate Posture Management",
+   "relevant": false
+  },
+  {
+   "excerpt": "It identifies post-quantum risk . It flags weak keys and deprecated algorithms, identifies certific…",
+   "hash": "9762ba32b58b46abdae15097237a4dfd",
+   "heading": "Find your exposure: Certificate Posture Management",
+   "relevant": true
+  },
+  {
+   "excerpt": "It turns policy into a working list . Executive Order 14412 sets deadlines of 2030 for post-quantum…",
+   "hash": "a33b96af33f6308c866632750972e599",
+   "heading": "Find your exposure: Certificate Posture Management",
+   "relevant": true
+  },
+  {
+   "hash": "66acc7bb012f4bd41fca07e089bf7094",
+   "heading": "Find your exposure: Certificate Posture Management",
+   "relevant": false
+  },
+  {
+   "hash": "e897c5f630d320c3814def20cdad2ec8",
+   "heading": "Contain what you cannot fix: Akamai Guardicore Segmentation",
+   "relevant": false
+  },
+  {
+   "hash": "09f4835f7634b14c9b9d799d861c5771",
+   "heading": "Contain what you cannot fix: Akamai Guardicore Segmentation",
+   "relevant": false
+  },
+  {
+   "hash": "8c41a7f33d9c8d714633481ec94f9539",
+   "heading": "Contain what you cannot fix: Akamai Guardicore Segmentation",
+   "relevant": false
+  },
+  {
+   "hash": "c9135e1cb860ed082527f74bd8a8bd9f",
+   "heading": "Contain what you cannot fix: Akamai Guardicore Segmentation",
+   "relevant": false
+  },
+  {
+   "hash": "f2b9ac1e6071a723725b3ba55efd5b4c",
+   "heading": "Contain what you cannot fix: Akamai Guardicore Segmentation",
+   "relevant": false
+  },
+  {
+   "hash": "72d9b2a1c108681de04cb8ba567aabb9",
+   "heading": "Prioritize the APIs to focus on: Akamai API Security",
+   "relevant": false
+  },
+  {
+   "excerpt": "APIs carry much of what a HNDL adversary wants to record: customer data, payment details, and crede…",
+   "hash": "6abd0b2c92870eb233fa9417981ff657",
+   "heading": "Prioritize the APIs to focus on: Akamai API Security",
+   "relevant": true
+  },
+  {
+   "excerpt": "It tests the handshake . An external scanner opens a TLS connection to each API and offers both cla…",
+   "hash": "7f0d27be7460c4c9ad39b59a3300e259",
+   "heading": "Prioritize the APIs to focus on: Akamai API Security",
+   "relevant": true
+  },
+  {
+   "excerpt": "It shows where you stand. Hosts and APIs are marked Quantum Preferred, Quantum Supported, or Quantu…",
+   "hash": "dd8b78ee780266f2c818a4b8ce7230d8",
+   "heading": "Prioritize the APIs to focus on: Akamai API Security",
+   "relevant": true
+  },
+  {
+   "hash": "058d961e46792ecb16e90ebbae97430f",
+   "heading": "Prioritize the APIs to focus on: Akamai API Security",
+   "relevant": false
+  },
+  {
+   "excerpt": "It ranks by what is at stake . Combine the quantum tags with API Security's sensitive data detectio…",
+   "hash": "76bd65fa046543f5d4b427812a0dbaf1",
+   "heading": "Prioritize the APIs to focus on: Akamai API Security",
+   "relevant": true
+  },
+  {
+   "hash": "3f9d530d9d1483cf08049b078a8c196c",
+   "heading": "Stay agile but don’t panic",
+   "relevant": false
+  },
+  {
+   "hash": "ddb2301f129423f6e243621c4156f4d8",
+   "heading": "Stay agile but don’t panic",
+   "relevant": false
+  },
+  {
+   "hash": "2e9a2e6403746cdd04fc29b47cac3602",
+   "heading": "Stay agile but don’t panic",
+   "relevant": false
+  },
+  {
+   "excerpt": "What Akamai has published for PQC",
+   "hash": "f43aafd21d459d208b9db3c5c0aca518",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "Akamai has written about this transition since 2023, well before this week's headlines. The full se…",
+   "hash": "3f297071ba7e02d4074b791d490106a6",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "Future-Proofing the Internet: Akamai Achieves End-to-End PQC (August 19, 2026)",
+   "hash": "ae2257de4ff6160e2767cdf2ead09c4a",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "PQC Migration Now Has a Deadline. Does Your DNS Estate? (July 23, 2026)",
+   "hash": "7b8559f5c777175ed9504a59a60fa550",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-Quantum Cryptography: What's Next for Edge Security (July 15, 2026)",
+   "hash": "e4273fc2efb0f8230a3bd198ae0230a1",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-Quantum Cryptography Beyond TLS: Remain Quantum Safe (March 2, 2026)",
+   "hash": "072a4f99522f2875d2a4206a3433745b",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "Digital Signatures: Traditional Vs. Post-Quantum Cryptographic Mechanisms (December 3, 2025)",
+   "hash": "5532232b505eab1b597d936bd68fd04a",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "Defend Post-Quantum Cryptography's “Harvest Now, Decrypt Later” with WAAP (December 1, 2025)",
+   "hash": "cf843ce61608d1a938fc2e9cac3d5544",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "A Guide to International Post-Quantum Cryptography Standards (October 8, 2025)",
+   "hash": "3f082b81a997069744b04226f79f3576",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "Akamai Enables Post-Quantum Cryptography on the Edge (September 3, 2025)",
+   "hash": "b3f5d3bd032b519d31a42a11ef188aa3",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-Quantum Cryptography Implementation Considerations in TLS (August 6, 2025)",
+   "hash": "dbac5301e373dd680a0533ba4e80ce3a",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "Building a Quantum-Safe Internet: The IETF's Plan for TLS (June 18, 2025)",
+   "hash": "ef98bb173715c451e59b0dbbc2cec9eb",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "Taking Steps to Prepare for Quantum Advantage (August 12, 2024)",
+   "hash": "6f598eb7e53d6cc2c479689b70b9172d",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "excerpt": "Akamai and the Adoption of Post-Quantum Cryptography (April 27, 2023)",
+   "hash": "47606be42eb3b02a17d71c55c71c12cb",
+   "heading": "What Akamai has published for PQC",
+   "relevant": true
+  },
+  {
+   "hash": "e89e479e0d6e802cc866880a98474334",
+   "heading": "Where to go from here",
+   "relevant": false
+  },
+  {
+   "excerpt": "To enable post-quantum key exchange, see the technical documentation for client to edge and origin…",
+   "hash": "d5bf7ccaeb12e20d2ebe2e23fceab617",
+   "heading": "Where to go from here",
+   "relevant": true
+  },
+  {
+   "hash": "c9923b4e5a0de263cf10038453767270",
+   "heading": "Where to go from here",
+   "relevant": false
+  },
+  {
+   "hash": "0ee14f023fecba6fe52a7e47217f6c4e",
+   "heading": "About the author",
+   "relevant": false
+  },
+  {
+   "hash": "881f388fdba49ad5d970224dece1b5ea",
+   "heading": "Mani Sundaram",
+   "relevant": false
+  },
+  {
+   "hash": "7fa8ddd81acd73bfacc3b0b7866f8bf2",
+   "heading": "Mani Sundaram",
+   "relevant": false
+  },
+  {
+   "hash": "f4f20f8367c9948778a5fa242aa13d0d",
+   "heading": "Mani Sundaram",
+   "relevant": false
+  },
+  {
+   "hash": "978c2f8941354cf552831bb8b5b648bb",
+   "heading": "Tags",
+   "relevant": false
+  },
+  {
+   "hash": "5d2d3ceb7abe552344276d47d36a8175",
+   "heading": "Tags",
+   "relevant": false
+  },
+  {
+   "hash": "dbbd94e6e28fe99a0b8cff36b91ff288",
+   "heading": "Tags",
+   "relevant": false
+  },
+  {
+   "hash": "650d6fd82d47992ddec30f565e27522a",
+   "heading": "Tags",
+   "relevant": false
+  },
+  {
+   "hash": "ed74afdaee6a663fc6ebc1bab114714d",
+   "heading": "Tags",
+   "relevant": false
+  },
+  {
+   "hash": "77de80455510144037eca514ada5dc21",
+   "heading": "Related Blogs",
+   "relevant": false
+  },
+  {
+   "hash": "fd1a343d076974878db69255392cd6eb",
+   "heading": "Related Blogs",
+   "relevant": false
+  },
+  {
+   "hash": "5d2d3ceb7abe552344276d47d36a8175",
+   "heading": "Related Blogs",
+   "relevant": false
+  },
+  {
+   "hash": "f046809af52e388787b55fff08ce4d05",
+   "heading": "Web Skimming Is an Old Threat with New Economics",
+   "relevant": false
+  },
+  {
+   "hash": "7a0d476f9dadca918aa7cfaf52ed3fe5",
+   "heading": "Web Skimming Is an Old Threat with New Economics",
+   "relevant": false
+  },
+  {
+   "hash": "6201111b83a0cb5b0922cb37cc442b9a",
+   "heading": "Web Skimming Is an Old Threat with New Economics",
+   "relevant": false
+  },
+  {
+   "hash": "037cfced279415a3cba79a1afe2f6c40",
+   "heading": "Web Skimming Is an Old Threat with New Economics",
+   "relevant": false
+  },
+  {
+   "hash": "8e5d89dbb130abeb190d1f043854ee97",
+   "heading": "Web Skimming Is an Old Threat with New Economics",
+   "relevant": false
+  },
+  {
+   "hash": "6fb3e9e42c67071f63533e08679fbd18",
+   "heading": "Web Skimming Is an Old Threat with New Economics",
+   "relevant": false
+  },
+  {
+   "hash": "5d2d3ceb7abe552344276d47d36a8175",
+   "heading": "Web Skimming Is an Old Threat with New Economics",
+   "relevant": false
+  },
+  {
+   "excerpt": "NSPM-19 and Beyond: The PQC Clock Is Ticking for Public Sector",
+   "hash": "790a897a3d6f8df9c870104930cee6bc",
+   "heading": "NSPM-19 and Beyond: The PQC Clock Is Ticking for Public Sector",
+   "relevant": true
+  },
+  {
+   "excerpt": "Jason Turse",
+   "hash": "13d0eb8d6d6f14d6975b3636970ba93f",
+   "heading": "NSPM-19 and Beyond: The PQC Clock Is Ticking for Public Sector",
+   "relevant": true
+  },
+  {
+   "excerpt": "NSPM-19 accelerates U.S. federal cybersecurity and PQC timelines. Get key deadlines and learn how g…",
+   "hash": "6fbd3e3c1093c16b0c1773f3e80d6a71",
+   "heading": "NSPM-19 and Beyond: The PQC Clock Is Ticking for Public Sector",
+   "relevant": true
+  },
+  {
+   "excerpt": "Read blog",
+   "hash": "8e5d89dbb130abeb190d1f043854ee97",
+   "heading": "NSPM-19 and Beyond: The PQC Clock Is Ticking for Public Sector",
+   "relevant": true
+  },
+  {
+   "excerpt": "PACT complements, rather than replaces, the signals Akamai already uses.",
+   "hash": "f723770fd7166a1d84f24898ff69f1fd",
+   "heading": "NSPM-19 and Beyond: The PQC Clock Is Ticking for Public Sector",
+   "relevant": true
+  },
+  {
+   "excerpt": "Security",
+   "hash": "5d2d3ceb7abe552344276d47d36a8175",
+   "heading": "NSPM-19 and Beyond: The PQC Clock Is Ticking for Public Sector",
+   "relevant": true
+  },
+  {
+   "hash": "256ba0ea66af39c7272c8bb2c400327a",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "0ff56eeccb47f89be205003c33afa057",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "aad3fd6dc3fe5c5579959bc217120fdb",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "8e5d89dbb130abeb190d1f043854ee97",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "769fbc7164050ff489b866cc8ca6f264",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "5d2d3ceb7abe552344276d47d36a8175",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "72dd74921e83278a58c6ac780ea03e47",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "6737ed8d844257686490e5702628f857",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "496d4ea18355f869311b4f9e5efa67ad",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "be77b1ddf4c9761d932fea47d8cd20c0",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "259aa8ef98a8b91de574cd904138ef64",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "9e720e53885580b1e0c5866c98e04988",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "27cb2b5acec2f4547407305dde0e2ff4",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "e0344d0bcc4b794e17d803af42b5e96a",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "aa3c23194103e65519c30fb8cae5d7ec",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "0078c0826545f280a98dea73136b34f6",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "181e021bc43df647f259ef715acda9f2",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "b40a48df0d98f024eac604e889722c97",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "f0a5e562723ae8c06e5d7d8e26295fec",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "a798027a4688602c36af064445c6daf2",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "8f699334455cb9d86b0cb544bc2ed616",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "8a91bb34721c6489a602f83428cff4ad",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "c117ec81ada88e69db43108ce3ee2f35",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "a743c0ce892193338f2763a1e41b4992",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "177f8e45867cec8e74b406b8751f7b38",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "779320770fc55c48b0c6bee436ba2058",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "e1ee4a76488a516548ff84f3d42f87fa",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "85188b2d204107916b9004acffcac192",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "16b8d746c666b0e95c49384d2a42cdcf",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "708af50443f2b708f4a5b370102e7d92",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "7d3be49c090b865b443cb47fc2b74fe3",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "a708df92c9e46229e8f1cd50d8b7d172",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "e0f2e846083fa8eaf1c6effef38d4759",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "35af8f109cc54d62e214b7a4ca26a2d7",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "337fa99a8913d07ab828cf61e0ae4913",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "61e4d02ea41c7614f38dc80cb067fc0a",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "cdd25ff663900b36a20bc00fcf32da90",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "feaa620006592f3dc0ac96558d19b8b5",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "ec4ffe5bc9ea1d9dd8d5e80ed6900a06",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "8fa57a7cc49d6f8991abe60c29c949b3",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "41a9f93625b0389199ae7a09c052c125",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "5096b583a6608e070955cb89bbb41b04",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "e5fc9b39e96f98658ab974a5ad7e2104",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "1b63571a175f08ffb0c745431f317517",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "04eae140e0ab8ac0646228213afdc458",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "0c5cbd4085eacc9eeb73511ae4545b9d",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "f93b30207618261d4b85d60d41556924",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "0ebe39be361cfca15964161fc93b493c",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "6f1e0a067f18eb6d12875e243deb9fb2",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  },
+  {
+   "hash": "f71f82371ad4d1abe425cac7aaa07832",
+   "heading": "Akamai and Leading Browsers Collaborate on a Privacy-First Approach to Curbing Web Abuse",
+   "relevant": false
+  }
+ ],
+ "etag": null,
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://www.akamai.com/blog/security/post-quantum-readiness-akamai-deployment"
+}

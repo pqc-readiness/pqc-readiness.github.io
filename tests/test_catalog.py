@@ -168,6 +168,14 @@ def test_a_provider_cannot_be_supported_by_another_providers_page(record, check)
         ("google-cloud", "https://cloud.google.com/blog/x", "blog"),
         ("cloudflare", "https://developers.cloudflare.com/x", "documentation"),
         ("cloudflare", "https://developers.cloudflare.com/changelog/post/x", "announcement"),
+        ("akamai", "https://techdocs.akamai.com/property-mgr/docs/x", "documentation"),
+        ("akamai", "https://techdocs.akamai.com/property-mgr/changelog/x", "announcement"),
+        ("akamai", "https://www.akamai.com/blog/x", "blog"),
+        ("fastly", "https://www.fastly.com/documentation/x", "documentation"),
+        ("fastly", "https://www.fastly.com/blog/x", "blog"),
+        ("ibm-cloud", "https://cloud.ibm.com/docs/x", "documentation"),
+        ("oracle-cloud", "https://docs.oracle.com/x", "documentation"),
+        ("oracle-cloud", "https://blogs.oracle.com/x", "blog"),
     ],
 )
 def test_official_sources_of_each_provider(provider, url, evidence_type):
@@ -175,7 +183,7 @@ def test_official_sources_of_each_provider(provider, url, evidence_type):
     assert lib.official_source_problem(url, "azure", evidence_type)
 
 
-@pytest.mark.parametrize("url", ["https://repost.aws/x", "https://community.cloudflare.com/x", "https://medium.com/google-cloud/x", "https://aws.amazon.com/partners/x"])
+@pytest.mark.parametrize("url", ["https://repost.aws/x", "https://community.cloudflare.com/x", "https://medium.com/google-cloud/x", "https://aws.amazon.com/partners/x", "https://www.fastly.com/products/x", "https://www.akamai.com/products/x", "https://cloud.ibm.com/catalog/x"])
 def test_community_and_marketing_pages_are_not_evidence(url):
     assert "not an approved official" in lib.official_source_problem(url)
 

@@ -258,11 +258,18 @@ def shorten(text: str, limit: int = EXCERPT_LENGTH) -> str:
     return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
 
 
+SLIVER = 10  # an <article> with less than a tenth of the text in <main> is a widget
+
+
 def content_root(soup: BeautifulSoup) -> Tag:
     # AWS pages keep their text in #main-col-body and use div.content for small widgets.
+    main = max((len(tag.get_text()) for tag in soup.select("main")), default=0)
     for selector in ("#main-col-body", "div.content", "article", "main", "body"):
         if candidates := soup.select(selector):
-            return max(candidates, key=lambda tag: len(tag.get_text()))
+            root = max(candidates, key=lambda tag: len(tag.get_text()))
+            # Akamai marks only the author's bio as an article. A sliver of the page is not its content.
+            if selector != "article" or len(root.get_text()) * SLIVER >= main:
+                return root
     return soup
 
 

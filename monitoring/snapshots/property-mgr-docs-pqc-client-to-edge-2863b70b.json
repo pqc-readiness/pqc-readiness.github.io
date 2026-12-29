@@ -1,0 +1,85 @@
+{
+ "blocks": [
+  {
+   "excerpt": "To protect your data and address privacy and security goals, Akamai uses Post Quantum Cryptography…",
+   "hash": "07c3013216adea6b4ee61ef16616db37",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "hash": "41774367ac2344e709024c6556e8a16f",
+   "heading": "How it works",
+   "relevant": false
+  },
+  {
+   "excerpt": "The Post Quantum Cryptography Client to Edge behavior allows you to manage Post Quantum Cryptograph…",
+   "hash": "8585647567ec458670d9636ec91ac12f",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "excerpt": "To use Post Quantum Cryptography (PQC), your certificate needs to have transport layer security (TL…",
+   "hash": "4d41b98e26436bd4d6ce5e81445ad430",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post Quantum Cryptography (PQC) Client to Edge is enabled by default for all Enhanced TLS and Stand…",
+   "hash": "a06aebdbd212574aab79e6bccc84bc88",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "hash": "731b98da32ea45ac9faea476ac9b174f",
+   "heading": "How it works",
+   "relevant": false
+  },
+  {
+   "hash": "3cd6caf00b6bd2508b094fb58be7cca8",
+   "heading": "How it works",
+   "relevant": false
+  },
+  {
+   "hash": "6ce9a1643df89b9bd6dd254515dd6f19",
+   "heading": "How it works",
+   "relevant": false
+  },
+  {
+   "excerpt": "There is a risk of bypassing PQC if multiple hostnames share a single TLS certificate, but PQC is o…",
+   "hash": "b95c8efec0de36e6951801ad20818354",
+   "heading": "How it works",
+   "relevant": true
+  },
+  {
+   "hash": "cfb58ea0ec1298c22b8ed029d7732390",
+   "heading": "Features and options",
+   "relevant": false
+  },
+  {
+   "hash": "7bd3817b2642971a5f90f07c56e9a276",
+   "heading": "Features and options",
+   "relevant": false
+  },
+  {
+   "excerpt": "Enable Enables the Post Quantum Cryptography Client to Edge behavior, enhancing security using PQC…",
+   "hash": "4d5b26da9b471b58da751d38c1d525a9",
+   "heading": "Features and options",
+   "relevant": true
+  },
+  {
+   "hash": "d5bc0890337abba68943661ee69d764d",
+   "heading": "Features and options",
+   "relevant": false
+  },
+  {
+   "hash": "0c5ff7411d90d885fd89e127a4de5439",
+   "heading": "Features and options",
+   "relevant": false
+  }
+ ],
+ "etag": "W/\"a01e7-5/DS37lTMhDHo2L/V/QMi8oYar4\"",
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://techdocs.akamai.com/property-mgr/docs/pqc-client-to-edge"
+}

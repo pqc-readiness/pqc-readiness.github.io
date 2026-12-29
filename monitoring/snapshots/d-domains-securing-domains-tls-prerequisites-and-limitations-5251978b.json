@@ -1,0 +1,423 @@
+{
+ "blocks": [
+  {
+   "hash": "4ea140588150773ce3aace786aeef7f4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "9893ff995bf32a4fd2eba93151c93b61",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "81d7c5323a63759a7dba7bc4ed9a0d1f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "1b0ec1954eec51e20ee1426b996073bf",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "87b1e40ad3422df13ad40205ce9ef107",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "3ecdf41db95a6975c652645ae7fe0fc0",
+   "heading": "Fastly TLS prerequisites and limitations",
+   "relevant": false
+  },
+  {
+   "hash": "b6234d2ea0d6022be63db80d7b80e221",
+   "heading": "Fastly TLS prerequisites and limitations",
+   "relevant": false
+  },
+  {
+   "hash": "77710aedc74ecfa33685e33a6c7df5cc",
+   "heading": "Fastly TLS prerequisites and limitations",
+   "relevant": false
+  },
+  {
+   "hash": "e41bfe7ba97be2c9c05e393201450355",
+   "heading": "Fastly TLS prerequisites and limitations",
+   "relevant": false
+  },
+  {
+   "hash": "4aba4392b6e982fb6d291654185956e7",
+   "heading": "Prerequisites for using Fastly TLS",
+   "relevant": false
+  },
+  {
+   "hash": "2fdd4940c6cde6d83d8eda805553fe4c",
+   "heading": "Prerequisites for using Fastly TLS",
+   "relevant": false
+  },
+  {
+   "hash": "c92c443e598099ed1d6bade71aa2ec66",
+   "heading": "Prerequisites for using Fastly TLS",
+   "relevant": false
+  },
+  {
+   "hash": "9d52aba6204efd2030497feb084e516e",
+   "heading": "Prerequisites for using Fastly TLS",
+   "relevant": false
+  },
+  {
+   "hash": "0337f59dd1f4a9c73b5542516a794e8d",
+   "heading": "Prerequisites for using Fastly TLS",
+   "relevant": false
+  },
+  {
+   "hash": "3415d2fb9d74c18887b51b712a19c76c",
+   "heading": "Fastly-managed certificate limitations",
+   "relevant": false
+  },
+  {
+   "hash": "bb85e3b955ed44401c378846d8693331",
+   "heading": "Fastly-managed certificate limitations",
+   "relevant": false
+  },
+  {
+   "hash": "a052bcce4f20ac04ebebafdb630f2101",
+   "heading": "Fastly-managed certificate limitations",
+   "relevant": false
+  },
+  {
+   "hash": "416098f19b250f05ef70ee3655e7c581",
+   "heading": "Fastly-managed certificate limitations",
+   "relevant": false
+  },
+  {
+   "hash": "0230d8081f26265df52384cf2731b3fc",
+   "heading": "Fastly-managed certificate limitations",
+   "relevant": false
+  },
+  {
+   "hash": "cb10188ce5426f243d054ed623235534",
+   "heading": "Fastly-managed certificate limitations",
+   "relevant": false
+  },
+  {
+   "hash": "7db2d30b304ba582785d71b6d1182e34",
+   "heading": "Fastly-managed certificate limitations",
+   "relevant": false
+  },
+  {
+   "excerpt": "Fastly managed certificates require clients to support a minimum TLS version of TLS v1.2 and Server…",
+   "hash": "ecbfac1c0b5bdc8954767f8dd1ab23a8",
+   "heading": "Fastly-managed certificate limitations",
+   "relevant": true
+  },
+  {
+   "excerpt": "Fastly TLS does not support the Triple DES (3des) cipher suite.",
+   "hash": "fd7551124301248aa092272c258c5d83",
+   "heading": "Fastly-managed certificate limitations",
+   "relevant": true
+  },
+  {
+   "hash": "ca4b1f0bc59e44da4dfbb0e824572341",
+   "heading": "Fastly-managed certificate limitations",
+   "relevant": false
+  },
+  {
+   "hash": "81aad273268b30f0854f2f7f445512fc",
+   "heading": "Fastly-managed certificate limitations",
+   "relevant": false
+  },
+  {
+   "hash": "ace25cce3a6c80bb51456dba5a5a8820",
+   "heading": "Fastly-managed certificate limitations",
+   "relevant": false
+  },
+  {
+   "hash": "72849c8516417265ee72ef0922043876",
+   "heading": "Self-managed certificate prerequisites and limitations",
+   "relevant": false
+  },
+  {
+   "hash": "b3e9aec9f15688003b4c1d0ca64f1134",
+   "heading": "Self-managed certificate prerequisites and limitations",
+   "relevant": false
+  },
+  {
+   "hash": "6de4f1f572ba7247d2e64a1c53fee39f",
+   "heading": "Self-managed certificate prerequisites and limitations",
+   "relevant": false
+  },
+  {
+   "hash": "afc7fe48878dcfcdd1c42659631865e9",
+   "heading": "Self-managed certificate prerequisites and limitations",
+   "relevant": false
+  },
+  {
+   "hash": "aa1fce9974d2700143f4692b72cff5c6",
+   "heading": "Self-managed certificate prerequisites and limitations",
+   "relevant": false
+  },
+  {
+   "hash": "7ce471285bda65d14bc397a32a114f5a",
+   "heading": "Self-managed certificate prerequisites and limitations",
+   "relevant": false
+  },
+  {
+   "hash": "512f6057c7fba044c0b3022703189b2e",
+   "heading": "Self-managed certificate prerequisites and limitations",
+   "relevant": false
+  },
+  {
+   "excerpt": "Uploaded certificates require clients to support a minimum TLS version of TLS v1.2 and Server Name…",
+   "hash": "800307efdcb9b69bef4d9b9a0673d8db",
+   "heading": "Self-managed certificate prerequisites and limitations",
+   "relevant": true
+  },
+  {
+   "hash": "b355de0d0fdf400f581100cf2260884d",
+   "heading": "Self-managed certificate prerequisites and limitations",
+   "relevant": false
+  },
+  {
+   "excerpt": "Each certificate you upload must have a matching private key. Private keys use cipher suites to enc…",
+   "hash": "8d569636aa0bbc2f2a18081e02bd2192",
+   "heading": "Self-managed certificate prerequisites and limitations",
+   "relevant": true
+  },
+  {
+   "excerpt": "Fastly TLS does not support the Triple DES (3des) cipher suite.",
+   "hash": "fd7551124301248aa092272c258c5d83",
+   "heading": "Self-managed certificate prerequisites and limitations",
+   "relevant": true
+  },
+  {
+   "excerpt": "Supported cipher suites",
+   "hash": "88e07e66fcc7ebf140b02356b250b13e",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Each certificate you upload must have a matching private key. Private keys use ciphers to encrypt c…",
+   "hash": "f46e2049e7a8c6e0e137de0a98df63cb",
+   "heading": "Supported cipher suites",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following ciphers are supported on TLS 1.3, the default version of TLS used when setting up TLS…",
+   "hash": "caf4a28ad4be6e033aabbfdbf6da41d7",
+   "heading": "TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "For the highest level of security, we recommend using these ciphers.",
+   "hash": "6ad9b1bf3e1cabf743b3fada866a18c8",
+   "heading": "TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "RFC cipher name openssl cipher name",
+   "hash": "9ee728c08ee9069905006866cbdc6dff",
+   "heading": "TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384 TLS13-AES-256-GCM-SHA384",
+   "hash": "b01f0d3eb2724756ce614c6ff3cdff9a",
+   "heading": "TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_CHACHA20_POLY1305_SHA256 TLS13-CHACHA20-POLY1305-SHA256",
+   "hash": "10bf1adca4d550a4aade14f9d9d7a9f3",
+   "heading": "TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256 TLS13-AES-128-GCM-SHA256",
+   "hash": "c40d248a641994a89c949bf45a51e1d8",
+   "heading": "TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "HINT: TLS 1.3 also supports key exchanges X25519 and X25519MLKEM768 .",
+   "hash": "382937b4729286b4f336c7253c2bddd8",
+   "heading": "TLS 1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS 1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following ciphers are supported on TLS 1.2, the minimum standard version of TLS supported by Fa…",
+   "hash": "3db23ec88462944ab0b8a510b8afda29",
+   "heading": "TLS 1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "RFC cipher name openssl cipher name",
+   "hash": "9ee728c08ee9069905006866cbdc6dff",
+   "heading": "TLS 1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256 ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "7b1ed26c2c72945afe8a711cf6dfef34",
+   "heading": "TLS 1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256 ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "12e6204855395b3331270791310fbfd4",
+   "heading": "TLS 1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "f0bdd687bc44e99a76aa264b3ddb4ea7",
+   "heading": "TLS 1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384 ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "ccad9d9fa81b911c8b08654a9494bf84",
+   "heading": "TLS 1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256 ECDHE-RSA-CHACHA20-POLY1305",
+   "hash": "9fda32753c10cfcb955948ec5cc992b6",
+   "heading": "TLS 1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256 ECDHE-ECDSA-CHACHA20-POLY1305",
+   "hash": "740c4452426ecf3153c38002ea6a3c02",
+   "heading": "TLS 1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256 ECDHE-RSA-AES128-SHA256",
+   "hash": "1b6d83106382e7c5954f376fa86e168e",
+   "heading": "TLS 1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256 ECDHE-ECDSA-AES128-SHA256",
+   "hash": "99d25d7c96cf015a71e9ac9decd10703",
+   "heading": "TLS 1.2",
+   "relevant": true
+  },
+  {
+   "hash": "682c507427d98242fe7a8c8aeccbb807",
+   "heading": "Legacy ciphers",
+   "relevant": false
+  },
+  {
+   "excerpt": "The following are legacy ciphers supported only on TLS versions 1.0 - 1.1 and require a dedicated I…",
+   "hash": "7ca86a74176d2f93f0801865752135df",
+   "heading": "Legacy ciphers",
+   "relevant": true
+  },
+  {
+   "hash": "9ee728c08ee9069905006866cbdc6dff",
+   "heading": "Legacy ciphers",
+   "relevant": false
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA ECDHE-RSA-AES128-SHA",
+   "hash": "00597bd9d1174981dd4e774a7bda27c4",
+   "heading": "Legacy ciphers",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA ECDHE-ECDSA-AES128-SHA",
+   "hash": "5b33d922f54de074bd2fae31ba21b9ed",
+   "heading": "Legacy ciphers",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA ECDHE-RSA-AES256-SHA",
+   "hash": "6441df67377a1161237d59a38e9b81bb",
+   "heading": "Legacy ciphers",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_AES_128_GCM_SHA256 AES128-GCM-SHA256",
+   "hash": "038bb6ec51ce88c1554888060372de99",
+   "heading": "Legacy ciphers",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA ECDHE-ECDSA-AES256-SHA",
+   "hash": "ed6faf9aa02f5509d8f4d566b215847f",
+   "heading": "Legacy ciphers",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_AES_128_CBC_SHA AES128-SHA",
+   "hash": "81ec4887656c74adc869ce59997b34ed",
+   "heading": "Legacy ciphers",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_AES_256_CBC_SHA AES256-SHA",
+   "hash": "586cd6418bb73fa3976d5eeebb539019",
+   "heading": "Legacy ciphers",
+   "relevant": true
+  },
+  {
+   "hash": "52ce178059129e999ec7f9afe479f3d0",
+   "heading": "Legacy ciphers",
+   "relevant": false
+  },
+  {
+   "hash": "c1c8a89c75762dbcc9c03fee8af40c45",
+   "heading": "Legacy Customer-Provided TLS Certificate Hosting Service limitations",
+   "relevant": false
+  },
+  {
+   "hash": "959fcb8d906b34e62de6bf812d432df5",
+   "heading": "Legacy Customer-Provided TLS Certificate Hosting Service limitations",
+   "relevant": false
+  },
+  {
+   "hash": "85d73ae1ff574764b6f945afecf053d3",
+   "heading": "Legacy Customer-Provided TLS Certificate Hosting Service limitations",
+   "relevant": false
+  },
+  {
+   "hash": "1e1067633b39f3a349893cc2e985088d",
+   "heading": "Legacy Customer-Provided TLS Certificate Hosting Service limitations",
+   "relevant": false
+  },
+  {
+   "hash": "a1c0947f9f9b874fd1cda3de4d124f07",
+   "heading": "Legacy Customer-Provided TLS Certificate Hosting Service limitations",
+   "relevant": false
+  },
+  {
+   "hash": "e7e584b24bc3fd3aa75b623dd7ea51b7",
+   "heading": "Next steps",
+   "relevant": false
+  },
+  {
+   "hash": "6ff6976277c7e069371dda49952d5bb3",
+   "heading": "Next steps",
+   "relevant": false
+  }
+ ],
+ "etag": "W/\"3aae6db14993f24ca1745fd1f60532d2\"",
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://www.fastly.com/documentation/guides/getting-started/domains/securing-domains/tls-prerequisites-and-limitations/"
+}

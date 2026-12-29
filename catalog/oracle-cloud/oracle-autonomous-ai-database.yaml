@@ -1,0 +1,130 @@
+schema_version: "2.1"
+
+service:
+  id: oracle-autonomous-ai-database
+  name: Oracle Autonomous AI Database Serverless
+  aliases:
+    - ADB-S
+    - Oracle Autonomous Database
+  provider: oracle-cloud
+  category: databases
+  resource_types: []
+  summary: >-
+    Oracle says Autonomous AI Database Serverless supports hybrid post-quantum key exchange over TLS 1.3 and prefers it.
+    Whether a connection uses it depends on your database client.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    provider_statement:
+      text: >-
+        The service is configured for TLS 1.3 and supports hybrid and ML-KEM key exchange. When a client supports both, it
+        prefers hybrid, which combines ML-KEM with ECDHE. Both ends must support the selected group.
+      evidence_refs:
+        - oracle-adb-pqc
+    status_basis: >-
+      Oracle's product blog describes this as supported now, without a preview label. "Generally available" is this
+      project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - oracle-adb-pqc
+      - oracle-19c-pqc
+    algorithms:
+      - name: ECDHE + ML-KEM
+        class: hybrid_pqc
+      - name: ML-KEM
+        class: pqc
+    connection_scope:
+      supported:
+        - connection: client_to_service
+          detail: Database clients that connect over TLS 1.3 and support hybrid key exchange.
+      not_covered: []
+      not_verified:
+        - connection: service_to_service
+          detail: The pages reviewed do not describe connections from the database to other services.
+    requirements:
+      - The client must support TLS 1.3 and hybrid key exchange.
+      - Oracle AI Database 26ai clients use hybrid by default, unless a client setting overrides it.
+      - Oracle Database 19c clients need release 19.32 or later and the next-generation cryptographic provider.
+    fallback:
+      behavior: older_protocol
+      description: TLS 1.2 stays available for compatibility. It does not provide ML-KEM key exchange.
+    limitations:
+      - This covers the Serverless deployment only. Dedicated deployments were not reviewed.
+      - >-
+        The service claim rests on one Oracle blog post. The service documentation reviewed mentions TLS 1.3 but not
+        post-quantum key exchange.
+      - The pages reviewed do not name the exact hybrid group, such as X25519MLKEM768.
+      - Support differs between drivers and runtimes. Check Oracle's client support matrix.
+      - Key exchange is separate from authentication. Oracle describes ML-DSA certificates for this service as planned.
+
+  - id: tls-1-3
+    name: TLS 1.3
+    type: transport_security
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    status_basis: >-
+      The documentation describes client connections as using TLS 1.3, without a preview label. "Generally available" is
+      this project's classification.
+    pqc_relevance: prerequisite
+    evidence_status: confirmed
+    evidence_refs:
+      - oracle-adb-connect
+    algorithms: []
+    connection_scope:
+      supported:
+        - connection: client_to_service
+          detail: Mutual TLS and TLS connections to the database.
+      not_covered: []
+      not_verified: []
+    requirements:
+      - The client must support TLS 1.3.
+    fallback:
+      behavior: older_protocol
+      description: TLS 1.2 stays available for compatibility.
+    limitations:
+      - TLS 1.3 is required for hybrid key exchange but does not provide it.
+
+configuration:
+  customer_action_required: true
+  configurable: false
+  summary: >-
+    The service needs no change. Check every client: 26ai clients usually work as they are, and 19c clients need an
+    update and a different cryptographic provider.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: oracle-adb-pqc
+    type: blog
+    title: Oracle Autonomous AI Database Serverless is ready for TLS 1.3 and post-quantum key exchange
+    url: https://blogs.oracle.com/autonomous-ai-database/oracle-autonomous-ai-database-serverless-is-ready-for-tls-1-3-and-post-quantum-key-exchange-are-your-clients-ready
+    published_date: "2026-12-24"
+    last_checked: "2026-12-29"
+  - id: oracle-19c-pqc
+    type: documentation
+    title: Configuring Post-Quantum Cryptography (Oracle Database 19c)
+    url: https://docs.oracle.com/en/database/oracle/oracle-database/19/dbseg/config-post-quantum-crypto.html
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: oracle-adb-connect
+    type: documentation
+    title: About Connecting to an Autonomous AI Database Instance
+    url: https://docs.oracle.com/en/cloud/paas/autonomous-database/serverless/adbsb/connect-introduction.html
+    published_date: null
+    last_checked: "2026-12-29"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-29"
+  method: AI-assisted review of the cited public Oracle documentation. Maintainer review pending.
+  reviewed_by: null
+  reviewed_on: null
+
+notes: []

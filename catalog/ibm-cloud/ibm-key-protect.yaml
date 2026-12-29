@@ -1,0 +1,106 @@
+schema_version: "2.1"
+
+service:
+  id: ibm-key-protect
+  name: IBM Key Protect for IBM Cloud
+  aliases:
+    - Key Protect
+  provider: ibm-cloud
+  category: security
+  resource_types: []
+  summary: >-
+    IBM documents hybrid key exchange on separate Key Protect endpoints, using Kyber, the pre-standard version of ML-KEM.
+    The standard endpoints do not support it.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    provider_statement:
+      text: >-
+        You can send requests to Key Protect over a post-quantum TLS connection by using separate endpoints. Hybrid mode
+        combines Kyber with ECDH on a P-256, P-384 or P-521 curve. The classic endpoints are not post-quantum enabled.
+      evidence_refs:
+        - ibm-kp-pqc
+    status_basis: >-
+      IBM announced this in October 2020 and describes it without a preview label. "Generally available" is this project's
+      classification. The evidence is marked incomplete because the page still describes the algorithms as under evaluation
+      by NIST and contradicts itself on regions.
+    pqc_relevance: hybrid_pqc
+    evidence_status: partially_confirmed
+    evidence_refs:
+      - ibm-kp-pqc
+      - ibm-kp-release-notes
+    algorithms:
+      - name: p256_kyber512
+        class: hybrid_pqc
+      - name: p384_kyber768
+        class: hybrid_pqc
+      - name: p521_kyber1024
+        class: hybrid_pqc
+      - name: kyber512
+        class: pqc
+      - name: kyber768
+        class: pqc
+      - name: kyber1024
+        class: pqc
+    connection_scope:
+      supported:
+        - connection: client_to_service
+          detail: >-
+            Only the endpoints whose names start with "qsc" or "private-qsc". The standard Key Protect endpoints are not
+            covered.
+      not_covered: []
+      not_verified:
+        - connection: service_to_service
+          detail: The page does not say whether other IBM Cloud services use these endpoints to reach Key Protect.
+    requirements:
+      - Use a post-quantum enabled endpoint.
+      - The client must run on Linux.
+      - Use the Key Protect SDK or curl, built with the Open Quantum Safe libraries.
+    fallback:
+      behavior: not_documented
+      description: The page does not describe what happens when a client does not support these algorithms.
+    limitations:
+      - >-
+        These are pre-standard Kyber groups. The page does not mention ML-KEM, the final standard, or groups such as
+        X25519MLKEM768 that current browsers and libraries use.
+      - The page says two regions have these endpoints, then lists three (Dallas, London and Frankfurt).
+      - The page says only the SDK is supported, then also gives curl instructions.
+      - Key exchange protects data in transit only. It does not change how keys are stored.
+
+configuration:
+  customer_action_required: true
+  configurable: true
+  summary: >-
+    Point a Linux client at a post-quantum enabled endpoint and choose a hybrid algorithm. If you do not choose one, the SDK
+    uses p384_kyber768.
+  policies: []
+  prerequisites:
+    - The Open Quantum Safe libraries on the client.
+
+evidence:
+  - id: ibm-kp-pqc
+    type: documentation
+    title: Post quantum cryptography in TLS
+    url: https://cloud.ibm.com/docs/key-protect?topic=key-protect-quantum-safe-cryptography-tls-introduction
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: ibm-kp-release-notes
+    type: documentation
+    title: Release notes for Key Protect
+    url: https://cloud.ibm.com/docs/key-protect?topic=key-protect-key-protect-relnotes
+    published_date: null
+    last_checked: "2026-12-29"
+
+verification:
+  evidence_status: partially_confirmed
+  last_verified: "2026-12-29"
+  method: AI-assisted review of the cited public IBM documentation. Maintainer review pending.
+  reviewed_by: null
+  reviewed_on: null
+
+notes: []

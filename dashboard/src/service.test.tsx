@@ -1,4 +1,4 @@
-import { cleanup, screen, within } from '@testing-library/react'
+import { cleanup, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, test, vi } from 'vitest'
 import { STATUS_LABELS, flagOf, hybridCapability, isCheckDue, isReviewOverdue } from './catalog'
@@ -118,7 +118,7 @@ describe('service details', () => {
     const scrolled: string[] = []
     Element.prototype.scrollIntoView = function () { scrolled.push(this.id) }
     await open('#/services/azure-front-door/capability-tls-1-3')
-    expect(scrolled).toEqual(['capability-tls-1-3'])
+    await waitFor(() => expect(scrolled).toEqual(['capability-tls-1-3']))
     expect((document.getElementById('capability-tls-1-3') as HTMLDetailsElement).open).toBe(true)
     expect(document.activeElement?.tagName).toBe('SUMMARY')
     cleanup()
