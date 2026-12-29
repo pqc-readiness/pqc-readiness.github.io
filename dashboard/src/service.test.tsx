@@ -3,7 +3,7 @@ import userEvent from '@testing-library/user-event'
 import { describe, expect, test, vi } from 'vitest'
 import { STATUS_LABELS, flagOf, hybridCapability, isCheckDue, isReviewOverdue } from './catalog'
 import { connectionPaths, scopeRows } from './components'
-import { editUrl, reportUrl, repositoryUrl } from './repository'
+import { editUrl, reportUrl, repositoryUrl, reviewUrl } from './repository'
 import { catalog, open, reply } from './testing'
 
 describe('service details', () => {
@@ -78,12 +78,15 @@ describe('service details', () => {
   test('repository links appear only for a valid repository address', async () => {
     vi.stubEnv('VITE_REPO_URL', '')
     await open('#/services/aws-kms')
-    expect(screen.queryByRole('link', { name: /Report a problem/ })).toBeNull()
+    expect(screen.queryByRole('link', { name: /Report a problem|Review this record/ })).toBeNull()
     cleanup()
     vi.stubEnv('VITE_REPO_URL', 'https://github.com/example/pqc-readiness')
     await open('#/services/aws-kms')
     const record = catalog.services.find((s) => s.service.id === 'aws-kms')!
     expect(screen.getByRole('link', { name: /Report a problem/ }).getAttribute('href')).toBe(reportUrl('https://github.com/example/pqc-readiness', record))
+    const review = screen.getByRole('link', { name: /Review this record/ }).getAttribute('href')!
+    expect(review).toBe(reviewUrl('https://github.com/example/pqc-readiness', record))
+    expect(Object.fromEntries(new URL(review).searchParams)).toEqual({ template: 'review.yml', title: `[Review] ${record.service.name}`, record: 'aws/aws-kms' })
     expect(editUrl('https://github.com/example/pqc-readiness', record)).toBe('https://github.com/example/pqc-readiness/edit/main/catalog/aws/aws-kms.yaml')
     for (const bad of ['javascript:alert(1)', 'https://example.com/a/b', 'https://github.com/only-owner', undefined]) expect(repositoryUrl(bad ?? null)).toBeNull()
   })

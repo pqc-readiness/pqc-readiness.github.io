@@ -1,7 +1,7 @@
 import { useEffect, type ReactNode } from 'react'
 import { EVIDENCE_LABELS, REVIEW_DAYS, STATUS_HELP, TYPE_LABELS, flagOf, flagsOf, formatDate, humanize, hybridCapability, isCheckDue, minimumVersions } from '../catalog'
 import { Algorithm, Badge, BulletList, CONTAINER, ConnectionPath, ConnectionRows, CopyButton, CopyLink, ExternalLink, PageHeader, PlainScope, ReviewState, SectionTitle, scopeRows } from '../components'
-import { editUrl, issueUrl, reportUrl, repositoryUrl } from '../repository'
+import { editUrl, issueUrl, reportUrl, repositoryUrl, reviewUrl } from '../repository'
 import type { Capability, History, Policy, ServiceRecord } from '../types'
 import { EventList, Unavailable } from './Changes'
 import { compareHref } from './Compare'
@@ -161,7 +161,9 @@ export function ServiceDetail({ record, provider, part, history }: { record: Ser
         <p className="mt-5 max-w-prose text-muted">How it was checked: {verification.method}</p>
         {repo && (
           <div className="mt-6 print:hidden">
-            <p className="max-w-prose">Found a mistake or a newer page? Anyone can suggest a change with a link to {provider}'s own public documentation. Do not post confidential or preview information.</p>
+            <p className="max-w-prose">Read the pages under "Official documentation", then tell us whether this record matches them. You need a GitHub account, and your review is public. A maintainer checks it before the record changes.</p>
+            <p className="mt-4"><ExternalLink className="button button-primary" href={reviewUrl(repo, record)}>Review this record</ExternalLink></p>
+            <p className="mt-7 max-w-prose">Found a mistake or a newer page? Anyone can suggest a change with a link to {provider}'s own public documentation. Do not post confidential or preview information.</p>
             <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2"><ExternalLink href={reportUrl(repo, record)}>Report a problem</ExternalLink><ExternalLink href={editUrl(repo, record)}>Edit this record</ExternalLink></p>
           </div>
         )}

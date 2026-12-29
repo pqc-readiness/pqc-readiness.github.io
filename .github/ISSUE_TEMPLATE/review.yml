@@ -1,0 +1,81 @@
+name: Review a record
+description: You read every page a record cites and compared it with what the record says.
+title: "[Review] "
+labels: [review]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Do not post confidential, NDA or private preview information, customer data or secrets.
+
+        A maintainer reads each review before the record changes. The site keeps showing "Pending human review" until then.
+  - type: input
+    id: record
+    attributes:
+      label: Record
+      description: The provider and service ID, as in the page address.
+      placeholder: aws/amazon-s3
+    validations:
+      required: true
+  - type: input
+    id: date_read
+    attributes:
+      label: Date you read the pages
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: What you did
+      options:
+        - label: I opened and read every page listed under "Official documentation" myself. An AI tool did not do it for me.
+          required: true
+        - label: I compared the status with the provider's wording.
+          required: true
+        - label: I compared each connection, including those marked "Not covered" and "Not publicly confirmed".
+          required: true
+        - label: I compared the requirements, limits and fallback behavior.
+          required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - The record matches its pages
+        - Something needs correcting
+        - The pages do not settle it
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Corrections or open questions
+      description: Say what is wrong and what it should say. Link to the provider's own public page. Test results and experience are not evidence here. Write "none" if everything matches.
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Do you work for this provider or one of its competitors?
+      description: Employees are welcome. If you work for the provider, someone else must approve the review.
+      placeholder: No, or the company's name
+    validations:
+      required: true
+  - type: dropdown
+    id: credit
+    attributes:
+      label: May the public site show your GitHub username as the reviewer?
+      description: Without a name, the record stays "Pending human review". Your corrections still count.
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you submit
+      options:
+        - label: Everything here comes from public pages. It includes nothing confidential, under NDA or from a private preview.
+          required: true

@@ -92,7 +92,7 @@ Headlines are picked by keyword and are not reviewed. They never affect a record
 2. In **Settings > Pages**, set **Source** to **GitHub Actions**.
 3. Push to `main`, or run the **Deploy** workflow from the **Actions** tab.
 
-The build uses relative paths, so it works under any repository name. No secrets are needed. The workflow also turns on the **Report a problem** and **Edit this record** links, which are hidden in local builds. To see them locally, set `VITE_REPO_URL` to `https://github.com/<owner>/<repository>` before building.
+The build uses relative paths, so it works under any repository name. No secrets are needed. The workflow also turns on the **Review this record**, **Report a problem** and **Edit this record** links, which are hidden in local builds. To see them locally, set `VITE_REPO_URL` to `https://github.com/<owner>/<repository>` before building.
 
 **Deploy** also runs every day to refresh the news.
 

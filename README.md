@@ -106,7 +106,7 @@ Open the address that Vite prints. [docs/development.md](docs/development.md) co
 
 ## Contribute
 
-The most useful thing you can do is **review one record against its cited pages**. You can also report a documentation gap or a mistake with an issue form.
+The most useful thing you can do is **review one record against its cited pages**. Use **Review this record** on its page. You can also report a documentation gap or a mistake with an issue form.
 
 - Every claim cites a public page from the provider itself.
 - TLS 1.3 is not evidence of hybrid key exchange. Neither is AES-256.
