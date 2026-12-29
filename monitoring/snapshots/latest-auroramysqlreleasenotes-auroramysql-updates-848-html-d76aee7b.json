@@ -1,0 +1,395 @@
+{
+ "blocks": [
+  {
+   "hash": "5b60cb2dc45a44ae066cd2736733eab5",
+   "heading": "Aurora MySQL 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "272a59b7711febafb8113801adf6394e",
+   "heading": "Aurora MySQL 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "98426d65bf87a47cbcbbc7b412cdb972",
+   "heading": "Aurora MySQL 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "6b383bc76575178e0005fe5a6d7af246",
+   "heading": "Aurora MySQL 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "b7efd2a4286283316231f7a0e6b03e47",
+   "heading": "Aurora MySQL 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "2cd6a8cd0276ea321890871b507b58f0",
+   "heading": "Aurora MySQL 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "45036733ff8e5d09cb9a973039c98f27",
+   "heading": "Aurora MySQL 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "6291dd17330e29709de29a1e81f7f8f5",
+   "heading": "Aurora MySQL 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "98947b0df0cdb12cd984d505f73824e1",
+   "heading": "Aurora MySQL 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "e7e2a39a643898500146a7b4b28f4070",
+   "heading": "Releases and patches",
+   "relevant": false
+  },
+  {
+   "hash": "cc609d8ec24fb2a43ba4d1ccf954008b",
+   "heading": "Releases and patches",
+   "relevant": false
+  },
+  {
+   "hash": "cc609d8ec24fb2a43ba4d1ccf954008b",
+   "heading": "Aurora MySQL 8.4.8, September 3, 2026",
+   "relevant": false
+  },
+  {
+   "hash": "68ae222bbb42a621d9badb194069368b",
+   "heading": "New features",
+   "relevant": false
+  },
+  {
+   "hash": "7cb3221191489415af01faaf508c3905",
+   "heading": "New features",
+   "relevant": false
+  },
+  {
+   "hash": "8f109ac5578583c4f1105279f8db3c2b",
+   "heading": "New features",
+   "relevant": false
+  },
+  {
+   "hash": "547037666b37ecb476cfcc6f4e3084ba",
+   "heading": "New features",
+   "relevant": false
+  },
+  {
+   "excerpt": "Added support for post-quantum hybrid key exchange (X25519MLKEM768 and SecP256r1MLKEM768) for TLS 1…",
+   "hash": "b697fb4f480452a2de2503520708e361",
+   "heading": "New features",
+   "relevant": true
+  },
+  {
+   "hash": "27772bfa2af4f10df38a041259d6a0c1",
+   "heading": "Improvements",
+   "relevant": false
+  },
+  {
+   "hash": "7d068341467f1f3634b12dd25a47f624",
+   "heading": "Improvements",
+   "relevant": false
+  },
+  {
+   "hash": "17500bae79cc9f55cec4699902fcdec0",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "4f322dc0f885f7f737272874d1b114f8",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "334f437e712477de20cd26fc16a8680d",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "559f80d1f80aff23ddeb8e55ce68d0ff",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "328e0c0e454706ce4ca8ea931c9020e0",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "5fdc47ff218ee1fc8167e037488dd76f",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "69636b1e20fed0ffb37d1b7b4425e929",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "d4a19403bcca96f1a5a7fae141654cd0",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "606287fdb33652be6537b543e13b8be5",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "2a3abc99479703412fbb70307cd650c1",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "b64e45a49f96381f33aee09b42ac3a2c",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "645932387733bcc9556b89deefd4ba24",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "b0ba9c189fe271fa5d01f889d6827496",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "56b5cfd55af0cc8484d851b87b62ce3e",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "ceedf94f446c0ff3dc7b5a1d61586ba0",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "9cf16a4b4e9e96426dbcca4ac48b4f36",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "5c836c25a70fdd54651fa749208f0b30",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "a483e9fefdf347c5ad8bd348a3c68715",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "3ba426c5137b8beab1589ef24431cd4c",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "0f7113ed470fc80dca9bc092dead588c",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "c7f3a5ca9594c5569dd7e1222e2bd0f7",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "17bc0e34f85acf3bdaf2d11b63956e9d",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "a719cca25a557aff3575644e670a8bbf",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "4ccf48132f0bb7e4341843092d5ac121",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "0caf9e8c90661ac409c86f1775c1ce23",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "39b85a484e105d131a956fa228c4b286",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "51b4fbd01bb422956340a7fd9cd82c64",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "bf9718ebc5bf905015960495fbd9ab57",
+   "heading": "Security fixes",
+   "relevant": false
+  },
+  {
+   "hash": "b6523e88aa03675a5d50127c011ca7b6",
+   "heading": "Availability improvements",
+   "relevant": false
+  },
+  {
+   "hash": "a4641ef17f3337a4b21c29c7a8b4e410",
+   "heading": "Availability improvements",
+   "relevant": false
+  },
+  {
+   "hash": "2b4f43537fb88d4ee28eb39818ee1d0d",
+   "heading": "Availability improvements",
+   "relevant": false
+  },
+  {
+   "hash": "124c249dc7c02d7b4a4b738a428fe504",
+   "heading": "Availability improvements",
+   "relevant": false
+  },
+  {
+   "hash": "170629e43e780dc85801bfac4d94b028",
+   "heading": "Availability improvements",
+   "relevant": false
+  },
+  {
+   "hash": "0a0656f1953645ea91183a9cb5ce2dae",
+   "heading": "Availability improvements",
+   "relevant": false
+  },
+  {
+   "hash": "8b4b68d7357f4811e4a3cb2023fc1685",
+   "heading": "Availability improvements",
+   "relevant": false
+  },
+  {
+   "hash": "07fabd40fcad4b15f6e0bc8b535c0258",
+   "heading": "Availability improvements",
+   "relevant": false
+  },
+  {
+   "hash": "b6f919ef3019039cadf27f536fb0103a",
+   "heading": "Availability improvements",
+   "relevant": false
+  },
+  {
+   "hash": "f49c7ab5ae26d0a5904cd2fd6bed6afb",
+   "heading": "Availability improvements",
+   "relevant": false
+  },
+  {
+   "hash": "2c878638f9f9d736cb72fa2c9e4ab4fb",
+   "heading": "Availability improvements",
+   "relevant": false
+  },
+  {
+   "hash": "3fdbb5a22f726f32a44421af0b1fbc6f",
+   "heading": "Availability improvements",
+   "relevant": false
+  },
+  {
+   "hash": "b3e41c34e094cbe320cfb943242c2a97",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "60ea21d3001ec6bdd86a5d3b16a30474",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "8f0b506bd8b937358084aa74db12b60a",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "b7b10aeaec48e2af8424a8200be88bba",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "ca2fde445ff90a84980d4a3164283b64",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "254359184a64123059391525640431c0",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "d382cc1a9dbda6953501a4e2352c628b",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "e43dca493fcdfa386f2aed5fc3abe1f5",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "f694cf3fcc716d7568785d91946f3778",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "5ea9f2d98c7afb471ba11164ae1e497a",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "7f0a4896ac97ac98a82bd1f7edba66ff",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "66cd051f8b3d71bf9ae119d7f3cb8557",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "286fcaf4d9a961c667dd82eb12ac875d",
+   "heading": "General improvements",
+   "relevant": false
+  },
+  {
+   "hash": "faf86e82526fd358f1e92ff81bd7c173",
+   "heading": "Upgrades and migrations",
+   "relevant": false
+  },
+  {
+   "hash": "d8ec125b02204dd0ff7b73997dc66ce6",
+   "heading": "Upgrades and migrations",
+   "relevant": false
+  },
+  {
+   "hash": "48485ec4338b8f2975a79101e12c77cb",
+   "heading": "Integration of MySQL Community Edition bug fixes",
+   "relevant": false
+  },
+  {
+   "hash": "be3123e8a24220118929f77872476367",
+   "heading": "Integration of MySQL Community Edition bug fixes",
+   "relevant": false
+  },
+  {
+   "hash": "48ad9365c3760c16573677ce139d4e17",
+   "heading": "Integration of MySQL Community Edition bug fixes",
+   "relevant": false
+  }
+ ],
+ "etag": "\"h7jbwumdfHJMr/rT0os7+jd3Aps=-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 14:53:32 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraMySQLReleaseNotes/AuroraMySQL.Updates.848.html"
+}

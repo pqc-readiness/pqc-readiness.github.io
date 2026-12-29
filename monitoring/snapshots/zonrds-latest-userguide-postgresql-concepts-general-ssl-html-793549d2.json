@@ -1,0 +1,798 @@
+{
+ "blocks": [
+  {
+   "hash": "1688aed5c340ab3fb0a05c1f07fba6d6",
+   "heading": "Using SSL with a PostgreSQL DB instance",
+   "relevant": false
+  },
+  {
+   "hash": "40aa92f116a0eff11c42c90ade84c1b4",
+   "heading": "Using SSL with a PostgreSQL DB instance",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Using SSL with a PostgreSQL DB instance",
+   "relevant": false
+  },
+  {
+   "excerpt": "RDS for PostgreSQL 15 and earlier versions don't support the Extended Master Secret (EMS) extension…",
+   "hash": "ce06c93b97bf83de2f3fdb756af1a5d0",
+   "heading": "Using SSL with a PostgreSQL DB instance",
+   "relevant": true
+  },
+  {
+   "excerpt": "A future minor version of RDS for PostgreSQL major versions 15 and earlier will support EMS and TLS…",
+   "hash": "3e430aff84d467e0acb900183f0501ff",
+   "heading": "Using SSL with a PostgreSQL DB instance",
+   "relevant": true
+  },
+  {
+   "hash": "1897cecba3bfa311a27cd81ac0ab2ef6",
+   "heading": "Using SSL with a PostgreSQL DB instance",
+   "relevant": false
+  },
+  {
+   "hash": "e61895a8fbd180988dc47ccc48fa23e7",
+   "heading": "Using SSL with a PostgreSQL DB instance",
+   "relevant": false
+  },
+  {
+   "hash": "f013aa4b8daf3e2242eafa6c635e1ea3",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "bd11978d44a048f68168d4ea77b30162",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "ba6a1c1c224f2eb355fa50ea34ac6476",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "90245a76d53bb88aded57d10d2f80e59",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "excerpt": "SSL cipher suites in RDS for PostgreSQL",
+   "hash": "fc7ff8f36e9f8488d5931a65ad2bf1c5",
+   "heading": "Topics",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS key-exchange groups in RDS for PostgreSQL",
+   "hash": "471a486203028c676c4ffbd7da64224b",
+   "heading": "Topics",
+   "relevant": true
+  },
+  {
+   "hash": "bd11978d44a048f68168d4ea77b30162",
+   "heading": "Connecting to a PostgreSQL DB instance over SSL",
+   "relevant": false
+  },
+  {
+   "hash": "c89ed69d4dc4d366eca9683aa3644ebb",
+   "heading": "To connect to a PostgreSQL DB instance over SSL",
+   "relevant": false
+  },
+  {
+   "hash": "f53aad56d57044f6d0763bb5334bdd6e",
+   "heading": "To connect to a PostgreSQL DB instance over SSL",
+   "relevant": false
+  },
+  {
+   "hash": "21217d0029c2228c87e07a57fb0c3ffe",
+   "heading": "To connect to a PostgreSQL DB instance over SSL",
+   "relevant": false
+  },
+  {
+   "hash": "fb04d2b46ac797150e6ee2f106d0cb05",
+   "heading": "To connect to a PostgreSQL DB instance over SSL",
+   "relevant": false
+  },
+  {
+   "hash": "faf95c1f4770a9f7e472b4d7fa4c4a1c",
+   "heading": "To connect to a PostgreSQL DB instance over SSL",
+   "relevant": false
+  },
+  {
+   "hash": "6c2c87894457b6c26dac450b1c39b55c",
+   "heading": "To connect to a PostgreSQL DB instance over SSL",
+   "relevant": false
+  },
+  {
+   "hash": "4eb2ce64dea55b1f7127e915ed326966",
+   "heading": "To connect to a PostgreSQL DB instance over SSL",
+   "relevant": false
+  },
+  {
+   "hash": "2dc6236f1bf295d7cc40f42c570ca38c",
+   "heading": "To connect to a PostgreSQL DB instance over SSL",
+   "relevant": false
+  },
+  {
+   "hash": "e01e721aa7fb13eb080d5b49a079d682",
+   "heading": "To connect to a PostgreSQL DB instance over SSL",
+   "relevant": false
+  },
+  {
+   "hash": "ba6a1c1c224f2eb355fa50ea34ac6476",
+   "heading": "Requiring an SSL connection to a PostgreSQL DB instance",
+   "relevant": false
+  },
+  {
+   "hash": "32935ba1efdd251df31296f1bac323d0",
+   "heading": "Requiring an SSL connection to a PostgreSQL DB instance",
+   "relevant": false
+  },
+  {
+   "hash": "aac865e16c8daf54aafda1867497a557",
+   "heading": "Requiring an SSL connection to a PostgreSQL DB instance",
+   "relevant": false
+  },
+  {
+   "hash": "a720d6042829fae5fff544c4518dbef7",
+   "heading": "Requiring an SSL connection to a PostgreSQL DB instance",
+   "relevant": false
+  },
+  {
+   "hash": "564286e2acdf0648d9e08d46ac899bcf",
+   "heading": "Requiring an SSL connection to a PostgreSQL DB instance",
+   "relevant": false
+  },
+  {
+   "hash": "90245a76d53bb88aded57d10d2f80e59",
+   "heading": "Determining the SSL connection status",
+   "relevant": false
+  },
+  {
+   "hash": "94e520d00fdf5beb5e5d287064645b64",
+   "heading": "Determining the SSL connection status",
+   "relevant": false
+  },
+  {
+   "excerpt": "Password for user master: psql (10.3) SSL connection (cipher: DHE-RSA-AES256-SHA, bits: 256) Type \"…",
+   "hash": "ae65f96e36ec6f4c805ea99db0eee4bf",
+   "heading": "Determining the SSL connection status",
+   "relevant": true
+  },
+  {
+   "hash": "90cbee6fee7f4b34150d714050e635ae",
+   "heading": "Determining the SSL connection status",
+   "relevant": false
+  },
+  {
+   "hash": "910c676973f04916b1f394513b9198a9",
+   "heading": "Determining the SSL connection status",
+   "relevant": false
+  },
+  {
+   "hash": "d6494c9d4566395ab845b1c821243031",
+   "heading": "Determining the SSL connection status",
+   "relevant": false
+  },
+  {
+   "excerpt": "SELECT name as \"Parameter name\", setting as value, short_desc FROM pg_settings WHERE name LIKE '%ss…",
+   "hash": "d7846cc37b5e3e6f5b2e88e39bae445a",
+   "heading": "Determining the SSL connection status",
+   "relevant": true
+  },
+  {
+   "hash": "a62b471552fc420f9f20202ae14e5f79",
+   "heading": "Determining the SSL connection status",
+   "relevant": false
+  },
+  {
+   "hash": "4265fbc9e7032cafb29408044054ec77",
+   "heading": "Determining the SSL connection status",
+   "relevant": false
+  },
+  {
+   "hash": "90df1be79a3f62bded5c02bb661050d9",
+   "heading": "Determining the SSL connection status",
+   "relevant": false
+  },
+  {
+   "excerpt": "postgres=> SELECT ssl_cipher(); ssl_cipher -------------------- DHE-RSA-AES256-SHA (1 row)",
+   "hash": "99e052b3410776aca811b15c46e4d6fd",
+   "heading": "Determining the SSL connection status",
+   "relevant": true
+  },
+  {
+   "hash": "cf1954eed17b23eac26fd34978a1fed3",
+   "heading": "Determining the SSL connection status",
+   "relevant": false
+  },
+  {
+   "excerpt": "SSL cipher suites in RDS for PostgreSQL",
+   "hash": "fc7ff8f36e9f8488d5931a65ad2bf1c5",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "The PostgreSQL configuration parameter ssl_ciphers specifies the categories of cipher suites that a…",
+   "hash": "75adfa050097fab9774832de6053403d",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "In RDS for PostgreSQL 16 and later, you can modify the ssl_ciphers parameter to use specific values…",
+   "hash": "ef23932891caf1cf04e0ae67afaec7ab",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "aws rds describe-db-parameters --db-parameter-group-name <your-parameter-group> --region <region> -…",
+   "hash": "2954e4a50f96a622078ca08a6e029cab",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table lists both the default cipher suites and the allowed cipher suites for versions…",
+   "hash": "3ecd64ae4f25bcd6c3490e0868481dfb",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "PostgreSQL engine version Default ssl_cipher suite values Allowlisted custom ssl_cipher suite values",
+   "hash": "5543307dd41fc79d4bf3b4c86ee543ee",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "18 HIGH:!aNULL:!3DES",
+   "hash": "9989767e5a46fcd4e0782655b52ba1a3",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+   "hash": "667e733bcbfe14133988672e2cbe43c5",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256",
+   "hash": "ddfbfde26a218342c1a85423993d0199",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+   "hash": "4461ca27d3b957a7468b0e1683e59a4b",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+   "hash": "9d1763ddbc03e0aee9bc09a1902c2312",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+   "hash": "8a4ea37c88748b5f37f6cea9a9ddef1f",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "17 HIGH:!aNULL:!3DES",
+   "hash": "a0801e3e18c1094f5332c282dda33129",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+   "hash": "667e733bcbfe14133988672e2cbe43c5",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256",
+   "hash": "ddfbfde26a218342c1a85423993d0199",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+   "hash": "4461ca27d3b957a7468b0e1683e59a4b",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+   "hash": "9d1763ddbc03e0aee9bc09a1902c2312",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+   "hash": "8a4ea37c88748b5f37f6cea9a9ddef1f",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "16 HIGH:!aNULL:!3DES",
+   "hash": "461b1d9d5a74e0dbbb186021c1455bbc",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+   "hash": "667e733bcbfe14133988672e2cbe43c5",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256",
+   "hash": "ddfbfde26a218342c1a85423993d0199",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+   "hash": "4461ca27d3b957a7468b0e1683e59a4b",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+   "hash": "9d1763ddbc03e0aee9bc09a1902c2312",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+   "hash": "8a4ea37c88748b5f37f6cea9a9ddef1f",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "15 HIGH:!aNULL:!3DES",
+   "hash": "f43e8143f53196acbb2af1f4630d7c64",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom ssl_ciphers isn't supported",
+   "hash": "3774ac8b0093487207eb77f02a25be27",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "14 HIGH:!aNULL:!3DES",
+   "hash": "9394e261d419fa96f319f1b360743940",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom ssl_ciphers isn't supported",
+   "hash": "3774ac8b0093487207eb77f02a25be27",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "13 HIGH:!aNULL:!3DES",
+   "hash": "0766763fc51c51bfb1933fd62de4fcc9",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom ssl_ciphers isn't supported",
+   "hash": "3774ac8b0093487207eb77f02a25be27",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "12 HIGH:!aNULL:!3DES",
+   "hash": "83a6873ec7800e8e36c0ac9dd7f11504",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom ssl_ciphers isn't supported",
+   "hash": "3774ac8b0093487207eb77f02a25be27",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "11.4 and higher minor versions HIGH:MEDIUM:+3DES:!aNULL:!RC4",
+   "hash": "b4283a6a9ba177ab882aa36e7c080bb8",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom ssl_ciphers isn't supported",
+   "hash": "3774ac8b0093487207eb77f02a25be27",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "11.1, 11.2 HIGH:MEDIUM:+3DES:!aNULL",
+   "hash": "7d3bcf7c16fffa8afef8f405d862626b",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom ssl_ciphers isn't supported",
+   "hash": "3774ac8b0093487207eb77f02a25be27",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "10.9 and higher minor versions HIGH:MEDIUM:+3DES:!aNULL:!RC4",
+   "hash": "92bec0812b79d4f2de424e345de3b28f",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom ssl_ciphers isn't supported",
+   "hash": "3774ac8b0093487207eb77f02a25be27",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "10.7 and lower minor versions HIGH:MEDIUM:+3DES:!aNULL",
+   "hash": "e3da0778117821aab352f7049cdeca71",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom ssl_ciphers isn't supported",
+   "hash": "3774ac8b0093487207eb77f02a25be27",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "To configure all instance connections to use the TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384 cipher sui…",
+   "hash": "63961ca0cff02b60e1e1d7765edca0e2",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "aws rds modify-db-parameter-group --db-parameter-group-name <your-parameter-group> --parameters \"Pa…",
+   "hash": "2c6e3de64f11718ca7c86f3f5e111843",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "This example uses an ECDSA cipher, which requires your instance to use a certificate authority with…",
+   "hash": "5149d08657b2eb9e69d3c1fbd613d7c7",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "By default, the value of ssl_max_protocol_version in RDS for PostgreSQL 16 and later is TLS v1.3. T…",
+   "hash": "3fa8ba8cece826f530beb586a7be9146",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "aws rds modify-db-parameter-group --db-parameter-group-name <your-parameter-group> --parameters \"Pa…",
+   "hash": "20197c29ee3df8a05bd82057d3b70a66",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "The PostgreSQL configuration parameter ssl_tls13_ciphers specifies the cipher suites allowed for SS…",
+   "hash": "0f0d2974095bc87786819b0aac21a186",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "In RDS for PostgreSQL 18 and later, you can modify the ssl_tls13_ciphers parameter to use specific…",
+   "hash": "0dd6a7ebf2c849add24b0cbaa7d7c220",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table lists the default and allowlisted custom ssl_tls13_ciphers values by engine maj…",
+   "hash": "1899264cfd3afde5f88c23837502509f",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "PostgreSQL engine version Default ssl_tls13_ciphers values Allowlisted custom ssl_tls13_ciphers val…",
+   "hash": "416707405f1dcd9de109c0831427dc0f",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "18",
+   "hash": "4ec9599fc203d176a301536c2e091a19",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "None. PostgreSQL uses the default set of cipher suites from the TLS library (AWS-LC).",
+   "hash": "cfe27ce7f6d9df1cb9b2248c35d1597f",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can verify the ciphers in use through the methods described in Determining the SSL connection s…",
+   "hash": "6c0d728e6086209ebb23d40bbdf21318",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "Ciphers may have different names depending on the context:",
+   "hash": "9ba39f0361fe3a82a1e27ea2e268fb90",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "The allowlisted ciphers that you can configure in your parameter group are referred to with their I…",
+   "hash": "7adb6f9e779f182187b55fc576be17fa",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "The sslinfo and psql logon banner refer to ciphers using their OpenSSL names.",
+   "hash": "ff07d3aeab4670f3d9e7b2f232c5187e",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "For TLS v1.3, OpenSSL and IANA names are the same.",
+   "hash": "ad6172eebd73cabcfedf927263fd35b0",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "To ensure database connections use SSL, set the rds.force_ssl parameter to 1 in your parameter grou…",
+   "hash": "29090eaeaab18d8d8029add3214fc378",
+   "heading": "SSL cipher suites in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "hash": "9cd7fb879a919a47ad0d7658ccfa2aef",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "A future minor version of RDS for PostgreSQL major versions 15 and earlier will support EMS and TLS…",
+   "hash": "ca306a12cb84baf2346acd06814d36a6",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "CAMELLIA128-SHA",
+   "hash": "f23aa9a5e161a08ca06a887489eb31cd",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "CAMELLIA256-SHA",
+   "hash": "abba171b625efef8d55f06e4f0ecb2ee",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES128-GCM-SHA256",
+   "hash": "8dddc717f23a670c1d0157443b984979",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES128-SHA",
+   "hash": "d72e54d33f0bfb3c955779654ded1677",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES128-SHA256",
+   "hash": "a2a77319833908a0e5b766a270daff25",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES256-GCM-SHA384",
+   "hash": "8faf90ac75ddbf2ba74bdee61d8a6c78",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES256-SHA",
+   "hash": "81684451119ab1e493210a377c517805",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES256-SHA256",
+   "hash": "99096f66a64d97395ae112206c39ff4b",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-CAMELLIA128-SHA",
+   "hash": "e600f756ceb034399ce140faa4ab1cfc",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-CAMELLIA256-SHA",
+   "hash": "a741483a850b81b1429a148c9d893e1a",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDH-ECDSA-AES128-GCM-SHA256",
+   "hash": "5ee763f35f1dcbd170bd24324e11d200",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDH-ECDSA-AES128-SHA",
+   "hash": "5f585a192452606928de764e29bce06e",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDH-ECDSA-AES128-SHA256",
+   "hash": "7281c0d8bd9b8575badaa74a09a411e1",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDH-ECDSA-AES256-GCM-SHA384",
+   "hash": "5f95921934c223376cdaa8761ff21b44",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDH-ECDSA-AES256-SHA",
+   "hash": "10ccd81763f3c90390a74a58abfde7b0",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDH-ECDSA-AES256-SHA384",
+   "hash": "9f74b3a364bd55dc70f301e887258602",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "To check which cipher suite a connection uses, see Determining the SSL connection status .",
+   "hash": "aa0f1b50528675f661db6ba6d8d04d5f",
+   "heading": "Legacy cipher suites that will no longer be available in RDS for PostgreSQL 15 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS key-exchange groups in RDS for PostgreSQL",
+   "hash": "471a486203028c676c4ffbd7da64224b",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "The ssl_groups parameter specifies the named groups to use for TLS key exchange. For more informati…",
+   "hash": "73611a11e5183851abb0b2075c2479c3",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "In RDS for PostgreSQL 18 and later, you can modify the ssl_groups parameter to use specific values…",
+   "hash": "6a6336280ed24dcb5bdaf3fa7df8a113",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table lists the default and allowlisted custom ssl_groups values by engine major vers…",
+   "hash": "c9ddd7101cdd0722cb844429dcc91265",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "PostgreSQL engine version Default ssl_groups values Allowlisted custom ssl_groups values",
+   "hash": "280af22c292846dc0aa5eac4c3b2d9f6",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "18 prime256v1:X25519",
+   "hash": "cf65db0889f41a9173f1c054f12753ce",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519MLKEM768",
+   "hash": "8047f9b1ae63bc2f52f0f5e61e5c4c15",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "SecP256r1MLKEM768",
+   "hash": "b4ae865e13fa0b972fdaf66cedaf0692",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519",
+   "hash": "da2508c14e0597af040af12819967a87",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "prime256v1",
+   "hash": "ec970efa473aa2fa98f0383ada1a4034",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "secp384r1",
+   "hash": "bab1292f46afdcfc9425b529bf108e58",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "When you configure ssl_groups , keep the following behavior in mind:",
+   "hash": "d6f41e855ab2df70146ac19678383bbb",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "The order of the list sets the server preference. The first group in the list that the client also…",
+   "hash": "eddddba23e6821a991c72b31f8c18aa5",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "ssl_groups applies only to key exchange that uses named groups. For example, ssl_groups is ignored…",
+   "hash": "ec50cdf31498a359560403d261a78a00",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-KEM groups require TLS v1.3. To enforce that they are used, set ssl_min_protocol_version to TLSv…",
+   "hash": "db464dcc9f0b49c09ef4bdfd0ce479d1",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "For more information about modifying parameters and parameter groups, see Parameter groups for Amaz…",
+   "hash": "d16a694415ea502127e184bc502d8dad",
+   "heading": "TLS key-exchange groups in RDS for PostgreSQL",
+   "relevant": true
+  }
+ ],
+ "etag": "\"L99nb6j3+ZlsopQ6XGtosfuphJg=-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 14:53:00 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/PostgreSQL.Concepts.General.SSL.html"
+}

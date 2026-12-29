@@ -1,0 +1,509 @@
+{
+ "blocks": [
+  {
+   "hash": "eea4b45b9f224374db4f7e3c7b73a8e6",
+   "heading": "Security policies for AWS Transfer Family SFTP connectors",
+   "relevant": false
+  },
+  {
+   "excerpt": "SFTP connector security policies in AWS Transfer Family allow you to limit the set of cryptographic…",
+   "hash": "998fbe7a4740c5a262207c70c9caa2b6",
+   "heading": "Security policies for AWS Transfer Family SFTP connectors",
+   "relevant": true
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Security policies for AWS Transfer Family SFTP connectors",
+   "relevant": false
+  },
+  {
+   "hash": "3c576834d683e35cef7ff4af8714701f",
+   "heading": "Security policies for AWS Transfer Family SFTP connectors",
+   "relevant": false
+  },
+  {
+   "hash": "2b357b22114834c5ce1202098623342d",
+   "heading": "Security policies for AWS Transfer Family SFTP connectors",
+   "relevant": false
+  },
+  {
+   "hash": "ec6b16544b7a80e2b5513e416f3493f2",
+   "heading": "Cryptographic algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "4e3f6c58d01b2a5452c864d2f6223b54",
+   "heading": "Cryptographic algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "18e1a44535d94365bf0a4d32be6f7dfd",
+   "heading": "Cryptographic algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "8eeec122750083f66d41f6be345a5a18",
+   "heading": "Cryptographic algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "9d6a70936b09404a89f90be8aa212944",
+   "heading": "Cryptographic algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "d3d305e5d443bd4b69f4bd16f491513e",
+   "heading": "Cryptographic algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "36825a9d63f0174d4a1bec4ef7c184e9",
+   "heading": "Cryptographic algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "804c4572ad30a8e47b983d9d1c6b2cd4",
+   "heading": "Cryptographic algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "817b39030ca12f3e1b13de5501984208",
+   "heading": "Cryptographic algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "c3024ba2369e34bf080e76387f5f2afb",
+   "heading": "Cryptographic algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "318f9f812b9e89ec3bd948c00afc7517",
+   "heading": "Cryptographic algorithms",
+   "relevant": false
+  },
+  {
+   "hash": "ac47c5ab709f8d8fc38f1393962399fe",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "9e2022c24c0773d48fff3beae3f8b8f5",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "3a1d814e5e148056082b90236af23d72",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "51e644748b9e6d4116b03d51ec77b052",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "excerpt": "aes128-ctr",
+   "hash": "d39bf6f51c148b9a9fb855ed7e02f9a3",
+   "heading": "SFTP connector security policy details",
+   "relevant": true
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "excerpt": "aes128-gcm@openssh.com",
+   "hash": "5b414b9e55bf3805de509c7e12226f5f",
+   "heading": "SFTP connector security policy details",
+   "relevant": true
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "excerpt": "aes192-ctr",
+   "hash": "552be8efb772b40af26a5fb1e8d4b270",
+   "heading": "SFTP connector security policy details",
+   "relevant": true
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "excerpt": "aes256-ctr",
+   "hash": "139ccd8054309b2980d0731355a689ab",
+   "heading": "SFTP connector security policy details",
+   "relevant": true
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "excerpt": "aes256-gcm@openssh.com",
+   "hash": "6f5a890134440ca71850e8d6ba3bec68",
+   "heading": "SFTP connector security policy details",
+   "relevant": true
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "c6853a1ef0f26e4e43a70a7208b791e1",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "9c0b246b5aad396aaa2648b1257fc239",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "d689292e28b92b6d14531a266b5ee3f4",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "excerpt": "diffie-hellman-group14-sha1",
+   "hash": "75992c6f09343f18cca492e168f60709",
+   "heading": "SFTP connector security policy details",
+   "relevant": true
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "excerpt": "diffie-hellman-group16-sha512",
+   "hash": "a7516e29b4cf13f73c50bdede4f5a894",
+   "heading": "SFTP connector security policy details",
+   "relevant": true
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "excerpt": "diffie-hellman-group18-sha512",
+   "hash": "06ed1e256cf053df743b09244c12d0c9",
+   "heading": "SFTP connector security policy details",
+   "relevant": true
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "excerpt": "diffie-hellman-group-exchange-sha256",
+   "hash": "505021cfd9762d755a20e8ce56269c08",
+   "heading": "SFTP connector security policy details",
+   "relevant": true
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "fe0b23d2ce52ab2599a95478408954ac",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "79c1319324266d4f23e04e57ee7856ae",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "a59ba8d433e2d86998b6247c64c3d29d",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "ef9e07fed52a6b5e51f7cdbb55fb09c5",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "fc444b6670ceb6df500b445e911b24f3",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "79eb90d3d4f91349c636178200483a6e",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "052e633bab95ab7ce0cfbc02471a0c33",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "e82862770b20eaa5b0830dc263bd5faf",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "b972f8c9f1792ede3eade8f67c445c85",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "db422b652b3a4a326ed2ac98c8832e8b",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "acb188b56b57af55460d3af9000af5d4",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "18e1a44535d94365bf0a4d32be6f7dfd",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "8eeec122750083f66d41f6be345a5a18",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "9d6a70936b09404a89f90be8aa212944",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "8e2c48b00ecdc81baf6608fb5b3ee2e8",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "c16256bc9af1c398ff7b23a54eed43b7",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "c3024ba2369e34bf080e76387f5f2afb",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  },
+  {
+   "hash": "56de3da88308cd100c3157a0b3edd401",
+   "heading": "SFTP connector security policy details",
+   "relevant": false
+  }
+ ],
+ "etag": "\"xEM3UjvbDdSJHWxmpkp/zrXnhEU=-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 14:52:59 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.aws.amazon.com/transfer/latest/userguide/security-policies-connectors.html"
+}

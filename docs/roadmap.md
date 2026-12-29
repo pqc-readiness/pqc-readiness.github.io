@@ -4,7 +4,7 @@ These are ideas for this project, not commitments. They say nothing about any pr
 
 ## Now: the catalog
 
-30 services from Akamai, AWS, Cloudflare, Fastly, Google Cloud, IBM Cloud, Microsoft Azure, Oracle Cloud and Palo Alto Networks, a dashboard with comparison, exports and change history, weekly documentation checks and a daily news refresh.
+35 services from Akamai, AWS, Cloudflare, Fastly, Google Cloud, IBM Cloud, Microsoft Azure, Oracle Cloud and Palo Alto Networks, a dashboard with comparison, exports and change history, weekly documentation checks and a daily news refresh.
 
 ## Next
 

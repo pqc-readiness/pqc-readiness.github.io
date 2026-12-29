@@ -1,0 +1,125 @@
+schema_version: "2.2"
+
+service:
+  id: aws-transfer-family
+  name: AWS Transfer Family
+  aliases:
+    - SFTP
+    - Transfer for SFTP
+  provider: aws
+  category: storage
+  resource_types:
+    - AWS::Transfer::Server
+  summary: >-
+    SFTP servers support hybrid post-quantum key exchange over SSH when they use a security policy that includes it. The
+    default policies do not. Connectors that send files to other servers use separate policies.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum SSH key exchange
+    type: key_exchange
+    protocol: SSH
+    protocol_version: null
+    status: generally_available
+    provider_statement:
+      text: >-
+        Transfer Family supports hybrid post-quantum key exchange for SFTP, combining ML-KEM-768 or ML-KEM-1024 with
+        elliptic curves as specified in RFC 10042. TransferSecurityPolicy-2025-03 and TransferSecurityPolicy-FIPS-2025-03
+        include it.
+      evidence_refs:
+        - transfer-pq
+        - transfer-server-policies
+    status_basis: >-
+      AWS describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - transfer-pq
+      - transfer-server-policies
+      - transfer-connector-policies
+      - aws-pq-readiness
+    algorithms:
+      - name: mlkem768x25519-sha256
+        class: hybrid_pqc
+      - name: mlkem768nistp256-sha256
+        class: hybrid_pqc
+      - name: mlkem1024nistp384-sha384
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: client_to_service
+          detail: SFTP connections to a server whose security policy includes the ML-KEM key exchange methods.
+      not_covered: []
+      not_verified:
+        - connection: service_to_service
+          detail: >-
+            The pages do not describe the key exchange between Transfer Family and the storage behind it, such as Amazon
+            S3 or Amazon EFS.
+    requirements:
+      - >-
+        A server security policy that includes the ML-KEM methods, such as TransferSecurityPolicy-2025-03 or
+        TransferSecurityPolicy-FIPS-2025-03.
+      - An SFTP client that supports one of the methods. AWS gives OpenSSH 9.9 as an example.
+    fallback:
+      behavior: classical
+      description: The policies also include classical elliptic curve and Diffie-Hellman methods.
+    limitations:
+      - >-
+        The default policy is TransferSecurityPolicy-2024-01 in the console, API and CLI, and
+        TransferSecurityPolicy-2018-11 in CloudFormation. Neither lists an ML-KEM method.
+      - >-
+        SFTP connectors, which connect from Transfer Family to other servers, use their own policies. None of those
+        listed includes an ML-KEM method.
+      - The page describes hybrid key exchange for SFTP. It does not describe it for FTPS or AS2.
+      - The two older experimental PQ policies are deprecated.
+
+configuration:
+  customer_action_required: true
+  configurable: true
+  summary: >-
+    Change the server's security policy to one that includes the ML-KEM methods, and use an SFTP client that supports
+    them.
+  policies: []
+  prerequisites:
+    - A Transfer Family server with SFTP enabled.
+
+evidence:
+  - id: transfer-pq
+    type: documentation
+    title: Using hybrid post-quantum key exchange with AWS Transfer Family
+    url: >-
+      https://docs.aws.amazon.com/transfer/latest/userguide/post-quantum-security-policies.html
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: transfer-server-policies
+    type: documentation
+    title: Security policies for AWS Transfer Family servers
+    url: >-
+      https://docs.aws.amazon.com/transfer/latest/userguide/security-policies.html
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: transfer-connector-policies
+    type: documentation
+    title: Security policies for AWS Transfer Family SFTP connectors
+    url: >-
+      https://docs.aws.amazon.com/transfer/latest/userguide/security-policies-connectors.html
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: aws-pq-readiness
+    type: documentation
+    title: Support for Post-Quantum Confidentiality
+    url: >-
+      https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/
+    published_date: null
+    last_checked: "2026-12-29"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-29"
+  method: AI-assisted review of the cited public AWS documentation. Maintainer review pending.
+  reviewed_by: null
+  reviewed_on: null
+
+notes:
+  - >-
+    The -v option of the OpenSSH sftp client shows the key exchange method that a connection used.

@@ -1,0 +1,173 @@
+schema_version: "2.2"
+
+service:
+  id: amazon-rds-aurora
+  name: Amazon RDS and Aurora
+  aliases:
+    - RDS for MySQL
+    - RDS for MariaDB
+    - RDS for PostgreSQL
+    - Aurora MySQL
+    - Aurora PostgreSQL
+  provider: aws
+  category: databases
+  resource_types:
+    - AWS::RDS::DBInstance
+    - AWS::RDS::DBCluster
+  summary: >-
+    Connections to MySQL, MariaDB and PostgreSQL databases support hybrid post-quantum key exchange from specific
+    engine versions. MySQL and MariaDB negotiate it automatically. PostgreSQL needs a parameter change.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    provider_statement:
+      text: >-
+        The release notes for MySQL, MariaDB and Aurora MySQL say X25519MLKEM768 and SecP256r1MLKEM768 were added for
+        TLS 1.3 connections, and that clients which support them negotiate them automatically. In PostgreSQL 18 the same
+        two groups can be added to the ssl_groups parameter, whose default lists only classical groups.
+      evidence_refs:
+        - rds-mysql-versions
+        - rds-mariadb-versions
+        - rds-postgresql-tls
+        - aurora-mysql-848
+        - aurora-postgresql-security
+    status_basis: >-
+      AWS describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - rds-mysql-versions
+      - rds-mariadb-versions
+      - rds-postgresql-tls
+      - aurora-mysql-848
+      - aurora-postgresql-security
+      - aws-pq-readiness
+    algorithms:
+      - name: X25519MLKEM768
+        class: hybrid_pqc
+      - name: SecP256r1MLKEM768
+        class: hybrid_pqc
+    applies_to:
+      minimum_versions:
+        - product: RDS for MySQL
+          version: "8.4.11"
+        - product: RDS for MariaDB 11.4
+          version: "11.4.13"
+        - product: RDS for MariaDB 11.8
+          version: "11.8.9"
+        - product: RDS for MariaDB 12.3
+          version: "12.3.3"
+        - product: RDS for PostgreSQL
+          version: "18"
+        - product: Aurora MySQL
+          version: "8.4.8"
+        - product: Aurora PostgreSQL
+          version: "18"
+      evidence_refs:
+        - rds-mysql-versions
+        - rds-mariadb-versions
+        - rds-postgresql-tls
+        - aurora-mysql-848
+        - aurora-postgresql-security
+    connection_scope:
+      supported:
+        - connection: client_to_service
+          detail: >-
+            Direct TLS 1.3 connections from a client to a database that runs one of the listed versions. PostgreSQL also
+            needs a hybrid group in ssl_groups.
+      not_covered: []
+      not_verified:
+        - connection: service_to_service
+          detail: The pages do not describe the key exchange between database instances, such as for replication.
+    requirements:
+      - One of the listed engine versions or later in the same series.
+      - TLS 1.3 and a database client that supports one of the hybrid groups.
+      - >-
+        For PostgreSQL, X25519MLKEM768 or SecP256r1MLKEM768 added to the ssl_groups parameter. The order sets
+        the server's preference, so a classical group listed first is used when the client also supports it.
+    fallback:
+      behavior: classical
+      description: >-
+        A client that offers no hybrid group can still connect with classical key exchange. For PostgreSQL, AWS says that
+        to use only the groups in ssl_groups, rds.force_ssl must be on, and that ML-KEM groups need TLS 1.3 as the
+        minimum version to be enforced.
+    limitations:
+      - The default ssl_groups value in PostgreSQL 18 is prime256v1:X25519, which has no hybrid group.
+      - >-
+        AWS pages differ on MariaDB. The readiness page names 12.3.3 as the first version. The release notes also list
+        support in 11.4.13 and 11.8.9.
+      - >-
+        The readiness page lists no other RDS engines for database connections, such as Oracle, SQL Server and Db2.
+      - Connections through RDS Proxy are separate and have their own record.
+
+configuration:
+  customer_action_required: true
+  configurable: true
+  summary: >-
+    Upgrade to a listed engine version and use a client that supports the hybrid groups. For PostgreSQL, also put a
+    hybrid group first in ssl_groups in the parameter group. The change needs no reboot.
+  policies: []
+  prerequisites:
+    - A database client with support for hybrid post-quantum TLS.
+
+evidence:
+  - id: rds-mysql-versions
+    type: documentation
+    title: MySQL on Amazon RDS versions
+    url: >-
+      https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MySQL.Concepts.VersionMgmt.html
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: rds-mariadb-versions
+    type: documentation
+    title: MariaDB on Amazon RDS versions
+    url: >-
+      https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MariaDB.Concepts.VersionMgmt.html
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: rds-postgresql-tls
+    type: documentation
+    title: Using SSL with a PostgreSQL DB instance
+    url: >-
+      https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/PostgreSQL.Concepts.General.SSL.html
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: aurora-mysql-848
+    type: documentation
+    title: Aurora MySQL 8.4.8
+    url: >-
+      https://docs.aws.amazon.com/AmazonRDS/latest/AuroraMySQLReleaseNotes/AuroraMySQL.Updates.848.html
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: aurora-postgresql-security
+    type: documentation
+    title: Security with Amazon Aurora PostgreSQL
+    url: >-
+      https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.Security.html
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: aws-pq-readiness
+    type: documentation
+    title: Support for Post-Quantum Confidentiality
+    url: https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/
+    published_date: null
+    last_checked: "2026-12-29"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-29"
+  method: AI-assisted review of the cited public AWS documentation. Maintainer review pending.
+  reviewed_by: null
+  reviewed_on: null
+
+notes:
+  - >-
+    This record covers connections to the database. Calls to the RDS management API are a different connection.
+  - >-
+    To see what a session negotiated, query Ssl_named_group in RDS for MySQL and MariaDB, or Aurora_ssl_named_group in
+    Aurora MySQL.

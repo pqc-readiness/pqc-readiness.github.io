@@ -1,0 +1,1558 @@
+{
+ "blocks": [
+  {
+   "hash": "b4bfbec41182795f30f1b4fd347bd86a",
+   "heading": "Supported security policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "The following tables describe the security policies that can be specified for each REST API endpoin…",
+   "hash": "ca4f0f81543de96af1a916c621e2c8d1",
+   "heading": "Supported security policies",
+   "relevant": true
+  },
+  {
+   "hash": "e912d6ec2a2e0e268c0471dfb87f28c2",
+   "heading": "Supported security policies",
+   "relevant": false
+  },
+  {
+   "hash": "46a76992f1eac9573e5f7469bf43b889",
+   "heading": "Supported security policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "Policies that contain PQ in the title use Post-Quantum Cryptography (PQC) to implement hybrid key e…",
+   "hash": "5eb8c30a296a612179947506b615e988",
+   "heading": "Supported security policies",
+   "relevant": true
+  },
+  {
+   "hash": "7709ca0e0f08d277c4f42fe7cd654d5a",
+   "heading": "Supported security policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "Policies that contain both FIPS and PQ in their title support both of these features.",
+   "hash": "39d33852a174448198f045b464227217",
+   "heading": "Supported security policies",
+   "relevant": true
+  },
+  {
+   "hash": "0f2cc154102d68d26ca98ea4645d063d",
+   "heading": "Default security policies",
+   "relevant": false
+  },
+  {
+   "hash": "d3765850bbee0aeaff3fe65ca5c8f338",
+   "heading": "Default security policies",
+   "relevant": false
+  },
+  {
+   "hash": "5de95319f17467ed6dc58e4e0b16c119",
+   "heading": "Default security policies",
+   "relevant": false
+  },
+  {
+   "hash": "8aaf93d643ed88f19a48dee64eb28a4b",
+   "heading": "Default security policies",
+   "relevant": false
+  },
+  {
+   "hash": "ae5e604e81844d0ae13e6fc6fbb2a20c",
+   "heading": "Default security policies",
+   "relevant": false
+  },
+  {
+   "hash": "dd27171d9f511b81ef8eca4aacfd0d58",
+   "heading": "Default security policies",
+   "relevant": false
+  },
+  {
+   "hash": "b3ac90b85359b93d3ad9dfb2227adf7e",
+   "heading": "Default security policies",
+   "relevant": false
+  },
+  {
+   "hash": "ad37eee3ab40623f92bf1b1b25480c6e",
+   "heading": "Default security policies",
+   "relevant": false
+  },
+  {
+   "hash": "e9a9493be438e0b004b1612b04cab97d",
+   "heading": "Default security policies",
+   "relevant": false
+  },
+  {
+   "hash": "1d8a2edc13b134588a2ebf5b01c75938",
+   "heading": "Default security policies",
+   "relevant": false
+  },
+  {
+   "hash": "871f70bbb144ca065965eedd21626396",
+   "heading": "Supported security policies for Regional and private APIs and custom domain names",
+   "relevant": false
+  },
+  {
+   "hash": "b9d541a8210b873176e1403a9ea49ddd",
+   "heading": "Supported security policies for Regional and private APIs and custom domain names",
+   "relevant": false
+  },
+  {
+   "hash": "57689a7c5afec84739f30ed7369fb671",
+   "heading": "Supported security policies for Regional and private APIs and custom domain names",
+   "relevant": false
+  },
+  {
+   "hash": "2aef1315a7b61dc210a9bd7cfa71c87e",
+   "heading": "Supported security policies for Regional and private APIs and custom domain names",
+   "relevant": false
+  },
+  {
+   "hash": "8344814387987285ac03e431c16d7040",
+   "heading": "Supported security policies for Regional and private APIs and custom domain names",
+   "relevant": false
+  },
+  {
+   "excerpt": "SecurityPolicy_TLS13_1_3_2025_09 TLS1.3",
+   "hash": "5d0eab1ee0130b51371cb724de8ca307",
+   "heading": "Supported security policies for Regional and private APIs and custom domain names",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_CHACHA20_POLY1305_SHA256",
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "SecurityPolicy_TLS13_1_3_FIPS_2025_09 TLS1.3",
+   "hash": "f840e248a6414bf4dcc3903ef1e90baa",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "SecurityPolicy_TLS13_1_2_FIPS_PFS_PQ_2025_09",
+   "hash": "f2a34f5dd6a327fca0eeb03809f3d9a0",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "SecurityPolicy_TLS13_1_2_PFS_PQ_2025_09",
+   "hash": "3c0756677d2d3814cb6dea19f644541a",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_CHACHA20_POLY1305_SHA256",
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "SecurityPolicy_TLS13_1_2_PQ_2025_09",
+   "hash": "7a0649d98e427df85e5c0ec54f007197",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_CHACHA20_POLY1305_SHA256",
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "SecurityPolicy_TLS13_1_2_2021_06",
+   "hash": "7ed89129b91ca19bc51585514278ad17",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_CHACHA20_POLY1305_SHA256",
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_1_2",
+   "hash": "e487d73e0399de07e574b9fc09ea117d",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_CHACHA20_POLY1305_SHA256",
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_1_0",
+   "hash": "2dcd20245f808102e9ae41c60f7af6ce",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.1",
+   "hash": "68f3026d0477bf732bc889d49e0b8598",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.0",
+   "hash": "453346a0a252dcb7aa4bbe7de6942b15",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_CHACHA20_POLY1305_SHA256",
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.0-TLS1.2",
+   "hash": "b5ca08f23d037c3f5e7ae2898188cde9",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "hash": "8a0ac8e13d9cb9116044b233fd82f3fa",
+   "heading": "Supported security policies for edge-optimized APIs and custom domain names",
+   "relevant": false
+  },
+  {
+   "hash": "878b5a4ba87b92f530dad718d2dc3ebd",
+   "heading": "Supported security policies for edge-optimized APIs and custom domain names",
+   "relevant": false
+  },
+  {
+   "hash": "47655f807beedd47609ff5d039e59662",
+   "heading": "Supported security policies for edge-optimized APIs and custom domain names",
+   "relevant": false
+  },
+  {
+   "hash": "2aef1315a7b61dc210a9bd7cfa71c87e",
+   "heading": "Supported security policies for edge-optimized APIs and custom domain names",
+   "relevant": false
+  },
+  {
+   "hash": "8344814387987285ac03e431c16d7040",
+   "heading": "Supported security policies for edge-optimized APIs and custom domain names",
+   "relevant": false
+  },
+  {
+   "excerpt": "SecurityPolicy_TLS13_2025_EDGE TLS1.3",
+   "hash": "f37d1aac19aa2b598670653aacbba3c5",
+   "heading": "Supported security policies for edge-optimized APIs and custom domain names",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_CHACHA20_POLY1305_SHA256",
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "SecurityPolicy_TLS12_PFS_2025_EDGE",
+   "hash": "f479b4970a8e46a3890b63eb3015f4f1",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_CHACHA20_POLY1305_SHA256",
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-CHACHA20-POLY1305",
+   "hash": "ffbe20654a3edbab4f60b7b013bbdd79",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-CHACHA20-POLY1305",
+   "hash": "59fdde8a76b5bcdad6d1e1ef7c503ba4",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "SecurityPolicy_TLS12_2018_EDGE",
+   "hash": "c4b1bb3a330a87834270e844595f1107",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_CHACHA20_POLY1305_SHA256",
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-CHACHA20-POLY1305",
+   "hash": "ffbe20654a3edbab4f60b7b013bbdd79",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-CHACHA20-POLY1305",
+   "hash": "59fdde8a76b5bcdad6d1e1ef7c503ba4",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_1_2 (edge-optimized custom domain names only)",
+   "hash": "9cf99c95abd7afc3225af45f267e997a",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_CHACHA20_POLY1305_SHA256",
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-CHACHA20-POLY1305",
+   "hash": "ffbe20654a3edbab4f60b7b013bbdd79",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-CHACHA20-POLY1305",
+   "hash": "59fdde8a76b5bcdad6d1e1ef7c503ba4",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_1_0",
+   "hash": "2dcd20245f808102e9ae41c60f7af6ce",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.1",
+   "hash": "68f3026d0477bf732bc889d49e0b8598",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.0",
+   "hash": "453346a0a252dcb7aa4bbe7de6942b15",
+   "heading": "TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256",
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_256_GCM_SHA384",
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_CHACHA20_POLY1305_SHA256",
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "TLS1.3",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS1.0-TLS1.2",
+   "hash": "b5ca08f23d037c3f5e7ae2898188cde9",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-GCM-SHA256",
+   "hash": "10f713dd3a90c3594e73593975fb30a8",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA256",
+   "hash": "50f6efe8855ffbb851cac4ccfe2adcec",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES128-SHA",
+   "hash": "e9b287b6308f7fa673d8ed5ad4ad7f25",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-GCM-SHA384",
+   "hash": "d409f932847438a0673e05534f8a7a41",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA384",
+   "hash": "8bc8c02260df51a4fdb33680eed68acd",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-ECDSA-AES256-SHA",
+   "hash": "5bafccc0e2baee2191acd3c46213bfb2",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA256",
+   "hash": "6ea1582854038661f3bb39705fd42344",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "TLS1.0-TLS1.2",
+   "relevant": true
+  },
+  {
+   "hash": "cb5ce96c8ef7735cbb2288e513afb79c",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "f553ff1413ebac54f2cc2e0113455b76",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "046e02675aaab7a48e27e7f17aaf01b6",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "568997646065c5204eac35b5f1e8419c",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-GCM-SHA256",
+   "hash": "9c647748b4e344a87510bbd34bf56056",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "4461ca27d3b957a7468b0e1683e59a4b",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA256",
+   "hash": "c1522174feebc1a50b31f1e5684373bf",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "ddfbfde26a218342c1a85423993d0199",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES128-SHA",
+   "hash": "1199f53e2930118d892a7fda7e2ac42c",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "17b1217c26c5114ee89ad66308b06562",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-GCM-SHA384",
+   "hash": "34f63bae7237ee58295eb50acf86cab2",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "667e733bcbfe14133988672e2cbe43c5",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA384",
+   "hash": "4e9ca2528d43c8fc3f924df28e5e909a",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "88c822240735f8dfcf43c3dce9c4d363",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "ECDHE-RSA-AES256-SHA",
+   "hash": "a562232ed49757ecaf7f12a47e6254f1",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "c8e66f9df48b595bb08f02922b2264b1",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "AES128-GCM-SHA256",
+   "hash": "bbe0bd96e9f6a045df671cc16d057628",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "56da92db02f4f4a2fc4565cf1b8164cb",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "AES256-GCM-SHA384",
+   "hash": "f715d8e0f861721ac8e5703c27295c44",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "214e0fe8c27cf0168e022fc92d096bd2",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "AES128-SHA256",
+   "hash": "b409b34956355b7d78cf0b7078e36b77",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "3c0b37b2facdb9d6d173d66e9083ce39",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "AES256-SHA",
+   "hash": "d016146151ffa79453c664070898e8d7",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "0bcedcc5c610c15edf8ddb56c389306e",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "excerpt": "AES128-SHA",
+   "hash": "39304c8cc4bfef5118c7c931d1dbe5e4",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": true
+  },
+  {
+   "hash": "4575de852584377abe8b6b7ce9daeffa",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "807527386d8835849794565c450f1138",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  },
+  {
+   "hash": "3411f03161a234e5df09db6c7dc310e7",
+   "heading": "OpenSSL and RFC cipher names",
+   "relevant": false
+  }
+ ],
+ "etag": "\"WGkVGIOVksoRfOaYkROtANXBlF0=-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 14:53:36 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-security-policies-list.html"
+}

@@ -97,4 +97,4 @@ verification:
   reviewed_on: null
 
 notes:
-  - AWS Client VPN is a separate service and is not assessed in this record.
+  - AWS Client VPN is a separate service with its own record.

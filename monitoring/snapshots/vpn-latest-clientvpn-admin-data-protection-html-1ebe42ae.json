@@ -1,0 +1,136 @@
+{
+ "blocks": [
+  {
+   "hash": "8e4c062a4b63900ae37381e17201e60a",
+   "heading": "Data protection in AWS Client VPN",
+   "relevant": false
+  },
+  {
+   "hash": "147de5ba4b9894735d10edc5278f95af",
+   "heading": "Data protection in AWS Client VPN",
+   "relevant": false
+  },
+  {
+   "hash": "34e0981f828ddd58366944bf003007c0",
+   "heading": "Data protection in AWS Client VPN",
+   "relevant": false
+  },
+  {
+   "hash": "39d4f1e1933517cd93465dd0e20e934a",
+   "heading": "Data protection in AWS Client VPN",
+   "relevant": false
+  },
+  {
+   "excerpt": "Use SSL/TLS to communicate with AWS resources. We require TLS 1.2 and recommend TLS 1.3.",
+   "hash": "338236c163aa008ce85ab2d5679c4bdf",
+   "heading": "Data protection in AWS Client VPN",
+   "relevant": true
+  },
+  {
+   "hash": "d9750368b01b1205f6cd949d215d0397",
+   "heading": "Data protection in AWS Client VPN",
+   "relevant": false
+  },
+  {
+   "hash": "e9bb16a12af0c0bb321db839199ff5be",
+   "heading": "Data protection in AWS Client VPN",
+   "relevant": false
+  },
+  {
+   "hash": "93f5fe256960994ed49954eed5322d09",
+   "heading": "Data protection in AWS Client VPN",
+   "relevant": false
+  },
+  {
+   "hash": "7a6d9c026a92bcc284f4a2bc8bc6217e",
+   "heading": "Data protection in AWS Client VPN",
+   "relevant": false
+  },
+  {
+   "hash": "42927fcfe01b1e862a0d2f8aa243fa7b",
+   "heading": "Data protection in AWS Client VPN",
+   "relevant": false
+  },
+  {
+   "hash": "add3a0da77969f0dc4d12618f32a0bc4",
+   "heading": "Encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "f0f141b0932c6751be181dd6c36001f3",
+   "heading": "Encryption in transit",
+   "relevant": false
+  },
+  {
+   "excerpt": "For TLS 1.3 connections, Client VPN endpoints also support two hybrid post-quantum key exchange gro…",
+   "hash": "a5c655cd818bcde717ee767037a7446e",
+   "heading": "Encryption in transit",
+   "relevant": true
+  },
+  {
+   "hash": "d4366cbe687e7fe04c630f147eab221a",
+   "heading": "Encryption in transit",
+   "relevant": false
+  },
+  {
+   "hash": "d376b4397db32f54e7d0e274dc82d297",
+   "heading": "Internetwork traffic privacy",
+   "relevant": false
+  },
+  {
+   "hash": "db5315930da9d88dfe860f3ce73bebde",
+   "heading": "Internetwork traffic privacy",
+   "relevant": false
+  },
+  {
+   "hash": "e9b6cfd88a6280ef0e1755834a6e1b4f",
+   "heading": "Internetwork traffic privacy",
+   "relevant": false
+  },
+  {
+   "hash": "e43a55c3af03d3aec37b799bfea81d44",
+   "heading": "Internetwork traffic privacy",
+   "relevant": false
+  },
+  {
+   "hash": "0ff3b6fd971eb4caa3242361e22a2413",
+   "heading": "Internetwork traffic privacy",
+   "relevant": false
+  },
+  {
+   "hash": "e3f07cb9a3f43812b14d12c6158e8d16",
+   "heading": "Internetwork traffic privacy",
+   "relevant": false
+  },
+  {
+   "hash": "851b9162e657ccc2d0a5b2b40187eb1c",
+   "heading": "Internetwork traffic privacy",
+   "relevant": false
+  },
+  {
+   "hash": "7c799d29708edeef47774538dae5c54a",
+   "heading": "Internetwork traffic privacy",
+   "relevant": false
+  },
+  {
+   "hash": "b579024a2aa114cf9264ae7c3ab09718",
+   "heading": "Internetwork traffic privacy",
+   "relevant": false
+  },
+  {
+   "hash": "82487e31d5e110b67972adf5993515ec",
+   "heading": "Internetwork traffic privacy",
+   "relevant": false
+  },
+  {
+   "hash": "8b99d942178d9ea3da5e675bb76cab87",
+   "heading": "Internetwork traffic privacy",
+   "relevant": false
+  }
+ ],
+ "etag": "\"pJgbcLLh0IZawbC6nHbkUMPrSek=-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 14:53:10 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.aws.amazon.com/vpn/latest/clientvpn-admin/data-protection.html"
+}

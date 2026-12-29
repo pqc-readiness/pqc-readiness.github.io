@@ -1,0 +1,629 @@
+{
+ "blocks": [
+  {
+   "hash": "307cc2cd881488a0e0cb51efca751d00",
+   "heading": "Security with Amazon Aurora PostgreSQL",
+   "relevant": false
+  },
+  {
+   "hash": "b0a68b9353c931b6df977bdb8f4e45ad",
+   "heading": "Security with Amazon Aurora PostgreSQL",
+   "relevant": false
+  },
+  {
+   "hash": "92586f783710ddb7d3e73e84987fdb2c",
+   "heading": "Security with Amazon Aurora PostgreSQL",
+   "relevant": false
+  },
+  {
+   "hash": "74ae841f6a001149e7c5c836748c14be",
+   "heading": "Security with Amazon Aurora PostgreSQL",
+   "relevant": false
+  },
+  {
+   "hash": "ffdd06dd3bee42e9e47b3048315649aa",
+   "heading": "Security with Amazon Aurora PostgreSQL",
+   "relevant": false
+  },
+  {
+   "hash": "62c8cf8978df94e15417d9c7475e6e33",
+   "heading": "Security with Amazon Aurora PostgreSQL",
+   "relevant": false
+  },
+  {
+   "hash": "d01f283954e164c689b2838906680564",
+   "heading": "Security with Amazon Aurora PostgreSQL",
+   "relevant": false
+  },
+  {
+   "hash": "485d5abef688c3bc75572aee0eaeb6a3",
+   "heading": "Security with Amazon Aurora PostgreSQL",
+   "relevant": false
+  },
+  {
+   "hash": "ce42b243b4953707eb9688d62812a85a",
+   "heading": "Security with Amazon Aurora PostgreSQL",
+   "relevant": false
+  },
+  {
+   "hash": "250265566c1ab008d76270dc51f562c4",
+   "heading": "Security with Amazon Aurora PostgreSQL",
+   "relevant": false
+  },
+  {
+   "hash": "6f322945e3208339be554001ca1fd341",
+   "heading": "Securing Aurora PostgreSQL data with SSL/TLS",
+   "relevant": false
+  },
+  {
+   "excerpt": "Amazon RDS supports Secure Socket Layer (SSL) and Transport Layer Security (TLS) encryption for Aur…",
+   "hash": "18eeb769f4f4522a037503a58f9ce419",
+   "heading": "Securing Aurora PostgreSQL data with SSL/TLS",
+   "relevant": true
+  },
+  {
+   "hash": "8c983a85cf0f344ba346112ff28d6ffd",
+   "heading": "Securing Aurora PostgreSQL data with SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "aec537510ae6818f02dbdc916090b49a",
+   "heading": "Securing Aurora PostgreSQL data with SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "e7c74612b881d4bef63fad8fd35e14ee",
+   "heading": "Securing Aurora PostgreSQL data with SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "50059c6bad50b32890ec9a732ce9aac8",
+   "heading": "Securing Aurora PostgreSQL data with SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "73d07ffe68041540a1d05a1a68ba806d",
+   "heading": "Securing Aurora PostgreSQL data with SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "35e7b0c61cf3224030e77c2d24f7bdf3",
+   "heading": "Securing Aurora PostgreSQL data with SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "f013aa4b8daf3e2242eafa6c635e1ea3",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "fdf40eccbe6b3ea738a918380e3aff04",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "434d842d8b76d8cd875518affb067e67",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "hash": "20ac9e98caeed486420c38770c70e0b9",
+   "heading": "Topics",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS key-exchange groups in Aurora PostgreSQL",
+   "hash": "a2868e70030b6b933799c723a591dc7b",
+   "heading": "Topics",
+   "relevant": true
+  },
+  {
+   "hash": "075902babe73f81fb220b6be93a60793",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "8c3a41f276e9d2244a182800cb912e1c",
+   "heading": "To connect to an Aurora PostgreSQL DB cluster over SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "f53aad56d57044f6d0763bb5334bdd6e",
+   "heading": "To connect to an Aurora PostgreSQL DB cluster over SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "3151f53495526557c492d976287d26be",
+   "heading": "To connect to an Aurora PostgreSQL DB cluster over SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "9ee34b09454b3683cdd87e6973e925c3",
+   "heading": "To connect to an Aurora PostgreSQL DB cluster over SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "accb4224caa0b7419fc6c2a2b458eac3",
+   "heading": "To connect to an Aurora PostgreSQL DB cluster over SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "d12698c56c1728acf9264f0db159b34a",
+   "heading": "To connect to an Aurora PostgreSQL DB cluster over SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "910cccf4c0a129b79aa06b829ee41f95",
+   "heading": "To connect to an Aurora PostgreSQL DB cluster over SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "4eb2ce64dea55b1f7127e915ed326966",
+   "heading": "To connect to an Aurora PostgreSQL DB cluster over SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "f72a51012bdfd5d1ea0677682563112b",
+   "heading": "To connect to an Aurora PostgreSQL DB cluster over SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "642d3e0930ccd1c0bd1c6ef433dfb833",
+   "heading": "To connect to an Aurora PostgreSQL DB cluster over SSL/TLS",
+   "relevant": false
+  },
+  {
+   "hash": "fdf40eccbe6b3ea738a918380e3aff04",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": false
+  },
+  {
+   "hash": "13826c08c073daad1a9bb70042fd1954",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": false
+  },
+  {
+   "hash": "e421dd3581154cb2adee0b38e973564d",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": false
+  },
+  {
+   "hash": "6358e88ada0fe43d5457f4e8f047921e",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": false
+  },
+  {
+   "hash": "8f590e47f8ecf0a55050367df523a96b",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": false
+  },
+  {
+   "hash": "f5f005ed5679fd5fd5dce465a1ef20b2",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": false
+  },
+  {
+   "hash": "3323e99c908d71f32137df5dfe661bec",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": false
+  },
+  {
+   "hash": "47e21f2e13020e4f52ad822d8eae4c42",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": false
+  },
+  {
+   "hash": "220a8efda1ca2c9e634b4d7e5f56564c",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": false
+  },
+  {
+   "hash": "9f8feaa384295c8d75344b6a16219cc8",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": false
+  },
+  {
+   "hash": "ae59d5fb3093150d4e306a1b9ba8c168",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": false
+  },
+  {
+   "excerpt": "$ psql postgres -h SOMEHOST.amazonaws.com -p 8192 -U someuser psql (9.3.12, server 9.4.4) WARNING:…",
+   "hash": "b0aa52dac394e8c88353dd6aa87bf694",
+   "heading": "Requiring an SSL/TLS connection to an Aurora PostgreSQL DB cluster",
+   "relevant": true
+  },
+  {
+   "hash": "434d842d8b76d8cd875518affb067e67",
+   "heading": "Determining the SSL/TLS connection status",
+   "relevant": false
+  },
+  {
+   "hash": "95c864c6c0a6db80e4affb12ad030540",
+   "heading": "Determining the SSL/TLS connection status",
+   "relevant": false
+  },
+  {
+   "excerpt": "Password for user master: psql (9.3.12) SSL connection (cipher: DHE-RSA-AES256-SHA, bits: 256) Type…",
+   "hash": "af2aa2a9293afee6b88b33b39310dd18",
+   "heading": "Determining the SSL/TLS connection status",
+   "relevant": true
+  },
+  {
+   "hash": "7c2e764366a1d4bd669726e679fa2862",
+   "heading": "Determining the SSL/TLS connection status",
+   "relevant": false
+  },
+  {
+   "hash": "910c676973f04916b1f394513b9198a9",
+   "heading": "Determining the SSL/TLS connection status",
+   "relevant": false
+  },
+  {
+   "hash": "117e392255e4a0176ca72bce26fa4365",
+   "heading": "Determining the SSL/TLS connection status",
+   "relevant": false
+  },
+  {
+   "excerpt": "postgres=> select ssl_cipher(); ssl_cipher -------------------- DHE-RSA-AES256-SHA (1 row)",
+   "hash": "99e052b3410776aca811b15c46e4d6fd",
+   "heading": "Determining the SSL/TLS connection status",
+   "relevant": true
+  },
+  {
+   "hash": "33414179892df22a129b39ab42212a8a",
+   "heading": "Determining the SSL/TLS connection status",
+   "relevant": false
+  },
+  {
+   "hash": "2c7a09e745448d9153e0ce034c827b30",
+   "heading": "Determining the SSL/TLS connection status",
+   "relevant": false
+  },
+  {
+   "hash": "c35b6d1a40939be0c6da782aaf44a364",
+   "heading": "Determining the SSL/TLS connection status",
+   "relevant": false
+  },
+  {
+   "excerpt": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "hash": "20ac9e98caeed486420c38770c70e0b9",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "By using configurable cipher suites, you can have more control over the security of your database c…",
+   "hash": "3472295933e44a442034cdf19f342309",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configurable cipher suites is supported in Aurora PostgreSQL versions 11.8 and higher.",
+   "hash": "dd667dd517f95b3c0a20c823c8e548f0",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "To specify the list of permissible ciphers for encrypting connections, modify the ssl_ciphers clust…",
+   "hash": "349b3864360d74b06a0c7c49d3d17de9",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table shows the allowed ciphers for each Aurora PostgreSQL major version.",
+   "hash": "08c9078dfd5842eb3620cc21a7bd7c9b",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "APG Major Version Allowed Ciphers List",
+   "hash": "36b78448503fb98f986b66b212af3212",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "18",
+   "hash": "4ec9599fc203d176a301536c2e091a19",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_AES_256_GCM_SHA384, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS…",
+   "hash": "7cdcccab548c21e0c05dd74b5ae2174b",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "17",
+   "hash": "4523540f1504cd17100c4835e85b7eef",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES128-SHA, DHE-RSA-AES128-SHA256, DHE-RSA-AES128-GCM-SHA256, DHE-RSA-AES256-SHA, DHE-RSA-A…",
+   "hash": "24fcf207b4bfe2f8c3875af5c0407237",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "16",
+   "hash": "b17ef6d19c7a5b1ee83b907c595526dc",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES128-SHA, DHE-RSA-AES128-SHA256, DHE-RSA-AES128-GCM-SHA256, DHE-RSA-AES256-SHA, DHE-RSA-A…",
+   "hash": "24fcf207b4bfe2f8c3875af5c0407237",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "15",
+   "hash": "e629fa6598d732768f7c726b4b621285",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES128-SHA, DHE-RSA-AES128-SHA256, DHE-RSA-AES128-GCM-SHA256, DHE-RSA-AES256-SHA, DHE-RSA-A…",
+   "hash": "24fcf207b4bfe2f8c3875af5c0407237",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "14",
+   "hash": "8527a891e224136950ff32ca212b45bc",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES128-SHA, DHE-RSA-AES128-SHA256, DHE-RSA-AES128-GCM-SHA256, DHE-RSA-AES256-SHA, DHE-RSA-A…",
+   "hash": "24fcf207b4bfe2f8c3875af5c0407237",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "13",
+   "hash": "3fdba35f04dc8c462986c992bcf87554",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES128-SHA, DHE-RSA-AES128-SHA256, DHE-RSA-AES128-GCM-SHA256, DHE-RSA-AES256-SHA, DHE-RSA-A…",
+   "hash": "24fcf207b4bfe2f8c3875af5c0407237",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "12",
+   "hash": "6b51d431df5d7f141cbececcf79edf3d",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES128-SHA, DHE-RSA-AES128-SHA256, DHE-RSA-AES128-GCM-SHA256, DHE-RSA-AES256-SHA, DHE-RSA-A…",
+   "hash": "24fcf207b4bfe2f8c3875af5c0407237",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "11",
+   "hash": "4fc82b26aecb47d2868c4efbe3581732",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "DHE-RSA-AES128-SHA, DHE-RSA-AES128-SHA256, DHE-RSA-AES128-GCM-SHA256, DHE-RSA-AES256-SHA, DHE-RSA-A…",
+   "hash": "24fcf207b4bfe2f8c3875af5c0407237",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can also use the describe-engine-default-cluster-parameters CLI command to determine which ciph…",
+   "hash": "66681b01317bd5b32a0617d944bfb20c",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "aws rds describe-engine-default-cluster-parameters --db-parameter-group-family aurora-postgresql11…",
+   "hash": "05398380c99321b192cec9e8461b094d",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "The ssl_ciphers parameter defaults to all allowed TLS 1.2 cipher suites. For more information about…",
+   "hash": "dae39dfbe746164e0bcc7f3933165ab1",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "From Aurora PostgreSQL 18.3 onwards, two parameters control which cipher suites the server offers d…",
+   "hash": "b6bb4e18354410175a7705b3f48fc17b",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "Parameter TLS protocol scope Modifiable Available in Allowed Values Default values",
+   "hash": "0e8130fa7e70145bc9b136ce210987bc",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "ssl_ciphers",
+   "hash": "0f72993c1a484b488b7b8bdc69ed3b10",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.2",
+   "hash": "e690339a353eb41764d44b70fdd07272",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "All current Aurora PostgreSQL versions",
+   "hash": "b8f5977c3dbbe90b4f68c8f3547f4d43",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_AES_256_GCM_SHA384, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS…",
+   "hash": "a84c8107e54c5869958532cd357a53bf",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_RSA_WITH_AES_256_GCM_SHA384, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA256,…",
+   "hash": "9d8cdbc882c4725290da8d3af8be871f",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "ssl_tls13_ciphers",
+   "hash": "04ebf081e87398e55a48104a98754001",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS 1.3",
+   "hash": "fa89617542d2f621f92593ef0cb79676",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "Aurora PostgreSQL 18.3 and later",
+   "hash": "4565983bcfadff00f09f163e7d864731",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256, TLS_AES_256_GCM_SHA384",
+   "hash": "528d473e5b433393577cf43975b66a0c",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS_AES_128_GCM_SHA256, TLS_AES_256_GCM_SHA384",
+   "hash": "528d473e5b433393577cf43975b66a0c",
+   "heading": "Configuring cipher suites for connections to Aurora PostgreSQL DB clusters",
+   "relevant": true
+  },
+  {
+   "hash": "1085b311b465e2ed645c32c0e8a18147",
+   "heading": "Upgrading from earlier Aurora PostgreSQL versions",
+   "relevant": false
+  },
+  {
+   "excerpt": "Starting with Aurora PostgreSQL 18.3, TLS 1.3 ciphers are no longer controlled by the ssl_ciphers p…",
+   "hash": "d3d56678c973cd7eab490b269ec5aea0",
+   "heading": "Upgrading from earlier Aurora PostgreSQL versions",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS key-exchange groups in Aurora PostgreSQL",
+   "hash": "a2868e70030b6b933799c723a591dc7b",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "The ssl_groups parameter specifies the named groups to use for TLS key exchange. For more informati…",
+   "hash": "73611a11e5183851abb0b2075c2479c3",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "In Aurora PostgreSQL 18 and later, you can modify the ssl_groups cluster parameter to use specific…",
+   "hash": "f9fc675d74f7fa2aa28eaeb035a1a61b",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following table lists the default and allowlisted custom ssl_groups values by engine major vers…",
+   "hash": "c9ddd7101cdd0722cb844429dcc91265",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "PostgreSQL engine version Default ssl_groups values Allowlisted custom ssl_groups values",
+   "hash": "280af22c292846dc0aa5eac4c3b2d9f6",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "18 prime256v1:X25519",
+   "hash": "cf65db0889f41a9173f1c054f12753ce",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519MLKEM768",
+   "hash": "8047f9b1ae63bc2f52f0f5e61e5c4c15",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "SecP256r1MLKEM768",
+   "hash": "b4ae865e13fa0b972fdaf66cedaf0692",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "X25519",
+   "hash": "da2508c14e0597af040af12819967a87",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "prime256v1",
+   "hash": "ec970efa473aa2fa98f0383ada1a4034",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "secp384r1",
+   "hash": "bab1292f46afdcfc9425b529bf108e58",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "When you configure ssl_groups , keep the following behavior in mind:",
+   "hash": "d6f41e855ab2df70146ac19678383bbb",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "The order of the list sets the server preference. The first group in the list that the client also…",
+   "hash": "eddddba23e6821a991c72b31f8c18aa5",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "ssl_groups applies only to key exchange that uses named groups. For example, ssl_groups is ignored…",
+   "hash": "ec50cdf31498a359560403d261a78a00",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-KEM groups require TLS v1.3. To enforce that they are used, set ssl_min_protocol_version to TLSv…",
+   "hash": "db464dcc9f0b49c09ef4bdfd0ce479d1",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  },
+  {
+   "excerpt": "For more information about modifying parameters and parameter groups, see Modifying parameters in a…",
+   "hash": "675d676d97b5631d24107c1b0af1705e",
+   "heading": "TLS key-exchange groups in Aurora PostgreSQL",
+   "relevant": true
+  }
+ ],
+ "etag": "\"/t9Cc+8SL6hS4CS3dMdLCavvG8s=-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 14:52:59 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.Security.html"
+}

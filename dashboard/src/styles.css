@@ -102,6 +102,12 @@
     color: var(--ink);
     scrollbar-gutter: stable;
   }
+  /* Long names, such as security policies, must wrap on a phone. */
+  p,
+  li,
+  dd {
+    overflow-wrap: anywhere;
+  }
   h1,
   h2,
   h3 {

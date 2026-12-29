@@ -1,0 +1,1727 @@
+{
+ "blocks": [
+  {
+   "hash": "d19f67d0e12ca664b71a42649e066fd9",
+   "heading": "MariaDB on Amazon RDS versions",
+   "relevant": false
+  },
+  {
+   "hash": "434424fa6cefe3fad4aaf057ab158095",
+   "heading": "MariaDB on Amazon RDS versions",
+   "relevant": false
+  },
+  {
+   "hash": "f013aa4b8daf3e2242eafa6c635e1ea3",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "cb362806301af4029a47e3ffc631fbf2",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "2781621d1e723006e2f2346d284ae081",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "eaa8dfe4f1fe226dd0a1b860eaf680a0",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "3db13e451d92d2012c2df69e922ffb56",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "c198ce3f5c9229e877dd49afde39489f",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "d465314452a21429b899016748523c1a",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "cb362806301af4029a47e3ffc631fbf2",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "28f219de15e71ac8d84b4685473d92fd",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "125c41b88488442b8ab51a56565e6500",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "7767c19b3d8a0ad568999c5b99cc6ca7",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "f73065b1c23c149a8a1b6dc678015c03",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "dae6b34d2cce2602509470f053c09822",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "afa241aa28c3f3162913dfb6040dbc8f",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "8b036f47a7fb1e99699f9d1838e72914",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "1c317ec840e8a662efa5c67cd7b1f50b",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "9515635da93770bf7603e36b21778152",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "2781621d1e723006e2f2346d284ae081",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "9a2d1388af2d699407fa14a6d647b385",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "ab0d76459e06982aa33c5c0c3a83cae9",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "7359f3fd2b2c25f5ae0f61b9eeed4d90",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c49c1fd705397d07c8bb830072486cdd",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "09455f2fdabbaa3894cb1f81f7024fa5",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "fafb3bb979ab1b42a4b23295b895104a",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "96f145cd0f012f3173d9634043f99bd5",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "40f62a7dac915ae07deec5f0a4c0b9dc",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "1fa8af7e92736e25428dfe0f8de4ff5a",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "1828829099eb716a2a43db1e1842d9a0",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "990884484fab429238bee559feddb7a4",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c49c1fd705397d07c8bb830072486cdd",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "1e4efd9acbd79c51bafcbc5dd6d92806",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "fafb3bb979ab1b42a4b23295b895104a",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "4b66ed4aac36d1e4eaf4ce8c6962b66e",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "40f62a7dac915ae07deec5f0a4c0b9dc",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "a22351d379809176355da451568dabf8",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "e433e61bc1eafef2d2d3612d32458922",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "dbe4f8752fea5ae92706740f6e04e752",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c4f98c656acbfaa35bdcec268c7423be",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "9405c81df0abe5a13fa35dffe393526a",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "606027d1db71dbb0bbf91b279fa103a5",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "9df434f063f059412af7c8c287b84d44",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c49c1fd705397d07c8bb830072486cdd",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "451104a45255362160f1ad9291be9276",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "fafb3bb979ab1b42a4b23295b895104a",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "108015cad2044b76b9785bdc243f746a",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "40f62a7dac915ae07deec5f0a4c0b9dc",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "823594dfb75c6bf3cee8a96ea95d9020",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "e433e61bc1eafef2d2d3612d32458922",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "7821daac2acc683f70462489ee6351cf",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c4f98c656acbfaa35bdcec268c7423be",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "33f7ee5a815248542de11bb5f2d5672f",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "b95ff52fce98520eda1725e14625e9ae",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "6afc20d6d4b3f324fc16c3e7730d5a66",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "a2c290405024fd389b5ed48a3e0716f2",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c49c1fd705397d07c8bb830072486cdd",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "3e46ce0a6d74ce08e0c77282671f303b",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "fafb3bb979ab1b42a4b23295b895104a",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "3db811092396709e0cecebca5af07f1f",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "790efa5085bd47fe180a78967e81bb3b",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "40f62a7dac915ae07deec5f0a4c0b9dc",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "116d2da5eae6c98eb7dffa92b6fad193",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "8ac077bacfb7ba4e01b1b1a86b0c3cb4",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "e433e61bc1eafef2d2d3612d32458922",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "92d13f05757054657ed024ddf2f355cc",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c4f98c656acbfaa35bdcec268c7423be",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "9e424600710874008c206fbe058c5562",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "bcceda49944629766926440155c31097",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "ff9348a71af24f4c34eded888c386ecb",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "bc7dc9e9bc0b13d838685c605eeb3dc4",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "8a3d97c4e842c1f8467cf5eb636a3770",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "e1679c0e3b074d30af53aa7f95eab232",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c25f203249b3b8ae25c121fcb3dec744",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c49c1fd705397d07c8bb830072486cdd",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "e0cd780b923dcadb6b2d1cf6f5123db6",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "3859760d3ca04a7105bdcc701dad2d89",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "245b93b5940b8dc9798cd612fea8c6b5",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "b0c98482891c01d944c7ab9374f11d14",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "ea1ace7a846a3c31a2cf43fb0addd467",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "ab9b021b8eaad835fad19518ee3a16e0",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "ea1ace7a846a3c31a2cf43fb0addd467",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "dd942e9c947014966660099f806b6935",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "ea1ace7a846a3c31a2cf43fb0addd467",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "a5242200ce32b6b596408aef22288811",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c49c1fd705397d07c8bb830072486cdd",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "5148eb64fc958a7f8d4fb8ad01358eb7",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "83c687b26de4ad74488c82b5544a7aa4",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "614b991ffebc3698558881b26bb70f11",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "83c687b26de4ad74488c82b5544a7aa4",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "010f5dc00194302d0fa3a68fb2bf61d8",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "8689db10a53b3cd6ca4b9f48c1c3e5c8",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "fe435044b00e81e623b48bc3a1cc3b5d",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "5142f56a296c3c075689ea1535c8833e",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "72eaebf51da5b03f8881a9fc36359bdf",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "6793ec68119bc6ca616b093e3c1c99ed",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "468eac98fee7bb319c73086f03afc4fa",
+   "heading": "Supported MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "49ca3f4d2496a0c3be7702c6bb22394f",
+   "heading": "MariaDB minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "1c317ec840e8a662efa5c67cd7b1f50b",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "ff967c5a4cd7d53c08c40faed5ba7752",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "6c5f9ca533f9fdfc839fde8d7e04bb6e",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "ad47b8d379567f66ef1fa6088fd8c691",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "61dd1b2ad98b8344a10fcb950c88570b",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "a905325c5384430433b4cf98ed767eab",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "003386719ebe816ba776b77a8c9dfd1e",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "4a8c03066f2db2bdd008b281107e5c27",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "c54f13ac08a19b82d03f91a31f598b7c",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "2d56d91f92094ffd9696d4264b5443b9",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "3327cdb9c0d423add644a137f082d37b",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "39cb110d3636b245fb1d90f82e67e4c6",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "00f80bca4d8f56b0c3cf14261f4173d9",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "3a9a2f6ba6fc22dbf1b61b95f5141830",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "5c5db4688a1d432b016611fa660b4608",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "a9577abb8909c9182ec3b05e8d9f0485",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "c60a4e70fb18bc9b74cd686cd8de271b",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "d7e91d488a0191919e7b003095822cda",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "ea18b3dac76d835854561daf2d071b24",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "ff3fb63b9865da84d18e0a59448ace33",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "ca3a82e7074dafa0a17cf26472502774",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "2227f15778cc434207c14b640aca46f4",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "77fac52f42188780d116bb00e1bb1db3",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "19202acbf370170e5c6bed2250197dc8",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "bb417466fc393cfa23917d9ab4ed8975",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "5b86c99d915cbb39683f5b7549df520b",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "5ca1e5dbbf555fb267ae53402af7dd90",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "45ecccc0c38d1b7ae4146dc5f0cb1c14",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "a43ff4c5ab4cb7dcc4f30fd86a988d11",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "bc2405500f948fa8434120e133714b9c",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "e0992ca12d29100cc74dc39d462fde88",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "8a92a7311f8bbe0645e5e4cc28210196",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "5e748cfefae30e87b3f996c0e374c11a",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "d321940176648beec540fd98c72ba0ab",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "271e35ca180a4eeb5ce37a4f812a50c8",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "913139ae9e953bbcdd802a234f3cc931",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "0be28b1139a54126c4087f6d23249471",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "46ed2fbb8921379ccc8dea45869b2afa",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "c0332ca5bd4dcf4ed78c2311a812953d",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "ff967c5a4cd7d53c08c40faed5ba7752",
+   "heading": "MariaDB version 12.3.4",
+   "relevant": false
+  },
+  {
+   "hash": "3d7ef1c9f58a379d05ed1b84ccc0a3b2",
+   "heading": "MariaDB version 12.3.4",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 12.3.4",
+   "relevant": false
+  },
+  {
+   "hash": "508cd3eeea0b19602f1aaed62e0d298f",
+   "heading": "MariaDB version 12.3.4",
+   "relevant": false
+  },
+  {
+   "hash": "da1affc9c76ea57367486c08f17a8b56",
+   "heading": "MariaDB version 12.3.4",
+   "relevant": false
+  },
+  {
+   "hash": "6c5f9ca533f9fdfc839fde8d7e04bb6e",
+   "heading": "MariaDB version 12.3.3",
+   "relevant": false
+  },
+  {
+   "hash": "7eb3abf59fcb8ca8cca2802d1d426efb",
+   "heading": "MariaDB version 12.3.3",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 12.3.3",
+   "relevant": false
+  },
+  {
+   "hash": "f57e36669d016257b59b9a9319d18904",
+   "heading": "MariaDB version 12.3.3",
+   "relevant": false
+  },
+  {
+   "excerpt": "Added support for post-quantum hybrid key exchange ( X25519MLKEM768 and SecP256r1MLKEM768 ) for TLS…",
+   "hash": "fe997100da28f9389467094d2d31a934",
+   "heading": "MariaDB version 12.3.3",
+   "relevant": true
+  },
+  {
+   "hash": "ad47b8d379567f66ef1fa6088fd8c691",
+   "heading": "MariaDB version 12.3.2",
+   "relevant": false
+  },
+  {
+   "hash": "45dde4d73c9f7652c9c3dee2d4b072a8",
+   "heading": "MariaDB version 12.3.2",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 12.3.2",
+   "relevant": false
+  },
+  {
+   "hash": "2ff2de298d9a3f5867b2afa9152b4c74",
+   "heading": "MariaDB version 12.3.2",
+   "relevant": false
+  },
+  {
+   "hash": "8b6767450071a6543d32dd9478defff3",
+   "heading": "MariaDB version 12.3.2",
+   "relevant": false
+  },
+  {
+   "hash": "61dd1b2ad98b8344a10fcb950c88570b",
+   "heading": "MariaDB version 11.8.10",
+   "relevant": false
+  },
+  {
+   "hash": "bb0b0ef49c487c18c960183225ed7d0c",
+   "heading": "MariaDB version 11.8.10",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 11.8.10",
+   "relevant": false
+  },
+  {
+   "hash": "508cd3eeea0b19602f1aaed62e0d298f",
+   "heading": "MariaDB version 11.8.10",
+   "relevant": false
+  },
+  {
+   "hash": "da1affc9c76ea57367486c08f17a8b56",
+   "heading": "MariaDB version 11.8.10",
+   "relevant": false
+  },
+  {
+   "hash": "a905325c5384430433b4cf98ed767eab",
+   "heading": "MariaDB version 11.8.9",
+   "relevant": false
+  },
+  {
+   "hash": "3a98ec9e546c687b7aa14e9008221d6f",
+   "heading": "MariaDB version 11.8.9",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 11.8.9",
+   "relevant": false
+  },
+  {
+   "hash": "f57e36669d016257b59b9a9319d18904",
+   "heading": "MariaDB version 11.8.9",
+   "relevant": false
+  },
+  {
+   "excerpt": "Added support for post-quantum hybrid key exchange ( X25519MLKEM768 and SecP256r1MLKEM768 ) for TLS…",
+   "hash": "fe997100da28f9389467094d2d31a934",
+   "heading": "MariaDB version 11.8.9",
+   "relevant": true
+  },
+  {
+   "hash": "003386719ebe816ba776b77a8c9dfd1e",
+   "heading": "MariaDB version 11.8.8",
+   "relevant": false
+  },
+  {
+   "hash": "166ea6ef111bc92fd78746ca2c41619d",
+   "heading": "MariaDB version 11.8.8",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 11.8.8",
+   "relevant": false
+  },
+  {
+   "hash": "32aaa57a8bbe6f71f2f1e29154cbb345",
+   "heading": "MariaDB version 11.8.8",
+   "relevant": false
+  },
+  {
+   "hash": "4a8c03066f2db2bdd008b281107e5c27",
+   "heading": "MariaDB version 11.8.6",
+   "relevant": false
+  },
+  {
+   "hash": "7d730b83cf99900aa2411fa3b3e21a10",
+   "heading": "MariaDB version 11.8.6",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 11.8.6",
+   "relevant": false
+  },
+  {
+   "hash": "a14ce7c038f8bb5108905da8ce2ca8ac",
+   "heading": "MariaDB version 11.8.6",
+   "relevant": false
+  },
+  {
+   "hash": "f95de41ad0c220914d2eb55a6e3ad1d9",
+   "heading": "MariaDB version 11.8.6",
+   "relevant": false
+  },
+  {
+   "hash": "c54f13ac08a19b82d03f91a31f598b7c",
+   "heading": "MariaDB version 11.8.5",
+   "relevant": false
+  },
+  {
+   "hash": "747290addf322569f22611f7f9aa737c",
+   "heading": "MariaDB version 11.8.5",
+   "relevant": false
+  },
+  {
+   "hash": "2d56d91f92094ffd9696d4264b5443b9",
+   "heading": "MariaDB version 11.8.3",
+   "relevant": false
+  },
+  {
+   "hash": "35e39347324e716012d2aa571fd1945c",
+   "heading": "MariaDB version 11.8.3",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 11.8.3",
+   "relevant": false
+  },
+  {
+   "hash": "9e834e212000eb31c2f19fc5ea9ad875",
+   "heading": "MariaDB version 11.8.3",
+   "relevant": false
+  },
+  {
+   "hash": "3327cdb9c0d423add644a137f082d37b",
+   "heading": "MariaDB version 11.4.14",
+   "relevant": false
+  },
+  {
+   "hash": "1003433761b3e4ff18e01cf7343adaae",
+   "heading": "MariaDB version 11.4.14",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 11.4.14",
+   "relevant": false
+  },
+  {
+   "hash": "508cd3eeea0b19602f1aaed62e0d298f",
+   "heading": "MariaDB version 11.4.14",
+   "relevant": false
+  },
+  {
+   "hash": "da1affc9c76ea57367486c08f17a8b56",
+   "heading": "MariaDB version 11.4.14",
+   "relevant": false
+  },
+  {
+   "hash": "39cb110d3636b245fb1d90f82e67e4c6",
+   "heading": "MariaDB version 11.4.13",
+   "relevant": false
+  },
+  {
+   "hash": "29d0b3fed3e525754ebb007ce46af833",
+   "heading": "MariaDB version 11.4.13",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 11.4.13",
+   "relevant": false
+  },
+  {
+   "hash": "f57e36669d016257b59b9a9319d18904",
+   "heading": "MariaDB version 11.4.13",
+   "relevant": false
+  },
+  {
+   "excerpt": "Added support for post-quantum hybrid key exchange ( X25519MLKEM768 and SecP256r1MLKEM768 ) for TLS…",
+   "hash": "fe997100da28f9389467094d2d31a934",
+   "heading": "MariaDB version 11.4.13",
+   "relevant": true
+  },
+  {
+   "hash": "00f80bca4d8f56b0c3cf14261f4173d9",
+   "heading": "MariaDB version 11.4.12",
+   "relevant": false
+  },
+  {
+   "hash": "686d9799fde1937856101cc9358225df",
+   "heading": "MariaDB version 11.4.12",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 11.4.12",
+   "relevant": false
+  },
+  {
+   "hash": "32aaa57a8bbe6f71f2f1e29154cbb345",
+   "heading": "MariaDB version 11.4.12",
+   "relevant": false
+  },
+  {
+   "hash": "3a9a2f6ba6fc22dbf1b61b95f5141830",
+   "heading": "MariaDB version 11.4.10",
+   "relevant": false
+  },
+  {
+   "hash": "2f67d5d53d45b312399e6a5e923653c1",
+   "heading": "MariaDB version 11.4.10",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 11.4.10",
+   "relevant": false
+  },
+  {
+   "hash": "a14ce7c038f8bb5108905da8ce2ca8ac",
+   "heading": "MariaDB version 11.4.10",
+   "relevant": false
+  },
+  {
+   "hash": "f95de41ad0c220914d2eb55a6e3ad1d9",
+   "heading": "MariaDB version 11.4.10",
+   "relevant": false
+  },
+  {
+   "hash": "5c5db4688a1d432b016611fa660b4608",
+   "heading": "MariaDB version 11.4.9",
+   "relevant": false
+  },
+  {
+   "hash": "91a3bb524a6ce048fe69abf7f4d6c9b5",
+   "heading": "MariaDB version 11.4.9",
+   "relevant": false
+  },
+  {
+   "hash": "a9577abb8909c9182ec3b05e8d9f0485",
+   "heading": "MariaDB version 11.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "37c1952a2631ee1ef6bbcef05a60a8d3",
+   "heading": "MariaDB version 11.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "c60a4e70fb18bc9b74cd686cd8de271b",
+   "heading": "MariaDB version 11.4.7",
+   "relevant": false
+  },
+  {
+   "hash": "1fc0dc82c579a4a8f8f36864e54bc5cf",
+   "heading": "MariaDB version 11.4.7",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 11.4.7",
+   "relevant": false
+  },
+  {
+   "hash": "540c08ed4358fd12736f80b3f5f19c8a",
+   "heading": "MariaDB version 11.4.7",
+   "relevant": false
+  },
+  {
+   "hash": "d7e91d488a0191919e7b003095822cda",
+   "heading": "MariaDB version 11.4.5",
+   "relevant": false
+  },
+  {
+   "hash": "9a49edbf2a09e6eb25507b911a85fceb",
+   "heading": "MariaDB version 11.4.5",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 11.4.5",
+   "relevant": false
+  },
+  {
+   "hash": "466a1c78bcbae4339e474106fdcec79d",
+   "heading": "MariaDB version 11.4.5",
+   "relevant": false
+  },
+  {
+   "hash": "ea18b3dac76d835854561daf2d071b24",
+   "heading": "MariaDB version 11.4.4",
+   "relevant": false
+  },
+  {
+   "hash": "f23c5fba03f109bc5d6c75d3b6184d18",
+   "heading": "MariaDB version 11.4.4",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 11.4.4",
+   "relevant": false
+  },
+  {
+   "hash": "76c8e34cbaa9fd1c180d221838252bfe",
+   "heading": "MariaDB version 11.4.4",
+   "relevant": false
+  },
+  {
+   "hash": "ff3fb63b9865da84d18e0a59448ace33",
+   "heading": "MariaDB version 10.11.20",
+   "relevant": false
+  },
+  {
+   "hash": "6173e8e0f151c462934a476d9dc2ea70",
+   "heading": "MariaDB version 10.11.20",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.11.20",
+   "relevant": false
+  },
+  {
+   "hash": "508cd3eeea0b19602f1aaed62e0d298f",
+   "heading": "MariaDB version 10.11.20",
+   "relevant": false
+  },
+  {
+   "hash": "da1affc9c76ea57367486c08f17a8b56",
+   "heading": "MariaDB version 10.11.20",
+   "relevant": false
+  },
+  {
+   "hash": "ca3a82e7074dafa0a17cf26472502774",
+   "heading": "MariaDB version 10.11.19",
+   "relevant": false
+  },
+  {
+   "hash": "a32f4d680614e7c7449413a9bbee09f8",
+   "heading": "MariaDB version 10.11.19",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.11.19",
+   "relevant": false
+  },
+  {
+   "hash": "f57e36669d016257b59b9a9319d18904",
+   "heading": "MariaDB version 10.11.19",
+   "relevant": false
+  },
+  {
+   "hash": "2227f15778cc434207c14b640aca46f4",
+   "heading": "MariaDB version 10.11.18",
+   "relevant": false
+  },
+  {
+   "hash": "4829c2df792e9c850e47933bf01c3e2e",
+   "heading": "MariaDB version 10.11.18",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.11.18",
+   "relevant": false
+  },
+  {
+   "hash": "32aaa57a8bbe6f71f2f1e29154cbb345",
+   "heading": "MariaDB version 10.11.18",
+   "relevant": false
+  },
+  {
+   "hash": "77fac52f42188780d116bb00e1bb1db3",
+   "heading": "MariaDB version 10.11.16",
+   "relevant": false
+  },
+  {
+   "hash": "302ed52b78c299f991c80affba7d0d0c",
+   "heading": "MariaDB version 10.11.16",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.11.16",
+   "relevant": false
+  },
+  {
+   "hash": "a14ce7c038f8bb5108905da8ce2ca8ac",
+   "heading": "MariaDB version 10.11.16",
+   "relevant": false
+  },
+  {
+   "hash": "f95de41ad0c220914d2eb55a6e3ad1d9",
+   "heading": "MariaDB version 10.11.16",
+   "relevant": false
+  },
+  {
+   "hash": "19202acbf370170e5c6bed2250197dc8",
+   "heading": "MariaDB version 10.11.15",
+   "relevant": false
+  },
+  {
+   "hash": "837ebfe27e3ba73e3606fb69674aeec5",
+   "heading": "MariaDB version 10.11.15",
+   "relevant": false
+  },
+  {
+   "hash": "bb417466fc393cfa23917d9ab4ed8975",
+   "heading": "MariaDB version 10.11.14",
+   "relevant": false
+  },
+  {
+   "hash": "9f185e516a3def35a6d4e10e8e95587e",
+   "heading": "MariaDB version 10.11.14",
+   "relevant": false
+  },
+  {
+   "hash": "5b86c99d915cbb39683f5b7549df520b",
+   "heading": "MariaDB version 10.11.13",
+   "relevant": false
+  },
+  {
+   "hash": "2617be63ba644594c4cfab4e2957864a",
+   "heading": "MariaDB version 10.11.13",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.11.13",
+   "relevant": false
+  },
+  {
+   "hash": "540c08ed4358fd12736f80b3f5f19c8a",
+   "heading": "MariaDB version 10.11.13",
+   "relevant": false
+  },
+  {
+   "hash": "5ca1e5dbbf555fb267ae53402af7dd90",
+   "heading": "MariaDB version 10.11.11",
+   "relevant": false
+  },
+  {
+   "hash": "e213c3dd402c2e6a3f3381898ec6a4e6",
+   "heading": "MariaDB version 10.11.11",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.11.11",
+   "relevant": false
+  },
+  {
+   "hash": "466a1c78bcbae4339e474106fdcec79d",
+   "heading": "MariaDB version 10.11.11",
+   "relevant": false
+  },
+  {
+   "hash": "45ecccc0c38d1b7ae4146dc5f0cb1c14",
+   "heading": "MariaDB version 10.11.10",
+   "relevant": false
+  },
+  {
+   "hash": "0a33d3b5e902394a2397faac3da2bb75",
+   "heading": "MariaDB version 10.11.10",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.11.10",
+   "relevant": false
+  },
+  {
+   "hash": "76c8e34cbaa9fd1c180d221838252bfe",
+   "heading": "MariaDB version 10.11.10",
+   "relevant": false
+  },
+  {
+   "hash": "a43ff4c5ab4cb7dcc4f30fd86a988d11",
+   "heading": "MariaDB version 10.6.28",
+   "relevant": false
+  },
+  {
+   "hash": "744310cb16fbdeeaa4558d8b0eb3c4f5",
+   "heading": "MariaDB version 10.6.28",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.6.28",
+   "relevant": false
+  },
+  {
+   "hash": "f57e36669d016257b59b9a9319d18904",
+   "heading": "MariaDB version 10.6.28",
+   "relevant": false
+  },
+  {
+   "hash": "bc2405500f948fa8434120e133714b9c",
+   "heading": "MariaDB version 10.6.27",
+   "relevant": false
+  },
+  {
+   "hash": "0eb4dbaf561fbfc8473debf82d1d9c0e",
+   "heading": "MariaDB version 10.6.27",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.6.27",
+   "relevant": false
+  },
+  {
+   "hash": "32aaa57a8bbe6f71f2f1e29154cbb345",
+   "heading": "MariaDB version 10.6.27",
+   "relevant": false
+  },
+  {
+   "hash": "e0992ca12d29100cc74dc39d462fde88",
+   "heading": "MariaDB version 10.6.25",
+   "relevant": false
+  },
+  {
+   "hash": "f587ba0ad24897368124b707d7e2ef68",
+   "heading": "MariaDB version 10.6.25",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.6.25",
+   "relevant": false
+  },
+  {
+   "hash": "a14ce7c038f8bb5108905da8ce2ca8ac",
+   "heading": "MariaDB version 10.6.25",
+   "relevant": false
+  },
+  {
+   "hash": "f95de41ad0c220914d2eb55a6e3ad1d9",
+   "heading": "MariaDB version 10.6.25",
+   "relevant": false
+  },
+  {
+   "hash": "8a92a7311f8bbe0645e5e4cc28210196",
+   "heading": "MariaDB version 10.6.24",
+   "relevant": false
+  },
+  {
+   "hash": "f840e430265f9422b7feb7ab97d08829",
+   "heading": "MariaDB version 10.6.24",
+   "relevant": false
+  },
+  {
+   "hash": "5e748cfefae30e87b3f996c0e374c11a",
+   "heading": "MariaDB version 10.6.23",
+   "relevant": false
+  },
+  {
+   "hash": "bbab82ad333df3f0f4cf764e443d23b4",
+   "heading": "MariaDB version 10.6.23",
+   "relevant": false
+  },
+  {
+   "hash": "d321940176648beec540fd98c72ba0ab",
+   "heading": "MariaDB version 10.6.22",
+   "relevant": false
+  },
+  {
+   "hash": "192163ecef4b094127eb19efa40f3801",
+   "heading": "MariaDB version 10.6.22",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.6.22",
+   "relevant": false
+  },
+  {
+   "hash": "540c08ed4358fd12736f80b3f5f19c8a",
+   "heading": "MariaDB version 10.6.22",
+   "relevant": false
+  },
+  {
+   "hash": "271e35ca180a4eeb5ce37a4f812a50c8",
+   "heading": "MariaDB version 10.6.21",
+   "relevant": false
+  },
+  {
+   "hash": "e1ab4124c17aee31e48c9a51bc9d4e3f",
+   "heading": "MariaDB version 10.6.21",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.6.21",
+   "relevant": false
+  },
+  {
+   "hash": "466a1c78bcbae4339e474106fdcec79d",
+   "heading": "MariaDB version 10.6.21",
+   "relevant": false
+  },
+  {
+   "hash": "913139ae9e953bbcdd802a234f3cc931",
+   "heading": "MariaDB version 10.6.20",
+   "relevant": false
+  },
+  {
+   "hash": "68ef77c13a8e713e0fe5d5ec81d79d7c",
+   "heading": "MariaDB version 10.6.20",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.6.20",
+   "relevant": false
+  },
+  {
+   "hash": "76c8e34cbaa9fd1c180d221838252bfe",
+   "heading": "MariaDB version 10.6.20",
+   "relevant": false
+  },
+  {
+   "hash": "0be28b1139a54126c4087f6d23249471",
+   "heading": "MariaDB version 10.5.29",
+   "relevant": false
+  },
+  {
+   "hash": "abe2bb0f1fa3573b232f6def21278946",
+   "heading": "MariaDB version 10.5.29",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.5.29",
+   "relevant": false
+  },
+  {
+   "hash": "540c08ed4358fd12736f80b3f5f19c8a",
+   "heading": "MariaDB version 10.5.29",
+   "relevant": false
+  },
+  {
+   "hash": "46ed2fbb8921379ccc8dea45869b2afa",
+   "heading": "MariaDB version 10.5.28",
+   "relevant": false
+  },
+  {
+   "hash": "03ceb7ab9c13f90a70ee20c105b436e2",
+   "heading": "MariaDB version 10.5.28",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.5.28",
+   "relevant": false
+  },
+  {
+   "hash": "466a1c78bcbae4339e474106fdcec79d",
+   "heading": "MariaDB version 10.5.28",
+   "relevant": false
+  },
+  {
+   "hash": "c0332ca5bd4dcf4ed78c2311a812953d",
+   "heading": "MariaDB version 10.5.27",
+   "relevant": false
+  },
+  {
+   "hash": "9ffee36f33d1b98f37404419353c72db",
+   "heading": "MariaDB version 10.5.27",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MariaDB version 10.5.27",
+   "relevant": false
+  },
+  {
+   "hash": "76c8e34cbaa9fd1c180d221838252bfe",
+   "heading": "MariaDB version 10.5.27",
+   "relevant": false
+  },
+  {
+   "hash": "eaa8dfe4f1fe226dd0a1b860eaf680a0",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "dfc619f9fe364c605e8d7027c0356f2a",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "ab0d76459e06982aa33c5c0c3a83cae9",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "44b632a3d89f06aaffad59b5469504f1",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "433bb5847591a542af591169b59bd58f",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c721f46b9d9a7526e6d3aebc779a0864",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "0a946cd3ce03281ec431de2bba3a749c",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "0a946cd3ce03281ec431de2bba3a749c",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c5fe0eaff46da9c50f0ac6cc5f4be0d4",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "746c58660ad180872f8d4c2543941981",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "746c58660ad180872f8d4c2543941981",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "791a8ab28d577a8a92933054317847f2",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "0bbe242e45dddcc0098a2def065e0372",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "0bbe242e45dddcc0098a2def065e0372",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "ac20b2a96fde25887f4c0b57298d1714",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "5ac76c35f1aaf525a01a717ce3c27ff2",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "616cc72ae80a8a55173afd91e2d5454c",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "f5a60badd841e9c33b097c7a4987a70e",
+   "heading": "Supported MariaDB major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "3db13e451d92d2012c2df69e922ffb56",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "2eaeba72551b55e62776b9aa0bbbb6d9",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "158d6d47d0b220837d2d7da01d696ec0",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "cd0393ee0673fa73bfac3bb9bd62e590",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "99f80104e2ee24cccd1964629447b69d",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "4b58857d4240a9de59d3b7bb1e7007e8",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "9ebd1044d7f2b73cde6e83a09a5193ca",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "8ba18972f587cbd822e3208d9b2c98f2",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "798a021ca148a43d91ee4eaeac41e4a5",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "056eb2cbfe0a7b28b7310a290b91af26",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "78dc63633453d4fe87a87bdfa39b7e07",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "e8a1f0d024442fd637740e007deba3a0",
+   "heading": "Features not supported in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "55327ce6a9dd56bb17c34fdebbe13eaa",
+   "heading": "Features not supported in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "5fa8f8a51d59acedd5e5c75981204e13",
+   "heading": "Features not supported in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "301a6fb41d079d8f634849e29cf89ae8",
+   "heading": "Features not supported in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "280569107b1b1e8ca5dd33d85078d8fd",
+   "heading": "Features not supported in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "9fcd9f7c03cf3dbe6f4dd504e40aceec",
+   "heading": "Creating a new DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "ec9ca82cf48b9b5404cfb02e167eb8ba",
+   "heading": "Creating a new DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "0fc6a65f8a5bb1841d34d1d724beb7e3",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "453a20a7c1df02c078cedcb2f3c790dc",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "9dff53e54a8d26ea0b8c01886a26c691",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "b871a0f309ce714a4285440a358cf303",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "5b69a7bc5665ad3e07b9d013dd748454",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "d18ed94654b92bc26fd14428ba6bead0",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "85a88e7ba8127e030ddebf257d9f33b8",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "d0dd092ccd16b1190f900691522c41a8",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "24338976ae548073494324bf5ed67d15",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "1c31c04786d238ff080ea1df48553da6",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "d0dd092ccd16b1190f900691522c41a8",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "7f1d4df04e3cb21e0f021804906eb446",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "c198ce3f5c9229e877dd49afde39489f",
+   "heading": "MariaDB version 12.3.1 in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "2ce845cda636e5613ac781f75d3d5adf",
+   "heading": "MariaDB version 12.3.1 in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "f76b2e4ac5fe08afe0ef0c874bd3da05",
+   "heading": "MariaDB version 12.3.1 in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "d465314452a21429b899016748523c1a",
+   "heading": "Deprecated versions for Amazon RDS for MariaDB",
+   "relevant": false
+  },
+  {
+   "hash": "12950cd285f1515180ac15669baebbab",
+   "heading": "Deprecated versions for Amazon RDS for MariaDB",
+   "relevant": false
+  },
+  {
+   "hash": "e73903030aa6a5de8f59fd2bfa1668dd",
+   "heading": "Deprecated versions for Amazon RDS for MariaDB",
+   "relevant": false
+  }
+ ],
+ "etag": "\"+p7RE8IfE7Z82COo+4Qu6s2diE0=-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 14:53:31 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MariaDB.Concepts.VersionMgmt.html"
+}

@@ -17,16 +17,16 @@ Number of records, by category and provider:
 
 | Category | Akamai | AWS | Cloudflare | Fastly | Google Cloud | IBM Cloud | Azure | Oracle Cloud | Palo Alto Networks |
 |---|---|---|---|---|---|---|---|---|---|
-| Networking | 1 | 3 | 3 | 1 | 2 | 0 | 3 | 0 | 1 |
+| Networking | 1 | 5 | 3 | 1 | 2 | 0 | 3 | 0 | 1 |
 | Compute | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | Containers | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
-| Storage | 0 | 1 | 0 | 0 | 1 | 0 | 1 | 0 | 0 |
-| Databases | 0 | 1 | 0 | 0 | 1 | 0 | 2 | 1 | 0 |
-| Security | 0 | 1 | 1 | 0 | 1 | 1 | 1 | 0 | 0 |
+| Storage | 0 | 2 | 0 | 0 | 1 | 0 | 1 | 0 | 0 |
+| Databases | 0 | 2 | 0 | 0 | 1 | 0 | 2 | 1 | 0 |
+| Security | 0 | 2 | 1 | 0 | 1 | 1 | 1 | 0 | 0 |
 
 A zero means only that there is no record. It says nothing about the provider.
 
-API management, messaging and identity have no category yet. Add one when its first record is ready, because it changes the schema.
+Messaging and identity have no category yet. API gateways are under networking. Add one when its first record is ready, because it changes the schema.
 
 ## Candidate services
 
@@ -46,10 +46,8 @@ These pages were read on December 29, 2026. "PQC on the page" says only whether 
 
 | Service | Page read | PQC on the page | To settle first |
 |---|---|---|---|
-| Amazon API Gateway | [Supported security policies](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-security-policies-list.html) | Yes | Which endpoint types and API types can use each policy, and what is the default? |
 | AWS Certificate Manager | [Data protection](https://docs.aws.amazon.com/acm/latest/userguide/data-protection.html)<br>[Certificate characteristics](https://docs.aws.amazon.com/acm/latest/userguide/acm-certificate-characteristics.html) | No<br>No | Certificates are about authentication, so this needs a signature capability, not a key exchange one. |
 | Amazon EKS | [Infrastructure security](https://docs.aws.amazon.com/eks/latest/userguide/infrastructure-security.html)<br>[Cluster API server endpoint](https://docs.aws.amazon.com/eks/latest/userguide/cluster-endpoint.html) | No<br>No | The API server and workload ingress are separate connections. |
-| AWS Secrets Manager | [Data protection](https://docs.aws.amazon.com/secretsmanager/latest/userguide/data-protection.html) | Yes | Which clients offer hybrid key exchange, and is it on by default? |
 
 ### Google Cloud
 
@@ -79,7 +77,7 @@ These pages were read on December 29, 2026. "PQC on the page" says only whether 
 | OCI Load Balancer | [Cipher suites](https://docs.oracle.com/en-us/iaas/Content/Balance/Tasks/managingciphersuites.htm) | No | Is there a page about key exchange groups? |
 | OCI Site-to-Site VPN | [Supported IPSec parameters](https://docs.oracle.com/en-us/iaas/Content/Network/Reference/supportedIPsecparams.htm) | No | Is there a page about additional key exchanges in IKEv2? |
 
-Start with services whose own pages mention PQC, because a record can then cite direct evidence: Amazon API Gateway, AWS Secrets Manager, Cloudflare Access and Cloudflare R2.
+Start with services whose own pages mention PQC, because a record can then cite direct evidence: Cloudflare Access and Cloudflare R2.
 
 To add one, follow [Add a service](contributing.md#add-a-service). Read the pages again on the day you write the record.
 

@@ -1,0 +1,3180 @@
+{
+ "blocks": [
+  {
+   "hash": "c10f4fae8bce4d44fc258d97aa72324c",
+   "heading": "MySQL on Amazon RDS versions",
+   "relevant": false
+  },
+  {
+   "hash": "117b55c415df2140c99a88dc0ae6cdfa",
+   "heading": "MySQL on Amazon RDS versions",
+   "relevant": false
+  },
+  {
+   "hash": "f013aa4b8daf3e2242eafa6c635e1ea3",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "cb362806301af4029a47e3ffc631fbf2",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "9e04f76a7417e478e5f4d64d292c4d12",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "ace27cdd4e3250cda327305b2a687f77",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "b3f27b8747ef8fbcb13e41d4797e0c61",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "3db13e451d92d2012c2df69e922ffb56",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "73527b09ed28456633aa872a2df7a4f6",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "0e1eb585ded5b16830abe19a98bc82b2",
+   "heading": "Topics",
+   "relevant": false
+  },
+  {
+   "hash": "cb362806301af4029a47e3ffc631fbf2",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "8b4bcc043d270ae5a46d6709ec9bb103",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "059da9b22c23821bbe1011f5eefa1725",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "7767c19b3d8a0ad568999c5b99cc6ca7",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "7b1088aef186c3b5b755bfed5d08e476",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "dae6b34d2cce2602509470f053c09822",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "afa241aa28c3f3162913dfb6040dbc8f",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "7e58ba7c96a7c63c90ff1683e5017d50",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "1c317ec840e8a662efa5c67cd7b1f50b",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "9515635da93770bf7603e36b21778152",
+   "heading": "Version currency timelines",
+   "relevant": false
+  },
+  {
+   "hash": "9e04f76a7417e478e5f4d64d292c4d12",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "98abab59cd9bc314e0d8e82665e96102",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "6a1408633afb15d3ad8311738360470c",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "e027c4c6e456b6e47d9e9003514be6bf",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "864ad612c0ed4f429ad56ada035287ea",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "af5fab699578534dc160f4d3ab4cb578",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "a7a8869747b60c17532fcbf2b550bbd3",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "864ad612c0ed4f429ad56ada035287ea",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "5f7b8936ceb7411180062f7e844f577e",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "8f0018d906667b0f58c5da739c4ddabb",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "73e7706c3eaacf255ddfcaa953bee962",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "5310dc1f1df50f0bad50e531df4f1682",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "e051e8e02f3dc34ffbbcdc78bec04834",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c1109d28a9d9eea347de4cba4e06155d",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "98602846d098b7c65d6a098d844aa2a4",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "13ecb786695a5931348d2a4dff3cfeea",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "f50a4b6d44059ca7077223013783c0ec",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "6c5f5a170cba9182a34d18fcb820d966",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "864ad612c0ed4f429ad56ada035287ea",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "489222f2107714b02b21da68150dd2ef",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "2b23d4973db3922d91a47a7b035c5faa",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "d43c8f727414d910b4f3d698e93a9144",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "fc794b5caa9076ad1827e9ddb7bb0e41",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "26976e15be9dfdba6009dd55d2a96161",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c044ffed47e66274dd8bccaab0910213",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "ef077363a76a360245d8cbeb46ed3e4b",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "cdc01ed73735b3e5a2662e3fc33b02c9",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "d8319b888699f44e16f9477b7957a819",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "90db1258f0b9222f1e39f6881693beae",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "304345e9fde62d3d2358d4e116262e81",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "81138ea68f5271794a3ad236199fcb59",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "0929b79b22bf1575597ff7982006dc8b",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "010adbf296996ee7d51ceea0ffb34f9c",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "26976e15be9dfdba6009dd55d2a96161",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c044ffed47e66274dd8bccaab0910213",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "ba4e3b4d946b3654020f7dcda155e84a",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "a17f2714ce1ca024588293eeb1db44a3",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "d2815263e6d13746546bdf4d847d5384",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "90db1258f0b9222f1e39f6881693beae",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "79e6e57123b50ae2d8811c63bbca6593",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "bbd2c6f6f8a7b4f3d7661b01a8f91c5e",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "f70dd2af07fcf33e977c656c22d020eb",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "5712f56ee74152f9ed994820ada59636",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "b5ea7ad32e3d1fbfd964217965648ba6",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "f952a856db6104a0a4e7782c6c2bcbbd",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "1070fe145b6e5a5b362aebdbabd73ed8",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "fa50d5f260cbf0d8b90b4976ce902092",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "ad50ff4fe1b241a2107b42f388bcfae4",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "8f4ee9d455ae3c77f700a0bac1ae581b",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "93060810344d0fde252799c67a490cda",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "dd209360445d7b630de204500283d945",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "839f0184ddc43ba2d6eb723647bf15ca",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "0edf1e8e996bee721feff6559cb5fd5f",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "5155cd23b33a7134fd3be08adcb79679",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c05f28358317bc60de7b8e26f1c7902f",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "11824e3c80edc6d5d83f76232b22806a",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "6d0a9f0ef47964b9c1547692e3c56c2e",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "375c816649c81ad5114d8d1c75d00926",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "103fd3b3f3328a8ad7f1e2a113eb879b",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "945e2c46db06fc0b31681b00bd096eab",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "a5a4d35ee3937e1cfd4c29d50e1fe7ff",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "d5b8c0da72ca635a39237098872a9707",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "f52ffe8ffef75a381079442567b6a458",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "a1320628d85edc05ff7098dee51d93be",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "6c1a208c569c50313b093ea7e3dbb79a",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "223fcc5e8046977d7536bff81bca2140",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "74440806ce22a63cb9a5858e10c542db",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "a4552e01785b2f2c88790011ac3df1b9",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "621524caa0e0231a492d6d410776b0f0",
+   "heading": "Supported MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "78d8a5786d713e0b790e75fab6cbf3e7",
+   "heading": "MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "8358ca5c54731e8dfa3e9b0eeb2b6b21",
+   "heading": "MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "16a9846e536d19f27f8de85129ab5f29",
+   "heading": "MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "0a6dc257554e2c85b8f262e33d7fc73c",
+   "heading": "MySQL minor versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "1c317ec840e8a662efa5c67cd7b1f50b",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "d1cff0f81fef0a62f703548d20dbdfb0",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "563de2d44ba98febd59d8e332f60c442",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "1286f2cbd71ba2eebef769d7f9bd0450",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "170853f609c4771e30ce2c1d1969a9cd",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "81e045e105c86927b32c4b03dab10d0d",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "cd1061f4490adf7318b8818802be6477",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "78e69ea669fc623d5c2e32780f89ac6f",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "8d273f53c1f899b2e17c14c6af1a8494",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "2bf3a6c639e0f7a995d09ca0f205800a",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "65d07584a62421772dc69dbc8d8a25f8",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "b874e3540a60fae3bb8b44334187c4a6",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "1e45545eb1c0da413f4fcb5a7ac23d70",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "a6081b16c15ff4e11486da7f150a64c5",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "67884c054c1c2d35e7ed4b87262205f8",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "604de33bf51db9a605ff08d78a5e9c2a",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "ca50c879a184087bec46e2b298827efe",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "e792b5cf29246e10f10e25406b4a23d1",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "cf302c80bfc7076517fc6a77fd8796d1",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "8f3346f6e6e49c59d16c24bfa3ae2c83",
+   "heading": "Minor versions",
+   "relevant": false
+  },
+  {
+   "hash": "d1cff0f81fef0a62f703548d20dbdfb0",
+   "heading": "MySQL version 9.7.4",
+   "relevant": false
+  },
+  {
+   "hash": "e1feb8858b504181a690da401ddf4233",
+   "heading": "MySQL version 9.7.4",
+   "relevant": false
+  },
+  {
+   "hash": "84234ec337fc11d0eb77c46ca3364711",
+   "heading": "MySQL version 9.7.4",
+   "relevant": false
+  },
+  {
+   "hash": "52288b150807bccc64254701452ffae8",
+   "heading": "MySQL version 9.7.4.R3, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "116a625750a2fe14a7bbf77644c88ec7",
+   "heading": "MySQL version 9.7.4.R3, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "MySQL version 9.7.4.R3, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "aa79d17467214bdc8c9f313ed79f3883",
+   "heading": "MySQL version 9.7.4.R3, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "2002b1b5d209d78c1f005be2a9457d50",
+   "heading": "MySQL version 9.7.4.R3, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "a36e191b62984c0f2f32d3c177e6943b",
+   "heading": "MySQL version 9.7.4.R3, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "15cc714feea27e08b02d0865f30e1e7f",
+   "heading": "MySQL version 9.7.4.R3, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "eabae53097df176d132da3efeb7718f9",
+   "heading": "MySQL version 9.7.4.R3, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "8c1f9538577b8754b8e8cc1fcccd7e85",
+   "heading": "MySQL version 9.7.4.R3, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "978b50b7a2a22dc2b1073d2c404d63fd",
+   "heading": "MySQL version 9.7.4.R3, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "563de2d44ba98febd59d8e332f60c442",
+   "heading": "MySQL version 8.4.13",
+   "relevant": false
+  },
+  {
+   "hash": "31aba3c832cb291d221b16d47425fed8",
+   "heading": "MySQL version 8.4.13",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.4.13",
+   "relevant": false
+  },
+  {
+   "hash": "508cd3eeea0b19602f1aaed62e0d298f",
+   "heading": "MySQL version 8.4.13",
+   "relevant": false
+  },
+  {
+   "hash": "c3ea4caabcda08d07f173ed9dfe72a75",
+   "heading": "MySQL version 8.4.13.R5, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "09db5d0be2452660ee2d2ef21138b158",
+   "heading": "MySQL version 8.4.13.R5, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "MySQL version 8.4.13.R5, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "aa79d17467214bdc8c9f313ed79f3883",
+   "heading": "MySQL version 8.4.13.R5, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "2002b1b5d209d78c1f005be2a9457d50",
+   "heading": "MySQL version 8.4.13.R5, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "a36e191b62984c0f2f32d3c177e6943b",
+   "heading": "MySQL version 8.4.13.R5, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "15cc714feea27e08b02d0865f30e1e7f",
+   "heading": "MySQL version 8.4.13.R5, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "eabae53097df176d132da3efeb7718f9",
+   "heading": "MySQL version 8.4.13.R5, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "8c1f9538577b8754b8e8cc1fcccd7e85",
+   "heading": "MySQL version 8.4.13.R5, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "978b50b7a2a22dc2b1073d2c404d63fd",
+   "heading": "MySQL version 8.4.13.R5, 16 December 2026",
+   "relevant": false
+  },
+  {
+   "hash": "1286f2cbd71ba2eebef769d7f9bd0450",
+   "heading": "MySQL version 8.4.11",
+   "relevant": false
+  },
+  {
+   "hash": "46fe9f92c7601b8871250aae611143c0",
+   "heading": "MySQL version 8.4.11",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.4.11",
+   "relevant": false
+  },
+  {
+   "hash": "f57e36669d016257b59b9a9319d18904",
+   "heading": "MySQL version 8.4.11",
+   "relevant": false
+  },
+  {
+   "excerpt": "Added support for post-quantum hybrid key exchange ( X25519MLKEM768 and SecP256r1MLKEM768 ) for TLS…",
+   "hash": "fe997100da28f9389467094d2d31a934",
+   "heading": "MySQL version 8.4.11",
+   "relevant": true
+  },
+  {
+   "hash": "170853f609c4771e30ce2c1d1969a9cd",
+   "heading": "MySQL version 8.4.10",
+   "relevant": false
+  },
+  {
+   "hash": "7f233bdc02f78f4247490c0f798694e1",
+   "heading": "MySQL version 8.4.10",
+   "relevant": false
+  },
+  {
+   "hash": "81e045e105c86927b32c4b03dab10d0d",
+   "heading": "MySQL version 8.4.9",
+   "relevant": false
+  },
+  {
+   "hash": "479382de0fbeee22c186490cceff0e05",
+   "heading": "MySQL version 8.4.9",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.4.9",
+   "relevant": false
+  },
+  {
+   "hash": "32aaa57a8bbe6f71f2f1e29154cbb345",
+   "heading": "MySQL version 8.4.9",
+   "relevant": false
+  },
+  {
+   "hash": "cf59f5527afe7fcfc0713c9f0b86dde5",
+   "heading": "MySQL version 8.4.9",
+   "relevant": false
+  },
+  {
+   "hash": "16cdc4575ade58946677469803dedca6",
+   "heading": "MySQL version 8.4.9",
+   "relevant": false
+  },
+  {
+   "hash": "cd1061f4490adf7318b8818802be6477",
+   "heading": "MySQL version 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "1ef44fc4bdd3500e0846763e74bec62a",
+   "heading": "MySQL version 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "a14ce7c038f8bb5108905da8ce2ca8ac",
+   "heading": "MySQL version 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "f95de41ad0c220914d2eb55a6e3ad1d9",
+   "heading": "MySQL version 8.4.8",
+   "relevant": false
+  },
+  {
+   "hash": "78e69ea669fc623d5c2e32780f89ac6f",
+   "heading": "MySQL version 8.4.7",
+   "relevant": false
+  },
+  {
+   "hash": "871eeb51849d71309ca9a5b3e5df9718",
+   "heading": "MySQL version 8.4.7",
+   "relevant": false
+  },
+  {
+   "hash": "8d273f53c1f899b2e17c14c6af1a8494",
+   "heading": "MySQL version 8.4.6",
+   "relevant": false
+  },
+  {
+   "hash": "0fa70323e0e803a29a95d09617c99d07",
+   "heading": "MySQL version 8.4.6",
+   "relevant": false
+  },
+  {
+   "hash": "2bf3a6c639e0f7a995d09ca0f205800a",
+   "heading": "MySQL version 8.4.5",
+   "relevant": false
+  },
+  {
+   "hash": "03493a413a2136860397f955b8cde0ff",
+   "heading": "MySQL version 8.4.5",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.4.5",
+   "relevant": false
+  },
+  {
+   "hash": "540c08ed4358fd12736f80b3f5f19c8a",
+   "heading": "MySQL version 8.4.5",
+   "relevant": false
+  },
+  {
+   "hash": "65d07584a62421772dc69dbc8d8a25f8",
+   "heading": "MySQL version 8.4.4",
+   "relevant": false
+  },
+  {
+   "hash": "22ae26335bc732ac752fa9a271680621",
+   "heading": "MySQL version 8.4.4",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.4.4",
+   "relevant": false
+  },
+  {
+   "hash": "466a1c78bcbae4339e474106fdcec79d",
+   "heading": "MySQL version 8.4.4",
+   "relevant": false
+  },
+  {
+   "hash": "315c311827b8afb8af1692957e572f80",
+   "heading": "MySQL version 8.4.4",
+   "relevant": false
+  },
+  {
+   "hash": "b874e3540a60fae3bb8b44334187c4a6",
+   "heading": "MySQL version 8.0.46",
+   "relevant": false
+  },
+  {
+   "hash": "05067fec73b109179ffdee2302d463ae",
+   "heading": "MySQL version 8.0.46",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.0.46",
+   "relevant": false
+  },
+  {
+   "hash": "32aaa57a8bbe6f71f2f1e29154cbb345",
+   "heading": "MySQL version 8.0.46",
+   "relevant": false
+  },
+  {
+   "hash": "cf59f5527afe7fcfc0713c9f0b86dde5",
+   "heading": "MySQL version 8.0.46",
+   "relevant": false
+  },
+  {
+   "hash": "16cdc4575ade58946677469803dedca6",
+   "heading": "MySQL version 8.0.46",
+   "relevant": false
+  },
+  {
+   "hash": "1e45545eb1c0da413f4fcb5a7ac23d70",
+   "heading": "MySQL version 8.0.45",
+   "relevant": false
+  },
+  {
+   "hash": "b01f07d6b00e44737b67892ffeafe705",
+   "heading": "MySQL version 8.0.45",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.0.45",
+   "relevant": false
+  },
+  {
+   "hash": "a14ce7c038f8bb5108905da8ce2ca8ac",
+   "heading": "MySQL version 8.0.45",
+   "relevant": false
+  },
+  {
+   "hash": "f95de41ad0c220914d2eb55a6e3ad1d9",
+   "heading": "MySQL version 8.0.45",
+   "relevant": false
+  },
+  {
+   "hash": "a6081b16c15ff4e11486da7f150a64c5",
+   "heading": "MySQL version 8.0.44",
+   "relevant": false
+  },
+  {
+   "hash": "0d993de5810963aa597e605e807a5ce8",
+   "heading": "MySQL version 8.0.44",
+   "relevant": false
+  },
+  {
+   "hash": "67884c054c1c2d35e7ed4b87262205f8",
+   "heading": "MySQL version 8.0.43",
+   "relevant": false
+  },
+  {
+   "hash": "e23988566ae5a7701c08a9e9d1883160",
+   "heading": "MySQL version 8.0.43",
+   "relevant": false
+  },
+  {
+   "hash": "604de33bf51db9a605ff08d78a5e9c2a",
+   "heading": "MySQL version 8.0.42",
+   "relevant": false
+  },
+  {
+   "hash": "247b0a644ea49dcbf88554fc896496c7",
+   "heading": "MySQL version 8.0.42",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.0.42",
+   "relevant": false
+  },
+  {
+   "hash": "540c08ed4358fd12736f80b3f5f19c8a",
+   "heading": "MySQL version 8.0.42",
+   "relevant": false
+  },
+  {
+   "hash": "ca50c879a184087bec46e2b298827efe",
+   "heading": "MySQL version 8.0.41",
+   "relevant": false
+  },
+  {
+   "hash": "00e58996e4208956f884b98737b1bb50",
+   "heading": "MySQL version 8.0.41",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.0.41",
+   "relevant": false
+  },
+  {
+   "hash": "466a1c78bcbae4339e474106fdcec79d",
+   "heading": "MySQL version 8.0.41",
+   "relevant": false
+  },
+  {
+   "hash": "315c311827b8afb8af1692957e572f80",
+   "heading": "MySQL version 8.0.41",
+   "relevant": false
+  },
+  {
+   "hash": "e792b5cf29246e10f10e25406b4a23d1",
+   "heading": "MySQL version 8.0.40",
+   "relevant": false
+  },
+  {
+   "hash": "47fbca3694fdfb4a4881c892c4b880c9",
+   "heading": "MySQL version 8.0.40",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.0.40",
+   "relevant": false
+  },
+  {
+   "hash": "ca4e6c2d051eb94386965d8cecc89205",
+   "heading": "MySQL version 8.0.40",
+   "relevant": false
+  },
+  {
+   "hash": "cf302c80bfc7076517fc6a77fd8796d1",
+   "heading": "MySQL version 8.0.39",
+   "relevant": false
+  },
+  {
+   "hash": "234209f576301a921ad41e96912903f1",
+   "heading": "MySQL version 8.0.39",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.0.39",
+   "relevant": false
+  },
+  {
+   "hash": "e1de818b3355041336ceb2b21b8967de",
+   "heading": "MySQL version 8.0.39",
+   "relevant": false
+  },
+  {
+   "hash": "64307f9e48e0242e71c2b7c4517dfb54",
+   "heading": "MySQL version 8.0.39",
+   "relevant": false
+  },
+  {
+   "hash": "40b800de3639eaacbd3ff2bd2fa4ad7d",
+   "heading": "MySQL version 8.0.39",
+   "relevant": false
+  },
+  {
+   "hash": "8f3346f6e6e49c59d16c24bfa3ae2c83",
+   "heading": "MySQL version 8.0.37",
+   "relevant": false
+  },
+  {
+   "hash": "6b22ae7246ac0d951c5a545418870bb2",
+   "heading": "MySQL version 8.0.37",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "MySQL version 8.0.37",
+   "relevant": false
+  },
+  {
+   "hash": "52bf68df4af6b18bb3f2f1cb1d1e2512",
+   "heading": "MySQL version 8.0.37",
+   "relevant": false
+  },
+  {
+   "hash": "ace27cdd4e3250cda327305b2a687f77",
+   "heading": "Supported MySQL major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "d7166dc529df391f4f879a76cae435b1",
+   "heading": "Supported MySQL major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c277175004184dde3a4b6b8774b06d24",
+   "heading": "Supported MySQL major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Supported MySQL major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "493e1a1a0b612eb461c69424985c8b58",
+   "heading": "Supported MySQL major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "c632fd8c7e931e619397d46215fdae47",
+   "heading": "Supported MySQL major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "30c70978854c50bea2fc1c4274353bb3",
+   "heading": "Supported MySQL major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "327763f6d15ee7bfaf9793e5979e724a",
+   "heading": "Supported MySQL major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "372edf10411632274eae190e6220ea94",
+   "heading": "Supported MySQL major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "4227c9b8b7573c6b8518b3c94bd90177",
+   "heading": "Supported MySQL major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "e9c6b8a5e8d14b72792cef8829e55fbb",
+   "heading": "Supported MySQL major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "97e8e29f1a0851407d4edb439c3417e5",
+   "heading": "Supported MySQL major versions on Amazon RDS",
+   "relevant": false
+  },
+  {
+   "hash": "b3f27b8747ef8fbcb13e41d4797e0c61",
+   "heading": "Amazon RDS Extended Support versions for RDS for MySQL",
+   "relevant": false
+  },
+  {
+   "hash": "f30112bc24fccaeda5f28ab5ca6a8d38",
+   "heading": "Amazon RDS Extended Support versions for RDS for MySQL",
+   "relevant": false
+  },
+  {
+   "hash": "20195541dc5dea5603773149612ec32f",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "b1af0b497661b08aaa02d8a63912321c",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "b75d35be6c50666a094a4316bf3e1c7e",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "1ee293d2dacd73d6dd4da696adaee6a1",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "85c8d5b00bc13be14aec8a738555a342",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "d014cf7eca433a190d3192456a53714c",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "8cb8aac60658264ae6ddd518290e8410",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "82c6dd290c6fb7c7d6651311dfa7a27a",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "7e9abcd23b0b28209314516a56dc28d3",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "6edb466f7a7d2dd0c512cf1847cebc7b",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "0ecf2de60156043403657008a397840b",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "1d0cbdb7683bac4e7f86548828411f56",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "7c725329436101e1c3c0c6cb5b01d245",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "41ebb577792028cd5134128714bf77fb",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "98d3cc206bc32b7cccf0262ed1524fbc",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "81acb3b7ec9fea375540eab51c4d2d49",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "c5651a6e5fb351cbd4e0baecc154936b",
+   "heading": "Releases",
+   "relevant": false
+  },
+  {
+   "hash": "b1af0b497661b08aaa02d8a63912321c",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "a3c89de24dfbb7a678a3d2e9ea025793",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "508cd3eeea0b19602f1aaed62e0d298f",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "a366fd17a980d773c7227c855b52583c",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "483ea7ae94d78117622ded3435cdd5fa",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "6273777abe93dd6216103199f200ed34",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "0adc39e95abc9acf6da0cb411cae347f",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "2ef19dd92002e4b98d055db37600e37c",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "c58d7a854b96588200f871d8cb4f4006",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "5d2c54588fe3899fbcea5c05d528fc2d",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "ec4245a5539f10f0898cabafccefc222",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "75f48bd0c9bc5a3c3ecd31cae768547a",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "f93ac27dad6730b48f0570ce7b3f5452",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "688e5975b72c59c56533608a121e95cc",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "bbc6a798377d8f3feb34897f7319a0a3",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "5cc1db6a661c02dba5aae64fc313066d",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "62e0e33ecaec121bcce59dbf71a94ef7",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "efe660021f5efc7779aae441ea187f2e",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "2d42da1cde4f228530328a64c46a1dbb",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "da7aee81efcc3dcf31e40288952763a5",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "237317dcb7a32705fa49e069035da866",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "30c07f63312e8bff81d64c3d63c8444d",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "121b446dcc4520720070a41041eee9ca",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "e810db75beabbafe1b9b918f2f6478cc",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "99478473c109cac827c52373ff15ede6",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "ee2fdab1e66a2d0c10831a193f7bf920",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "0626e2f70ee92a0104714644aae11bb7",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "0944072066b90eb306378bfe53002c14",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "9518d05e54fce50d38904050caf278ac",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "e7c59cf095dc5c2088cb130e814aaa25",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "3baf6d1e62b9bf5c8a1ef8c43686be3c",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "02637e362d3ee3e8c0aa1a12824bd2cf",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "09c47bf18f71f9eb5523c2a615cddf13",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "d68d042bacb884ee5c097277b25bba9d",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "2044bbaad2fe14dcc443f6242366d71a",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "ce2dcb39d9d54e896560a3a4655b442f",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "2f14c6d8742a77fded5d22ec8c9ce88b",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "c51cd33e652d4b39df9a51e88b21045f",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "0b64539373661f3507dab015222339c1",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "6b2a05a77df84cc9a10f83d4a3da6748",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "7de20667f67a1ee770aa5aaccd4a3f58",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "24f04405b4c149dfb0e55de49d5eb7f9",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "973d7b943704396c1d00125bbe9f1a60",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "f7a6c9589d8d2692acd9628a0bf7a6c6",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "1c1877bcf325d7aa1818b25267a4b0aa",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "12101b901344de5c172df0bb6ea3f0ec",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "246b30072a7b360d5fa2bfaac8b454ca",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "78094a7a6ae43f35cd0cf692e3caf327",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "a30be46a2f38ca7fb559a3948e6e998a",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "8572c30ff6a6bce36ac9dab63d304199",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "ba3c5daa989d1af7b9197b9882c29a12",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "e749369dbab27c05d1538fe11f534272",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "3f15d51dc9b864a0c558c90b73b73207",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "b11a5c58e1eea5002ce1176fd6899790",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "78644a6a137c73d510a25719f3d3455d",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "5596cb62e221a2f85358d53505604e08",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "a79c8a55e57b14693a62fd31671418ab",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "c3d3bfbe858f864b46bb691cbc94b992",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "4ad737f1856253efa80c292722276894",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "df36a611a30b074263dc8e2ea642ae96",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "739f815a41bf0d4ec2f289e7da48bbe1",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "41e067b183996ef5ba64d9650b0d43b7",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "978b50b7a2a22dc2b1073d2c404d63fd",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "eabae53097df176d132da3efeb7718f9",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "aa79d17467214bdc8c9f313ed79f3883",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "a36e191b62984c0f2f32d3c177e6943b",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "15cc714feea27e08b02d0865f30e1e7f",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "8c1f9538577b8754b8e8cc1fcccd7e85",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "b75d35be6c50666a094a4316bf3e1c7e",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "74566af6866dc46b84fef749dd639c03",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "f57e36669d016257b59b9a9319d18904",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "5cdcc5af8ecbe8fb07108b2b7fd592ee",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "7b16d99dc2bd4d3d83b045a7db7d0796",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "7116b6596f05927597763bccd16dc561",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "1f87faa93e98c919386aebcd8d5b5723",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "28a65276f76c9466c5afb81d22f8496e",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "0a078200a326cf2b319adbf079e3085d",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "d4a19403bcca96f1a5a7fae141654cd0",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "69636b1e20fed0ffb37d1b7b4425e929",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "9cf16a4b4e9e96426dbcca4ac48b4f36",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "0f7113ed470fc80dca9bc092dead588c",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "3ba426c5137b8beab1589ef24431cd4c",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "c7f3a5ca9594c5569dd7e1222e2bd0f7",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "17bc0e34f85acf3bdaf2d11b63956e9d",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "a719cca25a557aff3575644e670a8bbf",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "4ccf48132f0bb7e4341843092d5ac121",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "0caf9e8c90661ac409c86f1775c1ce23",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "bf9718ebc5bf905015960495fbd9ab57",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "39b85a484e105d131a956fa228c4b286",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "5c836c25a70fdd54651fa749208f0b30",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "ceedf94f446c0ff3dc7b5a1d61586ba0",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "a483e9fefdf347c5ad8bd348a3c68715",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "15d0ce182ae828e1fbd9f5c105fbbbe4",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "8b36313e8523ccefdadc45d64f7db9dd",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "9e9987e577431b0703b4b8ee47951f94",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "baf2ca86c01b394897cb3d2586f799d6",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "e8060da91a31a62c3551cf114c1aacec",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "3773a8bb313dd6c91dc4c4cfddb052e3",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "e234502e095cbe680ff4a9c7d5c0893c",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "678e87a410c4081f9fd9d995c927f3be",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "ed483e4f82e6867abf7c3b29cf5e60bb",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "ce83f8e48899a59893ebe4b0ba3cfe6c",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "bc6954a539d93a205a2711bb45ed9699",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "d3c0e2e2ba2ee1130fabb298d0c06a5d",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260908",
+   "relevant": false
+  },
+  {
+   "hash": "1ee293d2dacd73d6dd4da696adaee6a1",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260624",
+   "relevant": false
+  },
+  {
+   "hash": "6990c7f9db080a6278d2d81a5f61e951",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260624",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260624",
+   "relevant": false
+  },
+  {
+   "hash": "5fdc47ff218ee1fc8167e037488dd76f",
+   "heading": "RDS Extended Support for RDS for MySQL version 8.0.46-RDS.20260624",
+   "relevant": false
+  },
+  {
+   "hash": "85c8d5b00bc13be14aec8a738555a342",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "3902d3059b5b41d6b056b35978394a3c",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "508cd3eeea0b19602f1aaed62e0d298f",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "75f48bd0c9bc5a3c3ecd31cae768547a",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "f93ac27dad6730b48f0570ce7b3f5452",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "688e5975b72c59c56533608a121e95cc",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "bbc6a798377d8f3feb34897f7319a0a3",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "5cc1db6a661c02dba5aae64fc313066d",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "62e0e33ecaec121bcce59dbf71a94ef7",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "2ef19dd92002e4b98d055db37600e37c",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "c58d7a854b96588200f871d8cb4f4006",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "5d2c54588fe3899fbcea5c05d528fc2d",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "ec4245a5539f10f0898cabafccefc222",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "a366fd17a980d773c7227c855b52583c",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "483ea7ae94d78117622ded3435cdd5fa",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "2d42da1cde4f228530328a64c46a1dbb",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "da7aee81efcc3dcf31e40288952763a5",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "30c07f63312e8bff81d64c3d63c8444d",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "121b446dcc4520720070a41041eee9ca",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "99478473c109cac827c52373ff15ede6",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "0626e2f70ee92a0104714644aae11bb7",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "9518d05e54fce50d38904050caf278ac",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "3baf6d1e62b9bf5c8a1ef8c43686be3c",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "d68d042bacb884ee5c097277b25bba9d",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "2044bbaad2fe14dcc443f6242366d71a",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "2f14c6d8742a77fded5d22ec8c9ce88b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "0b64539373661f3507dab015222339c1",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "ba3c5daa989d1af7b9197b9882c29a12",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "e749369dbab27c05d1538fe11f534272",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "7de20667f67a1ee770aa5aaccd4a3f58",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "5596cb62e221a2f85358d53505604e08",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "1c1877bcf325d7aa1818b25267a4b0aa",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "c3d3bfbe858f864b46bb691cbc94b992",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "a30be46a2f38ca7fb559a3948e6e998a",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "41e067b183996ef5ba64d9650b0d43b7",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "978b50b7a2a22dc2b1073d2c404d63fd",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "eabae53097df176d132da3efeb7718f9",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "aa79d17467214bdc8c9f313ed79f3883",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "a36e191b62984c0f2f32d3c177e6943b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "8c1f9538577b8754b8e8cc1fcccd7e85",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20261202",
+   "relevant": false
+  },
+  {
+   "hash": "d014cf7eca433a190d3192456a53714c",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "136a52ae5fdf5a8f744a81ab9d8c9234",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "f57e36669d016257b59b9a9319d18904",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "28a65276f76c9466c5afb81d22f8496e",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "0a078200a326cf2b319adbf079e3085d",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "69636b1e20fed0ffb37d1b7b4425e929",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "9cf16a4b4e9e96426dbcca4ac48b4f36",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "0f7113ed470fc80dca9bc092dead588c",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "15d0ce182ae828e1fbd9f5c105fbbbe4",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "8b36313e8523ccefdadc45d64f7db9dd",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "9e9987e577431b0703b4b8ee47951f94",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "baf2ca86c01b394897cb3d2586f799d6",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "3ba426c5137b8beab1589ef24431cd4c",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "c7f3a5ca9594c5569dd7e1222e2bd0f7",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "17bc0e34f85acf3bdaf2d11b63956e9d",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "a719cca25a557aff3575644e670a8bbf",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "4ccf48132f0bb7e4341843092d5ac121",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "0caf9e8c90661ac409c86f1775c1ce23",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "bf9718ebc5bf905015960495fbd9ab57",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "39b85a484e105d131a956fa228c4b286",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "5c836c25a70fdd54651fa749208f0b30",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "ceedf94f446c0ff3dc7b5a1d61586ba0",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "a483e9fefdf347c5ad8bd348a3c68715",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260902",
+   "relevant": false
+  },
+  {
+   "hash": "8cb8aac60658264ae6ddd518290e8410",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260624",
+   "relevant": false
+  },
+  {
+   "hash": "93fc2b5c2e2f2dfda29e557c431d8b12",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260624",
+   "relevant": false
+  },
+  {
+   "hash": "399a9c1abf85657ce27a2d0fbcd0a90b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260624",
+   "relevant": false
+  },
+  {
+   "hash": "32aaa57a8bbe6f71f2f1e29154cbb345",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260624",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260624",
+   "relevant": false
+  },
+  {
+   "hash": "5fdc47ff218ee1fc8167e037488dd76f",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260624",
+   "relevant": false
+  },
+  {
+   "hash": "82c6dd290c6fb7c7d6651311dfa7a27a",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "c311b4055439837f389a7bf1fd79acda",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "5cdcc5af8ecbe8fb07108b2b7fd592ee",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "6807caeb4dc29373491b5e5ef6d0270e",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "507f903fa91ef1405add21fe59039c75",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "e14fc9933fad6406ad4ddca7954c44f8",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "41aaa0205dea37f3d8ddf2e86650b8d0",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "c629e1b3149ec802ecfe40779043f571",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "bc87fe714d369997ab23e9d57abf3aec",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "bc8376148b21ecf13b24e8a484944c79",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "f9771a38cfb9ba416b4e1f7a9c10ae0c",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "3a1c246b445bbafceb538776d54dba2c",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "3fceadb0b31f4fe3849aa10efe799ca8",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "cbf03bda219bdcbdf0e0435401ae2d81",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "dd2908e8c07d7876abaf606fd23e7fc1",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "4cc200013f914b41aa44dc2d35acf422",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "0ac65e1ad61451803e386abd2877ad93",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "65bc6910cb68d1afb27f3a990a5ef0e6",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260521",
+   "relevant": false
+  },
+  {
+   "hash": "7e9abcd23b0b28209314516a56dc28d3",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260212",
+   "relevant": false
+  },
+  {
+   "hash": "4ab65571da684a4aa16889d31b4b4941",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260212",
+   "relevant": false
+  },
+  {
+   "hash": "5cdcc5af8ecbe8fb07108b2b7fd592ee",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260212",
+   "relevant": false
+  },
+  {
+   "hash": "2c289b40728bfd27e20090203b341acc",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260212",
+   "relevant": false
+  },
+  {
+   "hash": "59b6251dea6d6b0a45ec7fc8d735f4c1",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260212",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260212",
+   "relevant": false
+  },
+  {
+   "hash": "2a3abc99479703412fbb70307cd650c1",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260212",
+   "relevant": false
+  },
+  {
+   "hash": "56b5cfd55af0cc8484d851b87b62ce3e",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260212",
+   "relevant": false
+  },
+  {
+   "hash": "645932387733bcc9556b89deefd4ba24",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260212",
+   "relevant": false
+  },
+  {
+   "hash": "b0ba9c189fe271fa5d01f889d6827496",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20260212",
+   "relevant": false
+  },
+  {
+   "hash": "6edb466f7a7d2dd0c512cf1847cebc7b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "64cd58e3daa1bca7d002e710f920e4ce",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "5cdcc5af8ecbe8fb07108b2b7fd592ee",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "0b40684e859e7e2bd708dad61ed1ab1f",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "80f69826d185543f21bd84453d467aff",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "7e5ceef0c61aa977f9c99bf995f0e91c",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "288eebdec019d464abece26f25be5901",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "dc207cb41cf438bd172918e5b69f6fd4",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "21f66be536c54cb65fd299d581e30029",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "197c5bfc695872f9838ad5cc12ac0724",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "22cf74f7a29f50c1dab4bebe29c76bcb",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "9be12cea988f429bcfbc2a5e8ef6049b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "18b180bedfca4fbe7c2007da2543d322",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "caed686998ed6d1b6246c922cbff2f89",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "595d361c729001b92189252dcf743283",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20251212",
+   "relevant": false
+  },
+  {
+   "hash": "0ecf2de60156043403657008a397840b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "fe252da622e3d927ec9891368e3edda8",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "5cdcc5af8ecbe8fb07108b2b7fd592ee",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "e33e863c47f902a6f12d2aa2b3d7b524",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "255f3feaa7a97bb1e34ac8fcf8c98236",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "dfbb06db5688fc440a611c8053e32771",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "8284edae5f5dc3d69c26fe27947b3bce",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "7b1a5f388f19e4152900c3091ee0a434",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "7fc789a6c0a92485e98280c529bdba94",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "c2e8678782bf52ff1bc244628e1fc0f8",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "a87cfa053d067be9e66a3e725f5d60f8",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "a01e972e470c0848a9ea742e1764b92a",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "4830f55665c4e782405725a542aabfd5",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "a0c3424aeb311f635ad90330c4213f94",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "3813be0849a8b2692ad35b716f458a0b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "6fa6a01000d6de6d504e2dbf7fdf8e52",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "bbe5acfb6a3cfe6ccda3886e34c98374",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "eab578ba9bf252a02f2141ae14b9154f",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "aa32da4365889f8b4a6001a69df887c6",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "5ae4ce03aea59d7c6b4c4f71a830947e",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "d4555bb509d372437ee805a16187174d",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "4762671a7ef1b57b641f174681eba483",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "c4016674edf0793569237482382edf39",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250818",
+   "relevant": false
+  },
+  {
+   "hash": "1d0cbdb7683bac4e7f86548828411f56",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "9ee1c973f0a45b9ec52e0d3da6d21a7e",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "5cdcc5af8ecbe8fb07108b2b7fd592ee",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "1a88a187ea3c6ed4c0368b8fda14ba50",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "3f8e86ea661bbe3e8b3e15547950fd77",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "3d246e1ed5c5a7e0df4763bfd11804f4",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "3febaafdc0f81c66c17d2924c7c221aa",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "2c7e5e939bb425a1340ac149a8b1d6eb",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "51f119afce171cb0b985bc42e563f51b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "d6a5da0e4ec5932d70f924f8819a1b87",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "2f6278732248a5fdc13961a851146e1a",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "be496f490db14c6afd53de40ded83b6a",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "0958e8b9d5a5b14f4dfa7b2b17573675",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "d3afb40666406fc9e4ed5fc7ff738971",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "d480a6c9a2d9b5c9cc9fefd913677947",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "d573ddca7e1fa01e604aebb49ad399ad",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "54007c30fbe5107be7dff0e68641589a",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "4f2eca3af107420bfd64229406b9aa55",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250508",
+   "relevant": false
+  },
+  {
+   "hash": "7c725329436101e1c3c0c6cb5b01d245",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "b91459c78f6e5ab9bab30d3615b9c415",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "5cdcc5af8ecbe8fb07108b2b7fd592ee",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "5a19c2b03be71d14e35158c50103e866",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "fe0b7e88d0ffc3586c8ae5fe79155c3f",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "33dc87e6149b0022a27150cafdae4a21",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "b996d46b0a72d3f3fc6621d0daabd0b7",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "c5ce262c39b3e0ac923b0c6e7729bac6",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "b1a7093348701310c9359d49011242d0",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "61da9e87773d3bee552fe13c01a5d54a",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "40ec4618060e34dafc7a37c58ad7a42a",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "cb2ee195ff3ae3d4e748efcb6997bfc3",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "78feee5c914aa939baac61ae22d221a8",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "c051da971d6b7cf1c8fcd1d8ff417b13",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "812119b8883260f523e634597313cd50",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "2151d328e33a4db99c25f640afe69474",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "557f581d0fae39784ebff1224588c0c8",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "78a37a7c46038788573236789c6e4718",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "61ad3f4e574c005efd4650b7f0e5b27f",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "46696b6a4d5395023da4f9d64e85b458",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "2466aaa5fc917c60ab38988dd00fa4ab",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "5af93b0f879674623720c7d86f88ff73",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250213",
+   "relevant": false
+  },
+  {
+   "hash": "41ebb577792028cd5134128714bf77fb",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250103",
+   "relevant": false
+  },
+  {
+   "hash": "95fe1e2a9674fb3c487f1ca7bcd09e38",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250103",
+   "relevant": false
+  },
+  {
+   "hash": "5cdcc5af8ecbe8fb07108b2b7fd592ee",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250103",
+   "relevant": false
+  },
+  {
+   "hash": "ad0d8aa66b0ec0296f86b93a4b0329aa",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250103",
+   "relevant": false
+  },
+  {
+   "hash": "31c1432bddfd173dc12a915aecb93ccd",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250103",
+   "relevant": false
+  },
+  {
+   "hash": "9a254160e370d6039b4704f87411f2e7",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250103",
+   "relevant": false
+  },
+  {
+   "hash": "fc1d6f291f6a1f5bad0e34aef9f48484",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250103",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250103",
+   "relevant": false
+  },
+  {
+   "hash": "b4aa70f9569c2391c8e278a3d27288b6",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250103",
+   "relevant": false
+  },
+  {
+   "hash": "319793042f52a2b20ed9c1c3ecfd9ae6",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250103",
+   "relevant": false
+  },
+  {
+   "hash": "f67ff141aac22bd5eb2e908162531a13",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250103",
+   "relevant": false
+  },
+  {
+   "hash": "fca6adf9847da9fdeebedbadfc2697d9",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20250103",
+   "relevant": false
+  },
+  {
+   "hash": "98d3cc206bc32b7cccf0262ed1524fbc",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "55bc3328f6ddc46dc17a2ff486ebae90",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "5cdcc5af8ecbe8fb07108b2b7fd592ee",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "6cc7cae8e54e282fb8dd500f99b8fb8b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "6aa2b1edab512dc544c3c3a296805d3a",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "7fc9392dc5e925135beff95ccdf2f7e9",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "73edd623940c6cae280d94f96d982671",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "7cedf9e8bca9efb106034efa4e36b6f2",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "246c34f1e026e47693bae4811ab8b95f",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "f869d65464d0a43c1cdb24df2a5b27f3",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "b38a5ad803ac56be2f20087eeb9f1758",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "45b5f9c433146eda603b197039809861",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240808",
+   "relevant": false
+  },
+  {
+   "hash": "81acb3b7ec9fea375540eab51c4d2d49",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "27dbf5d52603153def778233edae1276",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "5cdcc5af8ecbe8fb07108b2b7fd592ee",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "c507d913a25ce42aa0d4bc04bbd55224",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "62aa90d9c43eb82217cfdbc96a425022",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "cd21c9b32ef9a3945362d30be4c735db",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "d9b7b281308a34fada312e55a2e11f4d",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "1c4d94c54493f8affefc21cc47fdc95f",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "cb8ffa0db956ed8c410d2e3897987e1c",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "d59b96b8f66bbf10e6a100f56771de78",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "28e7f87efe4e1ef99965f973dbfb01ea",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "d5be12c94f2a5170d829434f6f48e5c8",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "827fe54166200441ec6fcbb96c972c45",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "6c520c0fc3f6bf4f18a6728ca2de919b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "e5d3ad6f9c4d01065a17c41557ff6feb",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "c4bb7c2c835007c609bf835084320ae3",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "17eea78d73f1a6e5ca28686903f0fbc6",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "03f497d2c1442c6ca24768b343d74147",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "076efaea13c8e5070762ef0fd185c51f",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "91ed075c6c19a915ee257c96d4fe1f9b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "986c9e7b025137c39f23d54265f9ac8e",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "b00e2246686f09b5ed1c250462cc78b0",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "26eca2d45a7ea0130e6800d517b3c56d",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "75b1c225cc51f9380c527ccb66cc2186",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "d0307c53c5f4a7cf7d26cd02a62def95",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "dffd1a72621def9caf0d58cfb5fd8ce2",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "9e733bfa5ecdade09343fb17a9129e3b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240529",
+   "relevant": false
+  },
+  {
+   "hash": "c5651a6e5fb351cbd4e0baecc154936b",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240408",
+   "relevant": false
+  },
+  {
+   "hash": "a499374edaac803a5e30abf192744200",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240408",
+   "relevant": false
+  },
+  {
+   "hash": "6184287736cb7ef5b8db6ff5c5746c18",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240408",
+   "relevant": false
+  },
+  {
+   "hash": "e5d3ad6f9c4d01065a17c41557ff6feb",
+   "heading": "RDS Extended Support for RDS for MySQL version 5.7.44-RDS.20240408",
+   "relevant": false
+  },
+  {
+   "hash": "3db13e451d92d2012c2df69e922ffb56",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "22fe9e7c2e18f667a59e62cfa001e57f",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "ee1eba0ab3bd936e62a942721f29f93a",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "158d6d47d0b220837d2d7da01d696ec0",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "cd0393ee0673fa73bfac3bb9bd62e590",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "99f80104e2ee24cccd1964629447b69d",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "4b58857d4240a9de59d3b7bb1e7007e8",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "9ebd1044d7f2b73cde6e83a09a5193ca",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "8ba18972f587cbd822e3208d9b2c98f2",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "798a021ca148a43d91ee4eaeac41e4a5",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "056eb2cbfe0a7b28b7310a290b91af26",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "21c9db3f2130724408eec19ccae8807f",
+   "heading": "Working with the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "e8a1f0d024442fd637740e007deba3a0",
+   "heading": "Features not supported in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "55327ce6a9dd56bb17c34fdebbe13eaa",
+   "heading": "Features not supported in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "5fa8f8a51d59acedd5e5c75981204e13",
+   "heading": "Features not supported in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "301a6fb41d079d8f634849e29cf89ae8",
+   "heading": "Features not supported in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "280569107b1b1e8ca5dd33d85078d8fd",
+   "heading": "Features not supported in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "9fcd9f7c03cf3dbe6f4dd504e40aceec",
+   "heading": "Creating a new DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "ec9ca82cf48b9b5404cfb02e167eb8ba",
+   "heading": "Creating a new DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "0fc6a65f8a5bb1841d34d1d724beb7e3",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "453a20a7c1df02c078cedcb2f3c790dc",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "9dff53e54a8d26ea0b8c01886a26c691",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "b871a0f309ce714a4285440a358cf303",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "5b69a7bc5665ad3e07b9d013dd748454",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "d5fb5556d1666f88991fa7246d73d5be",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "85a88e7ba8127e030ddebf257d9f33b8",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "d0dd092ccd16b1190f900691522c41a8",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "5a2ebe863b450ae4b36fa3571f79fac4",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "1c31c04786d238ff080ea1df48553da6",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "d0dd092ccd16b1190f900691522c41a8",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "5ff9f97e064ad6feb9708978a0388e62",
+   "heading": "To create a DB instance in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "73527b09ed28456633aa872a2df7a4f6",
+   "heading": "MySQL version 26.10 in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "67f16b77d036ef303d3395740ab60e36",
+   "heading": "MySQL version 26.10 in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "3bcf513c2384cdf64a3e362c90204c6f",
+   "heading": "MySQL version 26.10 in the Database Preview environment",
+   "relevant": false
+  },
+  {
+   "hash": "0e1eb585ded5b16830abe19a98bc82b2",
+   "heading": "Deprecated versions for Amazon RDS for MySQL",
+   "relevant": false
+  },
+  {
+   "hash": "eb7d828d9acea9bcafdcc83f2df96c84",
+   "heading": "Deprecated versions for Amazon RDS for MySQL",
+   "relevant": false
+  },
+  {
+   "hash": "71943f660ac3b82132f21fb190b68028",
+   "heading": "Deprecated versions for Amazon RDS for MySQL",
+   "relevant": false
+  },
+  {
+   "hash": "3841ea2cc43bb1bfaac7445a71b2c94a",
+   "heading": "Deprecated versions for Amazon RDS for MySQL",
+   "relevant": false
+  }
+ ],
+ "etag": "\"9cBkE9LT+eMxysr750lVAbp7T3Q=-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 14:53:17 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MySQL.Concepts.VersionMgmt.html"
+}

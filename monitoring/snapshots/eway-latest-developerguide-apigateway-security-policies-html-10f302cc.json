@@ -1,0 +1,204 @@
+{
+ "blocks": [
+  {
+   "hash": "2b018eff21780a0cb05e373b1887c106",
+   "heading": "Security policies for REST APIs in API Gateway",
+   "relevant": false
+  },
+  {
+   "excerpt": "A security policy is a predefined combination of minimum TLS version and cipher suites offered by A…",
+   "hash": "669b85d3367b75519453c957d134d5ca",
+   "heading": "Security policies for REST APIs in API Gateway",
+   "relevant": true
+  },
+  {
+   "excerpt": "API Gateway supports legacy security policies and enhanced security policies. TLS_1_0 and TLS_1_2 a…",
+   "hash": "95392c56f7fc63386cf78e0b828b1ce9",
+   "heading": "Security policies for REST APIs in API Gateway",
+   "relevant": true
+  },
+  {
+   "hash": "bc6817fd3cdfcfc6bca9f21b8cba3086",
+   "heading": "How API Gateway applies security policies",
+   "relevant": false
+  },
+  {
+   "hash": "9c730401cf739512c3ef4a44e30f284c",
+   "heading": "How API Gateway applies security policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "The SecurityPolicy_TLS13_1_3_2025_09 security policy accepts TLS 1.3 traffic and rejects TLS 1.2 an…",
+   "hash": "6d5777773d03ba8a273afb7d65b4fcce",
+   "heading": "How API Gateway applies security policies",
+   "relevant": true
+  },
+  {
+   "hash": "3af031cb9390b3274b68cb8f4baf0b9c",
+   "heading": "How API Gateway applies security policies",
+   "relevant": false
+  },
+  {
+   "hash": "0db90c095ec47a05fba04c207febb19f",
+   "heading": "How API Gateway applies security policies",
+   "relevant": false
+  },
+  {
+   "hash": "2bf306d7b6e573685efdb051e0622619",
+   "heading": "How API Gateway applies security policies",
+   "relevant": false
+  },
+  {
+   "excerpt": "API Gateway does not accept any other cipher suites. For instance, the security policy would reject…",
+   "hash": "f5cfc1e6826aaf21cf7e407dffe77c40",
+   "heading": "How API Gateway applies security policies",
+   "relevant": true
+  },
+  {
+   "hash": "595efe78b49df538714b08478a215f87",
+   "heading": "How API Gateway applies security policies",
+   "relevant": false
+  },
+  {
+   "hash": "48aee33731dfcb1f4eca8ea87b363c98",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "90debd9dc8dd091e0cb72bce662715eb",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "14da71aa30f0a8472ac6713f02d8ec62",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "ebe753551d8130366b071502dfe62fba",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "aae4f7b46d50a6774d7f63962dadcaa0",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "927403a1669823eb1720c2e4f327887c",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "d0b10a4127e63b0cd745147a3d256bc4",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "08b0ba690742beebe57669e1fae623f2",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "8ac6dcd0bb9e65dd31eaa241a3a46553",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "3ff543bca3f6362ee4d801694efcec34",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "f12ccdb60668da41c7064aaf4678d8ce",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "f84684884c35d983c2215de76d6a3994",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "96d5febfeed8c66ea4bf6ea8bc5b2959",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "585e8d2dd23038b9391153cf7ae9af7f",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "365fb36da56cebe8ac82f0840edc327b",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "b514e7c9cabb9c61e3a7e2838aa33ed9",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "69974917818e330d0adad034320c5b4c",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "a339522c37fc70a03f6c32411e27ea04",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "17b914f8670249a16e56832996b22a90",
+   "heading": "Endpoint access mode",
+   "relevant": false
+  },
+  {
+   "hash": "b4639ee715fa3e15946090248aeaadad",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "hash": "28c3650ecc0cb942fc0065fe3543244c",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "hash": "ec96d63093495a9a6f037afd13570c9d",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "hash": "e541d5d3175c3ba55d6aa31b0fc0862c",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "hash": "a8b1035d2979cd2be1a707e54a100e47",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "hash": "b37b4d01a6414cd48da9084ef6c54371",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "hash": "5cada04db4c92be309ef22c10337f97d",
+   "heading": "Considerations",
+   "relevant": false
+  },
+  {
+   "excerpt": "Some security policies support both ECDSA and RSA cipher suites. If you use this type of policy wit…",
+   "hash": "d2476951646bf758ccac90ffb206d824",
+   "heading": "Considerations",
+   "relevant": true
+  }
+ ],
+ "etag": "\"wOGljvWUfvonyfGrgWxLHuXJue4=-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 14:53:38 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-security-policies.html"
+}

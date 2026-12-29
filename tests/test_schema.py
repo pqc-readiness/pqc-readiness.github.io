@@ -109,3 +109,11 @@ def test_a_capability_may_state_a_version_a_platform_or_both(record, check, chan
 )
 def test_malformed_versions_and_platforms_are_rejected(record, check, changes):
     assert any("capabilities[0].applies_to" in e for e in check(with_applies(record, **changes)))
+
+
+@pytest.mark.parametrize(("name", "hybrid"), [
+    ("mlkem768x25519-sha256", True), ("mlkem768nistp256-sha256", True), ("mlkem1024nistp384-sha384", True),
+    ("X25519MLKEM768", True), ("ML-KEM-768", False), ("X25519", False),
+])
+def test_hybrid_names_are_told_from_pure_and_classical_ones(name, hybrid):
+    assert bool(lib.HYBRID_NAME.search(name)) is hybrid

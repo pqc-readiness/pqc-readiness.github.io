@@ -69,8 +69,8 @@ RESOURCE_TYPES = {
     "aws": re.compile(r"AWS::[A-Za-z0-9]+::[A-Za-z0-9]+"),
     "google-cloud": re.compile(r"[a-z]+\.googleapis\.com/[A-Za-z]+"),
 }
-# Joined names such as X25519MLKEM768 or p384_kyber768, pairs such as "DH + ML-KEM-768", and X-Wing.
-HYBRID_NAME = re.compile(r"\w+ML-?KEM|\+\s*ML-?KEM|\w+_kyber|X-?Wing", re.IGNORECASE)
+# Joined names such as X25519MLKEM768 or p384_kyber768, pairs such as "DH + ML-KEM-768", X-Wing, and SSH names such as mlkem768x25519-sha256.
+HYBRID_NAME = re.compile(r"\w+ML-?KEM|\+\s*ML-?KEM|\w+_kyber|X-?Wing|mlkem\d+(x25519|nistp)", re.IGNORECASE)
 # Microsoft Q&A is community content even though it is hosted on Microsoft Learn.
 QA_PATH = re.compile(r"^/([a-z]{2}-[a-z]{2}/)?answers(/|$)", re.IGNORECASE)
 

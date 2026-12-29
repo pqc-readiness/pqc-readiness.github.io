@@ -1,0 +1,116 @@
+schema_version: "2.2"
+
+service:
+  id: amazon-api-gateway
+  name: Amazon API Gateway
+  aliases:
+    - REST API
+  provider: aws
+  category: networking
+  resource_types:
+    - AWS::ApiGateway::RestApi
+    - AWS::ApiGateway::DomainName
+  summary: >-
+    Regional and private REST APIs can use a security policy with hybrid post-quantum key exchange. It is off by default.
+    HTTP and WebSocket APIs cannot choose a policy, and connections to your backend use TLS 1.2.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    provider_statement:
+      text: >-
+        Security policies with PQ in their names use hybrid key exchange for incoming connections. Three of them can be
+        chosen for Regional and private REST APIs and their custom domain names. The list for edge-optimized APIs has no
+        such policy. API Gateway supports only TLS 1.2 for outgoing connections.
+      evidence_refs:
+        - api-gateway-policy-list
+        - api-gateway-security-policies
+    status_basis: >-
+      AWS describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - api-gateway-policy-list
+      - api-gateway-security-policies
+      - aws-pq-readiness
+    algorithms:
+      - name: ECDHE + ML-KEM
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: client_to_gateway
+          detail: >-
+            TLS 1.3 connections to a Regional or private REST API, or its custom domain name, that uses a security
+            policy with PQ in its name.
+      not_covered:
+        - connection: gateway_to_backend
+          detail: >-
+            AWS says API Gateway supports only TLS 1.2 for outgoing connections. These hybrid groups need TLS 1.3.
+      not_verified: []
+    requirements:
+      - A Regional or private REST API, or a custom domain name for one.
+      - >-
+        SecurityPolicy_TLS13_1_2_PQ_2025_09, SecurityPolicy_TLS13_1_2_PFS_PQ_2025_09 or
+        SecurityPolicy_TLS13_1_2_FIPS_PFS_PQ_2025_09.
+      - A client that supports TLS 1.3 and hybrid post-quantum key exchange.
+    fallback:
+      behavior: classical
+      description: The three policies also accept TLS 1.2, which has no hybrid groups.
+    limitations:
+      - The default policies, TLS_1_0 and TLS_1_2, do not have PQ in their names.
+      - The list of policies for edge-optimized APIs has none with PQ in its name.
+      - HTTP and WebSocket APIs support only the TLS_1_2 policy.
+      - The policy that accepts only TLS 1.3 does not have PQ in its name.
+      - >-
+        A custom domain name has its own policy. A request to that name uses the policy of the domain, not of the API.
+      - >-
+        The pages do not name the hybrid groups. "ECDHE + ML-KEM" is this project's general label for them.
+
+configuration:
+  customer_action_required: true
+  configurable: true
+  summary: >-
+    Choose a security policy with PQ in its name for the REST API and for its custom domain name, and set the endpoint
+    access mode that these policies need. A policy change takes about 15 minutes.
+  policies: []
+  prerequisites:
+    - A Regional or private REST API.
+
+evidence:
+  - id: api-gateway-policy-list
+    type: documentation
+    title: Supported security policies
+    url: >-
+      https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-security-policies-list.html
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: api-gateway-security-policies
+    type: documentation
+    title: Security policies for REST APIs in API Gateway
+    url: >-
+      https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-security-policies.html
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: aws-pq-readiness
+    type: documentation
+    title: Support for Post-Quantum Confidentiality
+    url: >-
+      https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/
+    published_date: null
+    last_checked: "2026-12-29"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-29"
+  method: AI-assisted review of the cited public AWS documentation. Maintainer review pending.
+  reviewed_by: null
+  reviewed_on: null
+
+notes:
+  - >-
+    Access logs can show the TLS version and cipher suite. The readiness page says key exchange details are still to
+    come, so the logs cannot confirm hybrid key exchange yet.

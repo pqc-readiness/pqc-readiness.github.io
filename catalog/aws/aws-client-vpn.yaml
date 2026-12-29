@@ -1,0 +1,89 @@
+schema_version: "2.2"
+
+service:
+  id: aws-client-vpn
+  name: AWS Client VPN
+  provider: aws
+  category: networking
+  resource_types:
+    - AWS::EC2::ClientVpnEndpoint
+  summary: >-
+    Client VPN endpoints support hybrid post-quantum key exchange for TLS 1.3 connections. The AWS provided client uses
+    it by default from version 6.0.0.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    provider_statement:
+      text: >-
+        For TLS 1.3 connections, Client VPN endpoints support X25519MLKEM768 and SecP256r1MLKEM768. The AWS provided
+        client uses these groups by default from version 6.0.0.
+      evidence_refs:
+        - client-vpn-data-protection
+    status_basis: >-
+      AWS describes this without a preview label. "Generally available" is this project's classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - client-vpn-data-protection
+      - aws-pq-readiness
+    algorithms:
+      - name: X25519MLKEM768
+        class: hybrid_pqc
+      - name: SecP256r1MLKEM768
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: client_to_gateway
+          detail: TLS 1.3 connections from a VPN client that offers one of the two hybrid groups.
+      not_covered: []
+      not_verified:
+        - connection: gateway_to_backend
+          detail: The page does not describe the connection from the endpoint to resources in your network.
+    requirements:
+      - TLS 1.3.
+      - The AWS provided client 6.0.0 or later, or another client that offers one of the hybrid groups.
+    fallback:
+      behavior: classical
+      description: >-
+        If the client offers neither group, or the connection uses TLS 1.2, classical key exchange is used.
+    limitations:
+      - The page does not say whether hybrid key exchange can be required.
+
+configuration:
+  customer_action_required: true
+  configurable: false
+  summary: >-
+    The reviewed page describes no endpoint setting for these groups. Update VPN clients to a version that offers them.
+  policies: []
+  prerequisites:
+    - An up-to-date VPN client.
+
+evidence:
+  - id: client-vpn-data-protection
+    type: documentation
+    title: Data protection in AWS Client VPN
+    url: >-
+      https://docs.aws.amazon.com/vpn/latest/clientvpn-admin/data-protection.html
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: aws-pq-readiness
+    type: documentation
+    title: Support for Post-Quantum Confidentiality
+    url: https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/
+    published_date: null
+    last_checked: "2026-12-29"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-29"
+  method: AI-assisted review of the cited public AWS documentation. Maintainer review pending.
+  reviewed_by: null
+  reviewed_on: null
+
+notes:
+  - AWS Site-to-Site VPN is a separate service with its own record.

@@ -1,0 +1,344 @@
+{
+ "blocks": [
+  {
+   "excerpt": "Using hybrid post-quantum key exchange with AWS Transfer Family",
+   "hash": "ffdee77ba6ef73a92b97190df4d80626",
+   "heading": "Using hybrid post-quantum key exchange with AWS Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "Transfer Family supports a hybrid post-quantum key establishment option for the Secure Shell (SSH)…",
+   "hash": "2c3beeaf4dbe7afb5e79b15d47beaaeb",
+   "heading": "Using hybrid post-quantum key exchange with AWS Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can use this option when you connect to Transfer Family for secure file transfers into and out…",
+   "hash": "c07c1a9d16e9009d2f53f1004ea95ac0",
+   "heading": "Using hybrid post-quantum key exchange with AWS Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "If your organization relies on the long-term confidentiality of data passed over a Transfer Family…",
+   "hash": "791f7a1bb4dde44a19aa57ac8cfd9313",
+   "heading": "Using hybrid post-quantum key exchange with AWS Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "To protect data encrypted today against potential future attacks, AWS is participating with the cry…",
+   "hash": "03afde7179371e11233175c3d8ddc666",
+   "heading": "Using hybrid post-quantum key exchange with AWS Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "These hybrid cipher suites are available for use on your production workloads in most AWS Regions.…",
+   "hash": "eebb818c97723deac5ac5eac3eb24357",
+   "heading": "Using hybrid post-quantum key exchange with AWS Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "Find out more about post-quantum cryptography in the Post-Quantum Cryptography security blog post.",
+   "hash": "656dddc5e7ea5da03383427afac76436",
+   "heading": "Using hybrid post-quantum key exchange with AWS Transfer Family",
+   "relevant": true
+  },
+  {
+   "hash": "d1b2a59fbea7e20077af9f91b27e95e8",
+   "heading": "Contents",
+   "relevant": false
+  },
+  {
+   "excerpt": "About post-quantum hybrid key exchange in SSH",
+   "hash": "e474882a2a7592610c117d8fb496f77a",
+   "heading": "Contents",
+   "relevant": true
+  },
+  {
+   "excerpt": "How post-quantum hybrid key establishment works in Transfer Family",
+   "hash": "46071e419d746ef09a0e89ceff9e0de3",
+   "heading": "Contents",
+   "relevant": true
+  },
+  {
+   "excerpt": "Why ML-KEM?",
+   "hash": "5c8b31b10d1a89bb76b7ba0dae8218dd",
+   "heading": "Contents",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum hybrid SSH key exchange and cryptographic requirements (FIPS 140)",
+   "hash": "1bbdd40fb4df3a70426f13b9dc4d14b7",
+   "heading": "Contents",
+   "relevant": true
+  },
+  {
+   "excerpt": "Testing post-quantum hybrid key exchange in Transfer Family",
+   "hash": "09377f2062bd6a46da00028f1bc5b23d",
+   "heading": "Contents",
+   "relevant": true
+  },
+  {
+   "excerpt": "Enable post-quantum hybrid key exchange on your SFTP endpoint",
+   "hash": "e9a4084f63319b265b1dbc777ec1b1ff",
+   "heading": "Contents",
+   "relevant": true
+  },
+  {
+   "excerpt": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "hash": "4d0a35fa2419ea972e686dc40d242c29",
+   "heading": "Contents",
+   "relevant": true
+  },
+  {
+   "excerpt": "Confirm post-quantum hybrid key exchange in SFTP",
+   "hash": "73e1f8bbfef7cc41128d3b2412bf8019",
+   "heading": "Contents",
+   "relevant": true
+  },
+  {
+   "excerpt": "About post-quantum hybrid key exchange in SSH",
+   "hash": "e474882a2a7592610c117d8fb496f77a",
+   "heading": "About post-quantum hybrid key exchange in SSH",
+   "relevant": true
+  },
+  {
+   "excerpt": "Transfer Family supports post-quantum hybrid key exchange cipher suites, which uses both the classi…",
+   "hash": "2f1d04599451e17e09207cd502b8a80e",
+   "heading": "About post-quantum hybrid key exchange in SSH",
+   "relevant": true
+  },
+  {
+   "excerpt": "The client and server still do an ECDH key exchange. Additionally, the server encapsulates a post-q…",
+   "hash": "497234fc5083e96ae4984018d93f0abc",
+   "heading": "About post-quantum hybrid key exchange in SSH",
+   "relevant": true
+  },
+  {
+   "excerpt": "How post-quantum hybrid key establishment works in Transfer Family",
+   "hash": "46071e419d746ef09a0e89ceff9e0de3",
+   "heading": "How post-quantum hybrid key establishment works in Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS recently announced support for post-quantum key exchange in SFTP file transfers in AWS Transfer…",
+   "hash": "7db22393eaf3a8756f8d039d1da1bb0e",
+   "heading": "How post-quantum hybrid key establishment works in Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "The post-quantum hybrid key exchange SFTP support in Transfer Family includes combining post-quantu…",
+   "hash": "75faf9036a43ea268706250ef9cd3ca5",
+   "heading": "How post-quantum hybrid key establishment works in Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "mlkem768nistp256-sha256",
+   "hash": "ec40975d606b2b55cb17278183e47bc6",
+   "heading": "How post-quantum hybrid key establishment works in Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "mlkem1024nistp384-sha384",
+   "hash": "6ca5bff5de161f62acefd1b7da3cc33e",
+   "heading": "How post-quantum hybrid key establishment works in Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "mlkem768x25519-sha256",
+   "hash": "8b377874513a56317902ac985f8daa24",
+   "heading": "How post-quantum hybrid key establishment works in Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "Why ML-KEM?",
+   "hash": "5c8b31b10d1a89bb76b7ba0dae8218dd",
+   "heading": "Why ML-KEM?",
+   "relevant": true
+  },
+  {
+   "excerpt": "AWS is committed to supporting standardized, interoperable algorithms. ML-KEM is the only post-quan…",
+   "hash": "776d1095c5aaceb906723b338fe8a42e",
+   "heading": "Why ML-KEM?",
+   "relevant": true
+  },
+  {
+   "excerpt": "As part of this commitment, AWS co-authored a specification for post-quantum hybrid key exchange in…",
+   "hash": "5ac603eb7f8a9d04eff1121c008892f6",
+   "heading": "Why ML-KEM?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Why ML-KEM?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum algorithm support is currently available for post-quantum hybrid key exchange in TLS f…",
+   "hash": "fcddda4ecc5504b2ed7ea6e8fbd64084",
+   "heading": "Why ML-KEM?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum hybrid SSH key exchange and cryptographic requirements (FIPS 140)",
+   "hash": "1bbdd40fb4df3a70426f13b9dc4d14b7",
+   "heading": "Post-quantum hybrid SSH key exchange and cryptographic requirements (FIPS 140)",
+   "relevant": true
+  },
+  {
+   "excerpt": "For customers that require FIPS compliance, Transfer Family provides FIPS-approved cryptography in…",
+   "hash": "d0074db2db78f1a75e0661ac354d69e2",
+   "heading": "Post-quantum hybrid SSH key exchange and cryptographic requirements (FIPS 140)",
+   "relevant": true
+  },
+  {
+   "excerpt": "Testing post-quantum hybrid key exchange in Transfer Family",
+   "hash": "09377f2062bd6a46da00028f1bc5b23d",
+   "heading": "Testing post-quantum hybrid key exchange in Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "This section describes the steps you take to test post-quantum hybrid key exchange.",
+   "hash": "29908f68d6bb4e074b4c48e7928bfc36",
+   "heading": "Testing post-quantum hybrid key exchange in Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "Enable post-quantum hybrid key exchange on your SFTP endpoint .",
+   "hash": "617e1cfd1ee56cf72fbbbc6eb195f90b",
+   "heading": "Testing post-quantum hybrid key exchange in Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "Use an SFTP client (such as Set up an SFTP client that supports post-quantum hybrid key exchange )…",
+   "hash": "48c1ba93a574a47ae6f4c78025adf21c",
+   "heading": "Testing post-quantum hybrid key exchange in Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "Transfer a file using a Transfer Family server.",
+   "hash": "55f1bd1591d250591a0b76e218b74d79",
+   "heading": "Testing post-quantum hybrid key exchange in Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "Confirm post-quantum hybrid key exchange in SFTP .",
+   "hash": "7ab42a8f496bf1daf59b9a9bb35315fc",
+   "heading": "Testing post-quantum hybrid key exchange in Transfer Family",
+   "relevant": true
+  },
+  {
+   "excerpt": "Enable post-quantum hybrid key exchange on your SFTP endpoint",
+   "hash": "e9a4084f63319b265b1dbc777ec1b1ff",
+   "heading": "Enable post-quantum hybrid key exchange on your SFTP endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can choose the SSH policy when you create a new SFTP server endpoint in Transfer Family, or by…",
+   "hash": "3b9e91fc28738e5d6a21bd41fded9700",
+   "heading": "Enable post-quantum hybrid key exchange on your SFTP endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "The SSH policy names that support post-quantum key exchange are TransferSecurityPolicy-2025-03 and…",
+   "hash": "1f007b27951efb4c23cad6415cd27808",
+   "heading": "Enable post-quantum hybrid key exchange on your SFTP endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "hash": "4d0a35fa2419ea972e686dc40d242c29",
+   "heading": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "After you select the correct post-quantum SSH policy in your SFTP Transfer Family endpoint, you can…",
+   "hash": "3333f47be18942fe09f717317505feb9",
+   "heading": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Make sure that your client supports one or more of the ML-KEM algorithms listed earlier. You can vi…",
+   "hash": "d3b0ab418c7597b36c01156532d75b7e",
+   "heading": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can run the example SFTP client to connect to your SFTP endpoint (for example, s-1111aaaa2222bb…",
+   "hash": "8b546f04590c70bee0745940bbaa5974",
+   "heading": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "sftp -v -o \\ KexAlgorithms=mlkem768x25519-sha256 \\ -i username_private_key_PEM_file \\ username @ se…",
+   "hash": "6ff34920be89f59810af04bfc0191026",
+   "heading": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "In the previous command, replace the following items with your own information:",
+   "hash": "b53eaf7c99b31cab34f490eef016cbdd",
+   "heading": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Replace username_private_key_PEM_file with the SFTP user's private key PEM-encoded file",
+   "hash": "450a111c9de0fc0aa8505896e6c83f6f",
+   "heading": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Replace username with the SFTP user name",
+   "hash": "32925976c3c00c7ede4ad95fad017523",
+   "heading": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Replace server-id with the Transfer Family server ID",
+   "hash": "f418632c442bc1187afe785ee5b38915",
+   "heading": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Replace region-id with the actual region where your Transfer Family server is located",
+   "hash": "270ccad75ded79e96e84b62568132d5c",
+   "heading": "Set up an SFTP client that supports post-quantum hybrid key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Confirm post-quantum hybrid key exchange in SFTP",
+   "hash": "73e1f8bbfef7cc41128d3b2412bf8019",
+   "heading": "Confirm post-quantum hybrid key exchange in SFTP",
+   "relevant": true
+  },
+  {
+   "excerpt": "To confirm that post-quantum hybrid key exchange was used during an SSH connection for SFTP to Tran…",
+   "hash": "775b6ffbe3e4901c3536104f72668dcd",
+   "heading": "Confirm post-quantum hybrid key exchange in SFTP",
+   "relevant": true
+  },
+  {
+   "excerpt": "% sftp -o KexAlgorithms=mlkem768x25519-sha256 -v -o IdentitiesOnly=yes -i username_private_key_PEM_…",
+   "hash": "6ecff9f6b4e9c1339609f4104f660cfa",
+   "heading": "Confirm post-quantum hybrid key exchange in SFTP",
+   "relevant": true
+  },
+  {
+   "excerpt": "The output shows that client negotiation occurred using the post-quantum hybrid mlkem768x25519-sha2…",
+   "hash": "4c1e4fcf92a4bc25ba1fb54b1e636599",
+   "heading": "Confirm post-quantum hybrid key exchange in SFTP",
+   "relevant": true
+  }
+ ],
+ "etag": "\"TSQcjLocHQh/0JenfowbpW8aXO8=-gzip\"",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 14:53:23 GMT",
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.aws.amazon.com/transfer/latest/userguide/post-quantum-security-policies.html"
+}
