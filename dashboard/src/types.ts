@@ -27,6 +27,9 @@ export interface Capability {
   protocol: string | null
   protocol_version: string | null
   status: Status
+  /** What the provider's pages say. Always present on the hybrid capability. */
+  provider_statement?: { text: string; evidence_refs: string[] }
+  /** This project's reasoning. */
   status_basis: string
   pqc_relevance: 'hybrid_pqc' | 'quantum_resistant' | 'prerequisite' | 'none'
   evidence_status: EvidenceStatus
@@ -59,7 +62,7 @@ export interface Evidence {
 }
 
 export interface ServiceRecord {
-  service: { id: string; name: string; provider: string; category: string; resource_types: string[]; summary: string }
+  service: { id: string; name: string; aliases?: string[]; provider: string; category: string; resource_types: string[]; summary: string }
   capabilities: Capability[]
   configuration: {
     customer_action_required: boolean | null
@@ -69,13 +72,16 @@ export interface ServiceRecord {
     prerequisites: string[]
   }
   evidence: Evidence[]
-  verification: { evidence_status: EvidenceStatus; last_verified: string | null; method: string; reviewed_by: string | null }
+  verification: { evidence_status: EvidenceStatus; last_verified: string | null; method: string; reviewed_by: string | null; reviewed_on: string | null }
   notes: string[]
   derived: {
     hybrid_pqc_capability_id: string
     hybrid_pqc_status: Status
     confirmed_hybrid_pqc: boolean
     requires_review: boolean
+    /** The oldest check among the pages behind the hybrid claim. */
+    evidence_checked: string | null
+    review_state: 'pending' | 'reviewed'
   }
 }
 
@@ -90,6 +96,9 @@ export interface Catalog {
     not_publicly_confirmed: number
     documented_unsupported: number
     requires_review: number
+    pending_human_review: number
+    last_checked: string | null
+    oldest_checked: string | null
     last_verified: string | null
     oldest_verified: string | null
     providers: Named[]

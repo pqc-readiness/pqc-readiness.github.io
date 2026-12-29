@@ -14,12 +14,12 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-from catalog_lib import CATALOG_DIR, PROVIDERS, ROOT, has_confirmed_hybrid_pqc, hybrid_capability, load_and_validate, requires_review
+from catalog_lib import CATALOG_DIR, PROVIDERS, ROOT, evidence_checked, has_confirmed_hybrid_pqc, hybrid_capability, load_and_validate, requires_review
 from update_news import ITEMS_PATH, NewsError, load_news
 from update_news import render as render_news
 
 DEFAULT_OUTPUT = ROOT / "dashboard" / "public" / "catalog.json"
-FORMAT_VERSION = "2.0"
+FORMAT_VERSION = "2.1"
 
 
 def build_service(record: dict[str, Any]) -> dict[str, Any]:
@@ -34,6 +34,8 @@ def build_service(record: dict[str, Any]) -> dict[str, Any]:
             "hybrid_pqc_status": hybrid["status"],
             "confirmed_hybrid_pqc": has_confirmed_hybrid_pqc(record),
             "requires_review": any(cap["requires_review"] for cap in capabilities),
+            "evidence_checked": evidence_checked(record),
+            "review_state": "reviewed" if record["verification"]["reviewed_by"] else "pending",
         },
     }
 
@@ -42,6 +44,7 @@ def build_summary(services: list[dict[str, Any]]) -> dict[str, Any]:
     statuses = Counter(service["derived"]["hybrid_pqc_status"] for service in services)
     used = {service["service"]["provider"] for service in services}
     dates = sorted(d for service in services if (d := service["verification"]["last_verified"]))
+    checked = sorted(d for service in services if (d := service["derived"]["evidence_checked"]))
     return {
         "total_services": len(services),
         "confirmed_hybrid_pqc": sum(service["derived"]["confirmed_hybrid_pqc"] for service in services),
@@ -50,6 +53,9 @@ def build_summary(services: list[dict[str, Any]]) -> dict[str, Any]:
         "not_publicly_confirmed": statuses["not_publicly_confirmed"],
         "documented_unsupported": statuses["documented_unsupported"],
         "requires_review": sum(service["derived"]["requires_review"] for service in services),
+        "pending_human_review": sum(service["derived"]["review_state"] == "pending" for service in services),
+        "last_checked": checked[-1] if checked else None,
+        "oldest_checked": checked[0] if checked else None,
         "last_verified": dates[-1] if dates else None,
         "oldest_verified": dates[0] if dates else None,
         "providers": [{"id": key, "name": name} for key, name in sorted(PROVIDERS.items(), key=lambda p: p[1]) if key in used],

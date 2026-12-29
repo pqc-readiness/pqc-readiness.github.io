@@ -220,6 +220,8 @@ def rule_issues(name: str, record: dict[str, Any], today: date | None = None) ->
     evidence = {item["id"]: item for item in record["evidence"]}
     for duplicate in _duplicates([item["id"] for item in record["evidence"]]):
         add("evidence", f"duplicate evidence id '{duplicate}'")
+    for duplicate in _duplicates([item["url"].rstrip("/") for item in record["evidence"]]):
+        add("evidence", f"{duplicate} is cited more than once; use one entry")
     for index, item in enumerate(record["evidence"]):
         where = f"evidence[{index}]"
         if problem := official_source_problem(item["url"], record["service"]["provider"], item["type"]):
@@ -257,6 +259,16 @@ def rule_issues(name: str, record: dict[str, Any], today: date | None = None) ->
             add(f"{where}.status", f"'{status}' needs evidence; use not_publicly_confirmed")
         if status == "not_publicly_confirmed" and cap["evidence_status"] == "confirmed":
             add(f"{where}.evidence_status", "cannot be 'confirmed' when status is not_publicly_confirmed")
+        # Only capabilities of a connection. Encryption at rest and key types correctly cover no connection.
+        on_connections = cap["type"] in {"key_exchange", "transport_security"}
+        if on_connections and status in AVAILABLE_STATUSES and not scope["supported"]:
+            add(f"{where}.connection_scope.supported", f"must name a covered connection when status is {status}")
+        if statement := cap.get("provider_statement"):
+            for ref in statement["evidence_refs"]:
+                if ref not in cap["evidence_refs"]:
+                    add(f"{where}.provider_statement.evidence_refs", f"'{ref}' is not in the evidence_refs of this capability")
+        elif cap["pqc_relevance"] == "hybrid_pqc":
+            add(f"{where}.provider_statement", "is required for the hybrid PQC capability")
         if status == "documented_unsupported" and cap["evidence_status"] != "confirmed":
             add(f"{where}.status", "needs a page that explicitly says so; otherwise use not_publicly_confirmed")
         if status in {"not_publicly_confirmed", "documented_unsupported"}:
@@ -304,6 +316,14 @@ def rule_issues(name: str, record: dict[str, Any], today: date | None = None) ->
                     add(f"configuration.policies[{index}].hybrid_groups", f"'{group}' is not a documented algorithm")
         if hybrid["evidence_status"] == "confirmed" and verification["last_verified"] is None:
             add("verification.last_verified", "is required when evidence_status is confirmed")
+
+    reviewer, reviewed = record["verification"]["reviewed_by"], parse_iso_date(record["verification"]["reviewed_on"])
+    if (reviewer is None) != (reviewed is None):
+        add("verification.reviewed_on", "reviewed_by and reviewed_on must both be set or both be null")
+    if reviewed and reviewed > today:
+        add("verification.reviewed_on", f"{reviewed} is in the future")
+    if reviewer and re.search(r"\bpending\b", record["verification"]["method"], re.IGNORECASE):
+        add("verification.method", "still says that review is pending, but reviewed_by is set")
 
     verified = parse_iso_date(record["verification"]["last_verified"])
     if verified:
@@ -363,6 +383,14 @@ def load_and_validate(
 def hybrid_capability(record: dict[str, Any]) -> dict[str, Any] | None:
     matches = [cap for cap in record["capabilities"] if cap["pqc_relevance"] == "hybrid_pqc"]
     return matches[0] if len(matches) == 1 else None
+
+
+def evidence_checked(record: dict[str, Any]) -> str | None:
+    """The oldest check among the pages behind the hybrid claim. One stale page makes the claim stale."""
+    cap = hybrid_capability(record)
+    refs = set(cap["evidence_refs"]) if cap else set()
+    dates = [item["last_checked"] for item in record["evidence"] if item["id"] in refs]
+    return min(dates) if dates and all(dates) else None
 
 
 def requires_review(capability: dict[str, Any]) -> bool:

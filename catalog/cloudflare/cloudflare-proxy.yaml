@@ -1,8 +1,10 @@
-schema_version: "2.0"
+schema_version: "2.1"
 
 service:
   id: cloudflare-proxy
   name: Cloudflare proxy (CDN)
+  aliases:
+    - Cloudflare CDN
   provider: cloudflare
   category: networking
   resource_types: []
@@ -17,6 +19,15 @@ capabilities:
     protocol: TLS
     protocol_version: "1.3"
     status: generally_available
+    provider_statement:
+      text: >-
+        Key agreement with X25519MLKEM768 is supported from visitors to Cloudflare and from Cloudflare to
+        origins. The other side of each connection must support it too. Most internal connections are migrated,
+        and some are still being upgraded.
+      evidence_refs:
+        - cf-products
+        - cf-origin
+        - cf-key-exchange
     status_basis: >-
       The documentation describes this without a preview label. "Generally available" is this project's classification.
     pqc_relevance: hybrid_pqc
@@ -145,6 +156,7 @@ verification:
   method: >-
     AI-assisted review of the cited public Cloudflare documentation. Maintainer review pending.
   reviewed_by: null
+  reviewed_on: null
 
 notes:
   - The ClientTLSKeyExchangeGroup log field shows which group visitors negotiated.

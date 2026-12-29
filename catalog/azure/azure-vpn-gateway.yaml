@@ -1,4 +1,4 @@
-schema_version: "2.0"
+schema_version: "2.1"
 
 service:
   id: azure-vpn-gateway
@@ -19,6 +19,15 @@ capabilities:
     protocol: IKEv2 / TLS
     protocol_version: null
     status: not_publicly_confirmed
+    provider_statement:
+      text: >-
+        Microsoft's TLS 1.3 guidance lists the products that support hybrid key exchange, and VPN Gateway is not
+        among them. The cryptographic requirements page lists only classical Diffie-Hellman groups, and the
+        point-to-site page does not mention post-quantum key exchange.
+      evidence_refs:
+        - saf-tls-1-3
+        - vpn-crypto-requirements
+        - vpn-point-to-site
     status_basis: >-
       The reviewed Microsoft pages do not state that this service negotiates hybrid post-quantum key exchange. This
       is a gap in public documentation, not evidence that the service lacks support.
@@ -169,5 +178,6 @@ verification:
   last_verified: "2026-12-26"
   method: AI-assisted review of the cited public Microsoft documentation. Maintainer review pending.
   reviewed_by: null
+  reviewed_on: null
 
 notes: []

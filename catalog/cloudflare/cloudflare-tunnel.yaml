@@ -1,8 +1,10 @@
-schema_version: "2.0"
+schema_version: "2.1"
 
 service:
   id: cloudflare-tunnel
   name: Cloudflare Tunnel
+  aliases:
+    - cloudflared
   provider: cloudflare
   category: networking
   resource_types: []
@@ -17,6 +19,13 @@ capabilities:
     protocol: TLS
     protocol_version: "1.3"
     status: generally_available
+    provider_statement:
+      text: >-
+        All Cloudflare Tunnel connections prefer X25519MLKEM768 by default and fall back to classical key
+        agreement if a connection issue occurs. The post-quantum flag requires it, without that fallback.
+      evidence_refs:
+        - cf-tunnel-parameters
+        - cf-products
     status_basis: >-
       The documentation describes this without a preview label. "Generally available" is this project's classification.
     pqc_relevance: hybrid_pqc
@@ -103,5 +112,6 @@ verification:
   method: >-
     AI-assisted review of the cited public Cloudflare documentation. Maintainer review pending.
   reviewed_by: null
+  reviewed_on: null
 
 notes: []

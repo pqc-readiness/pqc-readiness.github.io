@@ -50,6 +50,7 @@ def test_summary_is_computed_from_records(record):
     )
     unconfirmed["capabilities"][1]["evidence_status"] = "conflicting_evidence"
     unsupported["capabilities"][0].update(status="documented_unsupported", algorithms=[])
+    preview["verification"].update(reviewed_by="octocat", reviewed_on="2026-01-11")
     summary = build.build_catalog([record, preview, phased, unconfirmed, unsupported])["summary"]
     assert summary == {
         "total_services": 5,
@@ -59,6 +60,9 @@ def test_summary_is_computed_from_records(record):
         "not_publicly_confirmed": 1,
         "documented_unsupported": 1,
         "requires_review": 1,
+        "pending_human_review": 4,
+        "last_checked": "2026-01-10",
+        "oldest_checked": "2026-01-10",
         "last_verified": "2026-01-10",
         "oldest_verified": "2026-01-01",
         "providers": [{"id": "azure", "name": "Microsoft Azure"}],
