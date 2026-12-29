@@ -21,7 +21,7 @@ Open the address that Vite prints. After editing YAML, run `python scripts/build
 
 ## Test a real endpoint
 
-The "Test a site" page can test any address you type. The test is JavaScript in the page. A small local server carries its bytes, because browsers do not let a page open a raw connection:
+On the published site, the "Test a site" page gives visitors a command to run themselves. When you serve it locally, it can test any address you type. The test is JavaScript in the page. A small local server carries its bytes, because browsers do not let a page open a raw connection:
 
 ```bash
 npm run build --prefix dashboard

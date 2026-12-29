@@ -1,7 +1,7 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode, type RefObject } from 'react'
 import powershellScript from '../../../scripts/Test-PqcEndpoint.ps1?raw'
 import { Algorithm, BulletList, CONTAINER, Fold, PageHeader, SectionTitle, Strand } from '../components'
-import { OFFERS, OPENSSL_VERSION, SERVERS, command, explain, findHandshake, localTools, parseEndpoint, powershellCommand, testEndpoint, type CertificateCheck, type EndpointResult, type LocalTools, type Outcome, type Tool } from '../handshake'
+import { OFFERS, OPENSSL_VERSION, SERVERS, command, downloadedCommand, explain, findHandshake, localTools, parseEndpoint, powershellCommand, testEndpoint, type CertificateCheck, type EndpointResult, type LocalTools, type Outcome, type Tool } from '../handshake'
 
 const OUTCOME_LINE = { hybrid: 'supported', classical: 'not_covered', failed: 'failed' } as const satisfies Record<Outcome, string>
 const OUTCOME_COLOR: Record<Outcome, string> = { hybrid: 'text-ok', classical: 'text-warn', failed: 'text-ink' }
@@ -16,6 +16,8 @@ export function Simulator() {
   const endpoint = parseEndpoint(address)
   const invalid = address.trim() !== '' && !endpoint
   const running = Boolean(exchange.state.running)
+  const steps = useRef<HTMLHeadingElement>(null)
+  const field = useRef<HTMLInputElement>(null)
 
   useEffect(() => {
     let current = true
@@ -24,6 +26,7 @@ export function Simulator() {
   }, [])
 
   function start() {
+    if (tools === null) return (endpoint ? steps : field).current?.focus()
     if (!tools || running) return
     void exchange.run(endpoint)
     if (endpoint && tools.openssl) void identity.run(endpoint)
@@ -31,14 +34,15 @@ export function Simulator() {
 
   return (
     <>
-      <PageHeader title="Is this site post-quantum ready?" lead="Enter an address. You get two answers: is the key exchange ready for quantum computers, and is the certificate?">
+      <PageHeader title="Is this site post-quantum ready?" lead={tools === null ? 'Enter an address, then run one short test on your own computer. This page writes the command for you.' : 'Enter an address. You get two answers: is the key exchange ready for quantum computers, and is the certificate?'}>
         <form noValidate className="mt-8" onSubmit={(event) => { event.preventDefault(); start() }}>
           <div className="flex flex-wrap items-end gap-3">
             <div className="min-w-0 flex-1 basis-72">
               <Field label="Destination address">
-                <input className="control min-h-14 text-lg" type="text" inputMode="url" value={address} placeholder="https://example.com" spellCheck={false} autoCapitalize="none" autoComplete="off" maxLength={2048} disabled={running} aria-invalid={invalid} aria-describedby="address-help" onChange={(event) => { setAddress(event.target.value); exchange.reset(); identity.reset() }} />
+                <input ref={field} className="control min-h-14 text-lg" type="text" inputMode="url" value={address} placeholder="https://example.com" spellCheck={false} autoCapitalize="none" autoComplete="off" maxLength={2048} disabled={running} aria-invalid={invalid} aria-describedby="address-help" onChange={(event) => { setAddress(event.target.value); exchange.reset(); identity.reset() }} />
               </Field>
             </div>
+            {tools === null && <button type="submit" className="button button-primary min-h-14 px-7">Show me the test</button>}
             {tools && <button type="submit" className="button button-primary min-h-14 px-7" disabled={running}>{running ? 'Testing…' : 'Test this site'}</button>}
           </div>
           <p id="address-help" className="mt-2 text-sm text-muted">
@@ -48,13 +52,7 @@ export function Simulator() {
       </PageHeader>
 
       <div className={`${CONTAINER} pb-20`}>
-        {tools === null && (
-          <div className="mt-12 max-w-prose rounded bg-sunken p-5">
-            <h2 className="text-lg font-semibold tracking-tight">Turn on the test button</h2>
-            <p className="mt-1.5">Browsers do not let a page open a raw connection, so the test needs a small program on your own computer. Download the project, follow the README and run this. You need Python and Node.js. Or use OpenSSL or PowerShell below.</p>
-            <Terminal>python scripts/serve.py</Terminal>
-          </div>
-        )}
+        {tools === null && <OwnComputer endpoint={endpoint} invalid={invalid} heading={steps} />}
         <Answer exchange={exchange.state} identity={identity.state} tools={tools} />
         <section aria-labelledby="closer" className="pt-16">
           <SectionTitle id="closer">Look closer</SectionTitle>
@@ -79,6 +77,46 @@ export function Simulator() {
         <Simulation />
       </div>
     </>
+  )
+}
+
+const SCRIPT_FILE = `data:application/octet-stream;charset=utf-8,${encodeURIComponent(powershellScript)}`
+
+/** A published page has nothing that can open a raw connection, so it hands over a test that can. */
+function OwnComputer({ endpoint, invalid, heading }: { endpoint: string | null; invalid: boolean; heading: RefObject<HTMLHeadingElement | null> }) {
+  const target = endpoint ?? 'example.com:443'
+  const windows = downloadedCommand(target)
+  const openssl = command(target, 'X25519MLKEM768', true)
+  return (
+    <section aria-labelledby="own-computer" className="pt-14">
+      <h2 id="own-computer" ref={heading} tabIndex={-1} className="scroll-mt-6 text-3xl font-semibold tracking-tight break-words sm:text-4xl">Test {endpoint ? endpoint.replace(/:443$/, '') : 'a site'} from your computer</h2>
+      <p className="mt-3 max-w-prose text-muted">A web page cannot see which key exchange a site uses, so the test runs on your side. Pick one. Test only sites you are allowed to test.</p>
+      {invalid ? <div className="mt-8"><FixAddress /></div> : (
+        <div className="mt-8 grid gap-x-16 gap-y-12 lg:grid-cols-2">
+          <div className="min-w-0 border-t-2 border-ink pt-5">
+            <h3 className="font-semibold">On Windows, with PowerShell</h3>
+            <p className="mt-2">Nothing to install. It checks the key exchange and tells you the result in one sentence.</p>
+            <ol className="mt-4 list-decimal space-y-2 pl-5">
+              <li><a className="link" href={SCRIPT_FILE} download="Test-PqcEndpoint.ps1">Download the test script</a>. You can read the code below first.</li>
+              <li>Open PowerShell and run this. If you saved the script somewhere else, change the path.</li>
+            </ol>
+            <Terminal>{windows}</Terminal>
+            <div className="mt-3"><CopyButton label="Copy Windows command" text={windows} /></div>
+          </div>
+          <div className="min-w-0 border-t-2 border-ink pt-5">
+            <h3 className="font-semibold">On Linux or macOS, with OpenSSL</h3>
+            <p className="mt-2">Needs OpenSSL 3.5 or later. It checks one group and also shows the certificate signature.</p>
+            <ol className="mt-4 list-decimal space-y-2 pl-5">
+              <li>Run this in a terminal.</li>
+              <li>Look for "Negotiated TLS1.3 group". A name with MLKEM means the key exchange is ready.</li>
+            </ol>
+            <Terminal>{openssl}</Terminal>
+            <div className="mt-3"><CopyButton label="Copy command" text={openssl} /></div>
+          </div>
+        </div>
+      )}
+      <p className="mt-10 max-w-prose text-sm text-muted">Want to test from this page with one click? Run the toolkit on your own computer with <code className="font-mono">python scripts/serve.py</code>. The README explains the setup.</p>
+    </section>
   )
 }
 

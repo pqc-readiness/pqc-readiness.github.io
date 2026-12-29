@@ -165,16 +165,30 @@ describe('simulator', () => {
     expect((await screen.findByRole('alert')).textContent).toContain('still running')
   })
 
-  test('explains how to run the test when there is no local server', async () => {
+  test('gives a test to run when the published site has no local server', async () => {
+    const user = userEvent.setup()
     await open('#/simulator')
-    expect(await screen.findByText('python scripts/serve.py')).toBeTruthy()
+    const button = await screen.findByRole('button', { name: 'Show me the test' })
     expect(screen.queryByRole('button', { name: 'Test this site' })).toBeNull()
+    const field = screen.getByLabelText('Destination address')
+    await user.click(button)
+    expect(document.activeElement).toBe(field)
+    await user.type(field, 'https://a.example/path')
+    await user.click(button)
+    expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'Test a.example from your computer' }))
+    expect(screen.getByText('powershell -ExecutionPolicy Bypass -File "$HOME\\Downloads\\Test-PqcEndpoint.ps1" a.example:443')).toBeTruthy()
+    const link = screen.getByRole('link', { name: 'Download the test script' })
+    expect(link.getAttribute('download')).toBe('Test-PqcEndpoint.ps1')
+    expect(decodeURIComponent(link.getAttribute('href')!.split(',').slice(1).join(','))).toContain('function New-ClientHello')
+    await user.clear(field)
+    await user.type(field, 'a.example; rm -rf /')
+    expect(screen.queryByRole('button', { name: 'Copy Windows command' })).toBeNull()
   })
 
   test('builds a command only from a valid host name', async () => {
     const user = userEvent.setup()
     await open('#/simulator')
-    expect(screen.getByText('openssl s_client -connect example.com:443 -tls1_3 -groups X25519MLKEM768')).toBeTruthy()
+    expect(screen.getAllByText('openssl s_client -connect example.com:443 -tls1_3 -groups X25519MLKEM768').length).toBeGreaterThan(0)
     const field = screen.getByLabelText('Destination address')
     await user.type(field, 'a.example; rm -rf /')
     expect(screen.queryByRole('button', { name: 'Copy OpenSSL command' })).toBeNull()

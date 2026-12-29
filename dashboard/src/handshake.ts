@@ -107,6 +107,8 @@ export async function localTools(): Promise<LocalTools | null> {
 
 /** The command that runs the script shown on the page, from the folder where the user saved it. */
 export const powershellCommand = (endpoint: string) => `powershell -ExecutionPolicy Bypass -File .\\Test-PqcEndpoint.ps1 ${endpoint}`
+/** For the script as a browser saves it. PowerShell fills in $HOME. */
+export const downloadedCommand = (endpoint: string) => `powershell -ExecutionPolicy Bypass -File "$HOME\\Downloads\\Test-PqcEndpoint.ps1" ${endpoint}`
 
 async function post<T>(path: string, data: object): Promise<T> {
   const response = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-PQC-Test': '1' }, body: JSON.stringify(data) })
