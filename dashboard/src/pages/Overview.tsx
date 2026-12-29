@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { STATUS_HELP, flagsOf, formatDate, hybridCapability } from '../catalog'
+import { STATUS_HELP, flagsOf, formatDate, hybridCapability, isCheckDue } from '../catalog'
 import { Badge, CONTAINER, Fold, Hops, PageTitle, SCOPE, SectionTitle, scopeRows } from '../components'
 import { servicesHref } from '../filters'
 import { NewsList } from './News'
@@ -25,7 +25,7 @@ export function Overview({ catalog, news }: { catalog: Catalog; news: News | nul
   const providers = byProvider(catalog)
   const statuses = STATUSES.map((kind) => ({ kind, count: services.filter((record) => record.derived.hybrid_pqc_status === kind).length })).filter(({ count }) => count > 0)
 
-  const pending = services.filter((record) => !record.verification.reviewed_by).length
+  const due = services.filter((record) => isCheckDue(record)).length
   const unsettled = services.filter((record) => flagsOf(record).length > 0).length
 
   return (
@@ -52,14 +52,23 @@ export function Overview({ catalog, news }: { catalog: Catalog; news: News | nul
           <div>
             <SectionTitle id="summary">Where {summary.total_services} services stand</SectionTitle>
             <p className="mt-3 text-muted">
-              Documentation last checked {formatDate(summary.last_verified)}
-              {summary.oldest_verified !== summary.last_verified && <>, oldest record {formatDate(summary.oldest_verified)}</>}.{' '}
-              <strong className="font-semibold text-ink">{pending === 0 ? 'A person has reviewed every record.' : `${pending} of ${summary.total_services} records are pending human review.`}</strong> Counts do not rank providers.
+              Hybrid key exchange, as {summary.providers.length} providers document it. Counts do not rank providers.
             </p>
           </div>
           <ul className="divide-y divide-line border-y border-line">
             {statuses.map(({ kind, count }) => <StatusRow key={kind} href={servicesHref({ status: kind })} count={count} badge={<Badge kind={kind} />} help={STATUS_HELP[kind]} />)}
-            {unsettled > 0 && <StatusRow href={servicesHref({ type: 'any', evidence: 'unsettled' })} count={unsettled} badge="Conflicting or incomplete evidence" help="Official pages disagree or cover only part of a claim. Also counted above." />}
+          </ul>
+          <div>
+            <h2 className="text-2xl font-semibold tracking-tight">How well this is checked</h2>
+            <p className="mt-3 text-muted">
+              Documentation last checked {formatDate(summary.last_checked)}
+              {summary.oldest_checked !== summary.last_checked && <>, oldest record {formatDate(summary.oldest_checked)}</>}. A check date does not mean a person reviewed the record.
+            </p>
+          </div>
+          <ul className="divide-y divide-line border-y border-line">
+            <StatusRow href={servicesHref({ review: 'pending' })} count={summary.pending_human_review} badge="Pending human review" help="Prepared from the cited pages. No person has signed off on the record yet." />
+            <StatusRow href={servicesHref({ freshness: 'due' })} count={due} badge="Check due" help="A page behind the claim was last read more than 90 days ago." />
+            {unsettled > 0 && <StatusRow href={servicesHref({ type: 'any', evidence: 'unsettled' })} count={unsettled} badge="Conflicting or incomplete evidence" help="Official pages disagree or cover only part of a claim." />}
           </ul>
         </section>
 
@@ -153,11 +162,13 @@ function ProviderSummary({ providers }: { providers: { id: string; name: string;
           </li>
         ))}
       </ul>
-      <ul aria-label="Key" className="mt-5 flex flex-wrap gap-x-10 gap-y-2 text-sm">
-        {SCOPE.map(({ key, label, help }) => (
-          <li key={key} className="flex items-baseline gap-x-2.5">
-            <span aria-hidden="true" className={`share share-${key} w-5 shrink-0`} />
-            <span><strong className="font-semibold">{label}</strong> <span className="text-muted">{help}</span></span>
+      <ul aria-label="All connections" className="mt-5 flex flex-wrap gap-x-10 gap-y-2 text-sm">
+        {SCOPE.map(({ key, label, help }, index) => (
+          <li key={key}>
+            <a href={servicesHref({ scope: key })} className="group flex min-h-6 items-baseline gap-x-2.5">
+              <span aria-hidden="true" className={`share share-${key} w-5 shrink-0`} />
+              <span><strong className="font-semibold group-hover:underline">{rows.reduce((sum, { counts }) => sum + counts[index]!.count, 0)} {label.toLowerCase()}</strong> <span className="text-muted">{help}</span></span>
+            </a>
           </li>
         ))}
       </ul>

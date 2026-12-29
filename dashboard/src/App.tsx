@@ -26,7 +26,10 @@ export function App() {
   const [news, setNews] = useState<News | null>()
   const [error, setError] = useState<string>()
   const [attempt, setAttempt] = useState(0)
-  const { path, query } = useRoute()
+  const { path: address, query } = useRoute()
+  // A service page can be opened at one of its parts. That is still the same page.
+  const [, servicePath, part] = address.match(/^(\/services\/[^/]+)\/([\w-]+)$/) ?? []
+  const path = servicePath ?? address
   const main = useRef<HTMLElement>(null)
   const lastPath = useRef(path)
 
@@ -45,6 +48,7 @@ export function App() {
     document.title = heading && path !== '/' ? `${heading.textContent} | ${SITE}` : SITE
     if (lastPath.current !== path) {
       lastPath.current = path
+      if (part) return // The page goes to that part itself.
       window.scrollTo(0, 0)
       heading?.focus({ preventScroll: true })
     }
@@ -89,7 +93,7 @@ export function App() {
             </PageHeader>
           </div>
         ) : catalog ? (
-          <Page catalog={catalog} news={news} path={path} query={query} />
+          <Page catalog={catalog} news={news} path={path} part={part} query={query} />
         ) : (
           <div className="on-band min-h-[60vh]"><p role="status" className={`${CONTAINER} py-14 text-muted`}>Loading the catalog…</p></div>
         )}
@@ -124,13 +128,13 @@ class ErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean
   }
 }
 
-function Page({ catalog, news, path, query }: { catalog: Catalog; news: News | null | undefined; path: string; query: URLSearchParams }) {
+function Page({ catalog, news, path, part, query }: { catalog: Catalog; news: News | null | undefined; path: string; part?: string; query: URLSearchParams }) {
   if (path === '/') return <Overview catalog={catalog} news={news} />
   if (path === '/services') return <Services catalog={catalog} {...readFilters(query, catalog)} />
   const id = path.match(/^\/services\/([a-z0-9-]+)$/)?.[1]
   const record = catalog.services.find((item) => item.service.id === id)
   // The key resets expanded sections when moving between services.
-  if (record) return <ServiceDetail key={id} record={record} provider={catalog.summary.providers.find((item) => item.id === record.service.provider)?.name ?? record.service.provider} />
+  if (record) return <ServiceDetail key={id} record={record} part={part} provider={catalog.summary.providers.find((item) => item.id === record.service.provider)?.name ?? record.service.provider} />
   return (
     <PageHeader title="Page not found" lead="There is no page at this address.">
       <a className="button button-primary mt-7" href="#/services">Browse all services</a>

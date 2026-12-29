@@ -17,6 +17,8 @@ This line is only for hybrid key exchange. TLS 1.3, AES, signatures and every ot
 
 Never use these lines as decoration. Never draw a double line without documented evidence or a recorded handshake. Every line also has a text equivalent.
 
+On a service page, connections that meet at the same point are drawn as one path, such as client, edge and origin. Only the provider's side can join two connections: two lines from "client" are two different clients. Each line keeps its own state, the caption says that no claim is made about the whole path, and the rows below say the same in words.
+
 Counts of connections use bar segments in the same three states: solid accent, solid gray and dashed outline. Bars share one scale and show plain counts, never percentages, because "not publicly confirmed" is not a failing score.
 
 ## Foundations

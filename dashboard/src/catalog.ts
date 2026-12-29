@@ -1,4 +1,4 @@
-import type { Capability, Catalog, News, ServiceRecord, Status } from './types'
+import type { Capability, Catalog, EvidenceStatus, News, ServiceRecord, Status } from './types'
 
 export type BadgeKind = Status | Flag
 
@@ -36,6 +36,13 @@ export const TYPE_LABELS: Record<string, string> = {
   certificate_management: 'Certificate management',
 }
 
+export const EVIDENCE_LABELS: Record<EvidenceStatus, string> = {
+  confirmed: 'Confirmed by official pages',
+  partially_confirmed: 'Incomplete evidence',
+  conflicting_evidence: 'Conflicting evidence',
+  insufficient_for_confirmation: 'Insufficient evidence',
+}
+
 const WORDS: Record<string, string> = { api: 'API', smb: 'SMB', nfs: 'NFS', rest: 'REST', frontend: 'front end' }
 
 export function humanize(value: string): string {
@@ -65,9 +72,13 @@ export function daysSince(value: string, now = Date.now()): number {
 }
 
 /** True when the documentation was last checked more than 90 days ago. Day 90 is not due yet, day 91 is. */
-export function isCheckDue(record: ServiceRecord, now = Date.now()): boolean {
-  const { last_verified } = record.verification
-  return !last_verified || daysSince(last_verified, now) > REVIEW_DAYS
+export function isCheckDue({ derived }: ServiceRecord, now = Date.now()): boolean {
+  return !derived.evidence_checked || daysSince(derived.evidence_checked, now) > REVIEW_DAYS
+}
+
+/** A person reviewed it, but more than 90 days ago. Never true for a record that nobody has reviewed. */
+export function isReviewOverdue({ verification }: ServiceRecord, now = Date.now()): boolean {
+  return verification.reviewed_on !== null && daysSince(verification.reviewed_on, now) > REVIEW_DAYS
 }
 
 /** Evidence that needs attention. This is about the sources and says nothing about whether a person reviewed the record. */
