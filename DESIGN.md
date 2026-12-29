@@ -10,12 +10,14 @@ How the dashboard looks and why, plus a tracker of design work. Update both when
 |---|---|
 | Double | Covered: documented as using hybrid PQC. Two strands, classical and post-quantum together |
 | Single | Not covered: documented without it, or outside its scope |
-| Dashed | Not verified: public pages do not settle it |
+| Dashed | Not publicly confirmed: public pages do not settle it |
 | Broken | The simulated handshake failed |
+
+This line is only for hybrid key exchange. TLS 1.3, AES, signatures and every other capability use plain text, never the line, the green or the word "Covered".
 
 Never use these lines as decoration. Never draw a double line without documented evidence or a recorded handshake. Every line also has a text equivalent.
 
-Counts of connections use bar segments in the same three states: solid accent, solid gray and dashed outline. Bars share one scale and show plain counts, never percentages, because "not verified" is not a failing score.
+Counts of connections use bar segments in the same three states: solid accent, solid gray and dashed outline. Bars share one scale and show plain counts, never percentages, because "not publicly confirmed" is not a failing score.
 
 ## Foundations
 

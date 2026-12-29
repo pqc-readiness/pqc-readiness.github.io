@@ -1,10 +1,11 @@
-import { STATUS_HELP, formatDate, hybridCapability, type BadgeKind } from '../catalog'
+import type { ReactNode } from 'react'
+import { STATUS_HELP, flagsOf, formatDate, hybridCapability } from '../catalog'
 import { Badge, CONTAINER, Fold, Hops, PageTitle, SCOPE, SectionTitle, scopeRows } from '../components'
-import { servicesHref } from '../router'
+import { servicesHref } from '../filters'
 import { NewsList } from './News'
-import type { Catalog, News, ServiceRecord } from '../types'
+import type { Catalog, News, ServiceRecord, Status } from '../types'
 
-const STATUSES: BadgeKind[] = ['generally_available', 'phased_rollout', 'public_preview', 'planned', 'not_publicly_confirmed', 'documented_unsupported', 'deprecated']
+const STATUSES: Status[] = ['generally_available', 'phased_rollout', 'public_preview', 'planned', 'not_publicly_confirmed', 'documented_unsupported', 'deprecated']
 
 /** Services with something to act on come first. */
 function byProvider({ summary, services }: Catalog) {
@@ -12,7 +13,7 @@ function byProvider({ summary, services }: Catalog) {
   return summary.providers.map((provider) => ({ ...provider, records: rows.filter((record) => record.service.provider === provider.id) }))
 }
 
-/** For example "6 services: 7 covered, 1 not covered, 3 not verified". */
+/** For example "6 services: 7 covered, 1 not covered, 3 not publicly confirmed". */
 function scopeCounts(records: ServiceRecord[]): string {
   const states = records.flatMap((record) => scopeRows(hybridCapability(record)).map(({ state }) => state))
   const counts = SCOPE.map(({ key, label }) => ({ label, count: states.filter((state) => state === key).length })).filter(({ count }) => count > 0)
@@ -23,6 +24,9 @@ export function Overview({ catalog, news }: { catalog: Catalog; news: News | nul
   const { summary, services } = catalog
   const providers = byProvider(catalog)
   const statuses = STATUSES.map((kind) => ({ kind, count: services.filter((record) => record.derived.hybrid_pqc_status === kind).length })).filter(({ count }) => count > 0)
+
+  const pending = services.filter((record) => !record.verification.reviewed_by).length
+  const unsettled = services.filter((record) => flagsOf(record).length > 0).length
 
   return (
     <>
@@ -48,14 +52,14 @@ export function Overview({ catalog, news }: { catalog: Catalog; news: News | nul
           <div>
             <SectionTitle id="summary">Where {summary.total_services} services stand</SectionTitle>
             <p className="mt-3 text-muted">
-              Last verified {formatDate(summary.last_verified)}
-              {summary.oldest_verified !== summary.last_verified && <>, oldest record {formatDate(summary.oldest_verified)}</>}. Counts do not rank
-              providers.
+              Documentation last checked {formatDate(summary.last_verified)}
+              {summary.oldest_verified !== summary.last_verified && <>, oldest record {formatDate(summary.oldest_verified)}</>}.{' '}
+              <strong className="font-semibold text-ink">{pending === 0 ? 'A person has reviewed every record.' : `${pending} of ${summary.total_services} records are pending human review.`}</strong> Counts do not rank providers.
             </p>
           </div>
           <ul className="divide-y divide-line border-y border-line">
-            {statuses.map(({ kind, count }) => <StatusRow key={kind} kind={kind} count={count} />)}
-            {summary.requires_review > 0 && <StatusRow kind="requires_review" count={summary.requires_review} note="Also counted above." />}
+            {statuses.map(({ kind, count }) => <StatusRow key={kind} href={servicesHref({ status: kind })} count={count} badge={<Badge kind={kind} />} help={STATUS_HELP[kind]} />)}
+            {unsettled > 0 && <StatusRow href={servicesHref({ type: 'any', evidence: 'unsettled' })} count={unsettled} badge="Conflicting or incomplete evidence" help="Official pages disagree or cover only part of a claim. Also counted above." />}
           </ul>
         </section>
 
@@ -103,13 +107,13 @@ export function Overview({ catalog, news }: { catalog: Catalog; news: News | nul
   )
 }
 
-function StatusRow({ kind, count, note }: { kind: BadgeKind; count: number; note?: string }) {
+function StatusRow({ href, count, badge, help }: { href: string; count: number; badge: ReactNode; help: string }) {
   return (
     <li>
-      <a href={servicesHref({ status: kind })} className="group grid grid-cols-[3.5rem_1fr] items-center gap-x-4 gap-y-1 py-4 hover:bg-sunken sm:grid-cols-[4.5rem_17rem_1fr]">
+      <a href={href} className="group grid grid-cols-[3.5rem_1fr] items-center gap-x-4 gap-y-1 py-4 hover:bg-sunken sm:grid-cols-[4.5rem_17rem_1fr]">
         <span className="font-display text-4xl font-semibold tracking-tight tabular-nums sm:text-5xl">{count}</span>
-        <span className="group-hover:underline"><Badge kind={kind} /></span>
-        <span className="text-muted max-sm:col-start-2">{STATUS_HELP[kind]} {note}</span>
+        <span className="font-medium group-hover:underline">{badge}</span>
+        <span className="text-muted max-sm:col-start-2">{help}</span>
       </a>
     </li>
   )

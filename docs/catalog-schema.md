@@ -52,7 +52,7 @@ Each service has exactly one capability with `pqc_relevance: hybrid_pqc`, even w
 | `conflicting_evidence` | Official pages disagree |
 | `insufficient_for_confirmation` | The pages do not confirm it. Use with `not_publicly_confirmed`. |
 
-**Requires Review** is not a value you set. The dashboard shows it when a claim is only partially confirmed or its sources conflict.
+**Conflicting evidence** and **Incomplete evidence** are not values you set. The dashboard shows them when a claim is only partially confirmed or its sources conflict.
 
 ## Algorithm names
 

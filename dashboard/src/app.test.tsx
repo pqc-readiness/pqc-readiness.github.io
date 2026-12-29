@@ -4,7 +4,8 @@ import { cleanup, render, screen, waitFor, within } from '@testing-library/react
 import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest'
 import { App } from './App'
-import { NO_FILTERS, STATUS_LABELS, filterServices, hybridCapability, isCheckDue } from './catalog'
+import { STATUS_LABELS, checkCatalog, flagOf, hybridCapability, isCheckDue } from './catalog'
+import { FILTERS, NO_FILTERS, filterServices, readFilters, servicesHref } from './filters'
 import { HANDSHAKES, OFFERS, SERVERS, explain, findHandshake, isHybrid, parseEndpoint } from './handshake'
 import { editUrl, reportUrl, repositoryUrl } from './repository'
 import type { Catalog, News, ServiceRecord } from './types'
@@ -46,7 +47,7 @@ describe('overview', () => {
       const total = (key: 'supported' | 'not_covered' | 'not_verified') => scopes.reduce((sum, scope) => sum + scope[key].length, 0)
       const [covered, not, unverified] = [total('supported'), total('not_covered'), total('not_verified')]
       const row = summary.getByRole('link', { name: new RegExp(`^${name}`) })
-      expect(row.textContent).toBe(`${name}${scopes.length} services${covered} covered of ${covered + not + unverified} connections, ${not} not covered, ${unverified} not verified`)
+      expect(row.textContent).toBe(`${name}${scopes.length} services${covered} covered of ${covered + not + unverified} connections, ${not} not covered, ${unverified} not publicly confirmed`)
       expect(row.getAttribute('href')).toBe(`#/services?provider=${id}`)
     }
     // One table per provider with a header row, and one row per service.
@@ -83,10 +84,12 @@ describe('service catalog', () => {
     await open('#/services?provider=azure')
     await user.selectOptions(screen.getByLabelText('Category'), 'databases')
     expect(cards()).toEqual(['Azure Cosmos DB', 'Azure SQL Database'])
-    await user.selectOptions(screen.getByLabelText('Hybrid PQC status'), 'requires_review')
+    // The conflict is about storage encryption, so it shows only when every capability is searched.
+    await user.selectOptions(screen.getByLabelText('Capability'), 'any')
+    await user.selectOptions(screen.getByLabelText('Evidence'), 'unsettled')
     expect(cards()).toEqual(['Azure Cosmos DB'])
     await user.click(screen.getByRole('button', { name: 'Clear filters' }))
-    await user.selectOptions(screen.getByLabelText('Capability type'), 'key_wrapping')
+    await user.selectOptions(screen.getByLabelText('Capability'), 'key_wrapping')
     expect(cards()).toEqual(['Azure Key Vault'])
   })
 
@@ -98,6 +101,41 @@ describe('service catalog', () => {
   test('opens with filters taken from the address', async () => {
     await open('#/services?status=phased_rollout')
     expect(cards()).toEqual(['Azure App Service', 'Azure Functions'])
+  })
+
+  test('capability filters must all match the same capability', () => {
+    const names = (filters: object) => filterServices(catalog.services, { ...NO_FILTERS, ...filters }).map((s) => s.service.name)
+    // Google Cloud KMS has GA signatures and an unconfirmed key exchange. Cloudflare Tunnel has preview signatures.
+    expect(names({ type: 'digital_signature', status: 'not_publicly_confirmed' })).not.toContain('Cloud Key Management Service')
+    expect(names({ type: 'digital_signature', status: 'generally_available' })).toContain('Cloud Key Management Service')
+    expect(names({ type: 'digital_signature', status: 'public_preview' })).toEqual(['Cloudflare Tunnel'])
+    // Every pair agrees with a direct reading of the records.
+    for (const type of new Set(catalog.services.flatMap((s) => s.capabilities.map((c) => c.type))))
+      for (const status of Object.keys(STATUS_LABELS))
+        expect(names({ type, status }).sort()).toEqual(catalog.services.filter((s) => s.capabilities.some((c) => c.type === type && c.status === status)).map((s) => s.service.name).sort())
+    // With no capability chosen, a status describes hybrid key exchange and nothing else.
+    expect(names({ status: 'generally_available' }).sort()).toEqual(catalog.services.filter((s) => hybridCapability(s).status === 'generally_available').map((s) => s.service.name).sort())
+  })
+
+  test('keeps valid filters from a link, and names the ones it ignores', async () => {
+    for (const { key, choices } of FILTERS)
+      for (const { value } of choices(catalog)) {
+        const { filters, ignored } = readFilters(new URLSearchParams(servicesHref({ [key]: value, search: 'a&b' }).split('?')[1]), catalog)
+        expect([filters, ignored]).toEqual([{ ...NO_FILTERS, [key]: value, search: 'a&b' }, []])
+      }
+    await open('#/services?status=nonsense&sort=sideways&provider=aws')
+    expect(screen.getByRole('alert').textContent).toContain('status=nonsense, sort=sideways')
+    expect(cards()).toHaveLength(catalog.services.filter((s) => s.service.provider === 'aws').length)
+    cleanup()
+    // An address shared before evidence and human review were separated.
+    await open('#/services?status=requires_review')
+    expect(cards()).toHaveLength(catalog.services.filter((s) => s.capabilities.some((c) => c.requires_review)).length)
+  })
+
+  test('never shows a check date without the review state', async () => {
+    await open('#/services')
+    for (const item of screen.getAllByRole('listitem')) expect(item.textContent).toMatch(/Documentation checked .*(Pending human review|Reviewed by)/)
+    expect(document.body.textContent).not.toMatch(/Verified \w{3} \d/)
   })
 
   test('sorts by verification date with unknown dates last', () => {
@@ -126,6 +164,25 @@ describe('service details', () => {
     if (hybrid.status === 'not_publicly_confirmed') expect(screen.getByText(/This does not mean unsupported/)).toBeTruthy()
   })
 
+  test.each(catalog.services.map((s) => [s.service.id, s] as const))('%s draws only hybrid key exchange as hybrid', async (id, record) => {
+    await open(`#/services/${id}`)
+    const hybrid = hybridCapability(record)
+    // The double line and "Covered" mean hybrid PQC, so TLS 1.3, AES and signatures must never use them.
+    expect(document.querySelectorAll('.strand-supported')).toHaveLength(hybrid.connection_scope.supported.length)
+    const related = screen.queryByRole('region', { name: 'Related capabilities' })
+    if (record.capabilities.length > 1) {
+      expect(related!.querySelector('.strand')).toBeNull()
+      expect(within(related!).queryByText('Covered')).toBeNull()
+    }
+  })
+
+  test('evidence flags are separate from human review', () => {
+    const cap = structuredClone(hybridCapability(catalog.services[0]!))
+    expect(flagOf({ ...cap, requires_review: true, evidence_status: 'conflicting_evidence' })).toBe('conflicting_evidence')
+    expect(flagOf({ ...cap, requires_review: true, evidence_status: 'partially_confirmed' })).toBe('partially_confirmed')
+    expect(flagOf({ ...cap, requires_review: false })).toBeNull()
+  })
+
   test('Front Door policies are not shown as equivalent', async () => {
     await open('#/services/azure-front-door')
     const row = screen.getByRole('row', { name: /SecP384r1MLKEM1024/ })
@@ -135,11 +192,13 @@ describe('service details', () => {
   test('flags a record nobody has checked for 90 days', async () => {
     const record = catalog.services[0]!
     const checked = Date.parse(`${record.verification.last_verified}T00:00:00Z`)
+    // Whole days: any time on day 90 is still fine, any time on day 91 is due.
     expect(isCheckDue(record, checked + 90 * 86_400_000)).toBe(false)
-    expect(isCheckDue(record, checked + 90 * 86_400_000 + 1)).toBe(true)
+    expect(isCheckDue(record, checked + 91 * 86_400_000 - 1)).toBe(false)
+    expect(isCheckDue(record, checked + 91 * 86_400_000)).toBe(true)
     vi.stubGlobal('fetch', reply({ ...catalog, services: [{ ...record, verification: { ...record.verification, last_verified: '2020-01-01' } }] }))
     await open(`#/services/${record.service.id}`)
-    expect(screen.getByText(/Nobody has re-checked this record/)).toBeTruthy()
+    expect(screen.getByText(/last checked more than 90 days ago/)).toBeTruthy()
   })
 
   test('names the reviewer only when there is one', async () => {
@@ -151,7 +210,7 @@ describe('service details', () => {
     cleanup()
     record.verification.reviewed_by = null
     await open(`#/services/${record.service.id}`)
-    expect(screen.getByText('No person yet')).toBeTruthy()
+    expect(screen.getByText('Pending human review')).toBeTruthy()
   })
 
   test('repository links appear only for a valid repository address', async () => {
@@ -386,6 +445,36 @@ describe('application', () => {
     await waitFor(() => expect(document.activeElement?.textContent).toBe('About this toolkit'))
     expect(document.title).toContain('About this toolkit')
     expect(screen.getByRole('link', { name: 'About' }).getAttribute('aria-current')).toBe('page')
+  })
+
+  test('refuses damaged data instead of showing part of it', async () => {
+    const damage: ((record: Record<string, any>) => void)[] = [
+      (record) => delete record.derived,
+      (record) => delete record.evidence,
+      (record) => (record.capabilities[0].status = 'supported'),
+      (record) => (record.capabilities = []),
+      (record) => delete record.capabilities[0].connection_scope.not_verified,
+    ]
+    for (const break_ of damage) {
+      const services = structuredClone(catalog.services)
+      break_(services[2]!)
+      expect(() => checkCatalog({ ...catalog, services })).toThrow('record 3')
+    }
+    for (const bad of [null, {}, { format_version: '3.0' }, { format_version: '2.0' }]) expect(() => checkCatalog(bad)).toThrow()
+    vi.stubGlobal('fetch', reply({ ...catalog, services: [{}] }))
+    await open('#/')
+    expect(screen.getByRole('alert').textContent).toContain('damaged at record 1')
+  })
+
+  test('a page that breaks does not take the site with it', async () => {
+    const user = userEvent.setup()
+    vi.spyOn(console, 'error').mockImplementation(() => {})
+    const services = structuredClone(catalog.services)
+    services[0]!.service.category = null as never
+    vi.stubGlobal('fetch', reply({ ...catalog, services }))
+    expect((await open(`#/services/${services[0]!.service.id}`)).textContent).toBe('This page could not be shown')
+    await user.click(screen.getByRole('link', { name: 'About' }))
+    await screen.findByRole('heading', { name: 'About this toolkit' })
   })
 
   test('explains a failed load and can retry', async () => {

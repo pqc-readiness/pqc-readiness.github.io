@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
-import { STATUS_HELP, STATUS_LABELS, humanize, type BadgeKind } from './catalog'
-import type { Capability } from './types'
+import { STATUS_HELP, badgeLabel, humanize, type BadgeKind } from './catalog'
+import type { Capability, ServiceRecord } from './types'
 
 export const CONTAINER = 'mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8'
 
@@ -13,7 +13,8 @@ const BADGE_STYLES: Record<BadgeKind, string> = {
   not_publicly_confirmed: 'bg-sunken text-muted',
   documented_unsupported: 'bg-ink text-page',
   deprecated: 'bg-sunken text-muted',
-  requires_review: 'bg-warn-soft text-warn',
+  conflicting_evidence: 'bg-warn-soft text-warn',
+  partially_confirmed: 'bg-warn-soft text-warn',
 }
 
 const BADGE_ICONS: Record<BadgeKind, string> = {
@@ -24,7 +25,8 @@ const BADGE_ICONS: Record<BadgeKind, string> = {
   not_publicly_confirmed: 'M5.5 6a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.7-.9 1.4M8 12.4v.1',
   documented_unsupported: 'M4.5 4.5l7 7M11.5 4.5l-7 7',
   deprecated: 'M4 8h8',
-  requires_review: 'M8 3.5v5.5M8 12v.1',
+  conflicting_evidence: 'M8 3.5v5.5M8 12v.1',
+  partially_confirmed: 'M8 3.5v5.5M8 12v.1',
 }
 
 function Icon({ path, className = '' }: { path: string; className?: string }) {
@@ -39,17 +41,24 @@ export function Badge({ kind }: { kind: BadgeKind }) {
   return (
     <span title={STATUS_HELP[kind]} className="inline-flex items-center gap-2 font-medium">
       <span className={`grid size-6 shrink-0 place-items-center rounded-full ${BADGE_STYLES[kind]}`}><Icon path={BADGE_ICONS[kind]} /></span>
-      {STATUS_LABELS[kind]}
+      {badgeLabel(kind)}
     </span>
   )
+}
+
+/** Whether a person has checked the record. Always shown next to the date the pages were read, so the date cannot pass for a review. */
+export function ReviewState({ record }: { record: ServiceRecord }) {
+  const { reviewed_by } = record.verification
+  return reviewed_by ? <ExternalLink href={`https://github.com/${reviewed_by}`}>{`Reviewed by ${reviewed_by}`}</ExternalLink> : <span>Pending human review</span>
 }
 
 export type ScopeState = keyof Capability['connection_scope']
 export const SCOPE: { key: ScopeState; label: string; help: string }[] = [
   { key: 'supported', label: 'Covered', help: 'Documented as using hybrid PQC' },
   { key: 'not_covered', label: 'Not covered', help: 'Documented without it, or outside its scope' },
-  { key: 'not_verified', label: 'Not verified', help: 'Public pages do not settle it' },
+  { key: 'not_verified', label: 'Not publicly confirmed', help: 'Public pages do not settle it' },
 ]
+/** Hybrid key exchange only. The connection line means "hybrid PQC", so no other capability may be drawn with it. */
 export const scopeRows = (capability: Capability) =>
   SCOPE.flatMap(({ key, label }) => capability.connection_scope[key].map((item) => ({ ...item, state: key, label })))
 
@@ -64,7 +73,7 @@ export function Strand({ state, className = 'w-14' }: { state: ScopeState | 'fai
 export function Hop({ connection, state, label, showLabel }: { connection: string; state: ScopeState; label: string; showLabel?: boolean }) {
   const [from = '', to] = connection.split('_to_')
   return (
-    <span className={`grid items-center gap-x-2.5 leading-snug ${showLabel ? 'grid-cols-[6.5rem_auto_1fr] lg:grid-cols-[6.5rem_auto_1fr_7rem]' : 'grid-cols-[6.5rem_auto_1fr]'}`}>
+    <span className={`grid items-center gap-x-2.5 leading-snug ${showLabel ? 'grid-cols-[6.5rem_auto_1fr] lg:grid-cols-[6.5rem_auto_1fr_11rem]' : 'grid-cols-[6.5rem_auto_1fr]'}`}>
       <span aria-hidden="true" className="text-right">{to ? humanize(from) : 'Inside'}</span>
       <Strand state={state} />
       <span aria-hidden="true">{humanize(to ?? from)}</span>
@@ -80,6 +89,7 @@ export function Hops({ capability, labels }: { capability: Capability; labels?: 
 
 /** One row per connection. Each hop is stated separately because each one negotiates separately. */
 export function ConnectionScope({ capability }: { capability: Capability }) {
+  if (capability.pqc_relevance !== 'hybrid_pqc') return <PlainScope capability={capability} />
   return (
     <ul className="divide-y divide-line border-y border-line">
       {scopeRows(capability).map(({ connection, detail, state, label }) => (
@@ -87,6 +97,23 @@ export function ConnectionScope({ capability }: { capability: Capability }) {
           <Hop connection={connection} state={state} label={label} />
           <div>
             <p className={`font-semibold ${state === 'supported' ? 'text-ok' : ''}`}>{label}</p>
+            <p className="mt-0.5 max-w-prose text-muted">{detail}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+/** Where a capability other than hybrid key exchange applies. Plain text on purpose: the line, the green and "Covered" are for hybrid PQC. */
+function PlainScope({ capability }: { capability: Capability }) {
+  return (
+    <ul className="divide-y divide-line border-y border-line">
+      {scopeRows(capability).map(({ connection, detail, state, label }) => (
+        <li key={connection} className="grid gap-x-8 gap-y-1 py-4 lg:grid-cols-[14rem_1fr]">
+          <p>{hopName(connection)}</p>
+          <div>
+            <p className="font-semibold">{state === 'supported' ? `${capability.name}: supported` : label}</p>
             <p className="mt-0.5 max-w-prose text-muted">{detail}</p>
           </div>
         </li>

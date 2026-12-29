@@ -1,19 +1,17 @@
 import { useState } from 'react'
-import { NO_FILTERS, STATUS_LABELS, TYPE_LABELS, filterServices, formatDate, humanize, hybridCapability, isCheckDue, type Filters } from '../catalog'
-import { Algorithm, Badge, CONTAINER, Hops, PageHeader } from '../components'
-import { replaceFilters } from '../router'
+import { flagsOf, formatDate, humanize, hybridCapability, isCheckDue } from '../catalog'
+import { Algorithm, Badge, CONTAINER, Hops, PageHeader, ReviewState } from '../components'
+import { FILTERS, NO_FILTERS, SORTS, filterServices, replaceFilters, type Filters } from '../filters'
 import type { Catalog } from '../types'
 
-export function Services({ catalog, filters }: { catalog: Catalog; filters: Filters }) {
+export function Services({ catalog, filters, ignored }: { catalog: Catalog; filters: Filters; ignored: string[] }) {
   const [showFilters, setShowFilters] = useState(false)
   const results = filterServices(catalog.services, filters)
-  const types = [...new Set(catalog.services.flatMap((record) => record.capabilities.map((cap) => cap.type)))].sort()
   const providers = new Map(catalog.summary.providers.map(({ id, name }) => [id, name]))
   const set = (key: keyof Filters) => (event: { target: { value: string } }) => replaceFilters({ ...filters, [key]: event.target.value })
   const reset = () => replaceFilters(NO_FILTERS)
-  const active = filters.search || filters.provider || filters.category || filters.status || filters.type
-
-  const count = [filters.provider, filters.category, filters.status, filters.type].filter(Boolean).length
+  const count = FILTERS.filter(({ key }) => filters[key]).length
+  const active = filters.search || count > 0
 
   return (
     <>
@@ -25,44 +23,27 @@ export function Services({ catalog, filters }: { catalog: Catalog; filters: Filt
           <button type="button" className="button mt-4 md:hidden" aria-expanded={showFilters} aria-controls="filters" onClick={() => setShowFilters(!showFilters)}>
             {showFilters ? 'Hide filters' : `Show filters${count ? ` (${count} on)` : ''}`}
           </button>
-          <div id="filters" className={`mt-5 grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 ${showFilters ? '' : 'max-md:hidden'}`}>
-            <Field label="Provider">
-              <select className="control" value={filters.provider} onChange={set('provider')}>
-                <option value="">All providers</option>
-                {catalog.summary.providers.map(({ id, name }) => <option key={id} value={id}>{name}</option>)}
-              </select>
-            </Field>
-            <Field label="Category">
-              <select className="control" value={filters.category} onChange={set('category')}>
-                <option value="">All categories</option>
-                {catalog.summary.categories.map((value) => <option key={value} value={value}>{humanize(value)}</option>)}
-              </select>
-            </Field>
-            <Field label="Hybrid PQC status">
-              <select className="control" value={filters.status} onChange={set('status')}>
-                <option value="">All statuses</option>
-                <option value="confirmed_hybrid">Any confirmed support</option>
-                {Object.entries(STATUS_LABELS).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
-              </select>
-            </Field>
-            <Field label="Capability type">
-              <select className="control" value={filters.type} onChange={set('type')}>
-                <option value="">All types</option>
-                {types.map((value) => <option key={value} value={value}>{TYPE_LABELS[value] ?? humanize(value)}</option>)}
-              </select>
-            </Field>
+          <div id="filters" className={`mt-5 grid gap-4 sm:grid-cols-2 md:grid-cols-3 ${showFilters ? '' : 'max-md:hidden'}`}>
+            {FILTERS.map(({ key, label, all, choices }) => (
+              <Field key={key} label={label}>
+                <select className="control" value={filters[key]} onChange={set(key)}>
+                  <option value="">{all}</option>
+                  {choices(catalog).map((choice) => <option key={choice.value} value={choice.value}>{choice.label}</option>)}
+                </select>
+              </Field>
+            ))}
             <Field label="Sort by">
               <select className="control" value={filters.sort} onChange={set('sort')}>
-                <option value="name">Service name</option>
-                <option value="newest">Newest verification</option>
-                <option value="oldest">Oldest verification</option>
+                {SORTS.map(({ value, label }) => <option key={value} value={value}>{label}</option>)}
               </select>
             </Field>
           </div>
+          <p className="mt-4 max-w-[70ch] text-sm text-muted">Status and evidence apply to the capability you choose. A service is listed only when one capability matches all of them.</p>
         </form>
       </PageHeader>
 
       <div className={`${CONTAINER} pt-8 pb-20`}>
+        {ignored.length > 0 && <p role="alert" className="mb-4 max-w-prose rounded bg-warn-soft px-4 py-3">This link has filters the catalog does not know, so they were ignored: {ignored.join(', ')}.</p>}
         <div className="flex min-h-11 flex-wrap items-center gap-x-5">
           <p role="status" className="font-semibold">{results.length} of {catalog.services.length} services</p>
           {active && results.length > 0 && <button type="button" className="link min-h-11 cursor-pointer" onClick={reset}>Clear filters</button>}
@@ -86,15 +67,15 @@ export function Services({ catalog, filters }: { catalog: Catalog; filters: Filt
                       <a href={`#/services/${record.service.id}`} className="quiet-link group-hover:decoration-accent after:absolute after:inset-0">{record.service.name}</a>
                     </h2>
                     <p className="mt-1 text-sm text-muted">
-                      {providers.get(record.service.provider)}, {humanize(record.service.category).toLowerCase()}. Verified {formatDate(record.verification.last_verified)}
-                      {isCheckDue(record) && <strong className="font-medium text-warn"> (check due)</strong>}
+                      {providers.get(record.service.provider)}, {humanize(record.service.category).toLowerCase()}. Documentation checked {formatDate(record.verification.last_verified)}
+                      {isCheckDue(record) && <strong className="font-medium text-warn"> (check due)</strong>}. <span className="relative z-1"><ReviewState record={record} /></span>.
                     </p>
                     <p className="mt-3 max-w-prose">{record.service.summary}</p>
                   </div>
                   <div className="space-y-4">
                     <div className="flex flex-wrap gap-x-5 gap-y-2">
                       <Badge kind={record.derived.hybrid_pqc_status} />
-                      {record.derived.requires_review && <Badge kind="requires_review" />}
+                      {flagsOf(record).map((flag) => <Badge key={flag} kind={flag} />)}
                     </div>
                     <Hops capability={hybrid} />
                     {hybrid.algorithms.length > 0 && <p className="flex flex-wrap gap-1.5 text-sm">{hybrid.algorithms.map(({ name }) => <Algorithm key={name} name={name} />)}</p>}

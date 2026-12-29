@@ -22,11 +22,11 @@ export function About() {
           <p>Hybrid key exchange needs TLS 1.3, but TLS 1.3 does not guarantee it. Client and server must both support the same hybrid group and negotiate it. If they don't, the connection normally falls back to a classical group without any error.</p>
           <p>Cipher suites are a separate setting. Seeing AES-256 on a connection tells you nothing about how its keys were exchanged.</p>
         </Topic>
-        <Topic title="Documented, configured, verified">
+        <Topic title="Documented, configured, observed">
           <dl className="space-y-3">
             <Term name="Documented">The provider publicly describes the capability. <strong>This catalog covers only this level.</strong></Term>
             <Term name="Configured">A resource you deployed permits the capability.</Term>
-            <Term name="Verified">A real connection negotiated it, as shown by a handshake test.</Term>
+            <Term name="Observed">A real connection negotiated it, as shown by a handshake test.</Term>
           </dl>
           <p>One level never proves the next. To know what your connections use, test them with representative clients at every point where TLS ends.</p>
         </Topic>
@@ -37,7 +37,7 @@ export function About() {
               '"Not publicly confirmed" means no confirming public source was found. It does not mean unsupported.',
               'Providers do not always label a feature "generally available". Each record explains how its status was chosen.',
               'Only the listed services and connections were reviewed. Government and sovereign clouds are not assessed.',
-              'Initial records were prepared with AI assistance from the cited pages and are awaiting maintainer review.',
+              'Records were prepared with AI assistance from the cited pages. "Documentation checked" is the day the pages were read. It does not mean a person reviewed the record: each record says separately whether one has.',
               'Providers have different numbers of records here, so counts do not compare or rank them.',
               'News headlines are collected automatically and are not reviewed.',
               'This is not security, legal or compliance advice.',

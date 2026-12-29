@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
-import { REVIEW_DAYS, STATUS_HELP, TYPE_LABELS, formatDate, humanize, hybridCapability, isCheckDue } from '../catalog'
-import { Algorithm, Badge, BulletList, CONTAINER, ConnectionScope, ExternalLink, Fold, PageHeader, SectionTitle } from '../components'
+import { REVIEW_DAYS, STATUS_HELP, TYPE_LABELS, flagOf, flagsOf, formatDate, humanize, hybridCapability, isCheckDue } from '../catalog'
+import { Algorithm, Badge, BulletList, CONTAINER, ConnectionScope, ExternalLink, Fold, PageHeader, ReviewState, SectionTitle } from '../components'
 import { editUrl, reportUrl, repositoryUrl } from '../repository'
 import type { Capability, Policy, ServiceRecord } from '../types'
 
@@ -34,12 +34,12 @@ export function ServiceDetail({ record, provider }: { record: ServiceRecord; pro
       >
       <dl className="mt-9 flex flex-wrap gap-x-12 gap-y-5 border-t border-line pt-6">
         <Fact term="Hybrid PQC">
-          <span className="flex flex-wrap gap-x-5 gap-y-2"><Badge kind={hybrid.status} />{record.derived.requires_review && <Badge kind="requires_review" />}</span>
+          <span className="flex flex-wrap gap-x-5 gap-y-2"><Badge kind={hybrid.status} />{flagsOf(record).map((flag) => <Badge key={flag} kind={flag} />)}</span>
         </Fact>
         {configuration.customer_action_required !== null && <Fact term="Action needed from you">{configuration.customer_action_required ? 'Yes' : 'No'}</Fact>}
         <Fact term="Provider">{provider}</Fact>
-        <Fact term="Last verified">{formatDate(verification.last_verified)}{isCheckDue(record) && <span className="text-warn"> (check due)</span>}</Fact>
-        <Fact term="Reviewed by">{verification.reviewed_by ? <ExternalLink href={`https://github.com/${verification.reviewed_by}`}>{verification.reviewed_by}</ExternalLink> : 'No person yet'}</Fact>
+        <Fact term="Documentation checked">{formatDate(verification.last_verified)}{isCheckDue(record) && <span className="text-warn"> (check due)</span>}</Fact>
+        <Fact term="Human review"><ReviewState record={record} /></Fact>
         <Fact term="Category">{humanize(record.service.category)}</Fact>
       </dl>
       </PageHeader>
@@ -56,7 +56,7 @@ export function ServiceDetail({ record, provider }: { record: ServiceRecord; pro
         </div>
       </nav>
       <div className="min-w-0">
-      {isCheckDue(record) && <p className="mt-10 max-w-prose rounded bg-warn-soft px-4 py-3">Nobody has re-checked this record in the past {REVIEW_DAYS} days. Read the linked pages before you rely on it.</p>}
+      {isCheckDue(record) && <p className="mt-10 max-w-prose rounded bg-warn-soft px-4 py-3">The documentation behind this record was last checked more than {REVIEW_DAYS} days ago. Read the linked pages before you rely on it.</p>}
 
       <Section title="What is covered" id={hybrid.id}>
         {(hybrid.status === 'not_publicly_confirmed' || hybrid.status === 'documented_unsupported') && <p className="mb-7 max-w-prose rounded bg-sunken px-4 py-3">{STATUS_HELP[hybrid.status]}</p>}
@@ -77,19 +77,22 @@ export function ServiceDetail({ record, provider }: { record: ServiceRecord; pro
       {others.length > 0 && (
         <Section title="Related capabilities" id="related">
           <div className="space-y-5">
-            {others.map((cap) => (
+            {others.map((cap) => {
+              const flag = flagOf(cap)
+              return (
               <details key={cap.id} className="panel group" open={cap.requires_review}>
                 <summary className="flex min-h-16 cursor-pointer list-none flex-wrap items-center gap-x-4 gap-y-2 px-5 py-3 [&::-webkit-details-marker]:hidden">
                   <svg viewBox="0 0 16 16" className="size-4 text-muted transition-transform group-open:rotate-90 motion-reduce:transition-none" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M6 3l5 5-5 5" /></svg>
                   <h3 className="text-lg font-semibold">{cap.name}</h3>
-                  <span className="flex flex-wrap gap-2"><Badge kind={cap.status} />{cap.requires_review && <Badge kind="requires_review" />}</span>
+                  <span className="flex flex-wrap gap-2"><Badge kind={cap.status} />{flag && <Badge kind={flag} />}</span>
                 </summary>
                 <div className="border-t border-line p-5">
                   {RELEVANCE[cap.pqc_relevance] && <p className="mb-5 font-medium">{RELEVANCE[cap.pqc_relevance]}</p>}
                   <CapabilityBody capability={cap} record={record} />
                 </div>
               </details>
-            ))}
+              )
+            })}
           </div>
         </Section>
       )}
@@ -107,7 +110,7 @@ export function ServiceDetail({ record, provider }: { record: ServiceRecord; pro
             </li>
           ))}
         </ul>
-        <p className="mt-4 max-w-prose text-sm text-muted">Verification method: {verification.method}</p>
+        <p className="mt-4 max-w-prose text-sm text-muted">How it was checked: {verification.method}</p>
         {record.service.resource_types.length > 0 && <p className="mt-1 max-w-prose text-sm text-muted">Resource types: {record.service.resource_types.join(', ')}</p>}
       </Section>
 
@@ -153,7 +156,7 @@ function CapabilityBody({ capability: cap, record, main }: { capability: Capabil
           {cap.algorithms.length ? <span className="flex flex-wrap gap-1.5">{cap.algorithms.map(({ name }) => <Algorithm key={name} name={name} />)}</span> : <span className="text-muted">None stated in the reviewed pages</span>}
         </Fact>
       </dl>
-      {!main && <Sub title="Connection scope" flush><ConnectionScope capability={cap} /></Sub>}
+      {!main && <Sub title={`Where ${cap.name} applies`} flush><ConnectionScope capability={cap} /></Sub>}
       {cap.requirements.length > 0 && <Sub title="Requirements" flush><BulletList items={cap.requirements} /></Sub>}
       <Sub title="Fallback" flush><p className="max-w-prose">{cap.fallback.description}</p></Sub>
       {cap.limitations.length > 0 && <Sub title="Known limitations" flush><BulletList items={cap.limitations} /></Sub>}

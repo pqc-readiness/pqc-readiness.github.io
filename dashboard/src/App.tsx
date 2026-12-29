@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { Component, useEffect, useRef, useState, type ReactNode } from 'react'
 import { loadCatalog, loadNews } from './catalog'
 import { CONTAINER, PageHeader } from './components'
 import { About } from './pages/About'
@@ -7,7 +7,8 @@ import { Overview } from './pages/Overview'
 import { ServiceDetail } from './pages/ServiceDetail'
 import { Services } from './pages/Services'
 import { Simulator } from './pages/Simulator'
-import { readFilters, useRoute } from './router'
+import { readFilters } from './filters'
+import { useRoute } from './router'
 import type { Catalog, News } from './types'
 
 const SITE = 'PQC Readiness Toolkit'
@@ -74,6 +75,7 @@ export function App() {
         </div>
       </header>
       <main ref={main} tabIndex={-1} className="w-full flex-1">
+        <ErrorBoundary key={path}>
         {path === '/about' ? (
           <About />
         ) : path === '/simulator' ? (
@@ -91,6 +93,7 @@ export function App() {
         ) : (
           <div className="on-band min-h-[60vh]"><p role="status" className={`${CONTAINER} py-14 text-muted`}>Loading the catalog…</p></div>
         )}
+        </ErrorBoundary>
       </main>
       <footer className="border-t border-line bg-surface text-sm text-muted">
         <div className={`${CONTAINER} grid gap-x-12 gap-y-3 py-10 lg:grid-cols-[1fr_1fr_auto]`}>
@@ -103,9 +106,27 @@ export function App() {
   )
 }
 
+/** Keeps one broken page from blanking the site. Moving to another page clears it. */
+class ErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
+  state = { failed: false }
+  static getDerivedStateFromError() {
+    return { failed: true }
+  }
+  render() {
+    if (!this.state.failed) return this.props.children
+    return (
+      <div role="alert">
+        <PageHeader title="This page could not be shown" lead="Something on this page is broken. The rest of the site still works. This says nothing about any service.">
+          <a className="button button-primary mt-7" href="#/services">Browse all services</a>
+        </PageHeader>
+      </div>
+    )
+  }
+}
+
 function Page({ catalog, news, path, query }: { catalog: Catalog; news: News | null | undefined; path: string; query: URLSearchParams }) {
   if (path === '/') return <Overview catalog={catalog} news={news} />
-  if (path === '/services') return <Services catalog={catalog} filters={readFilters(query)} />
+  if (path === '/services') return <Services catalog={catalog} {...readFilters(query, catalog)} />
   const id = path.match(/^\/services\/([a-z0-9-]+)$/)?.[1]
   const record = catalog.services.find((item) => item.service.id === id)
   // The key resets expanded sections when moving between services.

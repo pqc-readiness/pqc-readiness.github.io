@@ -4,7 +4,7 @@ An evidence-based catalog of which cloud connections have publicly documented po
 
 > This is an independent open-source project. It is not affiliated with, endorsed, certified or supported by any provider listed here.
 
-![Overview page with the number of covered, not covered and not verified connections for each provider](docs/images/overview.jpg)
+![Overview page with the number of covered, not covered and unconfirmed connections for each provider](docs/images/overview.jpg)
 
 ## Why it exists
 
@@ -25,7 +25,7 @@ It is meant for cloud architects, security engineers and anyone planning a PQC m
 
 ### What it does not do
 
-The catalog covers **documented** capability only. It does not inspect your cloud resources (**configured**) or record what a connection negotiated (**verified**). The optional [endpoint test](#test-a-real-endpoint) shows one connection from your computer and never changes a record. One level never proves the next.
+The catalog covers **documented** capability only. It does not inspect your cloud resources (**configured**) or record what a connection negotiated (**observed**). The optional [endpoint test](#test-a-real-endpoint) shows one connection from your computer and never changes a record. One level never proves the next.
 
 "Not publicly confirmed" means that no public page from the provider confirms it. It does not mean unsupported. **Documented as Unsupported** is used only when the provider says so.
 
@@ -135,8 +135,9 @@ Headlines are picked by keyword and are not reviewed. They never affect a record
 
 - Every claim cites a public page from the provider itself.
 - TLS 1.3 is not evidence of hybrid key exchange. Neither is AES-256.
-- Every capability states which connections are covered, not covered and not verified.
-- Conflicting or incomplete sources are marked **Requires Review**.
+- Every capability states which connections are covered, not covered and not publicly confirmed.
+- Conflicting or incomplete sources are marked **Conflicting evidence** or **Incomplete evidence**.
+- Every record says when its pages were checked and, separately, whether a person has reviewed it.
 - Confidential, NDA and private preview information is never accepted.
 - Only a person can change a status, through a reviewed pull request.
 

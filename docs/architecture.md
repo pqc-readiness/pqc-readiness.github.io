@@ -95,4 +95,4 @@ Future modules should read `catalog.json` instead of parsing YAML or the dashboa
 - `service.provider` and `service.resource_types`: the provider's own resource type names, for matching deployed resources
 - `connection_scope` names: for matching a test result to a claim
 
-Results from a scanner or a TLS test are **configured** and **verified** facts about one environment. They must be stored separately and never written into this public catalog.
+Results from a scanner or a TLS test are **configured** and **observed** facts about one environment. They must be stored separately and never written into this public catalog.
