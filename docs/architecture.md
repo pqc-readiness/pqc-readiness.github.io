@@ -1,6 +1,6 @@
 # Architecture
 
-The toolkit is a set of files, five scripts and a static site. There is no server, database or sign-in.
+The toolkit is a set of files, a few scripts and a static site. There is no server, database or sign-in.
 
 ## Components
 
@@ -11,8 +11,9 @@ The toolkit is a set of files, five scripts and a static site. There is no serve
 | `scripts/catalog_lib.py` | Loading, validation rules and derived statuses, shared by the scripts |
 | `scripts/validate_catalog.py` | Prints each problem with its file and field. Exits 1 if there are any. |
 | `scripts/build_catalog.py` | Validates, then writes `catalog.json` and `news.json` to `dashboard/public/` |
+| `scripts/build_history.py` | Compares catalog versions between git commits and writes `history.json` |
 | `scripts/check_documentation.py` | Compares source pages with their accepted baselines |
-| `scripts/report_changes.py` | Opens or updates one GitHub issue per changed page |
+| `scripts/report_changes.py` | Opens or updates one GitHub issue per changed, missing or moved page |
 | `scripts/update_news.py` | Collects headlines from the feeds in `news/sources.yaml` |
 | `monitoring/snapshots/` | Accepted baselines |
 | `scripts/serve.py` | Serves the built site locally, with the endpoint test |
@@ -27,17 +28,27 @@ The toolkit is a set of files, five scripts and a static site. There is no serve
 2. The **Validate** workflow checks it, and a maintainer reads the cited pages.
 3. On merge, the **Deploy** workflow builds the JSON and the site.
 
-Statuses and counts are derived in Python, once. The dashboard displays them and never decides them, so there is one place to review the rules. The one exception is "check due", which depends on today's date: the browser shows it when `last_verified` is more than 90 days old.
+Statuses and counts are derived in Python, once. The dashboard displays them and never decides them, so there is one place to review the rules. The one exception is "check due", which depends on today's date: the browser shows it when a page behind the hybrid claim was read more than 90 days ago.
 
 The JSON is the same for the same input. It carries a content hash rather than a build time, and the hash appears in the site footer.
+
+## Change history
+
+`history.json` lists added and removed services, and changes to statuses, connections, algorithms, requirements, sources, checks and reviews. It is generated from git and never committed.
+
+- Reworded text, formatting, moved files and new schema versions are not changes.
+- Each change names its commit and evidence. It says what changed in the catalog, not why, because git cannot show whether the provider or this project was the cause.
+- The build needs every commit. It stops on a shallow clone, because partial history would be wrong. The workflows check out with `fetch-depth: 0`.
+- During **Deploy**, open monitoring issues are read and matched to cited pages. The site then marks those pages as waiting for review. If they cannot be read, the site says nothing about them.
 
 ## Documentation monitoring
 
 Each run fetches every page cited in the catalog and splits its main content into text blocks.
 
-- **What counts as a change:** added or removed blocks that mention PQC, TLS or related terms. Menus, scripts, "last updated" lines, formatting and block order are ignored. Other text changes are counted in the report but raise no issue.
+- **What counts as a change:** added or removed blocks that mention PQC, TLS or related terms. Notes and hidden tabs count as content. Menus, scripts, "last updated" lines, formatting and block order are ignored. Other text changes are counted in the report but raise no issue.
 - **What a baseline stores:** a hash per block, plus the heading and a short excerpt for relevant blocks. It is not a copy of the page.
-- **Failures are separate:** a timeout, block, missing page or unexpected redirect is reported as "could not be checked". It never counts as a change and never replaces a baseline. The run fails only if no page could be checked.
+- **Failures are separate:** a timeout, block or redirect to another site is reported as "could not be checked". It never counts as a change and never replaces a baseline. The run fails only if no page could be checked.
+- **Missing and moved pages open an issue** when a second look 30 seconds later gives the same answer. They never change a status.
 - **Baselines are accepted by people:** a maintainer runs `--accept` and commits the result. The workflow has read-only access to the code.
 - **Issues are not duplicated:** each issue records its page and a fingerprint of the change. The same finding does nothing, even after its issue is closed. New content updates the open issue.
 
@@ -77,6 +88,14 @@ Browsers do not let a page choose TLS groups, read the negotiated one or open a 
 
 The published site has no server. A hosted version would let strangers send traffic from it, so it would need authentication, rate limits and blocked private addresses.
 
+## Exports and comparison
+
+Both run in the browser, on the results on screen.
+
+- **CSV** has one row for every connection of the capabilities that match the filters. Cells that a spreadsheet could run as a formula start with an apostrophe.
+- **JSON** holds the complete records and the hash of the catalog they came from.
+- **Compare** lines up capabilities only when their type and protocol are the same. Otherwise it says "No equivalent recorded". It never names a winner.
+
 ## Security
 
 - Source URLs must be on a short list of official locations for that provider. Redirects must also stay on an official location.
@@ -95,4 +114,4 @@ Future modules should read `catalog.json` instead of parsing YAML or the dashboa
 - `service.provider` and `service.resource_types`: the provider's own resource type names, for matching deployed resources
 - `connection_scope` names: for matching a test result to a claim
 
-Results from a scanner or a TLS test are **configured** and **verified** facts about one environment. They must be stored separately and never written into this public catalog.
+Results from a scanner or a TLS test are **configured** and **observed** facts about one environment. They must be stored separately and never written into this public catalog.

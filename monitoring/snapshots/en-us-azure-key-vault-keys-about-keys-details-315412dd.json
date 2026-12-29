@@ -704,8 +704,8 @@
   }
  ],
  "etag": "\"HcX9VPuq9dUTj+7E1ThQe8Epe2U=\"",
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Tue, 17 Nov 2026 10:34:20 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://learn.microsoft.com/en-us/azure/key-vault/keys/about-keys-details"
 }

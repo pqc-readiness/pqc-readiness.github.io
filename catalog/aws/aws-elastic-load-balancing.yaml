@@ -1,8 +1,14 @@
-schema_version: "2.0"
+schema_version: "2.1"
 
 service:
   id: aws-elastic-load-balancing
   name: Elastic Load Balancing
+  aliases:
+    - ELB
+    - ALB
+    - NLB
+    - Application Load Balancer
+    - Network Load Balancer
   provider: aws
   category: networking
   resource_types:
@@ -20,6 +26,14 @@ capabilities:
     protocol: TLS
     protocol_version: "1.3"
     status: generally_available
+    provider_statement:
+      text: >-
+        Security policies with PQ in their names offer hybrid post-quantum key exchange on TLS 1.3 connections
+        and keep classical groups for compatibility. AWS recommends moving to one of them. The policy for
+        backend connections follows from the listener policy.
+      evidence_refs:
+        - alb-policies
+        - nlb-policies
     status_basis: >-
       The documentation describes this without a preview label. "Generally available" is this project's classification.
     pqc_relevance: hybrid_pqc
@@ -154,6 +168,7 @@ verification:
   last_verified: "2026-12-26"
   method: AI-assisted review of the cited public AWS documentation. Maintainer review pending.
   reviewed_by: null
+  reviewed_on: null
 
 notes:
   - >-

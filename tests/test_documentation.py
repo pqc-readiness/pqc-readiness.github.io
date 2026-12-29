@@ -256,3 +256,45 @@ def test_shared_source_lists_every_service():
 def test_aws_pages_are_read_from_their_own_container():
     html = "<body><div class='content'>Widget</div><div id='main-col-body'><h1>TLS</h1><p>Supports X25519MLKEM768.</p></div></body>"
     assert [b["text"] for b in docs.extract_blocks(html)] == ["TLS", "Supports X25519MLKEM768."]
+
+
+def test_notes_and_hidden_tabs_are_read_and_menus_are_not():
+    html = page().replace("Costs vary.</p>", '''Costs vary.</p><aside aria-label="Note"><p>Hybrid key exchange is generally available.</p></aside>
+        <section role="tabpanel" hidden><p>Set the minimum to TLS 1.2 with the CLI.</p></section>
+        <div hidden><p>Hidden TLS 1.2 template.</p></div><nav><p>Menu for TLS 1.2</p></nav>''')
+    texts = " ".join(block["text"] for block in docs.extract_blocks(html))
+    assert "generally available" in texts and "with the CLI" in texts
+    assert "template" not in texts and "Menu" not in texts
+
+
+def confirm(first, *replies):
+    fetch = fetcher(*replies)
+    docs.confirm_problems([first], fetch)
+    return first.problem, fetch.test_sleeps
+
+
+def test_missing_and_moved_pages_need_a_second_look():
+    url = "https://learn.microsoft.com/en-us/x"
+    gone = lambda: docs.Finding(url, "Page", ["azure/a"], "failed", reason="missing")  # noqa: E731
+    assert gone().problem == ""
+    problem, sleeps = confirm(gone(), FakeResponse(404))
+    assert problem == "missing" and sleeps[0] == docs.RECHECK_SECONDS
+    assert confirm(gone(), FakeResponse(body=page()))[0] == ""
+
+    target = "https://learn.microsoft.com/en-us/y"
+    moved = lambda: docs.Finding(url, "Page", ["azure/a"], "unchanged", redirected_to=target)  # noqa: E731
+    assert confirm(moved(), FakeResponse(301, headers={"Location": target}), FakeResponse(body=page()))[0] == "moved"
+    assert confirm(moved(), FakeResponse(body=page()))[0] == ""
+
+
+def test_a_timeout_is_never_a_problem():
+    for reason in ("timeout", "blocked", "server_error", "rate_limited", "no_content"):
+        finding = docs.Finding("https://learn.microsoft.com/en-us/x", "Page", ["azure/a"], "failed", reason=reason)
+        assert confirm(finding) == ("", [])  # Not even asked again.
+
+
+def test_every_cited_page_has_a_baseline_and_no_baseline_is_left_over():
+    urls = {source.url for source in docs.collect_sources(list(docs.load_and_validate(docs.CATALOG_DIR).records.values()))}
+    missing = [url for url in urls if docs.load_snapshot(url) is None]
+    assert not missing, f"Read the page, then run check_documentation.py --accept --url for: {missing}"
+    assert {path.name for path in docs.SNAPSHOT_DIR.glob("*.json")} == {docs.snapshot_path(url).name for url in urls}

@@ -10,12 +10,16 @@ How the dashboard looks and why, plus a tracker of design work. Update both when
 |---|---|
 | Double | Covered: documented as using hybrid PQC. Two strands, classical and post-quantum together |
 | Single | Not covered: documented without it, or outside its scope |
-| Dashed | Not verified: public pages do not settle it |
+| Dashed | Not publicly confirmed: public pages do not settle it |
 | Broken | The simulated handshake failed |
+
+This line is only for hybrid key exchange. TLS 1.3, AES, signatures and every other capability use plain text, never the line, the green or the word "Covered".
 
 Never use these lines as decoration. Never draw a double line without documented evidence or a recorded handshake. Every line also has a text equivalent.
 
-Counts of connections use bar segments in the same three states: solid accent, solid gray and dashed outline. Bars share one scale and show plain counts, never percentages, because "not verified" is not a failing score.
+On a service page, connections that meet at the same point are drawn as one path, such as client, edge and origin. Only the provider's side can join two connections: two lines from "client" are two different clients. Each line keeps its own state, the caption says that no claim is made about the whole path, and the rows below say the same in words.
+
+Counts of connections use bar segments in the same three states: solid accent, solid gray and dashed outline. Bars share one scale and show plain counts, never percentages, because "not publicly confirmed" is not a failing score.
 
 ## Foundations
 
@@ -64,3 +68,10 @@ Values live in [`styles.css`](dashboard/src/styles.css). Use the names, not raw 
 - [ ] Light and dark switch. The site follows the device setting today.
 - [ ] Print layout for a service record
 - [ ] Custom domain
+
+## Accessibility and print
+
+- `accessibility.test.tsx` runs axe on every page. It cannot see contrast, so run axe in a browser in both themes after a color change.
+- Printing opens every folded section, uses black on white, hides controls and writes out source addresses. Line shapes, not colors, carry the state.
+- Header links are for the main tasks. Reference pages are linked from the footer, so the header fits on a phone.
+- An area that scrolls sideways needs `relative`. Without it, hidden labels inside it widen the whole page on phones.

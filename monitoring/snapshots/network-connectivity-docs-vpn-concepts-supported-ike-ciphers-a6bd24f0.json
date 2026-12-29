@@ -7,6 +7,12 @@
    "relevant": true
   },
   {
+   "excerpt": "Note: Note: You can configure cipher algorithms for HA VPN topologies that connect VPC networks. If…",
+   "hash": "f03ee0161f754567e944203ec4176191",
+   "heading": "Supported IKE ciphers",
+   "relevant": true
+  },
+  {
    "excerpt": "Cloud VPN supports the following ciphers and configuration parameters for peer VPN devices or VPN s…",
    "hash": "f709f8765a5be581022570dcbcd930c7",
    "heading": "Supported IKE ciphers",
@@ -27,6 +33,12 @@
   {
    "excerpt": "The following IKE ciphers are supported for Classic VPN and HA VPN.",
    "hash": "591dc3e1891814a373cd2f40ef2fa4a3",
+   "heading": "Supported IKE ciphers",
+   "relevant": true
+  },
+  {
+   "excerpt": "IPv6 traffic, which is only supported by HA VPN, requires IKEv2.",
+   "hash": "a88900dc4a1a18f07e30b835952102e3",
    "heading": "Supported IKE ciphers",
    "relevant": true
   },
@@ -136,6 +148,12 @@
    "hash": "80490ecf0d3ea13d62454a434c41001e",
    "heading": "Supported cipher tables",
    "relevant": false
+  },
+  {
+   "excerpt": "You will notice identical entries in the PRF, DH Group, and PFS Algorithm lists for both AEAD and N…",
+   "hash": "ed800e4c34df4b2b38bc9c56064ef566",
+   "heading": "Supported cipher tables",
+   "relevant": true
   },
   {
    "excerpt": "IKEv2 ciphers that use AEAD",
@@ -1359,8 +1377,8 @@
   }
  ],
  "etag": null,
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Thu, 10 Dec 2026 18:02:47 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://docs.cloud.google.com/network-connectivity/docs/vpn/concepts/supported-ike-ciphers"
 }

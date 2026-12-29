@@ -13,3 +13,8 @@ export function reportUrl(repo: string, { service }: ServiceRecord): string {
 export function editUrl(repo: string, { service }: ServiceRecord): string {
   return `${repo}/edit/main/catalog/${service.provider}/${service.id}.yaml`
 }
+
+export const commitUrl = (repo: string, commit: string) => `${repo}/commit/${commit}`
+export const issueUrl = (repo: string, issue: number) => `${repo}/issues/${issue}`
+
+export const gapUrl = (repo: string) => `${repo}/issues/new?template=new-service.yml`

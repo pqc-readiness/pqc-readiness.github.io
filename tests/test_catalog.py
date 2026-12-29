@@ -209,13 +209,71 @@ def test_ikev2_hybrids_name_both_exchanges(record, check):
 
 
 def test_reviewer_must_look_like_a_username(record, check):
-    record["verification"]["reviewed_by"] = "octocat"
+    record["verification"].update(reviewed_by="octocat", reviewed_on="2026-01-11")
     assert check(record) == []
     record["verification"]["reviewed_by"] = "Jane Doe <jane@example.com>"
     has(check(record), "verification.reviewed_by")
 
 
 # --- Command ---
+
+
+def test_a_human_review_has_a_person_and_a_day(record, check):
+    verification = record["verification"]
+    verification["reviewed_by"] = "octocat"
+    has(check(record), "must both be set or both be null")
+    verification.update(reviewed_by=None, reviewed_on="2026-01-11")
+    has(check(record), "must both be set or both be null")
+    verification.update(reviewed_by="octocat", reviewed_on="2027-01-11")
+    has(check(record), "is in the future")
+    verification.update(reviewed_on="2026-01-11", method="AI-assisted review. Maintainer review pending.")
+    has(check(record), "still says that review is pending")
+
+
+def test_available_key_exchange_must_cover_a_connection(record, check):
+    scope = record["capabilities"][0]["connection_scope"]
+    scope["not_verified"], scope["supported"] = scope["supported"], []
+    has(check(record), "must name a covered connection")
+    # Encryption at rest covers no connection, and saying so is correct.
+    record["capabilities"][0]["connection_scope"] = {"supported": [{"connection": "client_to_edge", "detail": "x"}], "not_covered": [], "not_verified": []}
+    record["capabilities"][1].update(type="symmetric_encryption")
+    record["capabilities"][1]["connection_scope"] = {"supported": [], "not_covered": [{"connection": "client_to_edge", "detail": "x"}], "not_verified": []}
+    assert check(record) == []
+
+
+def test_a_page_is_cited_once(record, check):
+    record["evidence"].append({**record["evidence"][0], "id": "again", "url": record["evidence"][0]["url"] + "/"})
+    record["capabilities"][0]["evidence_refs"].append("again")
+    has(check(record), "is cited more than once")
+
+
+@pytest.mark.parametrize("edit", [{"protocol": "TSL"}, {"algorithms": [{"name": "X25519MLKEM786", "class": "hybrid_pqc"}]}])
+def test_misspelled_protocols_and_algorithms(record, check, edit):
+    record["capabilities"][0].update(edit)
+    has(check(record), "is not one of")
+
+
+def test_provider_statement_is_required_and_uses_the_capabilitys_evidence(record, check):
+    record["capabilities"][0]["provider_statement"]["evidence_refs"] = ["elsewhere"]
+    has(check(record), "'elsewhere' is not in the evidence_refs")
+    del record["capabilities"][0]["provider_statement"]
+    has(check(record), "is required for the hybrid PQC capability")
+
+
+def test_older_and_newer_schema_versions_are_rejected(record, check):
+    for version in ("2.0", "3.0"):
+        record["schema_version"] = version
+        has(check(record), "schema_version")
+
+
+def test_freshness_follows_the_oldest_page_behind_the_claim(record):
+    page = record["evidence"][0]
+    record["evidence"] += [{**page, "id": "old", "last_checked": "2020-01-01"}, {**page, "id": "unrelated", "last_checked": "2010-01-01"}]
+    record["capabilities"][0]["evidence_refs"].append("old")
+    record["capabilities"][1]["evidence_refs"].append("unrelated")
+    assert lib.evidence_checked(record) == "2020-01-01"
+    record["evidence"][1]["last_checked"] = None
+    assert lib.evidence_checked(record) is None
 
 
 def test_command_exit_codes(tmp_path, record, check, capsys):

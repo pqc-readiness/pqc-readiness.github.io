@@ -1,8 +1,11 @@
-schema_version: "2.0"
+schema_version: "2.1"
 
 service:
   id: google-cloud-vpn
   name: Cloud VPN
+  aliases:
+    - HA VPN
+    - Classic VPN
   provider: google-cloud
   category: networking
   resource_types:
@@ -19,6 +22,12 @@ capabilities:
     protocol: IKEv2
     protocol_version: null
     status: not_publicly_confirmed
+    provider_statement:
+      text: >-
+        The supported IKE cipher page lists classical Diffie-Hellman groups. It does not mention ML-KEM or
+        post-quantum key exchange.
+      evidence_refs:
+        - vpn-ike-ciphers
     status_basis: >-
       The supported IKE cipher page lists only classical Diffie-Hellman groups and does not mention ML-KEM.
     pqc_relevance: hybrid_pqc
@@ -60,5 +69,6 @@ verification:
   method: >-
     AI-assisted review of the cited public Google Cloud documentation. Maintainer review pending.
   reviewed_by: null
+  reviewed_on: null
 
 notes: []

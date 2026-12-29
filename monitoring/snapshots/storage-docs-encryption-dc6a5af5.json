@@ -6,6 +6,11 @@
    "relevant": false
   },
   {
+   "hash": "db720fc6fcff5a098a3ad8409e665184",
+   "heading": "Data encryption options",
+   "relevant": false
+  },
+  {
    "hash": "07a3a35191bb0fe8a9cd453d9f2fa951",
    "heading": "Data encryption options",
    "relevant": false
@@ -27,6 +32,11 @@
   },
   {
    "hash": "e9504e8839b3b74d7c011198d88191a3",
+   "heading": "Data encryption options",
+   "relevant": false
+  },
+  {
+   "hash": "76895c4c7c1d5a5b0aeb7474b87d3991",
    "heading": "Data encryption options",
    "relevant": false
   },
@@ -72,8 +82,8 @@
   }
  ],
  "etag": null,
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Mon, 14 Dec 2026 15:06:21 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://docs.cloud.google.com/storage/docs/encryption"
 }

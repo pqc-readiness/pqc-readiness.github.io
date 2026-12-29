@@ -1,8 +1,10 @@
-schema_version: "2.0"
+schema_version: "2.1"
 
 service:
   id: azure-app-service
   name: Azure App Service
+  aliases:
+    - Web Apps
   provider: azure
   category: compute
   resource_types:
@@ -19,6 +21,15 @@ capabilities:
     protocol: TLS
     protocol_version: "1.3"
     status: phased_rollout
+    provider_statement:
+      text: >-
+        App Service supports X25519MLKEM768 for compatible TLS 1.3 clients in public Azure, managed by the
+        platform with no setting to change. The announcement and Microsoft's TLS 1.3 guidance describe it as
+        still rolling out, with availability that can vary by region and front end.
+      evidence_refs:
+        - app-service-tls
+        - app-service-pqc-blog
+        - saf-tls-1-3
     status_basis: >-
       The November 2026 announcement describes a phased rollout, and Microsoft's hybrid TLS guidance says support
       is still rolling out and can vary by region and front end. The App Service TLS page says "support" without mentioning
@@ -128,6 +139,7 @@ verification:
   last_verified: "2026-12-26"
   method: AI-assisted review of the cited public Microsoft documentation. Maintainer review pending.
   reviewed_by: null
+  reviewed_on: null
 
 notes:
   - Sovereign clouds are not addressed. The documentation limits its statement to public Azure.

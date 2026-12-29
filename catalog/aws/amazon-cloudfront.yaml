@@ -1,4 +1,4 @@
-schema_version: "2.0"
+schema_version: "2.1"
 
 service:
   id: amazon-cloudfront
@@ -18,6 +18,13 @@ capabilities:
     protocol: TLS
     protocol_version: "1.3"
     status: generally_available
+    provider_statement:
+      text: >-
+        The viewer page lists X25519MLKEM768 and SecP256r1MLKEM768 as quantum-safe key exchanges that CloudFront
+        supports, only with TLS 1.3. The origin page lists only classical curves.
+      evidence_refs:
+        - viewer-ciphers
+        - origin-ciphers
     status_basis: >-
       The documentation describes this without a preview label. "Generally available" is this project's classification.
     pqc_relevance: hybrid_pqc
@@ -79,5 +86,6 @@ verification:
   last_verified: "2026-12-26"
   method: AI-assisted review of the cited public AWS documentation. Maintainer review pending.
   reviewed_by: null
+  reviewed_on: null
 
 notes: []

@@ -392,6 +392,17 @@
    "relevant": true
   },
   {
+   "hash": "3cf083c28255868b5f464f8ed39b1db9",
+   "heading": "Compliance requirements",
+   "relevant": false
+  },
+  {
+   "excerpt": "Before you select a requirement, make sure that every destination supports it. Include origins that…",
+   "hash": "a87daa86bb3dbbee221ad765edc57035",
+   "heading": "Compliance requirements",
+   "relevant": true
+  },
+  {
    "hash": "36d762e995734c71cbd41cc5364307b0",
    "heading": "Compliance requirements",
    "relevant": false
@@ -416,8 +427,8 @@
   }
  ],
  "etag": null,
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": null,
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://developers.cloudflare.com/ssl/origin-configuration/automatic-key-exchange/"
 }

@@ -1,8 +1,11 @@
-schema_version: "2.0"
+schema_version: "2.1"
 
 service:
   id: cloudflare-ipsec
   name: Cloudflare IPsec (Cloudflare WAN)
+  aliases:
+    - Magic WAN
+    - Cloudflare WAN
   provider: cloudflare
   category: networking
   resource_types: []
@@ -17,6 +20,14 @@ capabilities:
     protocol: IKEv2
     protocol_version: null
     status: generally_available
+    provider_statement:
+      text: >-
+        Post-quantum key agreement for IPsec tunnels with third-party devices is generally available, using
+        ML-KEM-768 or ML-KEM-1024 together with DH group 20 in IKEv2. Interoperability is confirmed for listed
+        Cisco and Fortinet platforms.
+      evidence_refs:
+        - cf-ipsec
+        - cf-products
     status_basis: >-
       The tunnel page says post-quantum key agreement with third-party devices is generally available.
     pqc_relevance: hybrid_pqc
@@ -80,6 +91,7 @@ verification:
   method: >-
     AI-assisted review of the cited public Cloudflare documentation. Maintainer review pending.
   reviewed_by: null
+  reviewed_on: null
 
 notes:
   - >-

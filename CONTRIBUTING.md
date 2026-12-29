@@ -34,13 +34,13 @@ Corrections and new services are welcome. Accuracy matters more than coverage: a
 
 Look for issues labeled **good first issue**, or pick one of these:
 
-- Review one record against its pages and add your GitHub username as `reviewed_by`.
+- Review one record against its pages and add your GitHub username as `reviewed_by` and the date as `reviewed_on`.
 - Re-check a record marked "check due".
 - Fix a link that moved.
 - Check whether a "not publicly confirmed" service now has a page that confirms it.
 
 ## Code changes
 
-Run the [local checks](README.md#check-your-changes) and add a test for any changed behavior. Keep pull requests small. If you upgrade a GitHub Action, pin it to a full commit SHA.
+Run the [local checks](docs/development.md#check-your-changes) and add a test for any changed behavior. Keep pull requests small. If you upgrade a GitHub Action, pin it to a full commit SHA.
 
 By contributing, you agree to license your work under the [MIT License](LICENSE).

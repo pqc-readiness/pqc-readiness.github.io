@@ -36,7 +36,7 @@ from catalog_lib import CATALOG_DIR, ROOT, load_and_validate, official_source_pr
 
 SNAPSHOT_DIR = ROOT / "monitoring" / "snapshots"
 REPORT_DIR = ROOT / "reports"
-EXTRACTOR_VERSION = 1  # Bump when normalization changes; older baselines are then replaced.
+EXTRACTOR_VERSION = 2  # Bump when normalization changes; older baselines are then replaced.
 
 DEFAULT_USER_AGENT = "pqc-readiness-monitor/1.0 (documentation change monitor)"
 TIMEOUT = (10, 30)
@@ -45,6 +45,7 @@ MAX_WAIT_SECONDS = 60.0
 MAX_REDIRECTS = 5
 MAX_BYTES = 5 * 1024 * 1024
 HOST_DELAY_SECONDS = 1.0
+RECHECK_SECONDS = 30.0
 RETRY_STATUSES = {429, 500, 502, 503, 504}
 EXCERPT_LENGTH = 100
 DIFF_LIMIT = 10
@@ -52,9 +53,11 @@ DIFF_LIMIT = 10
 HEADINGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
 BLOCKS = HEADINGS | {"p", "li", "tr", "pre", "blockquote", "dt", "dd", "figcaption", "summary"}
 CONTAINERS = {"div", "section", "span", "time"}  # Used only for text outside any block element, such as bylines.
+# <aside> stays: Cloudflare and Google put notes in it, and one of them is the only page text that calls a
+# feature generally available. Hidden tab panels stay too, because Microsoft hides all but the first tab.
 REMOVED_ELEMENTS = [
-    "script", "style", "noscript", "template", "nav", "header", "footer", "aside", "form", "button", "svg", "iframe",
-    "[hidden]", "[role=navigation]", "[role=banner]", "[role=contentinfo]",
+    "script", "style", "noscript", "template", "nav", "header", "footer", "form", "button", "svg", "iframe",
+    "[hidden]:not([role=tabpanel])", "[role=navigation]", "[role=banner]", "[role=contentinfo]",
     "#ms--in-this-article", "#ms--additional-resources", ".feedback-section", ".page-metadata", ".contributors",
 ]  # fmt: skip
 # Whole blocks that carry dates or page furniture rather than content.
@@ -106,6 +109,16 @@ class Finding:
     redirected_to: str = ""
     reason: str = ""
     detail: str = ""
+    confirmed: bool = False  # A missing or moved page was still missing or moved on a second look.
+
+    @property
+    def problem(self) -> str:
+        """What a person must look at: changed, missing, moved, or nothing. Timeouts and blocks say nothing about the page."""
+        if self.outcome == "changed":
+            return "changed"
+        if self.confirmed and self.outcome == "failed" and self.reason == "missing":
+            return "missing"
+        return "moved" if self.confirmed and self.redirected_to else ""
 
 
 def collect_sources(records: list[dict[str, Any]]) -> list[Source]:
@@ -395,6 +408,16 @@ def check_source(source: Source, fetcher: Fetcher, directory: Path = SNAPSHOT_DI
     return finding
 
 
+def confirm_problems(findings: list[Finding], fetcher: Fetcher, pause: float = RECHECK_SECONDS) -> None:
+    """Look again at missing and moved pages, because a site can answer wrongly for a moment."""
+    doubtful = [finding for finding in findings if finding.reason == "missing" or finding.redirected_to]
+    if doubtful:
+        fetcher.sleep(pause)
+    for finding in doubtful:
+        again = fetcher.fetch(finding.url)
+        finding.confirmed = again.reason == "missing" if finding.reason == "missing" else again.final_url == finding.redirected_to
+
+
 # --- Reporting ---
 
 
@@ -422,15 +445,18 @@ def render_diff(finding: Finding) -> str:
 
 
 def render_report(findings: list[Finding]) -> str:
-    groups = {name: [f for f in findings if f.outcome == name] for name in ("changed", "failed", "no_baseline", "unchanged")}
+    groups = {name: [f for f in findings if f.outcome == name and f.problem != "missing"] for name in ("changed", "failed", "no_baseline", "unchanged")}
     lines = [
         "# Documentation change report",
         "",
         f"Checked {len(findings)} sources: {len(groups['changed'])} changed, {len(groups['unchanged'])} unchanged, "
-        f"{len(groups['failed'])} could not be checked, {len(groups['no_baseline'])} without a baseline.",
+        f"{sum(f.problem == 'missing' for f in findings)} missing, {len(groups['failed'])} could not be checked, {len(groups['no_baseline'])} without a baseline.",
         "",
         "No service status was modified. A person must review each change.",
     ]
+    if gone := [f for f in findings if f.problem == "missing"]:
+        lines += ["", "## Missing: needs review", "", "These pages answered twice that they no longer exist.", ""]
+        lines += [f"- {inline(f.title)}: <{f.url}> (used by {', '.join(f.services)})" for f in gone]
     if groups["changed"]:
         lines += ["", "## Changed: needs review"]
         for f in groups["changed"]:
@@ -480,6 +506,7 @@ def main(argv: list[str] | None = None) -> int:
         finding = check_source(source, fetcher, args.snapshots, args.accept)
         print(f"{finding.outcome:12} {source.url}" + (f" ({finding.reason} {finding.detail})" if finding.reason else ""))
         findings.append(finding)
+    confirm_problems(findings, fetcher)
 
     args.reports.mkdir(parents=True, exist_ok=True)
     (args.reports / "report.md").write_text(render_report(findings), encoding="utf-8")

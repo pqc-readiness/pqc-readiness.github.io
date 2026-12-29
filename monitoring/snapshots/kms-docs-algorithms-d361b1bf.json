@@ -6,6 +6,11 @@
    "relevant": false
   },
   {
+   "hash": "0248d57a06a9b6e7f6f2eb7d0590d696",
+   "heading": "Key purposes and algorithms",
+   "relevant": false
+  },
+  {
    "hash": "10f1959eb92025a70288915f4f091856",
    "heading": "Key purposes and algorithms",
    "relevant": false
@@ -28,6 +33,12 @@
   {
    "excerpt": "This document lists the protection levels, key purposes, and algorithms that you can use with Cloud…",
    "hash": "d0409cc1d2b137afe381dfd3c3ab801b",
+   "heading": "Key purposes and algorithms",
+   "relevant": true
+  },
+  {
+   "excerpt": "We don't recommend that you use EC_SIGN_P256_SHA256 , EC_SIGN_SECP256K1_SHA256 , EC_SIGN_ED25519 ,…",
+   "hash": "38b12233192ec20064e6ab4121f8852e",
    "heading": "Key purposes and algorithms",
    "relevant": true
   },
@@ -359,6 +370,12 @@
    "hash": "90e48bd9cd971cd9159e3e6abe44452e",
    "heading": "Raw symmetric encryption algorithms",
    "relevant": false
+  },
+  {
+   "excerpt": "Note: secp256k1 curves generate signatures in the \"normalized\" form only (also known as the \"lower-…",
+   "hash": "a34c426340addfbf67d50b65005bfa5c",
+   "heading": "Raw symmetric encryption algorithms",
+   "relevant": true
   },
   {
    "hash": "359cb5bbd71982a3f2c5bcaf8a1d5e2f",
@@ -2064,6 +2081,12 @@
    "relevant": true
   },
   {
+   "excerpt": "For backward compatibility, Cloud KMS also supports the PQ_SIGN_ML_DSA_*_EXTERNAL_MU algorithms. Th…",
+   "hash": "e8335c93aae695741c23742ea9df17bf",
+   "heading": "ML-DSA signing algorithms",
+   "relevant": true
+  },
+  {
    "hash": "488582667b9839963d56bd0a1fce648a",
    "heading": "Asymmetric decryption algorithms",
    "relevant": false
@@ -3001,8 +3024,8 @@
   }
  ],
  "etag": null,
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Thu, 17 Dec 2026 17:03:43 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://docs.cloud.google.com/kms/docs/algorithms"
 }

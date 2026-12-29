@@ -36,6 +36,16 @@
    "relevant": false
   },
   {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Tunnels and encapsulation",
+   "relevant": false
+  },
+  {
+   "hash": "9a710914467a07cac8e4886987668f32",
+   "heading": "Tunnels and encapsulation",
+   "relevant": false
+  },
+  {
    "hash": "11c3776af93c97bdcda2ff7e52ea2822",
    "heading": "Anycast",
    "relevant": false
@@ -70,6 +80,18 @@
    "hash": "333d8edf05abfe78df755ea9ebdb2c33",
    "heading": "IPsec tunnels",
    "relevant": false
+  },
+  {
+   "excerpt": "Post-quantum IPsec",
+   "hash": "586449f4ffcf35dafcff6fbff8116390",
+   "heading": "IPsec tunnels",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum key agreement for IPsec tunnels with third-party devices is generally available, with…",
+   "hash": "7ead63e1f6cf6a723d5153d4f029d766",
+   "heading": "IPsec tunnels",
+   "relevant": true
   },
   {
    "hash": "4fbee0615ff96348e36dd861e739fa95",
@@ -118,8 +140,32 @@
    "relevant": true
   },
   {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "How IKEv2 establishes an IPsec tunnel",
+   "relevant": true
+  },
+  {
+   "excerpt": "The IKE SA and the Child SA are separate entities, each with their own parameters. The Child SA is…",
+   "hash": "5038b6b23639e301d767bddbd2020e7a",
+   "heading": "How IKEv2 establishes an IPsec tunnel",
+   "relevant": true
+  },
+  {
    "excerpt": "In summary, IKEv2 creates an IKE SA that uses certain cryptographic transforms. It then uses that I…",
    "hash": "cc64a956581fc6f8a200a5e5b3537a83",
+   "heading": "How IKEv2 establishes an IPsec tunnel",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note",
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "How IKEv2 establishes an IPsec tunnel",
+   "relevant": true
+  },
+  {
+   "excerpt": "IKE is one of the protocols that makes up IPsec. Cloudflare only operates as an IKE responder.",
+   "hash": "8363d53ace5be24883290877f7094195",
    "heading": "How IKEv2 establishes an IPsec tunnel",
    "relevant": true
   },
@@ -207,6 +253,17 @@
    "relevant": true
   },
   {
+   "hash": "3cf083c28255868b5f464f8ed39b1db9",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cloudflare recommends the ML-KEM-768 + DH Group 20 hybrid exchange for post-quantum key agreement.…",
+   "hash": "1c271cdc237c481f9153f1c86dbae18c",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
    "hash": "27ec3c26ce2dd05094656386aa5d75af",
    "heading": "Supported configuration parameters",
    "relevant": false
@@ -272,6 +329,16 @@
    "relevant": false
   },
   {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "cbbc6746642175a259eec9b0e61e2ab6",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
    "hash": "25fea37708ec2c99b4ef3ef38dfa5b1d",
    "heading": "Supported configuration parameters",
    "relevant": false
@@ -299,6 +366,39 @@
    "hash": "08a98d875c1ac8c5a46bb85357fcb9c8",
    "heading": "Supported configuration parameters",
    "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum security",
+   "hash": "2e651085249bf4acb927f97149336445",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "excerpt": "If the Child SA uses DH groups for Perfect Forward Secrecy, it is still protected against quantum t…",
+   "hash": "98bc6873cfffd9b0425e82a327b57d9e",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "hash": "3cf083c28255868b5f464f8ed39b1db9",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "excerpt": "Cloudflare recommends that you use only one DH group when configuring your device, specifically DH…",
+   "hash": "58c4d4122f7e6070cf3cd9f704f7527c",
+   "heading": "Supported configuration parameters",
+   "relevant": true
+  },
+  {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Supported configuration parameters",
+   "relevant": false
+  },
+  {
+   "hash": "1e750a19063507647ec972a1ff604884",
+   "heading": "Supported configuration parameters",
+   "relevant": false
   },
   {
    "hash": "4540d4f5c566427668b47be803a53c04",
@@ -481,6 +581,18 @@
    "relevant": true
   },
   {
+   "excerpt": "Caution",
+   "hash": "3cf083c28255868b5f464f8ed39b1db9",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
+   "excerpt": "Make sure each IPsec tunnel has a unique combination of a Cloudflare endpoint and customer endpoint…",
+   "hash": "0afe93ee590b807b199351b769506836",
+   "heading": "Supported IKE ID formats",
+   "relevant": true
+  },
+  {
    "hash": "35902b38ad49c411e75c0ccba3a7a758",
    "heading": "Route-based vs. policy-based VPNs",
    "relevant": false
@@ -512,6 +624,16 @@
   },
   {
    "hash": "f64303eced611cd38789ba254645d76d",
+   "heading": "Improved downgrade protection (beta)",
+   "relevant": false
+  },
+  {
+   "hash": "f44e64e75f3948e9f73f8dfa94721c4c",
+   "heading": "Improved downgrade protection (beta)",
+   "relevant": false
+  },
+  {
+   "hash": "e03f78c4f2ce43ce7126c76966495754",
    "heading": "Improved downgrade protection (beta)",
    "relevant": false
   },
@@ -602,8 +724,8 @@
   }
  ],
  "etag": null,
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": null,
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://developers.cloudflare.com/cloudflare-wan/reference/gre-ipsec-tunnels/"
 }

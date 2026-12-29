@@ -1,13 +1,13 @@
 # Updating the catalog
 
-Read the [contribution rules](../CONTRIBUTING.md) first. For setup, see [Run it locally](../README.md#run-it-locally).
+Read the [contribution rules](../CONTRIBUTING.md) first. For setup, see [Run it locally](development.md#run-it-locally).
 
 ## Add a service
 
 1. **Find the sources.** Start with the service's TLS or encryption page in the provider's documentation. Check whether the page names hybrid groups such as X25519MLKEM768, and for which connection.
 2. **Copy the closest record.** Use `catalog/azure/azure-front-door.yaml` for confirmed support, `catalog/azure/azure-storage.yaml` for unconfirmed support, and `catalog/aws/aws-site-to-site-vpn.yaml` for IPsec. Put the file in the provider's folder and name it after the service ID.
 3. **List every connection.** Put each one under `supported`, `not_covered` or `not_verified`. Use `not_covered` only when a page excludes it.
-4. **Record what you read.** Add each page to `evidence` with the date you read it.
+4. **Record what you read.** Add each page to `evidence` with the date you read it. Write what the pages say in `provider_statement`, and your own reasoning in `status_basis`.
 5. **Validate and preview:**
 
    ```bash
@@ -31,9 +31,11 @@ If a connection type is missing, add it to the `connection` list in the schema a
 1. Open every page in the record's `evidence` and compare it with the claims.
 2. Correct the record if needed.
 3. Update `last_checked` on each page and `last_verified` to the day you read them.
-4. Set `reviewed_by` to your GitHub username. Your name then appears on the public site, so this is optional.
+4. Set `reviewed_by` to your GitHub username and `reviewed_on` to today, and remove "Maintainer review pending" from `method`. Your name then appears on the public site. Leave both `null` if you do not want that.
 
-The site marks a record "check due" 90 days after `last_verified`.
+Only a person who opened the pages may set these fields. Never fill them in for someone else, or for an AI tool.
+
+The site marks a record "check due" when the oldest page behind its hybrid claim was read more than 90 days ago.
 
 ## Add a provider
 

@@ -20,9 +20,9 @@ class FakeGitHub:
             assert args[args.index("--label") + 1] == rc.LABEL
             return json.dumps(self.issues)
         if args[:2] == ["issue", "create"]:
-            self.issues.append({"number": len(self.issues) + 1, "state": "OPEN", "body": stdin})
+            self.issues.append({"number": len(self.issues) + 1, "state": "OPEN", "title": args[args.index("--title") + 1], "body": stdin})
         elif args[:2] == ["issue", "edit"]:
-            self.issues[int(args[2]) - 1]["body"] = stdin
+            self.issues[int(args[2]) - 1].update(body=stdin, title=args[args.index("--title") + 1])
         elif args[:2] == ["issue", "comment"]:
             self.comments.append(args[2])
         return ""
@@ -66,3 +66,36 @@ def test_marker_in_page_text_is_not_trusted():
     gh = FakeGitHub()
     gh.issues.append({"number": 1, "state": "OPEN", "body": "text\n" + rc.issue_body(finding())})
     assert rc.sync([finding()], gh)[0].startswith("created")
+
+
+def gone(**fields):
+    return Finding("https://learn.microsoft.com/en-us/x", "Page", ["azure/azure-example"], **{"outcome": "failed", "reason": "missing", "confirmed": True, **fields})
+
+
+def test_missing_pages_are_reported_once():
+    gh = FakeGitHub()
+    assert rc.sync([gone(confirmed=False)], gh) == []
+    assert rc.sync([gone(reason="timeout")], gh) == []
+    assert rc.sync([gone()], gh)[0].startswith("created")
+    assert rc.sync([gone()], gh)[0].startswith("skipped")
+    assert gh.issues[0]["title"] == "Cited page is missing: Page"
+    assert "No service status was modified" in gh.issues[0]["body"]
+
+
+def test_moved_pages_are_reported_once_per_target():
+    def moved(target):
+        return gone(outcome="unchanged", reason="", redirected_to=target)
+
+    gh = FakeGitHub()
+    assert rc.sync([moved("https://learn.microsoft.com/en-us/y?session=1")], gh)[0].startswith("created")
+    assert rc.sync([moved("https://learn.microsoft.com/en-us/y?session=2")], gh)[0].startswith("skipped")
+    assert rc.sync([moved("https://learn.microsoft.com/en-us/z")], gh)[0].startswith("updated")
+
+
+def test_open_findings_leave_out_closed_issues_and_page_text():
+    gh = FakeGitHub()
+    rc.sync([finding(), gone().__class__(**{**gone().__dict__, "url": "https://learn.microsoft.com/en-us/gone"})], gh)
+    assert [(item["number"], item["kind"]) for item in rc.open_findings(gh)] == [(1, "changed"), (2, "missing")]
+    assert set(rc.open_findings(gh)[0]) == {"source", "number", "kind"}
+    gh.issues[0]["state"] = "CLOSED"
+    assert [item["number"] for item in rc.open_findings(gh)] == [2]

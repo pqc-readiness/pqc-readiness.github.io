@@ -6,9 +6,10 @@
    "relevant": false
   },
   {
-   "hash": "daf1d2cd714724a7b9fd3e15d9380b18",
+   "excerpt": "Note: Cloud SQL recommends mutual authentication, which involves using certificates to authenticate…",
+   "hash": "9a89e3fe8c1f8e4d4a111f7199cefa56",
    "heading": "Configure SSL/TLS certificates",
-   "relevant": false
+   "relevant": true
   },
   {
    "hash": "0853fd95e323012da8f733608cb2b9e0",
@@ -51,6 +52,11 @@
    "relevant": false
   },
   {
+   "hash": "b35e4aaa2cc5aca7f76e965b9a27dc5b",
+   "heading": "Overview",
+   "relevant": false
+  },
+  {
    "hash": "fd7bdb98405a55a33b47cf2b8393486c",
    "heading": "Overview",
    "relevant": false
@@ -87,6 +93,11 @@
   },
   {
    "hash": "39793a5e9064682de1e6a5fefa1dc8ec",
+   "heading": "Enforce SSL/TLS encryption",
+   "relevant": false
+  },
+  {
+   "hash": "dbdbbd011ca2b0cabbe1aa02c7a7ae19",
    "heading": "Enforce SSL/TLS encryption",
    "relevant": false
   },
@@ -172,6 +183,11 @@
   },
   {
    "hash": "531278af7b0c3214456199b0fed396c1",
+   "heading": "gcloud",
+   "relevant": false
+  },
+  {
+   "hash": "99819315531977afec01cde86a8dfb1d",
    "heading": "gcloud",
    "relevant": false
   },
@@ -381,6 +397,11 @@
    "relevant": false
   },
   {
+   "hash": "b9a44d150398f08af62dba6236a12f06",
+   "heading": "REST v1",
+   "relevant": false
+  },
+  {
    "hash": "6ab112770dd9fbe0126498560c2d4017",
    "heading": "REST v1",
    "relevant": false
@@ -487,6 +508,11 @@
   },
   {
    "hash": "cdfc482cbe28379df326400dc8c0f6ed",
+   "heading": "REST v1beta4",
+   "relevant": false
+  },
+  {
+   "hash": "b9a44d150398f08af62dba6236a12f06",
    "heading": "REST v1beta4",
    "relevant": false
   },
@@ -996,7 +1022,7 @@
    "relevant": false
   },
   {
-   "hash": "c5b490a1a1332552dc47a6643d1b463e",
+   "hash": "352009b1245e7fed5207c22b72aeda98",
    "heading": "Console",
    "relevant": false
   },
@@ -1022,6 +1048,11 @@
   },
   {
    "hash": "fa8d7583e29e9404f838ee4817e7df71",
+   "heading": "gcloud",
+   "relevant": false
+  },
+  {
+   "hash": "e91bea779fa0621916aeab1a1e4995df",
    "heading": "gcloud",
    "relevant": false
   },
@@ -1092,6 +1123,11 @@
   },
   {
    "hash": "32f15e805d35b02269d03a8bd22b832d",
+   "heading": "REST v1",
+   "relevant": false
+  },
+  {
+   "hash": "b9a44d150398f08af62dba6236a12f06",
    "heading": "REST v1",
    "relevant": false
   },
@@ -1186,7 +1222,7 @@
    "relevant": false
   },
   {
-   "hash": "9756950502c62ab98ed83de0bdf59a65",
+   "hash": "839ba34c1839d40d11ed892ddf472795",
    "heading": "Response",
    "relevant": false
   },
@@ -1212,6 +1248,11 @@
   },
   {
    "hash": "32f15e805d35b02269d03a8bd22b832d",
+   "heading": "REST v1beta4",
+   "relevant": false
+  },
+  {
+   "hash": "b9a44d150398f08af62dba6236a12f06",
    "heading": "REST v1beta4",
    "relevant": false
   },
@@ -1306,7 +1347,7 @@
    "relevant": false
   },
   {
-   "hash": "9756950502c62ab98ed83de0bdf59a65",
+   "hash": "839ba34c1839d40d11ed892ddf472795",
    "heading": "Response",
    "relevant": false
   },
@@ -1492,8 +1533,8 @@
   }
  ],
  "etag": null,
- "extractor_version": 1,
- "last_modified": "Tue, 22 Dec 2026 22:13:38 GMT",
- "retrieved_on": "2026-12-27",
+ "extractor_version": 2,
+ "last_modified": "Tue, 29 Dec 2026 01:27:18 GMT",
+ "retrieved_on": "2026-12-29",
  "url": "https://docs.cloud.google.com/sql/docs/postgres/configure-ssl-instance"
 }

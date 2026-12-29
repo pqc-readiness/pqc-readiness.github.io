@@ -1,4 +1,4 @@
-schema_version: "2.0"
+schema_version: "2.1"
 
 service:
   id: google-cloud-sql
@@ -17,6 +17,13 @@ capabilities:
     protocol: TLS
     protocol_version: null
     status: not_publicly_confirmed
+    provider_statement:
+      text: >-
+        The SSL/TLS pages for Cloud SQL for PostgreSQL describe encryption and certificates. They do not mention
+        post-quantum or hybrid key exchange.
+      evidence_refs:
+        - sql-ssl-configure
+        - sql-ssl-overview
     status_basis: >-
       The reviewed Cloud SQL for PostgreSQL pages do not mention post-quantum or hybrid key exchange.
     pqc_relevance: hybrid_pqc
@@ -65,5 +72,6 @@ verification:
   method: >-
     AI-assisted review of the cited public Google Cloud documentation. Maintainer review pending.
   reviewed_by: null
+  reviewed_on: null
 
 notes: []

@@ -3003,8 +3003,8 @@
   }
  ],
  "etag": "\"FKcx6YwNn8P2aKNQIaH3yUJoypg=\"",
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Mon, 14 Dec 2026 18:31:48 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks/baseline-aks"
 }

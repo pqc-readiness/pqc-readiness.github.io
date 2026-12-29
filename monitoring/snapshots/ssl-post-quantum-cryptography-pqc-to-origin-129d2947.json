@@ -93,6 +93,17 @@
    "relevant": true
   },
   {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Cloudflare zone settings",
+   "relevant": false
+  },
+  {
+   "excerpt": "With Post-quantum hybrid , a TLS 1.3 server that supports only classical groups can cause error 525…",
+   "hash": "7fb7f0895618dbf925705d4fc512f826",
+   "heading": "Cloudflare zone settings",
+   "relevant": true
+  },
+  {
    "hash": "41f6d57c53fa7e6993e104200cbebedd",
    "heading": "Origin server",
    "relevant": false
@@ -183,6 +194,17 @@
    "relevant": true
   },
   {
+   "hash": "edb465624291e4053c6c5ea4b7eb320d",
+   "heading": "Requirements",
+   "relevant": false
+  },
+  {
+   "excerpt": "ML-DSA private keys must be provided in the seed-only encoding ↗︎ when uploaded to Cloudflare. The…",
+   "hash": "7250dc15563568ca4b3dd39675165ea0",
+   "heading": "Requirements",
+   "relevant": true
+  },
+  {
    "excerpt": "Generate an ML-DSA certificate authority and leaf certificate",
    "hash": "388d26b2e4a1ec17d48bdab082b8568c",
    "heading": "Generate an ML-DSA certificate authority and leaf certificate",
@@ -267,6 +289,18 @@
    "relevant": true
   },
   {
+   "excerpt": "Caution",
+   "hash": "3cf083c28255868b5f464f8ed39b1db9",
+   "heading": "Set up Custom Origin Trust Store with an ML-DSA CA",
+   "relevant": true
+  },
+  {
+   "excerpt": "Uploading a Custom Origin Trust Store CA replaces the default publicly trusted CAs for the zone. Cl…",
+   "hash": "cb49503663097c3cf61c91c18e8ce7d9",
+   "heading": "Set up Custom Origin Trust Store with an ML-DSA CA",
+   "relevant": true
+  },
+  {
    "excerpt": "On the origin server side, present the ML-DSA leaf certificate and its private key as the TLS serve…",
    "hash": "c7b430bd6516ccba004c6008fb9814ef",
    "heading": "Set up Custom Origin Trust Store with an ML-DSA CA",
@@ -345,8 +379,8 @@
   }
  ],
  "etag": null,
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": null,
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin/"
 }

@@ -24,8 +24,8 @@
    "relevant": true
   },
   {
-   "excerpt": "Feature support by TLS and SSL version Cipher suites for TLS 1.2 and earlier by predefined profile",
-   "hash": "dcb6efdd635d3d9b304bd7cf6cf97a36",
+   "excerpt": "Important: Feature support by TLS and SSL version Cipher suites for TLS 1.2 and earlier by predefin…",
+   "hash": "67edcc37804380ca8a365372a5517eec",
    "heading": "SSL policies overview",
    "relevant": true
   },
@@ -155,6 +155,17 @@
    "hash": "0cd3e8e4158ef44703a6e083bdb8a1b3",
    "heading": "Predefined profiles",
    "relevant": false
+  },
+  {
+   "hash": "a450b497f92076798f1747ca9b06ee42",
+   "heading": "Predefined profiles",
+   "relevant": false
+  },
+  {
+   "excerpt": "If you set the minimum TLS version of an SSL policy to 1.3, the policy must use the RESTRICTED prof…",
+   "hash": "b062444630d3b4f629786fe268f8201a",
+   "heading": "Predefined profiles",
+   "relevant": true
   },
   {
    "hash": "62c6be58ea97c192eb998b733ede16f1",
@@ -350,6 +361,18 @@
    "relevant": true
   },
   {
+   "excerpt": "There are two common ways to refer to TLS cipher suites— IANA names and OpenSSL names. Google Cloud…",
+   "hash": "20a2dde80fe7f32668fc512b9e8736bd",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
+   "excerpt": "Some Microsoft documentation uses nonstandard cipher suite names (for example, TLS_ECDHE_ECDSA_WITH…",
+   "hash": "2678b2bec3fb54de9c5408bcc236b5f1",
+   "heading": "Cipher suites for TLS 1.2 and earlier",
+   "relevant": true
+  },
+  {
    "hash": "4968c4a9934e5c83ae5273e1b6d80085",
    "heading": "FIPS_202205 profile details",
    "relevant": false
@@ -532,6 +555,16 @@
    "relevant": false
   },
   {
+   "hash": "5975cf1bba432391c94667f5886225f6",
+   "heading": "Cross-project SSL policy referencing",
+   "relevant": false
+  },
+  {
+   "hash": "6e8f012e077657638d2c220c21b73f3f",
+   "heading": "Cross-project SSL policy referencing",
+   "relevant": false
+  },
+  {
    "hash": "8aca7aadb63281e0ab0617be683aac4c",
    "heading": "Cross-project SSL policy referencing",
    "relevant": false
@@ -608,8 +641,8 @@
   }
  ],
  "etag": null,
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Thu, 17 Dec 2026 11:00:17 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://docs.cloud.google.com/load-balancing/docs/ssl-policies-concepts"
 }

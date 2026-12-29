@@ -6,6 +6,11 @@
    "relevant": false
   },
   {
+   "hash": "8a2c3a7aaad40e7588dc5702c90fbd56",
+   "heading": "Key encapsulation mechanisms",
+   "relevant": false
+  },
+  {
    "hash": "e574b4e1d37e1cd685dcff12aa20e0a6",
    "heading": "Key encapsulation mechanisms",
    "relevant": false
@@ -128,6 +133,12 @@
    "relevant": true
   },
   {
+   "excerpt": "We don't recommend that you use KEM_ECDH_P256 . Migrate to post-quantum algorithms where possible,…",
+   "hash": "0d8888ccc31d962a07bd3b39b9c681d2",
+   "heading": "Elliptic curve Diffie-Hellman key encapsulation mechanisms (ECDH KEM)",
+   "relevant": true
+  },
+  {
    "excerpt": "These algorithms have the following size values (in bytes):",
    "hash": "d09f2568be919539007a39c5f52c573a",
    "heading": "Elliptic curve Diffie-Hellman key encapsulation mechanisms (ECDH KEM)",
@@ -189,8 +200,8 @@
   }
  ],
  "etag": null,
- "extractor_version": 1,
+ "extractor_version": 2,
  "last_modified": "Thu, 17 Dec 2026 17:03:43 GMT",
- "retrieved_on": "2026-12-27",
+ "retrieved_on": "2026-12-29",
  "url": "https://docs.cloud.google.com/kms/docs/key-encapsulation-mechanisms"
 }

@@ -4,12 +4,12 @@ Each file describes one service. It must be in `catalog/<provider>/` and be name
 
 | Section | Contents |
 |---|---|
-| `schema_version` | `"2.0"` |
-| `service` | ID, name, provider, category, resource types and a summary. `provider` is `aws`, `azure`, `cloudflare` or `google-cloud`. |
+| `schema_version` | `"2.1"` |
+| `service` | ID, name, optional `aliases` used by search, provider, category, resource types and a summary. `provider` is `aws`, `azure`, `cloudflare` or `google-cloud`. |
 | `capabilities` | What is documented, one entry per capability |
 | `configuration` | Whether the customer must or can act, plus policies and prerequisites |
 | `evidence` | Official pages, referenced by ID |
-| `verification` | Overall evidence status, date, method and `reviewed_by`: the GitHub username of the person who last checked the record, or `null` |
+| `verification` | Overall evidence status, date and method, plus `reviewed_by` and `reviewed_on`: who last checked the record and when, or `null` for both |
 | `notes` | Anything else a reader should know |
 
 ## Capabilities
@@ -20,7 +20,9 @@ Each service has exactly one capability with `pqc_relevance: hybrid_pqc`, even w
 |---|---|
 | `type` | `key_exchange`, `digital_signature`, `transport_security`, `symmetric_encryption`, `key_wrapping`, `key_encapsulation` or `certificate_management` |
 | `status` | See below |
-| `status_basis` | Why this status was chosen, shown to readers |
+| `protocol` | One of the names listed in the schema, or `null`. Add a protocol to the schema when a record needs it. |
+| `provider_statement` | What the provider's pages say, in your own words, with the evidence IDs behind it. No interpretation. Required for the hybrid capability. |
+| `status_basis` | Our reasoning: why this status follows from those pages |
 | `pqc_relevance` | `hybrid_pqc`, `quantum_resistant` (such as AES-256), `prerequisite` (such as TLS 1.3) or `none` |
 | `evidence_status` | See below |
 | `evidence_refs` | IDs from `evidence`. At least one is required. |
@@ -52,9 +54,11 @@ Each service has exactly one capability with `pqc_relevance: hybrid_pqc`, even w
 | `conflicting_evidence` | Official pages disagree |
 | `insufficient_for_confirmation` | The pages do not confirm it. Use with `not_publicly_confirmed`. |
 
-**Requires Review** is not a value you set. The dashboard shows it when a claim is only partially confirmed or its sources conflict.
+**Conflicting evidence** and **Incomplete evidence** are not values you set. The dashboard shows them when a claim is only partially confirmed or its sources conflict.
 
 ## Algorithm names
+
+The schema lists every allowed name, so a typing mistake cannot become a new algorithm. Add a name there when a page uses a new one.
 
 - Use the name in the documentation, such as `X25519MLKEM768`.
 - IKEv2 runs the classical and post-quantum exchanges separately. Name both, joined with a plus sign: `DH group 20 + ML-KEM-768`.
@@ -68,7 +72,10 @@ Each service has exactly one capability with `pqc_relevance: hybrid_pqc`, even w
 
 - `published_date`: the date shown on the page, or `null`. Never estimate it.
 - `last_checked`: the day someone last read the page
-- `last_verified`: the day the record was last reviewed against its pages. It cannot be later than the newest `last_checked`.
+- `last_verified`: the day the record was last compared with its pages, by a person or with AI assistance. It cannot be later than the newest `last_checked`.
+- `reviewed_on`: the day the person in `reviewed_by` checked the record. Set both or neither.
+
+The site shows "Documentation checked" with the **oldest** `last_checked` among the pages behind the hybrid claim, because one stale page makes the claim stale. It is marked due after more than 90 days. Human review is shown separately and never inferred from a date.
 
 ## Rules beyond the schema
 
@@ -81,4 +88,19 @@ Validation also rejects:
 - a capability that names no connection, or lists one twice
 - an algorithm whose class does not fit its name, such as AES as `hybrid_pqc`
 - a hybrid algorithm on a capability not marked `hybrid_pqc`
+- the same page cited twice
+- available key exchange or transport security that covers no connection
+- a reviewer without a date, a date without a reviewer, or a reviewer while `method` still says review is pending
 - future dates, placeholder text and possible confidentiality markings
+
+## Versions
+
+`schema_version` describes the YAML files and `format_version` the published `catalog.json`. A minor version only adds optional information, so anything that reads 2.0 can read 2.1. A major version may remove or rename fields. All files in the repository use the current version, and validation rejects any other.
+
+| Version | Change |
+|---|---|
+| 2.1 | Added `aliases`, `provider_statement` and `reviewed_on`, and fixed lists of protocols and algorithms. `catalog.json` gained `derived.evidence_checked`, `derived.review_state` and `summary.pending_human_review`, `last_checked` and `oldest_checked`. No existing value changed. |
+| 2.0 | Added `provider`, for more than one cloud |
+| 1.0 | First version, Azure only |
+
+To move a 2.0 file to 2.1: change `schema_version`, add `reviewed_on: null` under `verification`, and write a `provider_statement` for the hybrid capability.

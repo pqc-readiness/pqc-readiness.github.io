@@ -20,11 +20,13 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: read
+      issues: read
       pages: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 0 # The change history is read from every commit.
       # Fails early with a clear message if Pages is not enabled.
       - id: pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
@@ -53,6 +55,19 @@ jobs:
           python -m pytest
           python scripts/build_catalog.py
           npm test --prefix dashboard
+      # Lets the site mark pages that wait for a review. If this fails, the site says nothing about them.
+      - name: Read open documentation findings
+        id: open
+        continue-on-error: true
+        run: python scripts/report_changes.py --export-open reports/open.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Build history
+        run: |
+          if [ "$FOUND" = success ]; then python scripts/build_history.py --open-issues reports/open.json
+          else python scripts/build_history.py; fi
+        env:
+          FOUND: ${{ steps.open.outcome }}
       - name: Build dashboard
         run: npm run build --prefix dashboard
         env:

@@ -227,6 +227,52 @@
     background: linear-gradient(90deg, currentColor 0 38%, transparent 38% 62%, currentColor 62%) center / 100% 2px no-repeat;
   }
 
+  /* Connections that meet, drawn side by side, or from top to bottom on a phone. */
+  .path,
+  .path-step {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  .path-hop {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    height: 3.5rem;
+  }
+  .path-line {
+    width: 2.25rem;
+    margin-inline: 0;
+    rotate: 90deg;
+  }
+  @media (width >= 40rem) {
+    .path,
+    .path-step {
+      flex-direction: row;
+      align-items: center;
+      gap: 1rem;
+    }
+    .path-step {
+      flex: 1 1 0;
+      max-width: 24rem;
+    }
+    .path-hop {
+      flex: 1;
+      flex-direction: column;
+      align-items: stretch;
+      height: auto;
+      gap: 0.5rem;
+      padding-top: 1.75rem;
+      text-align: center;
+    }
+    .path-line {
+      width: auto;
+      margin-inline: 0.625rem;
+      rotate: none;
+    }
+  }
+
   /* The same three states as bar segments, used for counts of connections. */
   .share {
     display: block;
@@ -241,5 +287,55 @@
   }
   .share-not_verified {
     border: 1px dashed currentColor;
+  }
+}
+
+/* Paper: black on white in both color schemes, without controls. Lines keep their shape, so nothing depends on color. */
+@media print {
+  :root,
+  .on-band {
+    color-scheme: light;
+    --page: #ffffff;
+    --surface: #ffffff;
+    --sunken: #ffffff;
+    --ink: #000000;
+    --muted: #333333;
+    --line: #b0b0b0;
+    --control: #666666;
+    --accent: #000000;
+    --band: #ffffff;
+    --ok: #0b6548;
+    --ok-soft: #ffffff;
+    --info: #000000;
+    --info-soft: #ffffff;
+    --violet: #000000;
+    --violet-soft: #ffffff;
+    --warn: #834500;
+    --warn-soft: #ffffff;
+  }
+  html {
+    font-size: 11px;
+  }
+  header nav,
+  footer nav,
+  summary svg {
+    display: none;
+  }
+  h1,
+  h2,
+  h3,
+  summary {
+    break-after: avoid;
+  }
+  li,
+  tr,
+  figure {
+    break-inside: avoid;
+  }
+  /* Backgrounds are not printed by default, and the connection lines are drawn with them. */
+  .strand,
+  .strand::before,
+  .share {
+    print-color-adjust: exact;
   }
 }
