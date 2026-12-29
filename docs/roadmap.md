@@ -4,11 +4,11 @@ These are ideas for this project, not commitments. They say nothing about any pr
 
 ## Now: the catalog
 
-25 services from AWS, Cloudflare, Google Cloud and Microsoft Azure, a dashboard with comparison, exports and change history, weekly documentation checks and a daily news refresh.
+29 services from Akamai, AWS, Cloudflare, Fastly, Google Cloud, IBM Cloud, Microsoft Azure and Oracle Cloud, a dashboard with comparison, exports and change history, weekly documentation checks and a daily news refresh.
 
 ## Next
 
-- Maintainer review of the 25 records
+- Maintainer review of the 29 records
 - A reviewer for each provider
 - More services and providers, in the order set out in the [expansion plan](expansion.md)
 - An outreach list of documentation gaps to raise with providers

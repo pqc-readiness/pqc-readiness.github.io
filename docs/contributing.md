@@ -73,10 +73,14 @@ Each provider folder should have at least one person who reads that provider's d
 
 | Folder | Reviewer |
 |---|---|
+| `catalog/akamai/` | None yet |
 | `catalog/aws/` | None yet |
 | `catalog/azure/` | None yet |
 | `catalog/cloudflare/` | None yet |
+| `catalog/fastly/` | None yet |
 | `catalog/google-cloud/` | None yet |
+| `catalog/ibm-cloud/` | None yet |
+| `catalog/oracle-cloud/` | None yet |
 
 A folder without a reviewer is unmaintained. Its records stay online with their dates, but nobody has promised to update them.
 

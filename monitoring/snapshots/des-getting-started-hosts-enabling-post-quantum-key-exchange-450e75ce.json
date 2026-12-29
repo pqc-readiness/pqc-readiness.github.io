@@ -1,0 +1,196 @@
+{
+ "blocks": [
+  {
+   "hash": "4ea140588150773ce3aace786aeef7f4",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "9893ff995bf32a4fd2eba93151c93b61",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "81d7c5323a63759a7dba7bc4ed9a0d1f",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "hash": "4f8a2cc398d8664277a96a7843ab4958",
+   "heading": "",
+   "relevant": false
+  },
+  {
+   "excerpt": "Enabling post-quantum key exchange for your origins",
+   "hash": "8c957c87325bba505bc216820700c68e",
+   "heading": "Enabling post-quantum key exchange for your origins",
+   "relevant": true
+  },
+  {
+   "excerpt": "Fastly lets you enable post-quantum key exchange for TLS 1.3 connections from CDN services to your…",
+   "hash": "ecb1537ea2d4d54d3dac512d27477810",
+   "heading": "Enabling post-quantum key exchange for your origins",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can enable post-quantum key exchange using the Fastly control panel, Fastly API, Fastly CLI, Te…",
+   "hash": "982f1a63ef58df067cfce23e98411171",
+   "heading": "Enabling post-quantum key exchange for your origins",
+   "relevant": true
+  },
+  {
+   "hash": "42be0ca3c44c170d0434153fc16d852d",
+   "heading": "Limitations and considerations",
+   "relevant": false
+  },
+  {
+   "excerpt": "Before enabling post-quantum key exchange for your origins, note the following:",
+   "hash": "ba49c23baa5421b2b4c73a906c746892",
+   "heading": "Limitations and considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "Compute services support post-quantum key exchange by default. This setting is only available in CD…",
+   "hash": "300d683e60ba749e4fc40cb8f4453b3e",
+   "heading": "Limitations and considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "Your origin must support TLS 1.3 and the X25519MLKEM768 key exchange. If your origin does not meet…",
+   "hash": "b03cb41e791e844d832b17bae8541f52",
+   "heading": "Limitations and considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "Some origins require Server Name Indication (SNI) under TLS 1.3. Many origins and load balancers, s…",
+   "hash": "37c57eb805a58875e473e1de36fbccd9",
+   "heading": "Limitations and considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "This setting offers a hybrid key exchange, but is not meant for strict enforcement. When enabled, p…",
+   "hash": "cfd7b2471282882a57a81fb6f8665834",
+   "heading": "Limitations and considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "The Fastly CLI and Fastly Terraform provider require minimum versions. To enable post-quantum key e…",
+   "hash": "43caca108630a0cc230d9c788c51940d",
+   "heading": "Limitations and considerations",
+   "relevant": true
+  },
+  {
+   "excerpt": "Enabling post-quantum key exchange",
+   "hash": "be98feea45bfc8c8b30fa6080f69cfc7",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "To enable post-quantum key exchange, follow the instructions below:",
+   "hash": "6929af4c6e4149795991ec7fa5abf701",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "HINT: As with any TLS change, it's best practice to enable this setting on a single origin first, c…",
+   "hash": "b73577c6295630deab1e7961719139e7",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Fastly control panel",
+   "hash": "05f02c5ba51557eb19ab40635a01f8c9",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Fastly API",
+   "hash": "c3b5966c706e93d80ce1987e62cba5cd",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Fastly CLI",
+   "hash": "3dc6cc7232b327821f28cf9eec42692d",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Terraform",
+   "hash": "94dc3ea57721d541aae09b7bf2368c1e",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Custom VCL",
+   "hash": "1b7428363b79c711ce3d25b97ba6b921",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Log in to the Fastly control panel .",
+   "hash": "9162a8b75dfb8476604c126d8a1f1d9c",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "From the Home page, select the appropriate service. You can use the search box to search by ID, nam…",
+   "hash": "8be0da623c6275792c12ec9495b292b4",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "From the Service summary, click Clone to edit .",
+   "hash": "0a36b7071d87d1da671dc14f47217915",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Click Origins .",
+   "hash": "63a6997a11100c2d746be11e869f9dfd",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "In the Hosts area, click the pencil next to the Host you want to edit.",
+   "hash": "65e119b36f5bc156c6c559bd2a7ca069",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Click the TLS tab.",
+   "hash": "c634daee697dd4bb4676360bbfbed3ea",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Click Advanced TLS options .",
+   "hash": "02261fb1ec540ad561a05759c1b47315",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "In the Enable post-quantum key exchange field, select Yes .",
+   "hash": "20fca7ee2c80f1cff4c38da255edf660",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "Click Update .",
+   "hash": "e19d265e20a71e29c18fde67811dc6cb",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  },
+  {
+   "excerpt": "From the Activate menu, select Activate on Production to deploy your configuration changes.",
+   "hash": "912e6b370ec038a3e26951e88faf68db",
+   "heading": "Enabling post-quantum key exchange",
+   "relevant": true
+  }
+ ],
+ "etag": "W/\"99ad0b6445aff8beeb26d8abdb643dc9\"",
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://www.fastly.com/documentation/guides/getting-started/hosts/enabling-post-quantum-key-exchange/"
+}

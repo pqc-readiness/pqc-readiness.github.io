@@ -191,7 +191,7 @@ def merge(previous: list[dict[str, Any]], sources: list[dict[str, Any]], found: 
     recent.sort(key=lambda i: i["published"], reverse=True)
     return {
         "format_version": FORMAT_VERSION,
-        "publishers": [{"id": key, "name": name} for key, name in sorted(PUBLISHERS.items(), key=lambda p: (p[0] == "standards", p[1]))],
+        "publishers": [{"id": key, "name": name} for key, name in sorted(PUBLISHERS.items(), key=lambda p: (p[0] == "standards", p[1].lower()))],
         "sources": [{"id": s["id"], "name": s["name"], "publisher": s["publisher"], "last_checked": checked.get(s["id"])} for s in sources],
         "items": recent[:MAX_ITEMS],
     }

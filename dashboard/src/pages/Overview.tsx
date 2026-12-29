@@ -18,7 +18,7 @@ function byProvider({ summary, services }: Catalog) {
 function scopeCounts(records: ServiceRecord[]): string {
   const states = records.flatMap((record) => scopeRows(hybridCapability(record)).map(({ state }) => state))
   const counts = SCOPE.map(({ key, label }) => ({ label, count: states.filter((state) => state === key).length })).filter(({ count }) => count > 0)
-  return `${records.length} services: ${counts.map(({ label, count }) => `${count} ${label.toLowerCase()}`).join(', ')}`
+  return `${countServices(records)}: ${counts.map(({ label, count }) => `${count} ${label.toLowerCase()}`).join(', ')}`
 }
 
 export function Overview({ catalog, news, history }: { catalog: Catalog; news: News | null | undefined; history: History | null | undefined }) {
@@ -141,6 +141,8 @@ function StatusRow({ href, count, badge, help }: { href: string; count: number; 
 }
 
 /** One row per provider. Bars share one scale, so a segment's length is a number of connections, never a score. */
+const countServices = ({ length }: ServiceRecord[]) => `${length} ${length === 1 ? 'service' : 'services'}`
+
 function ProviderSummary({ providers }: { providers: { id: string; name: string; records: ServiceRecord[] }[] }) {
   const rows = providers.map((provider) => {
     const states = provider.records.flatMap((record) => scopeRows(hybridCapability(record)).map(({ state }) => state))
@@ -158,7 +160,7 @@ function ProviderSummary({ providers }: { providers: { id: string; name: string;
             <a href={servicesHref({ provider: id })} className="group grid grid-cols-[1fr_auto_auto] items-center gap-x-4 gap-y-3 py-4 hover:bg-surface sm:grid-cols-[11rem_1fr_9rem_auto] sm:gap-x-6">
               <span>
                 <span className="font-semibold group-hover:underline">{name}</span>
-                <span className="block text-sm text-muted">{records.length} services</span>
+                <span className="block text-sm text-muted">{countServices(records)}</span>
               </span>
               <span aria-hidden="true" className="flex gap-0.5 max-sm:order-last max-sm:col-span-3">
                 {counts.filter(({ count }) => count > 0).map(({ key, count }) => (

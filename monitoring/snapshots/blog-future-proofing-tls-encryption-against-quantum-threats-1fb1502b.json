@@ -1,0 +1,69 @@
+{
+ "blocks": [
+  {
+   "excerpt": "At Fastly, we are committed to staying ahead of emerging security threats and providing our custome…",
+   "hash": "2c1d237452e2ec95c19ac9b71f001d07",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "Starting April 2025 , we will be rolling out ML-KEM support across our global CDN fleet, ensuring t…",
+   "hash": "8e924f3d7bbd91c9da6dc42a3bf186c2",
+   "heading": "",
+   "relevant": true
+  },
+  {
+   "excerpt": "The Need for Post-Quantum Security",
+   "hash": "ef85b32218f348e94eae26f42d419caa",
+   "heading": "The Need for Post-Quantum Security",
+   "relevant": true
+  },
+  {
+   "excerpt": "Traditional encryption protocols, such as RSA (Rivest–Shamir–Adleman) and ECC (Elliptic Curve Crypt…",
+   "hash": "7afa60c07ae3e2898de40d1edf273512",
+   "heading": "The Need for Post-Quantum Security",
+   "relevant": true
+  },
+  {
+   "excerpt": "To address this risk, the National Institute of Standards and Technology (NIST) has been leading th…",
+   "hash": "6dd1c9f0c3f1d8f72e0456192ecef565",
+   "heading": "The Need for Post-Quantum Security",
+   "relevant": true
+  },
+  {
+   "excerpt": "How ML-KEM Benefits Our Customers",
+   "hash": "e6d353ccd2ce1f8004028bfa40db3708",
+   "heading": "How ML-KEM Benefits Our Customers",
+   "relevant": true
+  },
+  {
+   "excerpt": "With ML-KEM integrated into our services, customers will experience future-proof security. While it…",
+   "hash": "e44541341179e0006ddf9b996f6e9cec",
+   "heading": "How ML-KEM Benefits Our Customers",
+   "relevant": true
+  },
+  {
+   "excerpt": "Customers using TLS v1.3 will automatically benefit from post-quantum key exchange with no required…",
+   "hash": "7f0c0f79c392802917183e759f06963f",
+   "heading": "How ML-KEM Benefits Our Customers",
+   "relevant": true
+  },
+  {
+   "excerpt": "ML-KEM helps organizations meet upcoming post-quantum cryptography compliance requirements set by g…",
+   "hash": "ef8eec54391d92476bd6b499f0c61216",
+   "heading": "How ML-KEM Benefits Our Customers",
+   "relevant": true
+  },
+  {
+   "excerpt": "We are proud to help our customers in the critical transition to post-quantum cryptography, ensurin…",
+   "hash": "fd6df4725cf233528583ca8f23bd6617",
+   "heading": "How ML-KEM Benefits Our Customers",
+   "relevant": true
+  }
+ ],
+ "etag": "\"e4debd55b8dfc7e800adaa3df8250e42\"",
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://www.fastly.com/blog/future-proofing-tls-encryption-against-quantum-threats"
+}

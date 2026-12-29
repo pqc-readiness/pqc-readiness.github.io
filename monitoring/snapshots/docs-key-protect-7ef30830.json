@@ -1,0 +1,534 @@
+{
+ "blocks": [
+  {
+   "excerpt": "Post quantum cryptography in TLS",
+   "hash": "ff356b3a14724f69237a9fdffac1804a",
+   "heading": "Post quantum cryptography in TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can use a post-quantum enabled TLS connection to send requests to a IBM® Key Protect for IBM Cl…",
+   "hash": "35b02c3e56951bdf979bf6965fd8cace",
+   "heading": "Post quantum cryptography in TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "What is post-quantum cryptography?",
+   "hash": "b5765de59ab85e93e80aab046ccc5a76",
+   "heading": "What is post-quantum cryptography?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum cryptography is a new generation of the public-key cryptographic system that is underg…",
+   "hash": "a55f49fab34fe38bcafea08c5ecddeeb",
+   "heading": "What is post-quantum cryptography?",
+   "relevant": true
+  },
+  {
+   "excerpt": "When these quantum cryptographic algorithms are used for TLS communication, the security of the pub…",
+   "hash": "f4f8a9cb84c95697efbd6892e20a6a9b",
+   "heading": "What is post-quantum cryptography?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Why is post-quantum TLS important?",
+   "hash": "4eff24e68c38cbc5f204804aac7696f8",
+   "heading": "Why is post-quantum TLS important?",
+   "relevant": true
+  },
+  {
+   "excerpt": "As quantum computing continues to evolve and advance, a powerful quantum computer will be able to r…",
+   "hash": "199a39df12e6930d5627b27e0c12378b",
+   "heading": "Why is post-quantum TLS important?",
+   "relevant": true
+  },
+  {
+   "excerpt": "To keep your in-transit data resilient, Key Protect has introduced the ability to use a post-quantu…",
+   "hash": "0ac80d0e04e17ba2a496de5505fb30d0",
+   "heading": "Why is post-quantum TLS important?",
+   "relevant": true
+  },
+  {
+   "excerpt": "What are the considerations of post-quantum cryptography?",
+   "hash": "1cbc3a2e9ebb066a2f7c6d1363cb3697",
+   "heading": "What are the considerations of post-quantum cryptography?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Before configuring your service to send requests to Key Protect through a post-quantum enabled Key…",
+   "hash": "a0c45432a493848b86a3526b2626470f",
+   "heading": "What are the considerations of post-quantum cryptography?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Performance results may vary from traditional key algorithms. Post-quantum algorithms use a greater…",
+   "hash": "1638328db556c18286fb3daa36ce1528",
+   "heading": "What are the considerations of post-quantum cryptography?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum TLS only protects data in transit, not at rest. The post-quantum algorithms utilized b…",
+   "hash": "92fa02fff8ff8e51c6ffc7147de5426a",
+   "heading": "What are the considerations of post-quantum cryptography?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Key Protect only supports post-quantum TLS for Linux Platforms. Key Protect will provide post-quant…",
+   "hash": "5ce6dfb46c7b4a1374ba7c39f197c52c",
+   "heading": "What are the considerations of post-quantum cryptography?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum TLS is only supported through the Key Protect software development kit (SDK). To find…",
+   "hash": "02e278c18957ee208ae4efcd2c8dd0dc",
+   "heading": "What are the considerations of post-quantum cryptography?",
+   "relevant": true
+  },
+  {
+   "excerpt": "Using post-quantum TLS with Key Protect",
+   "hash": "8a6895b85340ed52a1e6cdbc92e60c68",
+   "heading": "Using post-quantum TLS with Key Protect",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can choose between hybrid and non-hybrid post-quantum TLS connection modes when sending request…",
+   "hash": "967189ccb0561bbcc349b0d5d7334d6c",
+   "heading": "Using post-quantum TLS with Key Protect",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum Mode vs Hybrid Mode",
+   "hash": "a6d64ee936f8b62f04a0eca601c8f707",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "Key Protect supports two modes that protect your keys during a TLS connection: post-quantum Mode an…",
+   "hash": "9ff97dd870c34906bc0177249e377ee1",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid Mode : Hybrid mode uses a combination of a post-quantum algorithm and classic key exchange a…",
+   "hash": "732a68ccd8afbb9aa64c92520b93ef33",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "Hybrid mode supports the hybrid Kyber algorithm with the following parameter sets (key sizes):",
+   "hash": "f7e58f20a58b7132c1825089cafd6176",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "p256_kyber512 : combines kyber512 with ECDH using p_256 curve. It provides L1 security.",
+   "hash": "ae41d740a3a05f239fd703b49a11c8e2",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "p384_kyber768 : combines kyber768 with ECDH using p_384 curve. It provides L3 security.",
+   "hash": "a82228f18036753a7a0c838414967e21",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "p521_kyber1024 : combines kyber1024 with ECDH using p_521 curve. It provides L5 security.",
+   "hash": "648068e4ee1989a52502137db613fbde",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "The hybrid algorithm is used based on guidance from the post-quantum project community. For more in…",
+   "hash": "2af28bbac5d9712ce453154cc2c48de1",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum Mode : Post-quantum mode uses a post-quantum algorithm to protect your data while in t…",
+   "hash": "28e12a9121c8d3f6cb6d7a8183424633",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum mode supports the Kyber algorithm with the following parameter sets (key sizes):",
+   "hash": "cd4a12a1dffd446c62d9ae9c228aeb17",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "kyber512",
+   "hash": "7bf55780b15b128d540af98bac826dbe",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "kyber768",
+   "hash": "ec28d407c28ad5b0caabf5aaa5eb9214",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "kyber1024",
+   "hash": "44cde516b41e180a26b037f4a3cfff1c",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "The Kyber algorithm is used based on recommendation from IBM Cloud. To find out more about the algo…",
+   "hash": "5dbe7c27276b8ae4d824751f46fcb232",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "Lists post-quantum enabled public endpoints for interacting with Key Protect APIs over IBM Cloud's…",
+   "hash": "4c4af7462c101f522782c4659c63b46e",
+   "heading": "Post-quantum Mode vs Hybrid Mode",
+   "relevant": true
+  },
+  {
+   "excerpt": "Post-quantum Enabled Endpoints",
+   "hash": "c6e6850d594c2d7e5cd3d1bb02c44c2d",
+   "heading": "Post-quantum Enabled Endpoints",
+   "relevant": true
+  },
+  {
+   "excerpt": "IBM® Key Protect for IBM Cloud® has post-quantum enabled endpoints for 2 regions; US-South and EU-G…",
+   "hash": "8262ce7a062bf4fdb69ee51e0b68d7ab",
+   "heading": "Post-quantum Enabled Endpoints",
+   "relevant": true
+  },
+  {
+   "excerpt": "Region Public endpoints",
+   "hash": "4b2eff01881cdbb156dec86c0b7a6f0d",
+   "heading": "Post-quantum Enabled Endpoints",
+   "relevant": true
+  },
+  {
+   "excerpt": "Dallas qsc.us-south.kms.cloud.ibm.com",
+   "hash": "e67a5f74b6a9284e879bdef364a6374a",
+   "heading": "Post-quantum Enabled Endpoints",
+   "relevant": true
+  },
+  {
+   "excerpt": "London qsc.eu-gb.kms.cloud.ibm.com",
+   "hash": "feef78b8c267e02a247438349a2c0de1",
+   "heading": "Post-quantum Enabled Endpoints",
+   "relevant": true
+  },
+  {
+   "excerpt": "Frankfurt qsc.eu-de.kms.cloud.ibm.com",
+   "hash": "0b4b2d95558a4d7a4e12d710f6851ca8",
+   "heading": "Post-quantum Enabled Endpoints",
+   "relevant": true
+  },
+  {
+   "excerpt": "Region Private endpoints",
+   "hash": "d9c7102d62ea88f5fda28c11335044b6",
+   "heading": "Post-quantum Enabled Endpoints",
+   "relevant": true
+  },
+  {
+   "excerpt": "Dallas private-qsc.us-south.kms.cloud.ibm.com",
+   "hash": "691a24828b4dc874921e92740fabdce6",
+   "heading": "Post-quantum Enabled Endpoints",
+   "relevant": true
+  },
+  {
+   "excerpt": "London private-qsc.eu-gb.kms.cloud.ibm.com",
+   "hash": "8f7949a4c94216084c96ef1817d37c27",
+   "heading": "Post-quantum Enabled Endpoints",
+   "relevant": true
+  },
+  {
+   "excerpt": "Frankfurt private-qsc.eu-de.kms.cloud.ibm.com",
+   "hash": "6d2cc42fd627889720a68749531ce8cc",
+   "heading": "Post-quantum Enabled Endpoints",
+   "relevant": true
+  },
+  {
+   "excerpt": "The classic Key Protect service endpoints are not post-quantum enabled.",
+   "hash": "52a61f8b1e65822d2a8896d24bd8ac74",
+   "heading": "Post-quantum Enabled Endpoints",
+   "relevant": true
+  },
+  {
+   "excerpt": "Configure post-quantum TLS with Key Protect via the SDK",
+   "hash": "845fe6269dd5fca0f11004fc3fca24e6",
+   "heading": "Configure post-quantum TLS with Key Protect via the SDK",
+   "relevant": true
+  },
+  {
+   "hash": "dabe88a1049e76873f9437ba4dc8ffd7",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "ea8a9dde129dc6359b08dcb688e6e2dd",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "excerpt": "Download the Open post-quantum Software Stack (OQSSA) script . This script builds and install all n…",
+   "hash": "29d55bc8ab0fcfdc3f7a06f5ffe6868b",
+   "heading": "Prerequisites",
+   "relevant": true
+  },
+  {
+   "hash": "2916b0a8f80734582b8950d1895fb38b",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "cbf148e2d80931ca7cf616516f0ae675",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "7c2b42a96e32542bfdd999d3e2d63953",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "c9c3ac6c60f3d4f695c0365664c11cbf",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "f2f8a6dbc92c80b3d54788db8fe22211",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "1522319cf240eb4388a9f029bfa7030a",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "14fc737176f95ee1c811886871989711",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "bcd92c51764a7c916f4961a7eb338833",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "a592a3cd5195f214ca353b5f274b6ea6",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "excerpt": "Run the following command to set the quantum library path:",
+   "hash": "80d662a45eced71e39209a053f046faf",
+   "heading": "Prerequisites",
+   "relevant": true
+  },
+  {
+   "hash": "599348e0c5294ce88655919c4552ebf8",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "a3c59251e094b157f05faa84a9b4db0b",
+   "heading": "Configuring the Key Protect SDK with your application",
+   "relevant": false
+  },
+  {
+   "hash": "e0b902344eb3155f09455bd68ab7be76",
+   "heading": "Configuring the Key Protect SDK with your application",
+   "relevant": false
+  },
+  {
+   "hash": "7a83018b3976704a8cf3bfa11135cccf",
+   "heading": "Configuring the Key Protect SDK with your application",
+   "relevant": false
+  },
+  {
+   "hash": "9d7409dbd24fd6f26a8a08a3797f1652",
+   "heading": "Configuring the Key Protect SDK with your application",
+   "relevant": false
+  },
+  {
+   "excerpt": "Set the Kyber algorithm in the initialization of the Key Protect client in your application code. I…",
+   "hash": "2e558b6fd490a6d5ba7ccb79a24769cc",
+   "heading": "Configuring the Key Protect SDK with your application",
+   "relevant": true
+  },
+  {
+   "excerpt": "qscConfig := kp.ClientQSCConfig{ AlgorithmID: kp.KP_QSC_ALGO_p384_KYBER768, }",
+   "hash": "5e44e608a95deec41411e2e1b16063db",
+   "heading": "Configuring the Key Protect SDK with your application",
+   "relevant": true
+  },
+  {
+   "hash": "865d2668170c6e57ce449a33af7f1bee",
+   "heading": "Configuring the Key Protect SDK with your application",
+   "relevant": false
+  },
+  {
+   "excerpt": "LD_LIBRARY_PATH= $HOME /opt/oqssa/lib PKG_CONFIG_PATH= $HOME /opt/oqssa/lib/pkgconfig go build –-ta…",
+   "hash": "7f36816101da8df7f8e2643c96cd1d85",
+   "heading": "Configuring the Key Protect SDK with your application",
+   "relevant": true
+  },
+  {
+   "excerpt": "Using post-quantum enabled Key Protect endpoints via CURL",
+   "hash": "268baa9fc45e4b8bfdcb49c0072d31fc",
+   "heading": "Using post-quantum enabled Key Protect endpoints via CURL",
+   "relevant": true
+  },
+  {
+   "hash": "dabe88a1049e76873f9437ba4dc8ffd7",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "excerpt": "Before making a curl request to a Key Protect post-quantum enabled endpoint, follow these steps:",
+   "hash": "3552d820f187b6a598cfdea54fa90be3",
+   "heading": "Prerequisites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Download the Open post-quantum Software Stack (OQSSA) script . This script will build and install a…",
+   "hash": "d4506506596faf52889172729a64fbab",
+   "heading": "Prerequisites",
+   "relevant": true
+  },
+  {
+   "hash": "2916b0a8f80734582b8950d1895fb38b",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "cbf148e2d80931ca7cf616516f0ae675",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "7c2b42a96e32542bfdd999d3e2d63953",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "c9c3ac6c60f3d4f695c0365664c11cbf",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "45990b9619a7d6464a4a44c453ea8d63",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "1522319cf240eb4388a9f029bfa7030a",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "14fc737176f95ee1c811886871989711",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "98f6188dcabe1caba4b0787de7a9e885",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "hash": "a592a3cd5195f214ca353b5f274b6ea6",
+   "heading": "Prerequisites",
+   "relevant": false
+  },
+  {
+   "excerpt": "Describes the flags needed to make curl requests to the Key Protect service. Describes the variable…",
+   "hash": "2ede1be167756cb352d845a7ac9ebc4f",
+   "heading": "Prerequisites",
+   "relevant": true
+  },
+  {
+   "excerpt": "Making a CURL request to a post-quantum enabled endpoint",
+   "hash": "08843a52f0075a8ca128ab8075c7546e",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "When making a call to the the a post-quantum enabled endpoint via curl request, you must be specifi…",
+   "hash": "37a22b405c43f510a65d6ef60f804071",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "Flag Description",
+   "hash": "fa2793f712dca3b3a0d5171a62068641",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "-tlsv1.3 This flag enforces that curl connects to a TLS v1.3 server.",
+   "hash": "c0c5c7da3900529e1122db58fd62c29a",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "--curves This flag specifies which post-quantum algorithm should be used in the TLSv1.3 key exchang…",
+   "hash": "80f17beb2944e9dc801ab31b15226552",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "You can use the following example request to retrieve a list of keys for your Key Protect instance…",
+   "hash": "451c48201e88bb8f7b28a4f7abdfe215",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "$ curl --tlsv1.3 --curves <qsc_algorithm> -X GET \\ \"https://qsc.<region>.kms.cloud.ibm.com/api/v2/k…",
+   "hash": "e32b4629302c2c236bb99f1ed10ca742",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "Replace the variables in your request according to the following table.",
+   "hash": "319009bc35bcd96404686de87095ab6b",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "Variable Description",
+   "hash": "928ee140a1c3c367851887be69a64ade",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "qsc_algorithm Required . The kyber algorithm in the key size that will be used to protect your data…",
+   "hash": "d66f50c67c58a42ff8dae9cf4be49294",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "region Required . The region abbreviation, such as us-south or eu-gb, that represents the geographi…",
+   "hash": "2534a886c5665532a9e2155233ee45b4",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "IAM_token Required . Your IBM Cloud access token. Include the full contents of the IAM token, inclu…",
+   "hash": "a30d4054cb0f00acf961fe71be2d2f8b",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  },
+  {
+   "excerpt": "instance_ID Required . The unique identifier that is assigned to your Key Protect service instance.…",
+   "hash": "895773249d0b61cff81253209504de70",
+   "heading": "Making a CURL request to a post-quantum enabled endpoint",
+   "relevant": true
+  }
+ ],
+ "etag": "W/\"9a6b-UNh93Lxbgrh9CUjvaWqxkc/KGBA\"",
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://cloud.ibm.com/docs/key-protect?topic=key-protect-quantum-safe-cryptography-tls-introduction"
+}

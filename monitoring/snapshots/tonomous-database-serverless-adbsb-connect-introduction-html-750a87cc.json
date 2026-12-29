@@ -1,0 +1,320 @@
+{
+ "blocks": [
+  {
+   "hash": "0038c5108b7c59084142d2148e4a3a4a",
+   "heading": "About Connecting to an Autonomous AI Database Instance",
+   "relevant": false
+  },
+  {
+   "hash": "1e080a5c1cf67a002f7a82bc06edff0a",
+   "heading": "About Connecting to an Autonomous AI Database Instance",
+   "relevant": false
+  },
+  {
+   "hash": "d1c054fe251c11fda909501956bb5bf5",
+   "heading": "About Connecting to an Autonomous AI Database Instance",
+   "relevant": false
+  },
+  {
+   "hash": "213ef8c220f5b39675acb249c5bda3c8",
+   "heading": "About Connecting to an Autonomous AI Database Instance",
+   "relevant": false
+  },
+  {
+   "hash": "cbb15e6c4534f33e7f3ba2ed1ae259c2",
+   "heading": "About Connecting to an Autonomous AI Database Instance",
+   "relevant": false
+  },
+  {
+   "hash": "9453fd305e868a38a09fda870c1b3f36",
+   "heading": "About Connecting to an Autonomous AI Database Instance",
+   "relevant": false
+  },
+  {
+   "hash": "55ad5cd38f5c88e3fceff48d49fd579f",
+   "heading": "About Connecting to an Autonomous AI Database Instance",
+   "relevant": false
+  },
+  {
+   "hash": "b307878b4656910ca4ab33144db9534d",
+   "heading": "About Connecting to an Autonomous AI Database Instance",
+   "relevant": false
+  },
+  {
+   "hash": "b5c92e7a4496b38dc2d4bfca90e44e42",
+   "heading": "About Connecting to an Autonomous AI Database Instance",
+   "relevant": false
+  },
+  {
+   "excerpt": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "hash": "310a3b8ab3bee563635ca3f0570166bf",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Connections to Autonomous AI Database are made either over the public Internet, optionally with Acc…",
+   "hash": "b7ca092b69868d018880b07898e056d1",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "When you specify a private endpoint configuration, this only allows traffic from the virtual cloud…",
+   "hash": "278d2701462eb6e0eb43525b14968886",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "The private hostname, endpoint URL, and private IP address allow you to connect to the database fro…",
+   "hash": "725cefcc38ca2a69faafe4a62ed49d06",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "The public hostname allows you to connect to the database from specific public IP addresses or from…",
+   "hash": "8c2de7e19c7ffa2f0ea3d53712d64acd",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Many applications provide support for more than one connection type, but each type of connection to…",
+   "hash": "7aa15e1d07b9b775e2e59c8a39b5e834",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Autonomous AI Database by default supports Mutual TLS (mTLS) connections (use port 1522 to connect…",
+   "hash": "6c61684aa0e5428b9e427b7a901ab0b9",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "There are advantages for clients using TLS authentication with Autonomous AI Database, including th…",
+   "hash": "f89bd24c2922a18027854cd5dd0ab7f8",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS connections do not require that you download a wallet. For TLS connections using JDBC Thin Driv…",
+   "hash": "7d66c2f278a91dca038a1b810440047e",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Clients connecting with TLS do not need to worry about wallet rotation. Wallet rotation is a regula…",
+   "hash": "e8e72b0b8f6f713193be8f0a95f1ec44",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS connections can be faster (providing less connection latency). TLS authentication can provide r…",
+   "hash": "aefe09f0ab445fadb32043af89e72ad9",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "TLS and mTLS connections are not mutually exclusive. Mutual TLS (mTLS) authentication is enabled by…",
+   "hash": "d7dfc9eba67af122b304f15a6cf348e8",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Using TLS authentication does not compromise the fully encrypted end-to-end communication between a…",
+   "hash": "d1496a312c16be2e850884359677116d",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "Note: If you have ORACLE_HOME configured on your client, comment out the WALLET_LOCATION parameter…",
+   "hash": "f8544fac2e5ee88b35853341291ae3b9",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "See View TNS Names and Connection Strings for an Autonomous AI Database Instance for details on obt…",
+   "hash": "879d98405dad8d9553f89c1acc244bc4",
+   "heading": "Secure Connections to Autonomous AI Database with mTLS or with TLS",
+   "relevant": true
+  },
+  {
+   "excerpt": "About Mutual TLS (mTLS) Authentication",
+   "hash": "330223f8dbb012bef083891b7505e9c1",
+   "heading": "About Mutual TLS (mTLS) Authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "Using Mutual Transport Layer Security (mTLS), clients connect through a TCPS (Secure TCP) database…",
+   "hash": "1cab467385c98c49a363993c82251f06",
+   "heading": "About Mutual TLS (mTLS) Authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "With mutual authentication both the client application and Autonomous AI Database authenticate each…",
+   "hash": "381633b68c52128f12b97a024cccc724",
+   "heading": "About Mutual TLS (mTLS) Authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "Mutual TLS authentication requires that the client downloads or obtains a trusted client CA certifi…",
+   "hash": "9428fea22788d44cb48886f15a84f1a3",
+   "heading": "About Mutual TLS (mTLS) Authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "Certification authentication with Mutual TLS uses an encrypted key stored in a wallet on both the c…",
+   "hash": "5034ee827c6e22a47012c54a67db2668",
+   "heading": "About Mutual TLS (mTLS) Authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "To secure the connection to your Autonomous AI Database instance a service administrator downloads…",
+   "hash": "b0dad1f85691decd68d91221ef563ec1",
+   "heading": "About Mutual TLS (mTLS) Authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "The following figure shows client secure connections to Oracle Autonomous AI Database over the publ…",
+   "hash": "97e17d4a6bbe301e03a321f6795c6f6b",
+   "heading": "About Mutual TLS (mTLS) Authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "Description of the illustration autonomous-database.png",
+   "hash": "5a6c1a25065850ca5b1f1eb332375b06",
+   "heading": "About Mutual TLS (mTLS) Authentication",
+   "relevant": true
+  },
+  {
+   "excerpt": "See View TNS Names and Connection Strings for an Autonomous AI Database Instance for details on obt…",
+   "hash": "879d98405dad8d9553f89c1acc244bc4",
+   "heading": "About Mutual TLS (mTLS) Authentication",
+   "relevant": true
+  },
+  {
+   "hash": "52af12b439089a23cb0b0da1fee599e0",
+   "heading": "About TLS Authentication",
+   "relevant": false
+  },
+  {
+   "excerpt": "Using Transport Layer Security (TLS), clients connect through a TCPS (Secure TCP) database connecti…",
+   "hash": "1d67a4e54c0133556e8030b962ed8193",
+   "heading": "About TLS Authentication",
+   "relevant": true
+  },
+  {
+   "hash": "cdea1502393a8d7c7ff3f96b673cb829",
+   "heading": "About TLS Authentication",
+   "relevant": false
+  },
+  {
+   "hash": "89c59f9a2a49dae36bfbfa1ef595e9c6",
+   "heading": "About TLS Authentication",
+   "relevant": false
+  },
+  {
+   "hash": "c7053e8dd48a1b1730a2054a27daef1d",
+   "heading": "About TLS Authentication",
+   "relevant": false
+  },
+  {
+   "hash": "3de188a0ef785b5930d2cadbf09811fa",
+   "heading": "About TLS Authentication",
+   "relevant": false
+  },
+  {
+   "hash": "1fa7ac4214fc3ef96c35911c770429fe",
+   "heading": "About TLS Authentication",
+   "relevant": false
+  },
+  {
+   "hash": "df8078d44d919759251225c8f8bae6f3",
+   "heading": "About TLS Authentication",
+   "relevant": false
+  },
+  {
+   "hash": "287e4fafeff35e151fb429aa3ecb97f1",
+   "heading": "About TLS Authentication",
+   "relevant": false
+  },
+  {
+   "hash": "529dbaef3d05b69a5283c1f07b036b8f",
+   "heading": "About TLS Authentication",
+   "relevant": false
+  },
+  {
+   "hash": "f8544fac2e5ee88b35853341291ae3b9",
+   "heading": "About TLS Authentication",
+   "relevant": false
+  },
+  {
+   "hash": "c105953455c45ba4e9d6bd71f570b916",
+   "heading": "About TLS Authentication",
+   "relevant": false
+  },
+  {
+   "hash": "a2eebb2dfc4217188a75dce6017d9d0a",
+   "heading": "About TLS Authentication",
+   "relevant": false
+  },
+  {
+   "hash": "241e1ab68ba3dfaf6237710d354fb25a",
+   "heading": "Connect to Autonomous AI Database Through a Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "acb3b68c723ed690c10a9f5c99c5feb4",
+   "heading": "Connect to Autonomous AI Database Through a Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "04a008c97582341974ed25d1c31f6870",
+   "heading": "Connect to Autonomous AI Database Through a Firewall",
+   "relevant": false
+  },
+  {
+   "excerpt": "To access the Autonomous AI Database from behind a firewall, the firewall must permit the use of th…",
+   "hash": "fe2f8b8d115f19620a678b425f4b2d8b",
+   "heading": "Connect to Autonomous AI Database Through a Firewall",
+   "relevant": true
+  },
+  {
+   "hash": "47b344bf1ed4ed1d15a0391a419fcbd7",
+   "heading": "Connect to Autonomous AI Database Through a Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "81ac91ca0b13e030bd2f96f2bcef4769",
+   "heading": "Connect to Autonomous AI Database Through a Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "1569cf167bd9ad41992ac6e4df0f51ff",
+   "heading": "Connect to Autonomous AI Database Through a Firewall",
+   "relevant": false
+  },
+  {
+   "hash": "e08bcb6ac83e05b1f61cbd72d0119fe0",
+   "heading": "Using Application Continuity",
+   "relevant": false
+  },
+  {
+   "hash": "04674b0035e04bb51b1564bfad06b8f0",
+   "heading": "Using Application Continuity",
+   "relevant": false
+  },
+  {
+   "hash": "fc19a83869539d93f9e9b9082380aecc",
+   "heading": "Using Application Continuity",
+   "relevant": false
+  },
+  {
+   "hash": "5308c651b6b9dcb6920df404a2a8ee25",
+   "heading": "Using Application Continuity",
+   "relevant": false
+  }
+ ],
+ "etag": "\"2d7a4eca431d800e9b8ca7bb39fa352a:1798133560.576867\"",
+ "extractor_version": 2,
+ "last_modified": null,
+ "retrieved_on": "2026-12-29",
+ "url": "https://docs.oracle.com/en/cloud/paas/autonomous-database/serverless/adbsb/connect-introduction.html"
+}

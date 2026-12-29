@@ -1,0 +1,115 @@
+schema_version: "2.1"
+
+service:
+  id: fastly-cdn
+  name: Fastly CDN
+  aliases:
+    - Fastly Delivery
+    - Fastly Compute
+  provider: fastly
+  category: networking
+  resource_types: []
+  summary: >-
+    Fastly documents hybrid post-quantum key exchange from clients to its edge with no action needed. The connection to
+    your origin is separate: CDN services must turn it on, and Compute services have it on by default.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    provider_statement:
+      text: >-
+        Post-quantum key exchange is live for clients connecting to the edge and for connections to origins. Clients that
+        support it use it automatically over TLS 1.3. For origins it is on by default in Compute services and is a
+        setting in CDN services.
+      evidence_refs:
+        - fastly-origins-blog
+        - fastly-origins-guide
+        - fastly-mlkem-announcement
+    status_basis: >-
+      Fastly describes both connections as live, without a preview label. "Generally available" is this project's
+      classification.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - fastly-origins-blog
+      - fastly-origins-guide
+      - fastly-mlkem-announcement
+      - fastly-tls
+    algorithms:
+      - name: X25519MLKEM768
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: client_to_edge
+          detail: TLS 1.3 connections from clients that support the hybrid group. Nothing to turn on.
+        - connection: edge_to_origin
+          detail: >-
+            Compute services offer it by default. In CDN services, turn on "Enable post-quantum key exchange" for each
+            origin.
+      not_covered: []
+      not_verified:
+        - connection: provider_network
+          detail: The pages reviewed do not describe connections between Fastly's own servers.
+    requirements:
+      - TLS 1.3.
+      - The client must support X25519MLKEM768.
+      - For the origin connection, the origin must support TLS 1.3 and X25519MLKEM768.
+    fallback:
+      behavior: classical
+      description: Clients and origins without hybrid support use classical key exchange.
+    limitations:
+      - The origin setting offers hybrid key exchange but does not enforce it.
+      - >-
+        Fastly's blog of December 3, 2026 said the origin setting would become the default the following week. On
+        December 29, 2026 the guide still said it is not on by default in CDN services.
+      - Some origins need an SNI hostname to be set for TLS 1.3 connections to work.
+      - Key exchange is separate from authentication. The origin setting does not change your origin's certificates.
+
+configuration:
+  customer_action_required: true
+  configurable: true
+  summary: >-
+    Clients need no change. For CDN services, turn on post-quantum key exchange for each origin in the control panel, API,
+    CLI, Terraform or VCL.
+  policies: []
+  prerequisites:
+    - Fastly CLI 17.3.0 or later, or Terraform provider 10.5.0 or later, if you use those tools.
+
+evidence:
+  - id: fastly-origins-guide
+    type: documentation
+    title: Enabling post-quantum key exchange for your origins
+    url: https://www.fastly.com/documentation/guides/getting-started/hosts/enabling-post-quantum-key-exchange/
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: fastly-tls
+    type: documentation
+    title: Fastly TLS prerequisites and limitations
+    url: https://www.fastly.com/documentation/guides/getting-started/domains/securing-domains/tls-prerequisites-and-limitations/
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: fastly-origins-blog
+    type: blog
+    title: End-to-End Post Quantum
+    url: https://www.fastly.com/blog/post-quantum-key-exchange-origins
+    published_date: "2026-12-03"
+    last_checked: "2026-12-29"
+  - id: fastly-mlkem-announcement
+    type: blog
+    title: Future-Proofing TLS Encryption Against Quantum Threats
+    url: https://www.fastly.com/blog/future-proofing-tls-encryption-against-quantum-threats
+    published_date: "2025-04-02"
+    last_checked: "2026-12-29"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-29"
+  method: AI-assisted review of the cited public Fastly documentation. Maintainer review pending.
+  reviewed_by: null
+  reviewed_on: null
+
+notes: []

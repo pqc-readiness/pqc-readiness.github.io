@@ -28,7 +28,10 @@ CLAIMED_STATUSES = {"generally_available", "public_preview", "phased_rollout", "
 # Statuses under which customers can use the capability today, at least in part.
 AVAILABLE_STATUSES = {"generally_available", "public_preview", "phased_rollout"}
 
-PROVIDERS = {"azure": "Microsoft Azure", "aws": "AWS", "google-cloud": "Google Cloud", "cloudflare": "Cloudflare"}
+PROVIDERS = {
+    "azure": "Microsoft Azure", "aws": "AWS", "google-cloud": "Google Cloud", "cloudflare": "Cloudflare",
+    "akamai": "Akamai", "fastly": "Fastly", "ibm-cloud": "IBM Cloud", "oracle-cloud": "Oracle Cloud",
+}
 
 # (provider, host, path prefix) -> evidence types that may use it. Anything else is not official evidence.
 OFFICIAL_SOURCES: dict[tuple[str, str, str], set[str]] = {
@@ -49,20 +52,28 @@ OFFICIAL_SOURCES: dict[tuple[str, str, str], set[str]] = {
     ("cloudflare", "developers.cloudflare.com", "/changelog/"): {"announcement"},
     ("cloudflare", "developers.cloudflare.com", "/"): {"documentation"},
     ("cloudflare", "blog.cloudflare.com", "/"): {"blog"},
+    ("akamai", "techdocs.akamai.com", "/property-mgr/changelog/"): {"announcement"},
+    ("akamai", "techdocs.akamai.com", "/"): {"documentation"},
+    ("akamai", "www.akamai.com", "/blog/"): {"blog"},
+    ("fastly", "www.fastly.com", "/documentation/"): {"documentation"},
+    ("fastly", "www.fastly.com", "/blog/"): {"blog"},
+    ("ibm-cloud", "cloud.ibm.com", "/docs/"): {"documentation"},
+    ("oracle-cloud", "docs.oracle.com", "/"): {"documentation"},
+    ("oracle-cloud", "blogs.oracle.com", "/"): {"blog"},
 }
 RESOURCE_TYPES = {
     "azure": re.compile(r"Microsoft\.[A-Za-z]+(/[A-Za-z]+)+"),
     "aws": re.compile(r"AWS::[A-Za-z0-9]+::[A-Za-z0-9]+"),
     "google-cloud": re.compile(r"[a-z]+\.googleapis\.com/[A-Za-z]+"),
 }
-# Joined names such as X25519MLKEM768, IKEv2 pairs such as "DH + ML-KEM-768", and X-Wing.
-HYBRID_NAME = re.compile(r"\w+ML-?KEM|\+\s*ML-?KEM|X-?Wing", re.IGNORECASE)
+# Joined names such as X25519MLKEM768 or p384_kyber768, pairs such as "DH + ML-KEM-768", and X-Wing.
+HYBRID_NAME = re.compile(r"\w+ML-?KEM|\+\s*ML-?KEM|\w+_kyber|X-?Wing", re.IGNORECASE)
 # Microsoft Q&A is community content even though it is hosted on Microsoft Learn.
 QA_PATH = re.compile(r"^/([a-z]{2}-[a-z]{2}/)?answers(/|$)", re.IGNORECASE)
 
 # A backstop for obvious mistakes. It does not replace human review.
 CONFIDENTIAL_MARKERS = re.compile(
-    r"(microsoft|amazon|aws|google|cloudflare|company)\s+confidential|internal\s+(use\s+)?only|under\s+(an?\s+)?NDA\b|do\s+not\s+(share|distribute)"
+    r"(microsoft|amazon|aws|google|cloudflare|akamai|fastly|ibm|oracle|company)\s+confidential|internal\s+(use\s+)?only|under\s+(an?\s+)?NDA\b|do\s+not\s+(share|distribute)"
     r"|not\s+for\s+(public|external)\s+(release|distribution)|private[\s_]preview"
     r"|\.corp\.microsoft\.com|microsoft\.sharepoint\.com|\bmsft\s*internal\b",
     re.IGNORECASE,

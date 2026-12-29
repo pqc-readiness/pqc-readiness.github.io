@@ -1,0 +1,131 @@
+schema_version: "2.1"
+
+service:
+  id: akamai-cdn
+  name: Akamai CDN
+  aliases:
+    - Akamai Property Manager
+    - Akamai Ion
+    - Akamai Dynamic Site Accelerator
+    - Enhanced TLS
+  provider: akamai
+  category: networking
+  resource_types: []
+  summary: >-
+    Akamai documents hybrid post-quantum key exchange as on by default between clients and its edge, and between its
+    own servers. The connection to your origin is separate: you turn it on, and your origin must support it.
+
+capabilities:
+  - id: hybrid-pqc-key-exchange
+    name: Hybrid post-quantum TLS key exchange
+    type: key_exchange
+    protocol: TLS
+    protocol_version: "1.3"
+    status: generally_available
+    provider_statement:
+      text: >-
+        Akamai announced general availability across its Enhanced TLS network on August 12, 2026. X25519MLKEM768 is on
+        by default from clients to Akamai and between Akamai servers. From Akamai to the origin it is off by default,
+        and customers turn it on in Property Manager.
+      evidence_refs:
+        - akamai-end-to-end
+        - akamai-client-to-edge
+        - akamai-origin
+    status_basis: >-
+      Akamai uses the words "generally available" for all three connections on its Enhanced TLS network. For Standard TLS
+      it announced limited availability on August 13, 2026. Its guide now says client to edge is on by default there too.
+    pqc_relevance: hybrid_pqc
+    evidence_status: confirmed
+    evidence_refs:
+      - akamai-end-to-end
+      - akamai-client-to-edge
+      - akamai-origin
+      - akamai-readiness
+      - akamai-standard-tls
+    algorithms:
+      - name: X25519MLKEM768
+        class: hybrid_pqc
+    connection_scope:
+      supported:
+        - connection: client_to_edge
+          detail: >-
+            On by default. You can turn it off with the Post Quantum Cryptography Client to Edge behavior in Property
+            Manager.
+        - connection: provider_network
+          detail: Connections between Akamai servers. On by default, with nothing to configure.
+        - connection: edge_to_origin
+          detail: >-
+            Off by default. Turn it on with the Post Quantum Cryptography to Origin behavior. It works only with the
+            "Your Origin" origin type.
+      not_covered: []
+      not_verified: []
+    requirements:
+      - TLS 1.3 must be enabled in the certificate's deployment settings.
+      - The client must support X25519MLKEM768.
+      - For the origin connection, the origin must support TLS 1.3 and X25519MLKEM768.
+      - For the origin connection, the SNI TLS Extension option must be on in the Origin Server behavior.
+    fallback:
+      behavior: classical
+      description: >-
+        Clients and origins without hybrid support negotiate a classical TLS 1.3 key exchange. For origins, this can add
+        one round trip.
+    limitations:
+      - >-
+        The general availability announcement names only Enhanced TLS. The pages reviewed do not say "generally available"
+        for Standard TLS hostnames, although the Property Manager guides cover both.
+      - >-
+        If hostnames share a certificate and only some have the feature on, a client can reuse a connection that is not
+        protected.
+      - Turning on the origin setting does not close existing persistent connections, so some stay classical.
+      - Enabling the origin setting offers the hybrid group. Your origin decides which group is used.
+      - Key exchange is separate from authentication. Akamai describes post-quantum signatures as future work.
+
+configuration:
+  customer_action_required: true
+  configurable: true
+  summary: >-
+    Clients need no change from you if TLS 1.3 is on. To protect the origin connection, turn on Post Quantum
+    Cryptography to Origin in Property Manager and check that your origin supports it.
+  policies: []
+  prerequisites: []
+
+evidence:
+  - id: akamai-end-to-end
+    type: blog
+    title: "Future-Proofing the Internet: Akamai Achieves End-to-End PQC"
+    url: https://www.akamai.com/blog/security/2026/aug/future-proofing-internet-akamai-achieves-end-to-end-pqc
+    published_date: "2026-08-19"
+    last_checked: "2026-12-29"
+  - id: akamai-client-to-edge
+    type: documentation
+    title: Post Quantum Cryptography (PQC) Client to Edge
+    url: https://techdocs.akamai.com/property-mgr/docs/pqc-client-to-edge
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: akamai-origin
+    type: documentation
+    title: Post Quantum Cryptography (PQC) to Origin
+    url: https://techdocs.akamai.com/property-mgr/docs/pqc-origin
+    published_date: null
+    last_checked: "2026-12-29"
+  - id: akamai-readiness
+    type: blog
+    title: "Post-Quantum Readiness: What Akamai Has Deployed and Where to Start"
+    url: https://www.akamai.com/blog/security/post-quantum-readiness-akamai-deployment
+    published_date: "2026-12-03"
+    last_checked: "2026-12-29"
+  - id: akamai-standard-tls
+    type: announcement
+    title: Aug 13, 2026 - Post Quantum Cryptography support for Standard TLS
+    url: https://techdocs.akamai.com/property-mgr/changelog/aug-13-2026-post-quantum-cryptography-support-for-standard-tls
+    published_date: null
+    last_checked: "2026-12-29"
+
+verification:
+  evidence_status: confirmed
+  last_verified: "2026-12-29"
+  method: AI-assisted review of the cited public Akamai documentation. Maintainer review pending.
+  reviewed_by: null
+  reviewed_on: null
+
+notes: []
