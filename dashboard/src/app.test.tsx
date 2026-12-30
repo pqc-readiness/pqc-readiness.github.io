@@ -110,6 +110,6 @@ describe('application', () => {
     expect(screen.getByRole('alert').textContent).toContain('HTTP 503')
     vi.stubGlobal('fetch', reply(catalog))
     await user.click(screen.getByRole('button', { name: 'Try again' }))
-    await screen.findByRole('heading', { name: /post-quantum ready/ })
+    await screen.findByRole('heading', { name: /post-quantum readiness/i })
   })
 })

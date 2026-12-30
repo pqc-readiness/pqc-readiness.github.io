@@ -33,7 +33,7 @@ export function Overview({ catalog, news, history }: { catalog: Catalog; news: N
     <>
       <div className="on-band overflow-hidden">
         <div className={`${CONTAINER} pt-10 pb-10 sm:pt-16 sm:pb-12`}>
-          <PageTitle large>Which cloud connections are documented as <span className="whitespace-nowrap">post-quantum</span> ready?</PageTitle>
+          <PageTitle large><span className="whitespace-nowrap">Post-quantum</span> readiness in the cloud</PageTitle>
           <div className="mt-7 flex flex-wrap items-end justify-between gap-x-16 gap-y-7">
             <p className="max-w-[56ch] text-lg text-muted">
               An independent record of what cloud providers publicly document about hybrid post-quantum key exchange, one connection at a time, with
